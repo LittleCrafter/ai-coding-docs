@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.332",
-  "last_updated": "2026-11-29T01:44:33Z",
+  "last_updated": "2026-11-29T19:36:46Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -930,8 +930,8 @@
       "source_url": "https://code.claude.com/docs/en/desktop",
       "source_md_url": "https://code.claude.com/docs/en/desktop.md",
       "source_id": "desktop",
-      "hash": "b80237d0edd34df26764c6785a53be772388e2b4a9087b0d6ab37218d1ce62d9",
-      "last_updated": "2026-11-29T01:44:33Z"
+      "hash": "f6d4e8c74628f6c465af402431a7a56a6a09daaf0ed0c1a5ab055208d2ef1fb0",
+      "last_updated": "2026-11-29T19:36:46Z"
     },
     "desktop-ios-simulator": {
       "slug": "desktop-ios-simulator",
@@ -1010,8 +1010,8 @@
       "source_url": "https://code.claude.com/docs/en/errors",
       "source_md_url": "https://code.claude.com/docs/en/errors.md",
       "source_id": "errors",
-      "hash": "dda0a1a5b94580cbc3a23725b51459998ba6cde815b968033ccf218f284cf881",
-      "last_updated": "2026-11-29T01:44:33Z"
+      "hash": "e7c6d7ce8474cb97dacfed91ec701b58503ffc6c0bc9c4196526fed3bf60551d",
+      "last_updated": "2026-11-29T19:36:46Z"
     },
     "fast-mode": {
       "slug": "fast-mode",
@@ -2205,8 +2205,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-11-29T01:44:33Z",
-    "fetch_duration_seconds": 76.771,
+    "last_fetch_completed": "2026-11-29T19:36:46Z",
+    "fetch_duration_seconds": 76.832,
     "total_pages_discovered": 220,
     "pages_fetched_successfully": 220,
     "pages_failed": 0,

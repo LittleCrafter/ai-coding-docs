@@ -524,6 +524,7 @@ tower = true
 beta = false
 context_inspector = true
 notify_user = true
+wait_for = true
 ```
 
 ## `services`

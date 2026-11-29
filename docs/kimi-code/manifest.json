@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.5.1",
-  "last_updated": "2026-11-28T11:01:31Z",
+  "last_updated": "2026-11-29T19:38:40Z",
   "files": {
     "configuration/config-files": {
       "slug": "configuration/config-files",
@@ -10,8 +10,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/configuration/config-files.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/configuration/config-files.md",
       "source_id": "docs/en/configuration/config-files.md",
-      "hash": "5be026f11366850bf8a8f5de7a9307cda7fa579469d3a8366074947f4ce3dc13",
-      "last_updated": "2026-11-28T11:01:31Z"
+      "hash": "456921c7255688c09ec09d1ddb029bd6e955aa690a10e57d6080c16482429418",
+      "last_updated": "2026-11-29T19:38:40Z"
     },
     "configuration/data-locations": {
       "slug": "configuration/data-locations",
@@ -30,8 +30,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/configuration/env-vars.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/configuration/env-vars.md",
       "source_id": "docs/en/configuration/env-vars.md",
-      "hash": "eedf1b8a1a4c08c5d0cf4be78e689a1bef7579f74c9635017dffe60a9b67620e",
-      "last_updated": "2026-11-28T11:01:31Z"
+      "hash": "725e703916e84f64ffb434983de2668212e20e39b2152bce8868491cde6f3a02",
+      "last_updated": "2026-11-29T19:38:40Z"
     },
     "configuration/overrides": {
       "slug": "configuration/overrides",
@@ -290,8 +290,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/reference/tools.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/reference/tools.md",
       "source_id": "docs/en/reference/tools.md",
-      "hash": "f47320c61a66f5107144edb5906e60ec996170b69744232892ac7c24987e8f5d",
-      "last_updated": "2026-11-28T11:01:31Z"
+      "hash": "3e2473462489c5a0d9705d66162f744d50a1c7cf6ec1384260a5f2c000d7cb37",
+      "last_updated": "2026-11-29T19:38:40Z"
     },
     "release-notes/changelog": {
       "slug": "release-notes/changelog",
@@ -305,8 +305,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-11-28T11:01:31Z",
-    "fetch_duration_seconds": 10.274,
+    "last_fetch_completed": "2026-11-29T19:38:40Z",
+    "fetch_duration_seconds": 10.296,
     "total_pages_discovered": 30,
     "pages_fetched_successfully": 30,
     "pages_failed": 0,
