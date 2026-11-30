@@ -34967,7 +34967,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 import org.eclipse.jetty.ee10.servlet.*;
 import org.eclipse.jetty.server.*;
 
-var mapper = new JacksonMcpJsonMapper(JsonMapper.builder().build());
+    var mapper = new JacksonMcpJsonMapper(JsonMapper.builder().build());
     String todoHtml = Files.readString(Path.of("public/todo-widget.html"));
     String todoOutputSchema =
 """
@@ -44450,6 +44450,200 @@ func main() {
 	if err := run(); err != nil {
 		log.Fatal(err)
 	}
+}
+```
+
+```java
+// Requires Java 17+, the example project's OpenAI Java dependency, Git, and authenticated Codex.
+import com.fasterxml.jackson.databind.JsonNode;
+import com.openai.core.ObjectMappers;
+import java.io.BufferedReader;
+import java.io.BufferedWriter;
+import java.io.InputStreamReader;
+import java.io.OutputStreamWriter;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Map;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
+
+public final class CodexAppServerGettingStarted {
+  private static void send(BufferedWriter input, Object message) throws Exception {
+    input.write(ObjectMappers.jsonMapper().writeValueAsString(message));
+    input.newLine();
+    input.flush();
+  }
+
+  private static String requiredText(JsonNode value, String field) {
+    JsonNode text = value.get(field);
+    if (text == null || !text.isTextual() || text.asText().isEmpty()) {
+      throw new IllegalStateException("Missing text field: " + field);
+    }
+    return text.asText();
+  }
+
+  private static void exchange(Process process) throws Exception {
+    try (var input =
+            new BufferedWriter(
+                new OutputStreamWriter(process.getOutputStream(), StandardCharsets.UTF_8));
+        var output =
+            new BufferedReader(
+                new InputStreamReader(process.getInputStream(), StandardCharsets.UTF_8))) {
+      send(
+          input,
+          Map.of(
+              "method",
+              "initialize",
+              "id",
+              0,
+              "params",
+              Map.of(
+                  "clientInfo",
+                  Map.of("name", "my_product", "title", "My Product", "version", "0.1.0"))));
+      int expectedId = 0;
+      String threadId = "", turnId = "";
+      var modelOutput = new StringBuilder();
+      boolean completed = false;
+      String line;
+      while ((line = output.readLine()) != null) {
+        JsonNode message = ObjectMappers.jsonMapper().readTree(line);
+        if (message == null || !message.isObject()) {
+          throw new IllegalStateException("Expected an app-server message object");
+        }
+        System.out.println(line);
+        String method = message.path("method").asText();
+        if (message.hasNonNull("error") || method.equals("error")) {
+          throw new IllegalStateException("App-server error: " + line);
+        }
+        if (message.has("id")) {
+          JsonNode id = message.get("id");
+          if (message.has("method")
+              || !id.isIntegralNumber()
+              || !id.canConvertToInt()
+              || id.asInt() != expectedId
+              || !message.has("result")) {
+            throw new IllegalStateException("Unexpected app-server response or request: " + line);
+          }
+          expectedId++;
+          JsonNode result = message.get("result");
+          switch (id.asInt()) {
+            case 0 -> {
+              send(input, Map.of("method", "initialized", "params", Map.of()));
+              send(
+                  input,
+                  Map.of(
+                      "method", "thread/start", "id", 1, "params", Map.of("model", "gpt-6.1-sol")));
+            }
+            case 1 -> {
+              threadId = requiredText(result.path("thread"), "id");
+              send(
+                  input,
+                  Map.of(
+                      "method",
+                      "turn/start",
+                      "id",
+                      2,
+                      "params",
+                      Map.of(
+                          "threadId",
+                          threadId,
+                          "effort",
+                          "low",
+                          "input",
+                          List.of(Map.of("type", "text", "text", "Summarize this repo.")))));
+            }
+            case 2 -> turnId = requiredText(result.path("turn"), "id");
+            default -> throw new IllegalStateException("Unmatched app-server response");
+          }
+        } else if (method.equals("item/completed")) {
+          JsonNode params = message.path("params");
+          JsonNode item = params.path("item");
+          if (item.path("type").asText().equals("agentMessage")) {
+            if (completed
+                || turnId.isEmpty()
+                || !params.path("threadId").asText().equals(threadId)
+                || !params.path("turnId").asText().equals(turnId)) {
+              throw new IllegalStateException("Agent output belongs to an unexpected turn");
+            }
+            modelOutput.append(requiredText(item, "text"));
+          }
+        } else if (method.equals("turn/completed")) {
+          JsonNode params = message.path("params");
+          JsonNode turn = params.path("turn");
+          if (completed
+              || turnId.isEmpty()
+              || !params.path("threadId").asText().equals(threadId)
+              || !turn.path("id").asText().equals(turnId)
+              || !turn.path("status").asText().equals("completed")
+              || modelOutput.toString().isBlank()) {
+            throw new IllegalStateException("Incomplete or mismatched turn: " + line);
+          }
+          completed = true;
+          input.close();
+        }
+      }
+      if (process.waitFor() != 0 || !completed) {
+        throw new IllegalStateException("App-server exited without a successful model turn");
+      }
+    }
+  }
+
+  private static void terminate(Process process) throws InterruptedException {
+    // Kill children before the parent so repository cleanup cannot race a running tool.
+    var children = process.descendants().toList();
+    for (var child : children) child.destroyForcibly();
+    if (process.isAlive()) process.destroyForcibly();
+    process.waitFor();
+    for (var child : children) child.onExit().join();
+  }
+
+  public static void main(String[] args) throws Exception {
+    Path repository = Files.createTempDirectory("codex-app-server-");
+    ExecutorService reader = Executors.newSingleThreadExecutor();
+    try {
+      Files.writeString(
+          repository.resolve("README.md"), "A small example repository containing a greeting.\n");
+      Files.writeString(repository.resolve("hello.txt"), "Hello, world!\n");
+      Process git =
+          new ProcessBuilder("git", "init", "--quiet", repository.toString()).inheritIO().start();
+      try {
+        if (!git.waitFor(10, TimeUnit.SECONDS) || git.exitValue() != 0) {
+          throw new IllegalStateException("Could not initialize the example repository");
+        }
+      } finally {
+        terminate(git);
+      }
+      Process process =
+          new ProcessBuilder("codex", "app-server")
+              .directory(repository.toFile())
+              .redirectError(ProcessBuilder.Redirect.INHERIT)
+              .start();
+      var conversation =
+          reader.submit(
+              () -> {
+                exchange(process);
+                return null;
+              });
+      try {
+        conversation.get(5, TimeUnit.MINUTES);
+      } finally {
+        terminate(process);
+        conversation.cancel(true);
+      }
+    } finally {
+      reader.shutdownNow();
+      if (!reader.awaitTermination(10, TimeUnit.SECONDS)) {
+        throw new IllegalStateException("App-server reader did not stop; retaining " + repository);
+      }
+      try (var paths = Files.walk(repository)) {
+        for (Path path : paths.sorted(Comparator.reverseOrder()).toList()) Files.delete(path);
+      }
+    }
+  }
 }
 ```
 
