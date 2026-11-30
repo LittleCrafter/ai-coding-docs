@@ -13,7 +13,7 @@ When Kimi starts a turn on its own — to report a completed background task, to
 > [!TIP]
 > **Who calls this?**
 >
-> You typically do not need to run `kimi acp` manually — this command is the subprocess entry point for IDEs. For IDE-side configuration, see [Using in IDEs](../guides/ides.md).
+> You typically do not need to run `kimi acp` manually — this command is the subprocess entry point for IDEs. For IDE-side configuration, see [Using in IDEs](../customization/ides.md).
 
 ## Capability matrix
 
@@ -100,5 +100,5 @@ When an ACP client provides `mcpServers` in `session/new` or `session/load`, the
 
 ## Next steps
 
-- [Using in IDEs](../guides/ides.md) — Zed / JetBrains configuration steps and troubleshooting
+- [Using in IDEs](../customization/ides.md) — Zed / JetBrains configuration steps and troubleshooting
 - [`kimi` Command Reference](./kimi-command.md) — Complete subcommand list

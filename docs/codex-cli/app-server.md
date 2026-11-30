@@ -558,6 +558,164 @@ public final class CodexAppServerGettingStarted {
 }
 ```
 
+```csharp
+using System;
+using System.Diagnostics;
+using System.IO;
+using System.Text.Json;
+using System.Threading;
+using System.Threading.Tasks;
+
+static async Task SendAsync(Process process, object message, CancellationToken token)
+{
+    await process.StandardInput.WriteLineAsync(JsonSerializer.Serialize(message).AsMemory(), token);
+    await process.StandardInput.FlushAsync(token);
+}
+
+static async Task ExchangeAsync(Process process, CancellationToken token)
+{
+    await SendAsync(process, new
+    {
+        method = "initialize",
+        id = 0,
+        @params = new { clientInfo = new { name = "my_product", title = "My Product", version = "0.1.0" } }
+    }, token);
+    int expectedId = 0;
+    string threadId = "", turnId = "", modelOutput = "";
+    bool completed = false;
+    while (await process.StandardOutput.ReadLineAsync(token) is { } line)
+    {
+        using var document = JsonDocument.Parse(line);
+        JsonElement message = document.RootElement;
+        Console.WriteLine(line);
+        string? method = message.TryGetProperty("method", out var methodValue) ? methodValue.GetString() : null;
+        if ((message.TryGetProperty("error", out var error) && error.ValueKind != JsonValueKind.Null)
+            || method == "error")
+            throw new InvalidOperationException($"App-server error: {line}");
+        if (message.TryGetProperty("id", out var id))
+        {
+            if (method is not null || !id.TryGetInt32(out int responseId) || responseId != expectedId)
+                throw new InvalidOperationException($"Unexpected app-server response or request: {line}");
+            JsonElement result = message.GetProperty("result");
+            expectedId++;
+            switch (responseId)
+            {
+                case 0:
+                    await SendAsync(process, new { method = "initialized", @params = new { } }, token);
+                    await SendAsync(process, new
+                    {
+                        method = "thread/start",
+                        id = 1,
+                        @params = new { model = "gpt-6.1-sol" }
+                    }, token);
+                    break;
+                case 1:
+                    threadId = result.GetProperty("thread").GetProperty("id").GetString()
+                        ?? throw new InvalidOperationException("Missing thread ID");
+                    if (threadId.Length == 0) throw new InvalidOperationException("Empty thread ID");
+                    await SendAsync(process, new
+                    {
+                        method = "turn/start",
+                        id = 2,
+                        @params = new
+                        {
+                            threadId,
+                            effort = "low",
+                            input = new[] { new { type = "text", text = "Summarize this repo." } }
+                        }
+                    }, token);
+                    break;
+                case 2:
+                    turnId = result.GetProperty("turn").GetProperty("id").GetString()
+                        ?? throw new InvalidOperationException("Missing turn ID");
+                    if (turnId.Length == 0) throw new InvalidOperationException("Empty turn ID");
+                    break;
+                default:
+                    throw new InvalidOperationException("Unmatched app-server response");
+            }
+        }
+        else if (method == "item/completed")
+        {
+            JsonElement parameters = message.GetProperty("params");
+            JsonElement item = parameters.GetProperty("item");
+            if (item.GetProperty("type").GetString() == "agentMessage")
+            {
+                if (completed || turnId.Length == 0
+                    || parameters.GetProperty("threadId").GetString() != threadId
+                    || parameters.GetProperty("turnId").GetString() != turnId)
+                    throw new InvalidOperationException("Agent output belongs to an unexpected turn");
+                modelOutput += item.GetProperty("text").GetString();
+            }
+        }
+        else if (method == "turn/completed")
+        {
+            JsonElement parameters = message.GetProperty("params");
+            JsonElement turn = parameters.GetProperty("turn");
+            if (completed || turnId.Length == 0
+                || parameters.GetProperty("threadId").GetString() != threadId
+                || turn.GetProperty("id").GetString() != turnId
+                || turn.GetProperty("status").GetString() != "completed"
+                || string.IsNullOrWhiteSpace(modelOutput))
+                throw new InvalidOperationException($"Incomplete or mismatched turn: {line}");
+            completed = true;
+            process.StandardInput.Close();
+        }
+    }
+    await process.WaitForExitAsync(token);
+    if (process.ExitCode != 0 || !completed)
+        throw new InvalidOperationException($"App-server exited with status {process.ExitCode}; completed={completed}");
+}
+
+string directory = Directory.CreateTempSubdirectory("codex-app-server-").FullName;
+using var timeout = new CancellationTokenSource(TimeSpan.FromMinutes(5));
+try
+{
+    await File.WriteAllTextAsync(Path.Combine(directory, "README.md"),
+        "A small example repository containing a greeting.\n", timeout.Token);
+    await File.WriteAllTextAsync(Path.Combine(directory, "hello.txt"), "Hello, world!\n", timeout.Token);
+    var gitInfo = new ProcessStartInfo("git") { UseShellExecute = false };
+    foreach (string argument in new[] { "init", "--quiet", directory }) gitInfo.ArgumentList.Add(argument);
+    using (var git = Process.Start(gitInfo) ?? throw new InvalidOperationException("Git did not start"))
+    {
+        try
+        {
+            await git.WaitForExitAsync(timeout.Token);
+            if (git.ExitCode != 0) throw new InvalidOperationException("Could not initialize the example repository");
+        }
+        finally
+        {
+            if (!git.HasExited) { git.Kill(entireProcessTree: true); await git.WaitForExitAsync(); }
+        }
+    }
+    var start = new ProcessStartInfo("codex")
+    {
+        WorkingDirectory = directory,
+        UseShellExecute = false,
+        RedirectStandardInput = true,
+        RedirectStandardOutput = true
+    };
+    start.ArgumentList.Add("app-server");
+    using var process = Process.Start(start) ?? throw new InvalidOperationException("Codex did not start");
+    try
+    {
+        await ExchangeAsync(process, timeout.Token);
+    }
+    finally
+    {
+        if (!process.HasExited)
+        {
+            process.Kill(entireProcessTree: true);
+            await process.StandardOutput.ReadToEndAsync();
+            await process.WaitForExitAsync();
+        }
+    }
+}
+finally
+{
+    Directory.Delete(directory, recursive: true);
+}
+```
+
 ```ruby
 require "json"
 require "open3"

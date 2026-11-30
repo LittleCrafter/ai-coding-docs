@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 30
+- **Pages mirrored:** 31
 - **Version:** 1.5.1
-- **Last updated:** 2026-11-29T19:38:40Z
+- **Last updated:** 2026-11-30T12:30:58Z
 - **Official docs:** https://moonshotai.github.io/kimi-code/en
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -31,7 +31,9 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Agents and Sub-Agents | [customization/agents.md](./customization/agents.md) | [source](<https://moonshotai.github.io/kimi-code/en/customization/agents.html>) |
 | Kimi Datasource | [customization/datasource.md](./customization/datasource.md) | [source](<https://moonshotai.github.io/kimi-code/en/customization/datasource.html>) |
 | Hooks | [customization/hooks.md](./customization/hooks.md) | [source](<https://moonshotai.github.io/kimi-code/en/customization/hooks.html>) |
+| Using Kimi Code CLI in IDEs | [customization/ides.md](./customization/ides.md) | [source](<https://moonshotai.github.io/kimi-code/en/customization/ides.html>) |
 | Model Context Protocol | [customization/mcp.md](./customization/mcp.md) | [source](<https://moonshotai.github.io/kimi-code/en/customization/mcp.html>) |
+| Working with Other Agents | [customization/other-agents.md](./customization/other-agents.md) | [source](<https://moonshotai.github.io/kimi-code/en/customization/other-agents.html>) |
 | Plugins | [customization/plugins.md](./customization/plugins.md) | [source](<https://moonshotai.github.io/kimi-code/en/customization/plugins.html>) |
 | Agent Skills | [customization/skills.md](./customization/skills.md) | [source](<https://moonshotai.github.io/kimi-code/en/customization/skills.html>) |
 | Custom Themes | [customization/themes.md](./customization/themes.md) | [source](<https://moonshotai.github.io/kimi-code/en/customization/themes.html>) |
@@ -41,15 +43,14 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Page | Local | Source |
 | --- | --- | --- |
 | Getting started | [guides/getting-started.md](./guides/getting-started.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/getting-started.html>) |
-| Using Kimi Code CLI in IDEs | [guides/ides.md](./guides/ides.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/ides.html>) |
 | Interaction and input | [guides/interaction.md](./guides/interaction.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/interaction.html>) |
 | Migrating from kimi-cli | [guides/migration.md](./guides/migration.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/migration.html>) |
-| Using in Other Agents (Agent to Agent) | [guides/other-agents.md](./guides/other-agents.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/other-agents.html>) |
+| Remote Control | [guides/remote-control.md](./guides/remote-control.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/remote-control.html>) |
 | Remote environments | [guides/remote-environment.md](./guides/remote-environment.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/remote-environment.html>) |
 | Sessions and context | [guides/sessions.md](./guides/sessions.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/sessions.html>) |
-| Tower multi-agent collaboration | [guides/tower.md](./guides/tower.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/tower.html>) |
+| Tower multi-agent collaboration (Experimental) | [guides/tower.md](./guides/tower.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/tower.html>) |
 | Common use cases | [guides/use-cases.md](./guides/use-cases.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/use-cases.html>) |
-| Using in the Browser | [guides/web.md](./guides/web.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/web.html>) |
+| Using Kimi Code in the browser | [guides/web.md](./guides/web.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/web.html>) |
 | Git worktrees | [guides/worktrees.md](./guides/worktrees.md) | [source](<https://moonshotai.github.io/kimi-code/en/guides/worktrees.html>) |
 
 ## reference
