@@ -2,7 +2,7 @@
 
 Available on: Antigravity CLI
 
-Review tables listing all TUI slash commands, default keyboard shortcuts, command-line flags, and JSON configuration parameters.
+Review tables listing all TUI slash commands, default keyboard shortcuts, command-line flags, command-line subcommands, and JSON configuration parameters.
 
 ## Core slash commands
 
@@ -148,6 +148,25 @@ Pass startup flags when launching `agy` to configure the session or run non-inte
 | **`--new-project`** | `false` | Create a new project for this session. |
 | **`--log-file`** | — | Override the CLI log file path. |
 
+## Command-line subcommands
+
+Run standalone `agy <subcommand>` commands directly from your shell without starting the interactive TUI:
+
+| Subcommand | Description |
+| --- | --- |
+| **`agy acp`** | Start the [Agent Client Protocol (ACP)](./acp.md) stdio server. |
+| **`agy agents`** (`agent`) | List available custom agents. |
+| **`agy changelog`** | Show [changelog and release notes](./commands/changelog.md). |
+| **`agy conversations`** | [List, clean, and compact saved conversations](./conversations.md#listing-cleaning-and-compacting-saved-conversations) (`list`, `clean`, `compact`). |
+| **`agy help`** | Show help for subcommands. |
+| **`agy install`** | Configure environment paths and shell settings ([Installation](https://antigravity.google/docs/install?tab=cli)). |
+| **`agy mcp`** | Manage [MCP servers](https://antigravity.google/docs/mcp?tab=cli) (`add`, `remove`, `list`, `enable`, `disable`). |
+| **`agy mic-serve`** | Serve this machine’s microphone to an Antigravity CLI session on another host. |
+| **`agy models`** | List available [models](https://antigravity.google/docs/models). |
+| **`agy plugin`** (`plugins`) | Manage [plugins](https://antigravity.google/docs/plugins?tab=cli) (`install`, `uninstall`, `list`, `enable`, `disable`). |
+| **`agy remote-control`** | Manage the [Remote Control](https://antigravity.google/docs/remote-control?tab=cli) background daemon (`start`, `status`, `stop`). |
+| **`agy update`** | Update Antigravity CLI to the latest version. |
+
 ## Configuration keys (`settings.json`)
 
 This section lists every key you can set in `~/.gemini/antigravity-cli/settings.json`, with its type and default. A key you leave out uses its default. For how the CLI reads and saves the file, and for the keys that take an object, refer to [CLI settings](https://antigravity.google/docs/settings?tab=cli).
@@ -169,7 +188,7 @@ To get autocomplete and validation in editors such as VS Code, add `"$schema": "
 
 | Option Key Name | Value Type | System Default | Parameter Characteristics & Options |
 | --- | --- | --- | --- |
-| **`agentMode`** | string | `"auto"` where available (`v1.5.7+`), otherwise `""` (default mode) | Default startup [execution mode](./modes.md): `""` (standard `default` mode), `"accept-edits"` (auto-approve workspace file edits), `"auto"` (`v1.3.5+` on macOS and Linux, `v1.4.4+` on Windows; requires the terminal sandbox; auto-approves edits, runs commands in the terminal sandbox by default, and automatically checks any command that needs to run outside the sandbox so safe, reversible commands run without prompting while irreversible actions still prompt; not available for business or enterprise accounts; if it isn’t available, the CLI runs in `default` mode and `auto` is hidden from Shift+Tab and `/config`), or `"plan"` (research and outline steps before writing code). Can be overridden per session with `--mode`. |
+| **`agentMode`** | string | `"auto"` where available (`v1.5.7+`), otherwise `""` (default mode) | Default startup [execution mode](./modes.md): `""` (standard `default` mode), `"accept-edits"` (auto-approve workspace file edits), `"auto"` (`v1.3.5+` on macOS and Linux, `v1.4.4+` on Windows; requires the terminal sandbox; auto-approves workspace edits, allows reading files outside the workspace without prompting in `v1.5.14+` while outside-workspace writes still prompt, runs commands in the terminal sandbox by default, and automatically checks any command that needs to run outside the sandbox so safe, reversible commands run without prompting while irreversible actions still prompt; not available for business or enterprise accounts; if it isn’t available, the CLI runs in `default` mode and `auto` is hidden from Shift + Tab and `/config`), or `"plan"` (research and outline steps before writing code). Can be overridden per session with `--mode`. |
 | **`colorScheme`** | string | `"terminal"` | Color theme: `"light"`, `"solarized light"`, `"colorblind-friendly light"`, `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, or `"terminal"` (inherits native shell colors). |
 | **`altScreenMode`** | string | `"default"` | Screen buffer usage: `"default"` (renders the conversation inline and opens full-screen views in the alternate screen), `"always"` (runs the whole TUI in the alternate screen), or `"never"` (never uses the alternate screen; available only in `settings.json`). |
 | **`toolPermission`** | string | `"request-review"` | Global safety presets: `"request-review"` (prompts for write, bash, web, and MCP tools unless an allow rule covers them), `"proceed-in-sandbox"` (runs terminal commands without prompting when the sandbox is on and the command runs inside it; in `v1.4.4+`, behaves like `"request-review"` if the sandbox isn’t available), `"always-proceed"` (runs commands, web requests, and MCP tools without prompting unless an ask or deny rule matches), or `"strict"` (prompts before every tool action, including file reads, even if an allow rule matches). Deny rules apply in every mode. |
@@ -180,7 +199,7 @@ To get autocomplete and validation in editors such as VS Code, add `"$schema": "
 | **`editor`** | string | `"auto"` | External editor for opening artifacts and files and for composing prompts (Ctrl + G): `"auto"` (uses `$EDITOR`, then falls back to `vim`, or to `edit` and `notepad` on Windows), `"vim"`, `"emacs"`, or any other editor command. |
 | **`editorMode`** | string | `"default"` | Prompt editing model: `"default"` (flat text editing) or `"vim"` (modal editing). Distinct from `editor`, which selects an external program. Refer to [Vim editor mode](./vim-editor-mode.md). |
 | **`vimInsertFirst`** | boolean | `false` | Starts Vim editing in Insert mode and makes a bare Enter submit. Requires `editorMode` set to `"vim"`. |
-| **`allowNonWorkspaceAccess`** | boolean | `false` | Lets the agent read and edit files outside your workspace folders, subject to `toolPermission`, `agentMode`, and your permission rules. |
+| **`allowNonWorkspaceAccess`** | boolean | `false` | Lets the agent read and edit files outside your workspace folders, subject to `toolPermission`, `agentMode`, and your permission rules (in `auto` mode in `v1.5.14+`, reading outside-workspace files is already allowed by default, while creating or editing them still asks unless this setting is `true` or a `write_file` allow rule matches). |
 | **`enableTerminalSandbox`** | boolean | `false` | Restricts all local execution commands launched by agents to OS containment rings (in `v1.4.4+`, no effect if the sandbox isn’t available on your machine). |
 | **`useG1Credits`** | boolean | `false` | Uses your AI credits for model requests after your plan’s quota runs out. Not available for business accounts. |
 | **`verbosity`** | string | `"medium"` | Visual verbosity level: `"high"` (renders every tool call, command, and thought in full), `"medium"` (groups related tool calls and thoughts into summaries while keeping commands and responses visible), or `"low"` (renders only responses and collapses tool activity into a token usage summary). |
@@ -188,7 +207,7 @@ To get autocomplete and validation in editors such as VS Code, add `"$schema": "
 | **`copyOnSelect`** | boolean | `true` | In alt-screen mode, copies text to the clipboard when you release a mouse selection. When `false`, the artifact viewer uses your terminal’s own text selection. |
 | **`hideActiveItems`** | boolean | `false` | Hides the list of active subagents and background tasks below the prompt box (**Show Active Tasks** in `/config`). |
 | **`pickerGrouping`** | string | `"none"` | How the [`/resume`](./commands/resume.md) picker lists conversations: `"none"` (one list, most recent first) or `"grouped"` (grouped by workspace). |
-| **`queuedMessages`** | string | `"queue"` | What happens to a message you send while the agent is working: `"queue"` (held until the current turn ends) or `"send-immediately"` (interrupts the agent and sends it right away). |
+| **`queuedMessages`** | string | `"queue"` | What happens to a message you send while the agent is working: `"queue"` (held until the current turn ends) or `"send-immediately"` (sent into the current turn; the agent reads it after its current step). |
 | **`clearScrollbackOnResize`** | boolean | `true` | In inline rendering, clears your terminal’s scrollback when the CLI redraws the conversation, such as after you resize the window. |
 | **`disableSlashCommands`** | boolean | `false` | In [headless mode](./headless.md) (`-p`), sends prompts that start with `/` as typed instead of running slash commands or skills. Same as `--disable-slash-commands`. |
 | **`historySize`** | integer | `2000` | Prompt history entries kept on disk, trimmed when the CLI exits: `-1` keeps every entry, and `0` clears the history. |

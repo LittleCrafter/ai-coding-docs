@@ -29793,9 +29793,19 @@ npm install @modelcontextprotocol/sdk zod
 pip install mcp
 ```
 
+For these examples, use Python 3.11 or later and install the SDK with `python -m pip install mcp==1.30.0`. Save one example as `server.py` and run `python server.py`. In MCP Inspector, connect to `http://localhost:3000/mcp`.
+
 For the Ruby examples, use Ruby 3.3 and install `mcp` version `1.10.0`, `rackup` version `2.3`, and `webrick`. Save one complete server example as `main.rb`, then run `ruby main.rb`. It listens for Streamable HTTP requests at `http://localhost:3000/mcp`.
 
 For the Go examples, use Go 1.26 or later and install `github.com/modelcontextprotocol/go-sdk` version `v1.8.0` in your Go module. Save one complete server example as `main.go`, then run `go run .`. It listens for Streamable HTTP requests at `http://localhost:3000/mcp`.
+
+Use Java 17 or later. Add these Maven dependencies to your project.
+
+- `io.modelcontextprotocol.sdk:mcp-core:1.1.5`
+- `io.modelcontextprotocol.sdk:mcp-json-jackson2:1.1.5`
+- `org.eclipse.jetty.ee10:jetty-ee10-servlet:12.0.41`
+
+Save one example in a `.java` file named after its public class. Run the class's `main` method, then connect to `http://localhost:3000/mcp` in MCP Inspector.
 
 #### Create the server
 
@@ -29808,6 +29818,15 @@ const server = new McpServer({
   name: "acme-projects",
   version: "1.0.0",
 });
+```
+
+```python
+from mcp.server.fastmcp import FastMCP
+
+server = FastMCP("acme-projects", port=3000, stateless_http=True, json_response=True)
+
+if __name__ == "__main__":
+    server.run(transport="streamable-http")
 ```
 
 ```go
@@ -29855,6 +29874,68 @@ func main() {
 		log.Fatal(err)
 	}
 	<-shutdownDone
+}
+```
+
+```java
+import com.fasterxml.jackson.databind.json.JsonMapper;
+import io.modelcontextprotocol.json.jackson2.JacksonMcpJsonMapper;
+import io.modelcontextprotocol.server.McpServer;
+import io.modelcontextprotocol.server.McpStatelessSyncServer;
+import io.modelcontextprotocol.server.transport.DefaultServerTransportSecurityValidator;
+import io.modelcontextprotocol.server.transport.HttpServletStatelessServerTransport;
+import io.modelcontextprotocol.spec.McpSchema;
+import java.util.List;
+import org.eclipse.jetty.ee10.servlet.ServletContextHandler;
+import org.eclipse.jetty.ee10.servlet.ServletHolder;
+import org.eclipse.jetty.server.Server;
+import org.eclipse.jetty.server.ServerConnector;
+
+public final class AppsSdkMcpCreateTheServer {
+  public static McpStatelessSyncServer createServer(HttpServletStatelessServerTransport transport) {
+    return McpServer.sync(transport)
+        .serverInfo("acme-projects", "1.0.0")
+        .capabilities(McpSchema.ServerCapabilities.builder().tools(false).build())
+        .build();
+  }
+
+  private AppsSdkMcpCreateTheServer() {}
+
+  public static void main(String[] args) throws Exception {
+    var mapper = new JacksonMcpJsonMapper(JsonMapper.builder().build());
+    var transport =
+        HttpServletStatelessServerTransport.builder()
+            .jsonMapper(mapper)
+            .messageEndpoint("/mcp")
+            .securityValidator(
+                DefaultServerTransportSecurityValidator.builder()
+                    .allowedHosts(List.of("localhost:*", "127.0.0.1:*"))
+                    .allowedOrigins(List.of("http://localhost:6274", "http://127.0.0.1:6274"))
+                    .build())
+            .build();
+    var server = createServer(transport);
+    var httpServer = new Server();
+    var connector = new ServerConnector(httpServer);
+    connector.setHost("127.0.0.1");
+    connector.setPort(3000);
+    httpServer.addConnector(connector);
+    var context = new ServletContextHandler();
+    context.setContextPath("/");
+    context.addServlet(new ServletHolder(transport), "/mcp");
+    httpServer.setHandler(context);
+    try {
+      httpServer.start();
+      System.out.println(
+          "MCP server listening at http://127.0.0.1:" + connector.getLocalPort() + "/mcp");
+      httpServer.join();
+    } finally {
+      try {
+        server.closeGracefully().block();
+      } finally {
+        httpServer.stop();
+      }
+    }
+  }
 }
 ```
 
@@ -29964,6 +30045,21 @@ const server = new McpServer(
 );
 ```
 
+```python
+from mcp.server.fastmcp import FastMCP
+
+server = FastMCP(
+    "acme-projects",
+    instructions="Before updating a project, call get_project to confirm its ID and current status.",
+    port=3000,
+    stateless_http=True,
+    json_response=True,
+)
+
+if __name__ == "__main__":
+    server.run(transport="streamable-http")
+```
+
 ```go
 package main
 
@@ -30009,6 +30105,70 @@ func main() {
 		log.Fatal(err)
 	}
 	<-shutdownDone
+}
+```
+
+```java
+import com.fasterxml.jackson.databind.json.JsonMapper;
+import io.modelcontextprotocol.json.jackson2.JacksonMcpJsonMapper;
+import io.modelcontextprotocol.server.McpServer;
+import io.modelcontextprotocol.server.McpStatelessSyncServer;
+import io.modelcontextprotocol.server.transport.DefaultServerTransportSecurityValidator;
+import io.modelcontextprotocol.server.transport.HttpServletStatelessServerTransport;
+import io.modelcontextprotocol.spec.McpSchema;
+import java.util.List;
+import org.eclipse.jetty.ee10.servlet.ServletContextHandler;
+import org.eclipse.jetty.ee10.servlet.ServletHolder;
+import org.eclipse.jetty.server.Server;
+import org.eclipse.jetty.server.ServerConnector;
+
+public final class AppsSdkMcpCreateTheServerWithInstructions {
+  public static McpStatelessSyncServer createServer(HttpServletStatelessServerTransport transport) {
+    return McpServer.sync(transport)
+        .serverInfo("acme-projects", "1.0.0")
+        .capabilities(McpSchema.ServerCapabilities.builder().tools(false).build())
+        .instructions(
+            "Before updating a project, call get_project to confirm its ID and current status.")
+        .build();
+  }
+
+  private AppsSdkMcpCreateTheServerWithInstructions() {}
+
+  public static void main(String[] args) throws Exception {
+    var mapper = new JacksonMcpJsonMapper(JsonMapper.builder().build());
+    var transport =
+        HttpServletStatelessServerTransport.builder()
+            .jsonMapper(mapper)
+            .messageEndpoint("/mcp")
+            .securityValidator(
+                DefaultServerTransportSecurityValidator.builder()
+                    .allowedHosts(List.of("localhost:*", "127.0.0.1:*"))
+                    .allowedOrigins(List.of("http://localhost:6274", "http://127.0.0.1:6274"))
+                    .build())
+            .build();
+    var server = createServer(transport);
+    var httpServer = new Server();
+    var connector = new ServerConnector(httpServer);
+    connector.setHost("127.0.0.1");
+    connector.setPort(3000);
+    httpServer.addConnector(connector);
+    var context = new ServletContextHandler();
+    context.setContextPath("/");
+    context.addServlet(new ServletHolder(transport), "/mcp");
+    httpServer.setHandler(context);
+    try {
+      httpServer.start();
+      System.out.println(
+          "MCP server listening at http://127.0.0.1:" + connector.getLocalPort() + "/mcp");
+      httpServer.join();
+    } finally {
+      try {
+        server.closeGracefully().block();
+      } finally {
+        httpServer.stop();
+      }
+    }
+  }
 }
 ```
 
@@ -30171,6 +30331,52 @@ server.registerTool(
 );
 ```
 
+```python
+from typing import Annotated, Literal
+from pydantic import BaseModel
+from mcp.server.fastmcp import FastMCP
+from mcp.types import CallToolResult, TextContent, ToolAnnotations
+
+server = FastMCP("docs-example", port=3000, stateless_http=True, json_response=True)
+
+
+class Project(BaseModel):
+    id: str
+    name: str
+    status: Literal["active", "archived"]
+
+
+class ProjectsOutput(BaseModel):
+    projects: list[Project]
+
+
+@server.tool(
+    title="List projects",
+    description="Use this when the user wants to find or review projects in their Acme workspace.",
+    annotations=ToolAnnotations(
+        readOnlyHint=True, openWorldHint=False, destructiveHint=False
+    ),
+)
+def list_projects(
+    status: Literal["active", "archived"] | None = None,
+) -> Annotated[CallToolResult, ProjectsOutput]:
+    # Local example data; replace with your application's project store.
+    projects = [
+        {"id": "project-1", "name": "Website", "status": "active"},
+        {"id": "project-2", "name": "Launch", "status": "archived"},
+    ]
+    if status is not None:
+        projects = [project for project in projects if project["status"] == status]
+    return CallToolResult(
+        content=[TextContent(type="text", text=f"Found {len(projects)} projects.")],
+        structuredContent={"projects": projects},
+    )
+
+
+if __name__ == "__main__":
+    server.run(transport="streamable-http")
+```
+
 ```go
 package main
 
@@ -30248,6 +30454,150 @@ func main() {
 		log.Fatal(err)
 	}
 	<-shutdownDone
+}
+```
+
+```java
+import com.fasterxml.jackson.databind.json.JsonMapper;
+import io.modelcontextprotocol.json.jackson2.JacksonMcpJsonMapper;
+import io.modelcontextprotocol.server.McpServer;
+import io.modelcontextprotocol.server.McpStatelessSyncServer;
+import io.modelcontextprotocol.server.transport.DefaultServerTransportSecurityValidator;
+import io.modelcontextprotocol.server.transport.HttpServletStatelessServerTransport;
+import io.modelcontextprotocol.spec.McpSchema;
+import java.util.List;
+import java.util.Map;
+import org.eclipse.jetty.ee10.servlet.ServletContextHandler;
+import org.eclipse.jetty.ee10.servlet.ServletHolder;
+import org.eclipse.jetty.server.Server;
+import org.eclipse.jetty.server.ServerConnector;
+
+public final class AppsSdkMcpDefineToolsFromUserGoals {
+  public static McpStatelessSyncServer createServer(HttpServletStatelessServerTransport transport)
+      throws Exception {
+    var json = JsonMapper.builder().build();
+    var mapper = new JacksonMcpJsonMapper(json);
+    var tool =
+        McpSchema.Tool.builder()
+            .name("list_projects")
+            .title("List projects")
+            .description(
+                "Use this when the user wants to find or review projects in their Acme workspace.")
+            .inputSchema(
+                mapper,
+                """
+                {
+                  "type": "object",
+                  "properties": {
+                    "status": {"type": "string", "enum": ["active", "archived"]}
+                  }
+                }
+                """)
+            .outputSchema(
+                mapper,
+                """
+                {
+                  "type": "object",
+                  "properties": {
+                    "projects": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {"type": "string"},
+                          "name": {"type": "string"},
+                          "status": {"type": "string"}
+                        },
+                        "required": ["id", "name", "status"]
+                      }
+                    }
+                  },
+                  "required": ["projects"]
+                }
+                """)
+            .annotations(
+                json.readValue(
+                    """
+                    {
+                      "readOnlyHint": true,
+                      "openWorldHint": false,
+                      "destructiveHint": false
+                    }
+                    """,
+                    McpSchema.ToolAnnotations.class))
+            .build();
+    return McpServer.sync(transport)
+        .serverInfo("docs-example", "1.0.0")
+        .capabilities(McpSchema.ServerCapabilities.builder().tools(false).build())
+        .toolCall(
+            tool,
+            (exchange, request) -> {
+              var arguments = request.arguments();
+              Object status = arguments == null ? null : arguments.get("status");
+              if (arguments != null
+                  && arguments.containsKey("status")
+                  && (!(status instanceof String)
+                      || !("active".equals(status) || "archived".equals(status)))) {
+                return McpSchema.CallToolResult.builder()
+                    .isError(true)
+                    .addTextContent("status must be active or archived when provided")
+                    .build();
+              }
+              // Local example data; replace this with your application data.
+              var projects =
+                  List.of(
+                      Map.of("id", "project-1", "name", "Website", "status", "active"),
+                      Map.of("id", "project-2", "name", "Launch", "status", "archived"));
+              var selected =
+                  projects.stream()
+                      .filter(project -> status == null || status.equals(project.get("status")))
+                      .toList();
+              return McpSchema.CallToolResult.builder()
+                  .isError(false)
+                  .addTextContent("Found " + selected.size() + " projects.")
+                  .structuredContent(Map.of("projects", selected))
+                  .build();
+            })
+        .build();
+  }
+
+  private AppsSdkMcpDefineToolsFromUserGoals() {}
+
+  public static void main(String[] args) throws Exception {
+    var mapper = new JacksonMcpJsonMapper(JsonMapper.builder().build());
+    var transport =
+        HttpServletStatelessServerTransport.builder()
+            .jsonMapper(mapper)
+            .messageEndpoint("/mcp")
+            .securityValidator(
+                DefaultServerTransportSecurityValidator.builder()
+                    .allowedHosts(List.of("localhost:*", "127.0.0.1:*"))
+                    .allowedOrigins(List.of("http://localhost:6274", "http://127.0.0.1:6274"))
+                    .build())
+            .build();
+    var server = createServer(transport);
+    var httpServer = new Server();
+    var connector = new ServerConnector(httpServer);
+    connector.setHost("127.0.0.1");
+    connector.setPort(3000);
+    httpServer.addConnector(connector);
+    var context = new ServletContextHandler();
+    context.setContextPath("/");
+    context.addServlet(new ServletHolder(transport), "/mcp");
+    httpServer.setHandler(context);
+    try {
+      httpServer.start();
+      System.out.println(
+          "MCP server listening at http://127.0.0.1:" + connector.getLocalPort() + "/mcp");
+      httpServer.join();
+    } finally {
+      try {
+        server.closeGracefully().block();
+      } finally {
+        httpServer.stop();
+      }
+    }
+  }
 }
 ```
 
@@ -34448,7 +34798,7 @@ With Go 1.26 or later, initialize a module and add `github.com/modelcontextproto
 
 For Ruby 3.3, install the `mcp` (1.10.0), `rackup` (2.3.1), and `webrick` (1.9.2) gems.
 
-If you're using Python, refer to our [examples repository on GitHub](https://github.com/openai/openai-apps-sdk-examples) to see an example MCP server with the Python SDK.
+For Python 3.11 or later, install `mcp==1.30.0` and `uvicorn`. Save the Python example as `server.py`, keep `public/todo-widget.html` in the same project directory, and run `python server.py`. The server listens at `http://localhost:8787/mcp`.
 
 The TypeScript setup uses the [TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk).
 
@@ -37609,6 +37959,81 @@ existing plugin hooks.
 Plugin hooks use the same event schema as regular hooks. See
 [Hooks on Learn](./hooks.md) for supported events,
 inputs, outputs, trust review, and current limitations.
+
+#### Package plugin templates
+
+Plugin templates let you create a plugin for customers who each use a different MCP URL. The user (or a workspace administrator in an Enterprise deployment) provides the URL when activating the plugin. You retain control of its skills. We only support plugin templates for trusted developers with whom we have an established relationship.
+
+Each plugin template package must declare exactly one remote MCP server in `mcp.json`. You can provide multiple HTTPS URL templates for that server to support different customer deployments. Your service hosts the MCP server and exposes its tools; the ZIP supplies the connection definition and any shared skills, and doesn’t deploy the server.
+
+#### Prepare the package
+
+Follow the [plugin structure](#plugin-structure) and [manifest field reference](#manifest-fields) for the ZIP layout, metadata, and optional resources.
+
+Don’t mix ordinary MCP server declarations with declarations that use URL templates.
+
+#### Configure `mcp.json`
+
+Use this complete `mcp.json` example as a starting point:
+
+```json
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "acme": {
+      "type": "streamable-http",
+      "url": "https://demo.acme.example/mcp",
+      "extensions": {
+        "com.openai": {
+          "urlTemplates": [
+            "https://{tenant}.acme.example/mcp",
+            "https://mcp.acme.example/{workspace}/mcp"
+          ],
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "defaultScopes": ["data.read"]
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+Follow the [MCP configuration reference](#bundled-mcp-servers-and-lifecycle-hooks) for the schema and server declaration. Put template and authentication settings inside the server’s `extensions["com.openai"]`, using the exact camelCase field name `urlTemplates`. The `url` and every URL template must use HTTPS.
+
+#### Example endpoint
+
+Set `url` to a concrete example that matches one listed URL template. In the example, `https://demo.acme.example/mcp` matches `https://{tenant}.acme.example/mcp` with `tenant = demo`.
+
+This URL is illustrative: OpenAI won’t connect to or verify it during review. It needn’t point to a running deployment, and you don’t need to supply credentials for it. The actual endpoint and authentication settings define a configured instance of the plugin. Authentication discovery uses that endpoint.
+
+#### URL templates
+
+Provide a nonempty array of distinct HTTPS patterns, each describing an alternative endpoint format for the same MCP server:
+
+- Each pattern must contain at least one `{name}` placeholder. Names must start with a letter and contain only letters, numbers, or underscores.
+- Use each placeholder name only once within a pattern. Different patterns can use different names.
+- Keep fixed host and path segments literal. Patterns aren’t regular expressions or wildcard expressions; use named placeholders instead of `*`.
+
+#### Authentication defaults
+
+Set `auth.type` to `oauth`; see the [OAuth configuration reference](#oauth-configuration-reference) for optional settings. For editable instance settings, the first available value wins in this order:
+
+1. Explicit settings for the instance
+2. Template defaults
+3. Defaults discovered from the actual MCP endpoint
+
+The effective configuration must be compatible with the endpoint’s supported capabilities. Edits apply only to that instance. Omit optional fields when the template shouldn’t provide a default; explicit empty scope lists and `false` values are meaningful and follow the same precedence. In the example, DCR is preferred and `data.read` is the default requested scope; DCR availability is confirmed against the actual instance endpoint.
+
+Don’t include client secrets, access tokens, API keys, or customer credentials in the package.
+
+#### Skills and inherited updates
+
+Use the standard [Build skills](https://developers.openai.com/plugins/build/skills) format, and write skills for the connected instance instead of hard-coding an example tenant. Instances inherit the template’s icon, description, and shared skills, including updates from later published template releases. Publish changes through the [plugin update workflow](https://developers.openai.com/plugins/deploy/submission#update-your-published-plugin); local edits and draft uploads don’t reach instances.
 
 #### Publish official public plugins
 
@@ -41253,27 +41678,7 @@ roles in the [OpenAI Platform Dashboard](https://platform.openai.com/settings/or
 - You are not using a local or testing endpoint
 - If the server returns UI, you defined a [content security policy (CSP)](https://developers.openai.com/plugins/build/chatgpt-ui#content-security-policy-csp) that allows the exact domains the component fetches from.
 
-#### Template MCP server URLs
-
-Most plugins should submit a universal MCP server URL: a single hosted MCP endpoint that works for all users and organizations. Choose **Template** only if the plugin uses workspace-specific MCP server URLs, such as when each customer has a separate tenant, workspace, or managed MCP endpoint. We only support template-based URLs for trusted developers with whom we have an established relationship.
-
-Template submissions require two URL values:
-
-- **Example MCP Server URL:** A concrete, working MCP endpoint for review and automated checks.
-- **Template MCP Server URL:** The URL pattern that describes which part of the MCP endpoint changes across customer workspaces.
-
-The example MCP server URL must be a real endpoint that OpenAI can connect to during submission review. Don't enter a placeholder URL in the **Example MCP Server URL** field.
-
-Use placeholders in the **Template MCP Server URL** for the parts that a workspace admin will configure later. Placeholders must use `{name}` syntax, start with a letter, and contain only letters, numbers, or underscores. Each placeholder name must be unique.
-
-Make sure the concrete **Example MCP Server URL** matches the template pattern after replacing each placeholder with a real value.
-
-For example:
-
-```text
-Example MCP Server URL: https://acme.example.com/mcp
-Template MCP Server URL: https://{workspace}.example.com/mcp
-```
+For plugin templates, see [Package plugin templates](https://developers.openai.com/plugins/build/plugins#package-plugin-templates).
 
 #### Submit for review
 
@@ -44305,6 +44710,93 @@ proc.on("exit", (code) => {
 });
 ```
 
+```python
+import json
+import subprocess
+import tempfile
+from pathlib import Path
+
+
+def run_example(directory):
+    with subprocess.Popen(
+        ["codex", "app-server"],
+        cwd=directory,
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        text=True,
+    ) as process:
+
+        def send_message(message):
+            process.stdin.write(json.dumps(message) + "\n")
+            process.stdin.flush()
+
+        completed = False
+        thread_id = None
+        try:
+            send_message(
+                {
+                    "method": "initialize",
+                    "id": 0,
+                    "params": {
+                        "clientInfo": {
+                            "name": "my_product",
+                            "title": "My Product",
+                            "version": "0.1.0",
+                        }
+                    },
+                }
+            )
+            for line in process.stdout:
+                message = json.loads(line)
+                print(json.dumps(message))
+                if message.get("error") or message.get("method") == "error":
+                    raise RuntimeError("App-server returned an error")
+                if message.get("id") == 0:
+                    send_message({"method": "initialized", "params": {}})
+                    send_message(
+                        {
+                            "method": "thread/start",
+                            "id": 1,
+                            "params": {"model": "gpt-6.1-sol"},
+                        }
+                    )
+                elif message.get("id") == 1 and thread_id is None:
+                    thread_id = message["result"]["thread"]["id"]
+                    send_message(
+                        {
+                            "method": "turn/start",
+                            "id": 2,
+                            "params": {
+                                "threadId": thread_id,
+                                "input": [
+                                    {"type": "text", "text": "Summarize this repo."}
+                                ],
+                            },
+                        }
+                    )
+                elif message.get("method") == "turn/completed":
+                    completed = message["params"]["turn"]["status"] == "completed"
+                    break
+        finally:
+            process.stdin.close()
+            try:
+                process.wait(timeout=10)
+            except subprocess.TimeoutExpired:
+                process.kill()
+                process.wait()
+        if not completed or process.returncode != 0:
+            raise RuntimeError("App-server turn did not complete")
+
+
+with tempfile.TemporaryDirectory(prefix="codex-app-server-") as directory:
+    Path(directory, "README.md").write_text(
+        "A small Python project with a greeting program.\n"
+    )
+    Path(directory, "hello.py").write_text('print("Hello, world!")\n')
+    subprocess.run(["git", "init", "--quiet", directory], check=True)
+    run_example(directory)
+```
+
 ```go
 package main
 
@@ -47313,6 +47805,29 @@ const result = await thread.run(
 console.log(result.finalResponse);
 ```
 
+```python
+import subprocess
+import tempfile
+from pathlib import Path
+from openai_codex import Codex, CodexConfig, Sandbox
+
+
+def run_example(directory):
+    with Codex(CodexConfig(cwd=directory)) as codex:
+        thread = codex.thread_start(cwd=directory, sandbox=Sandbox.read_only)
+        result = thread.run("Make a plan to diagnose and fix the CI failures")
+        print(result.final_response)
+
+
+# Use an owned example repository. Point the SDK at your project in your app.
+with tempfile.TemporaryDirectory(prefix="codex-docs-example-") as directory:
+    Path(directory, "README.md").write_text(
+        "A small example repository. Add a greeting function and a test.\n"
+    )
+    subprocess.run(["git", "init", "--quiet", directory], check=True)
+    run_example(directory)
+```
+
 Call `run()` again to continue on the same thread, or resume a past thread by providing a thread ID.
 
 ```typescript
@@ -47330,6 +47845,35 @@ const thread2 = codex.resumeThread(threadId, {
 const result2 = await thread2.run("Pick up where you left off");
 
 console.log(result2.finalResponse);
+```
+
+```python
+import subprocess
+import tempfile
+from pathlib import Path
+from openai_codex import Codex, CodexConfig, Sandbox
+
+
+def run_example(directory):
+    with Codex(CodexConfig(cwd=directory)) as codex:
+        thread = codex.thread_start(cwd=directory, sandbox=Sandbox.workspace_write)
+        plan = thread.run("Make a plan to create a hello-world program.")
+        # Continue the same thread.
+        result = thread.run("Implement the plan")
+        print(result.final_response)
+
+        # Resume a saved thread by its ID.
+        thread2 = codex.thread_resume(thread.id, sandbox=Sandbox.workspace_write)
+        result2 = thread2.run("Pick up where you left off")
+        print(result2.final_response)
+
+
+with tempfile.TemporaryDirectory(prefix="codex-docs-example-") as directory:
+    Path(directory, "README.md").write_text(
+        "A small example repository. Add a greeting function and a test.\n"
+    )
+    subprocess.run(["git", "init", "--quiet", directory], check=True)
+    run_example(directory)
 ```
 
 To identify threads created by your integration, set `threadSource` when you create a thread.
@@ -47407,6 +47951,35 @@ const codex = new Codex({
     'permissions.audit.filesystem={":root"="read","/path/to/project/.env"="deny"}',
   ],
 });
+```
+
+```python
+import subprocess
+import tempfile
+from pathlib import Path
+from openai_codex import Codex, CodexConfig
+
+
+def run_example(directory):
+    config = CodexConfig(
+        cwd=directory,
+        config_overrides=(
+            'default_permissions="audit"',
+            'permissions.audit.filesystem={":root"="read","/path/to/project/.env"="deny"}',
+        ),
+    )
+    with Codex(config) as codex:
+        thread = codex.thread_start(cwd=directory)
+        result = thread.run("List the files in this example repository.")
+        print(result.final_response)
+
+
+with tempfile.TemporaryDirectory(prefix="codex-docs-example-") as directory:
+    Path(directory, "README.md").write_text(
+        "A small example repository. Add a greeting function and a test.\n"
+    )
+    subprocess.run(["git", "init", "--quiet", directory], check=True)
+    run_example(directory)
 ```
 
 Raw overrides take precedence over structured `config`. The SDK applies
@@ -47504,6 +48077,104 @@ For example, `ExternalMessage(tool_name="issue_tracker", content=issue_body)`
 identifies the tool that supplied an issue description. Codex treats the
 description as tool output, at a lower priority than user and developer instructions. The message
 can start a turn or join an active regular turn.
+
+#### Continue and resume a thread
+
+The runnable examples below create a temporary Git repository. In your
+application, set `cwd` to your existing project.
+
+Call `thread.run()` again to continue a conversation. Save `thread.id` and pass it
+to `codex.thread_resume()` to resume that conversation later:
+
+```typescript
+// running the same thread
+const result = await thread.run("Implement the plan");
+
+console.log(result.finalResponse);
+
+// resuming past thread
+
+const threadId = thread.id!;
+const thread2 = codex.resumeThread(threadId, {
+  sandboxMode: "workspace-write",
+});
+const result2 = await thread2.run("Pick up where you left off");
+
+console.log(result2.finalResponse);
+```
+
+```python
+import subprocess
+import tempfile
+from pathlib import Path
+from openai_codex import Codex, CodexConfig, Sandbox
+
+
+def run_example(directory):
+    with Codex(CodexConfig(cwd=directory)) as codex:
+        thread = codex.thread_start(cwd=directory, sandbox=Sandbox.workspace_write)
+        plan = thread.run("Make a plan to create a hello-world program.")
+        # Continue the same thread.
+        result = thread.run("Implement the plan")
+        print(result.final_response)
+
+        # Resume a saved thread by its ID.
+        thread2 = codex.thread_resume(thread.id, sandbox=Sandbox.workspace_write)
+        result2 = thread2.run("Pick up where you left off")
+        print(result2.final_response)
+
+
+with tempfile.TemporaryDirectory(prefix="codex-docs-example-") as directory:
+    Path(directory, "README.md").write_text(
+        "A small example repository. Add a greeting function and a test.\n"
+    )
+    subprocess.run(["git", "init", "--quiet", directory], check=True)
+    run_example(directory)
+```
+
+#### Python configuration overrides
+
+Pass raw TOML strings in `CodexConfig.config_overrides` to set configuration for
+the SDK process. This example selects a named permission profile and denies access
+to a specific file:
+
+```typescript
+const codex = new Codex({
+  config: { default_permissions: "audit" },
+  configOverrides: [
+    'permissions.audit.filesystem={":root"="read","/path/to/project/.env"="deny"}',
+  ],
+});
+```
+
+```python
+import subprocess
+import tempfile
+from pathlib import Path
+from openai_codex import Codex, CodexConfig
+
+
+def run_example(directory):
+    config = CodexConfig(
+        cwd=directory,
+        config_overrides=(
+            'default_permissions="audit"',
+            'permissions.audit.filesystem={":root"="read","/path/to/project/.env"="deny"}',
+        ),
+    )
+    with Codex(config) as codex:
+        thread = codex.thread_start(cwd=directory)
+        result = thread.run("List the files in this example repository.")
+        print(result.final_response)
+
+
+with tempfile.TemporaryDirectory(prefix="codex-docs-example-") as directory:
+    Path(directory, "README.md").write_text(
+        "A small example repository. Add a greeting function and a test.\n"
+    )
+    subprocess.run(["git", "init", "--quiet", directory], check=True)
+    run_example(directory)
+```
 
 #### Resume a thread without loading its history
 

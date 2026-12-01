@@ -216,6 +216,93 @@ proc.on("exit", (code) => {
 });
 ```
 
+```python
+import json
+import subprocess
+import tempfile
+from pathlib import Path
+
+
+def run_example(directory):
+    with subprocess.Popen(
+        ["codex", "app-server"],
+        cwd=directory,
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        text=True,
+    ) as process:
+
+        def send_message(message):
+            process.stdin.write(json.dumps(message) + "\n")
+            process.stdin.flush()
+
+        completed = False
+        thread_id = None
+        try:
+            send_message(
+                {
+                    "method": "initialize",
+                    "id": 0,
+                    "params": {
+                        "clientInfo": {
+                            "name": "my_product",
+                            "title": "My Product",
+                            "version": "0.1.0",
+                        }
+                    },
+                }
+            )
+            for line in process.stdout:
+                message = json.loads(line)
+                print(json.dumps(message))
+                if message.get("error") or message.get("method") == "error":
+                    raise RuntimeError("App-server returned an error")
+                if message.get("id") == 0:
+                    send_message({"method": "initialized", "params": {}})
+                    send_message(
+                        {
+                            "method": "thread/start",
+                            "id": 1,
+                            "params": {"model": "gpt-6.1-sol"},
+                        }
+                    )
+                elif message.get("id") == 1 and thread_id is None:
+                    thread_id = message["result"]["thread"]["id"]
+                    send_message(
+                        {
+                            "method": "turn/start",
+                            "id": 2,
+                            "params": {
+                                "threadId": thread_id,
+                                "input": [
+                                    {"type": "text", "text": "Summarize this repo."}
+                                ],
+                            },
+                        }
+                    )
+                elif message.get("method") == "turn/completed":
+                    completed = message["params"]["turn"]["status"] == "completed"
+                    break
+        finally:
+            process.stdin.close()
+            try:
+                process.wait(timeout=10)
+            except subprocess.TimeoutExpired:
+                process.kill()
+                process.wait()
+        if not completed or process.returncode != 0:
+            raise RuntimeError("App-server turn did not complete")
+
+
+with tempfile.TemporaryDirectory(prefix="codex-app-server-") as directory:
+    Path(directory, "README.md").write_text(
+        "A small Python project with a greeting program.\n"
+    )
+    Path(directory, "hello.py").write_text('print("Hello, world!")\n')
+    subprocess.run(["git", "init", "--quiet", directory], check=True)
+    run_example(directory)
+```
+
 ```go
 package main
 

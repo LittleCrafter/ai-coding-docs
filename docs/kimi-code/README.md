@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 31
+- **Pages mirrored:** 32
 - **Version:** 1.5.1
-- **Last updated:** 2026-11-30T12:30:58Z
+- **Last updated:** 2026-12-01T05:18:22Z
 - **Official docs:** https://moonshotai.github.io/kimi-code/en
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -21,6 +21,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Configuration files | [configuration/config-files.md](./configuration/config-files.md) | [source](<https://moonshotai.github.io/kimi-code/en/configuration/config-files.html>) |
 | Data locations | [configuration/data-locations.md](./configuration/data-locations.md) | [source](<https://moonshotai.github.io/kimi-code/en/configuration/data-locations.html>) |
 | Environment variables | [configuration/env-vars.md](./configuration/env-vars.md) | [source](<https://moonshotai.github.io/kimi-code/en/configuration/env-vars.html>) |
+| Organization-Managed Policy | [configuration/managed-policy.md](./configuration/managed-policy.md) | [source](<https://moonshotai.github.io/kimi-code/en/configuration/managed-policy.html>) |
 | Config overrides | [configuration/overrides.md](./configuration/overrides.md) | [source](<https://moonshotai.github.io/kimi-code/en/configuration/overrides.html>) |
 | Providers and models | [configuration/providers.md](./configuration/providers.md) | [source](<https://moonshotai.github.io/kimi-code/en/configuration/providers.html>) |
 
