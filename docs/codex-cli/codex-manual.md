@@ -9447,51 +9447,179 @@ untested. A patch, pull request, or status change alone doesn't verify a fix.
 
 Source: [Daybreak notifications](./security/notifications.md)
 
-You can send scan events to a service you control using a workspace webhook. For
-example, you can use it to update a security dashboard when a scan finishes or
-refresh a ticket when the scan results change. Each destination receives the
-events you select from across your ChatGPT workspace.
+Daybreak sends a signed HTTP `POST` with a JSON body to your webhook endpoint
+when a security scan ends or its findings change.
 
-#### Add a workspace webhook
+#### Choose events
+
+A workspace webhook receives the events you select across your ChatGPT workspace.
+Download the JSON Schema for each event to see the complete request format,
+including required fields and allowed values.
+
+| Event           | When Daybreak sends it                                                                               | JSON Schema                                                      |
+| --------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| `scan.finished` | A repository or commit scan ends.                                                                    | [Download schema](https://learn.chatgpt.com/docs/security/schemas/scan.finished.v1.json) |
+| `scan.updated`  | Findings change after a commit scan ends, for example, when validation finishes or severity changes. | [Download schema](https://learn.chatgpt.com/docs/security/schemas/scan.updated.v1.json)  |
+
+Both schemas use JSON Schema Draft 2020-12 and describe version 1 of the
+entire request body. See [example payloads](#example-payloads) for requests
+your endpoint can receive.
+
+#### Set up a webhook
 
 1. In Daybreak, go to **Settings** > **Notifications** and select **Add**.
-2. Enter a **Name** and an **Endpoint URL**. Use a publicly reachable HTTPS
-   endpoint that accepts `POST` requests on port 443.
-3. Choose which events to receive.
-   - **Scan finished** (`scan.finished`) reports scan completions, failures, and cancellations.
-   - **Scan updated** (`scan.updated`) reports later changes to a scan’s results, such as updated validation or severity.
+2. Enter a **Name** and **Endpoint URL**. Your endpoint must be publicly
+   reachable over HTTPS, accept `POST` requests, and use port 443.
+3. Select the events you want to receive.
 
-4. Select **Add**. Copy the signing secret and store it securely. Daybreak
-   shows the full secret once.
-5. In the destination’s menu, select **Send test notification**, then **Send
-   test**. Daybreak sends a sample `scan.finished` event with `is_test: true`
-   and reports delivery when your endpoint returns a `2xx` response.
+4. Select **Add**, then copy and securely store the signing secret. Daybreak
+   shows the full secret once. Your receiver needs it to verify requests.
+5. Open the destination’s menu and select **Send test notification** > **Send test**.
+   Daybreak sends a sample `scan.finished` event with `is_test` set to `true`.
+   The test succeeds when your endpoint returns a `2xx` response.
 
-#### Verify and handle deliveries
+#### Handle an incoming request
 
-Daybreak sends a JSON `POST` signed with HMAC-SHA256. The signature covers the
-`webhook-id`, `webhook-timestamp`, and original request body. Verify the request using the
-`webhook-signature` header before processing the event.
-Pass the original request bytes to your verifier so changes to whitespace or
-JSON formatting don’t invalidate the signature. For details, see the [Standard Webhooks specification](https://github.com/standard-webhooks/standard-webhooks/blob/main/spec/standard-webhooks.md#verifying-signatures).
-For language-specific verification libraries, see the [Standard Webhooks reference implementations](https://github.com/standard-webhooks/standard-webhooks#reference-implementations).
+1. **Verify the signature.** Use your signing secret and the `webhook-id`,
+   `webhook-timestamp`, and `webhook-signature` headers. Verification uses
+   HMAC-SHA256 and must use the original request body bytes. Parsing and
+   reformatting the JSON can invalidate the signature. For libraries, see the [Standard Webhooks reference implementations](https://github.com/standard-webhooks/standard-webhooks#reference-implementations). For signing details, see the [signature verification specification](https://github.com/standard-webhooks/standard-webhooks/blob/main/spec/standard-webhooks.md#verifying-signatures).
+2. **Read the event.** Parse the JSON and use `type` and `schema_version` to
+   choose the matching schema. Check `is_test` before making production changes.
+3. **Handle duplicate deliveries.** Use the event’s `id` to recognize an event
+   you’ve already processed. Retries and deliveries to other destinations keep
+   the same event ID. The `webhook-id` header identifies an individual delivery.
+4. **Interpret the event.** Use `data.scan_id` to group events for the same
+   scan. For `scan.finished`, check `data.status` for the outcome. For
+   `scan.updated`, `data.changed_sections` indicates what changed. You can
+   [review findings in Daybreak](./security/findings-and-fixes.md).
+5. **Respond within 10 seconds.** Return a `2xx` response after accepting the
+   event. If processing takes longer, save it to a queue and respond first.
 
-Check `is_test` before triggering your production workflow. You can identify
-repeat deliveries by the payload’s `id` and group events for the same scan by
-`data.scan_id`. Daybreak allows
-10 seconds per delivery attempt, including test deliveries. Return a `2xx`
-response within that window once your service has accepted the event. For
-longer processing, save the event to a queue and respond before processing it.
+#### Example payloads
 
-#### Manage destinations and rotate secrets
+#### Repository scan ends
 
-Select **Edit** in the destination’s menu. You can change the URL, choose
-different events, or turn off **Enabled** to pause deliveries. Select
-**Rotate secret** to replace the signing secret. Copy the replacement and update your receiver. Select
-**Keep the current secret active for 24 hours** when rotating if your receiver
-needs time to switch. Daybreak signs with both secrets during that window, so
-either secret can verify the delivery. With immediate rotation, update the
-receiver before sending a new test.
+This repository scan has a `failed` status. Daybreak sends `scan.finished`
+whenever a scan ends, including unsuccessful scans.
+
+```json
+{
+  "id": "event_1",
+  "type": "scan.finished",
+  "schema_version": 1,
+  "occurred_at": "2026-10-16T10:15:00Z",
+  "workspace_id": "workspace_1",
+  "is_test": false,
+  "data": {
+    "source": "repository_scan",
+    "scan_id": "run_1",
+    "repo_id": "repo_1",
+    "commit_hash": "e7dbd1a1ad55cb7d2aaad8c65c390892dd94d605",
+    "status": "failed",
+    "started_at": "2026-10-16T10:00:00Z",
+    "finished_at": "2026-10-16T10:15:00Z"
+  }
+}
+```
+
+#### Commit scan finishes
+
+The `source` identifies this as a commit scan, and `scan_configuration_id`
+identifies the configuration used for the scan.
+
+```json
+{
+  "id": "event_2",
+  "type": "scan.finished",
+  "schema_version": 1,
+  "occurred_at": "2026-10-16T11:05:01Z",
+  "workspace_id": "workspace_1",
+  "is_test": false,
+  "data": {
+    "source": "commit_scan",
+    "scan_id": "scan_1",
+    "repo_id": "repo_1",
+    "scan_configuration_id": "config_1",
+    "commit_hash": "c021ae75b3d39a2b653e28d865766a464c39506e",
+    "status": "finished",
+    "started_at": "2026-10-16T11:00:00Z",
+    "finished_at": "2026-10-16T11:05:00Z"
+  }
+}
+```
+
+#### Commit scan findings change
+
+This event refers to the same commit scan as the previous example. Its new
+`id` identifies the update, and `changed_sections` tells you what changed.
+The original scan completion time stays in `finished_at`.
+
+```json
+{
+  "id": "event_3",
+  "type": "scan.updated",
+  "schema_version": 1,
+  "occurred_at": "2026-10-16T11:10:00Z",
+  "workspace_id": "workspace_1",
+  "is_test": false,
+  "data": {
+    "source": "commit_scan",
+    "scan_id": "scan_1",
+    "repo_id": "repo_1",
+    "scan_configuration_id": "config_1",
+    "commit_hash": "c021ae75b3d39a2b653e28d865766a464c39506e",
+    "status": "finished",
+    "started_at": "2026-10-16T11:00:00Z",
+    "finished_at": "2026-10-16T11:05:00Z",
+    "changed_sections": ["findings"]
+  }
+}
+```
+
+#### Payload fields
+
+Every event includes the following top-level fields. IDs are strings that your
+receiver can store and compare. Timestamps include a time zone and use RFC 3339.
+
+| Field            | Type    | Meaning                                                                    |
+| ---------------- | ------- | -------------------------------------------------------------------------- |
+| `id`             | string  | Unique event ID. Use it to detect duplicates.                              |
+| `type`           | string  | `scan.finished` or `scan.updated`.                                         |
+| `schema_version` | integer | Payload format version, currently `1`.                                     |
+| `occurred_at`    | string  | When the event occurred. For an update, when Daybreak recorded the change. |
+| `workspace_id`   | string  | ChatGPT workspace that owns the scan.                                      |
+| `is_test`        | boolean | `true` for a test notification.                                            |
+| `data`           | object  | Scan details at the time of the event.                                     |
+
+#### Scan details
+
+The `data` object always includes `source`, `scan_id`, `repo_id`, and `status`.
+Daybreak omits optional fields when their values are unavailable.
+
+| Field                   | Type             | Meaning                                                                                                                          |
+| ----------------------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `source`                | string           | `repository_scan` or `commit_scan`.                                                                                              |
+| `scan_id`               | string           | ID of the scan.                                                                                                                  |
+| `repo_id`               | string           | ID of the scanned repository.                                                                                                    |
+| `status`                | string           | `finished`, `failed`, or `cancelled`.                                                                                            |
+| `scan_configuration_id` | string           | Required for commit scans. Identifies the scan configuration.                                                                    |
+| `commit_hash`           | string           | Optional. Git commit the scan targeted.                                                                                          |
+| `started_at`            | string           | Optional. Scan start time or creation time for a repository run that never started.                                              |
+| `finished_at`           | string           | Optional. Time the scan ended.                                                                                                   |
+| `changed_sections`      | array of strings | Required for `scan.updated`. Contains `status`, `findings`, or both, without duplicates. Current updates contain `["findings"]`. |
+| `findings_summary`      | object           | Optional finding counts by severity. Current deliveries omit this field. A missing count is unknown.                             |
+
+#### Edit or pause a webhook
+
+Open the destination’s menu and select **Edit** to change the URL or event
+selection. Turn off **Enabled** to pause deliveries.
+
+To replace the signing secret, select **Rotate secret**, copy the new secret,
+and update your receiver. If you need time to switch, select **Keep the current
+secret active for 24 hours**. Daybreak signs requests with both secrets for
+those 24 hours, so your receiver can verify deliveries with either one. With
+immediate rotation, update the receiver before sending another test.
 
 ### Export and track security findings
 
@@ -13764,6 +13892,13 @@ The widget CSP restricts which iframe destinations can load. An embedded
 page uses its own CSP; the widget `connectDomains` and `resourceDomains`
 allowlists do not restrict network requests made inside that page. Keep iframe
 origins specific and include the embedded experience in your security review.
+
+For remote MCP apps registered with ChatGPT, generated widget origins are
+derived from the exact MCP server URL. Update API CORS allowlists and embedded
+pages' `frame-ancestors` policies when the widget origin changes. Widget CSP
+metadata does not update those policies. Browser storage under the old origin is
+not available at the new origin. See [Widget origins](https://developers.openai.com/plugins/build/chatgpt-ui#widget-origins)
+and the [migration guide](https://developers.openai.com/plugins/guides/widget-origin-migration).
 
 Server-side code has no network restrictions beyond what your hosting environment enforces. Follow normal best practices for outbound calls (TLS verification, retries, timeouts).
 
@@ -27171,6 +27306,40 @@ Treat the resource URI as a cache key. When you make a breaking change to the
 HTML, JavaScript, or CSS, publish a new URI and update every tool that
 references it.
 
+#### Widget origins
+
+ChatGPT hosts widget HTML in a sandbox. For remote MCP apps registered with
+ChatGPT, the generated widget origin has this form:
+
+```text
+https://mcp-endpoint-<hash>.web-sandbox.oaiusercontent.com
+```
+
+`` is the first 32 lowercase hexadecimal characters of the SHA-256 hash of
+the exact configured MCP server URL, encoded as UTF-8. The hash step does not
+normalize the URL. A different path, trailing slash, or query string produces a
+different origin. App registrations that use the same exact endpoint share the
+same generated origin. MCP servers configured directly in Codex Desktop use
+registration-based widget origins instead.
+
+During the [widget origin migration](https://developers.openai.com/plugins/guides/widget-origin-migration), a
+widget can still use an origin derived from its declared domain. Inspect
+`data-mcp-app-origin-generated` on the widget host wrapper to find the generated
+origin. This attribute contains the full origin and can differ from the active
+iframe origin until the app migrates. It is outside the HTML supplied by the widget.
+
+Keep `_meta.ui.domain` or its compatibility alias,
+`_meta["openai/widgetDomain"]`, set to your app's domain. ChatGPT uses this
+metadata for features such as **Open in app** and link handling. After migration,
+it no longer selects the widget sandbox subdomain. Do not replace it with the
+generated origin. Domain metadata is still required when submitting a plugin
+with UI; see the [resource metadata reference](https://developers.openai.com/plugins/reference#component-resource-meta-fields).
+
+When an origin changes, `localStorage` and IndexedDB data from the previous
+origin are not available at the new origin. Keep durable data on your backend
+and let the widget initialize with empty browser storage. If you change the
+configured MCP endpoint, update dependent origin allowlists before switching.
+
 #### Content security policy (CSP)
 
 Declare the exact domains the component connects to or loads resources from:
@@ -27178,6 +27347,13 @@ Declare the exact domains the component connects to or loads resources from:
 - `connectDomains` for API requests.
 - `resourceDomains` for scripts, styles, images, and other assets.
 - `frameDomains` only when the component must embed specific iframe origins.
+
+These widget CSP fields allow destinations. They do not configure the CORS
+response headers for your API or an embedded page's `frame-ancestors` policy.
+If your API uses CORS, it must allow the widget origin. An embedded page's
+`frame-ancestors` directive in its `Content-Security-Policy` response header
+must allow every ancestor origin, including the widget sandbox and ChatGPT. See the [migration guide](https://developers.openai.com/plugins/guides/widget-origin-migration#update-embedded-pages-that-use-frame-ancestors)
+for an example and verification steps.
 
 Nested frames are blocked by default. Keep each allowlist as narrow as possible.
 The plugin review process checks the declared policy against the UI behavior.
@@ -40575,16 +40751,22 @@ MCP::Server::Transports::StdioTransport.new(server).open
 
 Set these keys on the resource template that serves your component (`registerResource`). They help ChatGPT describe and frame the rendered iframe without leaking metadata to other clients.
 
-| Key                                        |     Placement     | Type            | Purpose                                                                                                                                                                                           |
-| ------------------------------------------ | :---------------: | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `_meta.ui.prefersBorder`                   | Resource contents | boolean         | Hint that the component should render inside a bordered card when supported.                                                                                                                      |
-| `_meta.ui.csp`                             | Resource contents | object          | Preferred metadata surface for standard widget CSP fields: `connectDomains`, `resourceDomains`, and optional `frameDomains`.                                                                      |
-| `_meta.ui.domain`                          | Resource contents | string (origin) | Dedicated origin for hosted components (required when submitting a plugin with UI; must be unique per plugin). Defaults to `https://web-sandbox.oaiusercontent.com`.                              |
-| `_meta["openai/ui"].availableDisplayModes` | Resource contents | string[]        | Supported display modes: `inline`, `fullscreen`, and `pip`. Lets ChatGPT choose a display mode before loading the component.                                                                      |
-| `_meta["openai/widgetDescription"]`        | Resource contents | string          | Human-readable summary surfaced to the model when the component loads, reducing redundant assistant narration.                                                                                    |
-| `_meta["openai/widgetPrefersBorder"]`      | Resource contents | boolean         | OpenAI-specific compatibility alias for `_meta.ui.prefersBorder` in ChatGPT.                                                                                                                      |
-| `_meta["openai/widgetCSP"]`                | Resource contents | object          | Legacy ChatGPT compatibility key for widget CSP metadata. Standard CSP fields are superseded by `_meta.ui.csp`, but `redirect_domains` is still required for trusted `openExternal` destinations. |
-| `_meta["openai/widgetDomain"]`             | Resource contents | string (origin) | OpenAI-specific compatibility alias for `_meta.ui.domain` in ChatGPT.                                                                                                                             |
+| Key                                        |     Placement     | Type            | Purpose                                                                                                                                                                                                                                                     |
+| ------------------------------------------ | :---------------: | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `_meta.ui.prefersBorder`                   | Resource contents | boolean         | Hint that the component should render inside a bordered card when supported.                                                                                                                                                                                |
+| `_meta.ui.csp`                             | Resource contents | object          | Preferred metadata surface for standard widget CSP fields: `connectDomains`, `resourceDomains`, and optional `frameDomains`.                                                                                                                                |
+| `_meta.ui.domain`                          | Resource contents | string (origin) | App domain used by ChatGPT for features such as Open in app and link handling. Required when submitting a plugin with UI. After the [origin migration](https://developers.openai.com/plugins/guides/widget-origin-migration), this field no longer selects the widget sandbox subdomain. |
+| `_meta["openai/ui"].availableDisplayModes` | Resource contents | string[]        | Supported display modes: `inline`, `fullscreen`, and `pip`. Lets ChatGPT choose a display mode before loading the component.                                                                                                                                |
+| `_meta["openai/widgetDescription"]`        | Resource contents | string          | Human-readable summary surfaced to the model when the component loads, reducing redundant assistant narration.                                                                                                                                              |
+| `_meta["openai/widgetPrefersBorder"]`      | Resource contents | boolean         | OpenAI-specific compatibility alias for `_meta.ui.prefersBorder` in ChatGPT.                                                                                                                                                                                |
+| `_meta["openai/widgetCSP"]`                | Resource contents | object          | Legacy ChatGPT compatibility key for widget CSP metadata. Standard CSP fields are superseded by `_meta.ui.csp`, but `redirect_domains` is still required for trusted `openExternal` destinations.                                                           |
+| `_meta["openai/widgetDomain"]`             | Resource contents | string (origin) | OpenAI-specific compatibility alias for `_meta.ui.domain` in ChatGPT.                                                                                                                                                                                       |
+
+Keep the domain metadata set to your app's domain, not its generated sandbox
+origin. For remote MCP apps registered with ChatGPT, the generated origin is
+derived from the exact configured MCP server URL. The host wrapper exposes it
+in `data-mcp-app-origin-generated`; the active iframe can still use the previous
+origin during migration. See [Widget origins](https://developers.openai.com/plugins/build/chatgpt-ui#widget-origins).
 
 ChatGPT supports the legacy `_meta["openai/widgetCSP"]` compatibility key with the following snake_case field names:
 

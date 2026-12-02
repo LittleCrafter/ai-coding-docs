@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.2.0",
-  "last_updated": "2026-12-01T05:14:39Z",
+  "last_updated": "2026-12-02T00:30:10Z",
   "files": {
     "cli/acp": {
       "slug": "cli/acp",
@@ -190,8 +190,8 @@
       "source_url": "https://antigravity.google/docs/cli/gcli-migration",
       "source_md_url": "https://antigravity.google/docs/cli/gcli-migration.md",
       "source_id": "cli/gcli-migration",
-      "hash": "197594c94991196befbbdc9343044b8b6acba90007a11e5dca3e3419f431baca",
-      "last_updated": "2026-11-22T00:43:24Z"
+      "hash": "32ae6646a8965811a94d2bef985dbb4f5b94976bf48e91d23fde80823cf06e7e",
+      "last_updated": "2026-12-02T00:30:10Z"
     },
     "cli/headless": {
       "slug": "cli/headless",
@@ -285,8 +285,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-01T05:14:39Z",
-    "fetch_duration_seconds": 9.512,
+    "last_fetch_completed": "2026-12-02T00:30:10Z",
+    "fetch_duration_seconds": 9.527,
     "total_pages_discovered": 28,
     "pages_fetched_successfully": 28,
     "pages_failed": 0,
