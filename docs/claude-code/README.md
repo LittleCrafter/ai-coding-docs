@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 220
-- **Version:** 2.1.334
-- **Last updated:** 2026-12-02T00:31:39Z
+- **Pages mirrored:** 219
+- **Version:** 2.1.335
+- **Last updated:** 2026-12-03T01:10:21Z
 - **Official docs:** https://code.claude.com/docs/en/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -155,7 +155,6 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Get a pull request ready with /ship and /steward | [ship-command.md](./ship-command.md) | [source](<https://code.claude.com/docs/en/ship-command>) |
 | Troubleshoot /ship and /steward | [ship-command-troubleshooting.md](./ship-command-troubleshooting.md) | [source](<https://code.claude.com/docs/en/ship-command-troubleshooting>) |
 | Extend Claude with skills | [skills.md](./skills.md) | [source](<https://code.claude.com/docs/en/skills>) |
-| Claude Code in Slack | [slack.md](./slack.md) | [source](<https://code.claude.com/docs/en/slack>) |
 | Customize your status line | [statusline.md](./statusline.md) | [source](<https://code.claude.com/docs/en/statusline>) |
 | Create custom subagents | [sub-agents.md](./sub-agents.md) | [source](<https://code.claude.com/docs/en/sub-agents>) |
 | Configure your terminal for Claude Code | [terminal-config.md](./terminal-config.md) | [source](<https://code.claude.com/docs/en/terminal-config>) |

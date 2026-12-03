@@ -4653,10 +4653,10 @@ Give your dot access to the relevant sources and tell it what to keep track of. 
 
 **For workspace admins:** See [Set up dots for work](./enterprise/dots-admin-guide.md) for workspace setup, permissions, and security and governance guidance.
 
-Access depends on your plan, region, and workspace settings. Dots are rolling out gradually to select Plus users and Business Premium accounts.
+Access depends on your plan, region, and workspace settings.
 
-- **Pro 100, Pro 200, and Pro 500:** Available to users aged 18 and older outside the European Economic Area, United Kingdom, and Switzerland.
-- **Plus:** Rolling out to select users aged 18 and older outside the European Economic Area, United Kingdom, and Switzerland.
+- **Pro 100, Pro 200, and Pro 500:** Available to users aged 18 and older in supported ChatGPT regions, including the European Economic Area, United Kingdom, and Switzerland.
+- **Plus:** Rolling out gradually to users aged 18 and older in supported ChatGPT regions, including the European Economic Area, United Kingdom, and Switzerland. Eligible accounts may not have access yet.
 - **Business Premium:** Available in supported ChatGPT regions, subject to workspace eligibility.
 - **Business Standard:** Dots are available to eligible ChatGPT Business Standard members in supported regions. Each member can create one personal dot in their Business workspace. Usage limits apply.
 - **Enterprise, Edu, and Healthcare:** Generally available in eligible workspaces. For current workspace eligibility and regional availability, see [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) and [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt). During the admin preview, your admin can enable access for your role. Starting November 18, 2026, access is on by default unless your workspace opts out.
@@ -23718,6 +23718,14 @@ Share a page on its own or, where available, share a Space to give people access
 to a group of related pages. You can also share a slide deck to work on a
 presentation together.
 
+Before inviting someone, confirm that they have access to Space. For Plus
+accounts, public links and viewing with a Free account aren't supported. Copying
+a link doesn't grant access to someone who can't use Space.
+
+Check the [Help Center's Space guide](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt)
+for current eligibility, and its [sharing, data, and controls guide](https://help.openai.com/en/articles/20001544-chatgpt-space-sharing-data-and-controls)
+for details about permissions and shared content.
+
 #### Choose an access level
 
 The sharing controls show the permissions available for the page or Space.
@@ -23765,6 +23773,11 @@ Use comments to discuss a question or request a change. Give edit access to
 collaborators who should update the content directly. When asking an agent to
 revise shared work, identify the section it should change and preserve the
 decisions your team has already made.
+
+Before posting feedback, check whether it will also request an agent edit.
+Some accounts offer **Send to ChatGPT** when commenting on content you can edit.
+See [Choose how to ask for help](./space/agents.md#choose-how-to-ask-for-help)
+for this experimental option and other ways to ask an agent for changes.
 
 Check access to linked source material separately. A collaborator who can read
 your page may still lack permission to open a source linked from it.
@@ -24127,13 +24140,19 @@ workspace and allowed by workspace settings.
 Source: [Get started with ChatGPT Space](./space/getting-started.md)
 
 Create a page or slide deck from notes, files, or a conversation. You need an
-account with Space enabled.
+account with Space enabled. Check the [Help Center's Space guide](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt)
+for availability, setup, and supported platforms.
 
 #### Open Space
 
 Open **Space** in ChatGPT. **All** brings together your saved work. Use
 **Your items** to find your own content, **Shared with you** for content others
 have shared, or search by name.
+
+On Space Home, choose a page or Slides template from **Get Started** that fits
+your task. Replace the example material with your own notes,
+files, and instructions. Use file previews to recognize saved work, then open
+the item to review its contents.
 
 #### Draft your first page
 
@@ -24163,13 +24182,30 @@ Organize the notes on this page into a clear draft. Use headings and bullet poin
 4. Edit the result
 
    Change the text directly or ask ChatGPT for a revision. Check the result on
-   the page before sharing it.
+   the page before sharing it: compare names, dates, and decisions with your
+   source material, and keep unresolved questions visible.
+
+   For a focused follow-up, ask: "Shorten the introduction, keep the decisions
+   unchanged, and put the open questions at the end."
+
+If you reach your agent message limit, you can continue editing the page or
+slides by hand. Message limits and storage limits are different; see the [Help Center's Space guide](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt)
+for current limits and what to do when you reach one.
+
+Give the page a recognizable title so you can find it again. When you return,
+open **Space** and search for that title, or look in **Your items**. Use
+**Shared with you** to return to work someone else shared with you.
+
+Page editing may not be enabled on mobile even when you can open a page. If
+editing controls aren't shown, use the web or desktop app to edit it.
 
 #### Create and refine slides
 
 ChatGPT Slides lets you build a presentation with your team and ChatGPT in
 Space. On mobile, you can create slides through conversation and view decks.
 Use the web or desktop to edit slide elements directly.
+Check the [Help Center's Slides guide](https://help.openai.com/en/articles/20001605-creating-and-collaborating-on-slides-in-chatgpt)
+for availability and device requirements before starting on another device.
 
 1. Start with your material
 
@@ -24226,8 +24262,12 @@ use that page's sharing controls instead. See
 1. Open the page's sharing controls.
 2. Choose a person or an available team and set their permission. Use view
    access for readers or edit access to work on the page together.
-3. Share the link. Collaborators can open the page and, with edit access, make
-   changes alongside you and ChatGPT.
+3. Confirm that the intended person can open the page with the permission you
+   selected. With edit access, they can make changes alongside you and ChatGPT.
+
+Before sending a link, check the recipient's access to Space. Copying a link
+doesn't make the page public. See
+[Collaboration](./space/collaboration.md) for sharing choices and access checks.
 
 ### Image generation
 
@@ -25276,8 +25316,14 @@ or add a comment. The controls offered depend on your access.
 | Ask ChatGPT or a dot directly in the page.       | Type `@ChatGPT` or `@dot` followed by your prompt inline.                              | The reply and any changes to the page.         |
 | Keep a specific request in a comment discussion. | Mention `@ChatGPT` or `@dot` followed by your prompt.                                  | The reply and any changes to the page.         |
 
-Mentioning ChatGPT or a dot asks that agent to act on your request. A comment to
-another person leaves feedback for them. Check the recipient before sending.
+Some accounts show **Send to ChatGPT**, selected by default, when you add a
+comment to selected content in a text page or slide deck you can edit. This
+option is being tested and may not appear in your account. Leave it selected
+to request an edit. To leave feedback for people only, clear it and don't
+mention an agent. Review ChatGPT's reply and any changes before continuing.
+
+Mentioning ChatGPT or a dot also asks that agent to act on your request. Before
+sending a comment, check the recipient and any **Send to ChatGPT** option.
 
 #### Use slash commands
 
@@ -25306,20 +25352,27 @@ check the source, then select the sentence and use **Ask for change**, when offe
 
 Review the proposed wording before accepting it.
 
-#### Verify recurring work separately
+#### Keep a page or deck current
 
-Keep Updated isn’t available at launch.
+Automatic updates help keep a page or slide deck current, such as a project
+plan or a recurring status presentation. Describe which page or deck to update,
+which sources to use, what should change, and how often. Identify sections, decisions, or formatting to
+preserve.
 
-To set up recurring work, ask ChatGPT in chat and review the saved schedule.
-Writing a cadence in a page or its instructions doesn't by itself confirm that
-a task is scheduled.
+Use the schedules panel in your page or deck to review the recurring work
+associated with that item. Check the saved instructions,
+timing, and enabled state. Writing a cadence in a page or its instructions
+doesn't by itself confirm that an update is scheduled.
 
-After setup, review the saved task, its timing, and whether it's enabled. Then
-check an actual run and the resulting page update. These controls depend on
-what's available in your account.
+Check the first actual update against its sources. Make sure the page or deck
+reflects new information, preserves the content you wanted to keep, and flags
+missing information instead of filling in gaps. For slides, review the layout
+as well as the content. Revisit the update instructions when the purpose or
+sources change.
 
 For schedule management and execution requirements, see
-[Scheduled tasks](./automations.md).
+[Scheduled tasks](./automations.md). Check the [Help Center's Space guide](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt)
+for current availability and limits.
 
 #### Work with others
 
@@ -25477,6 +25530,13 @@ page. For example: “Create a mountain lake at dusk for a team retreat plan.”
 
 To use an existing image, choose **Attach** instead. See [Image generation](./image-generation.md)
 for more ways to create and refine images.
+
+#### Keep related images together
+
+Adjacent images are grouped into a gallery so you can move them as a unit.
+Use a gallery to keep related images together, such as reference photos or
+design options. After moving the gallery, check that it sits near the text
+it supports.
 
 #### Add interactive visualizations
 
@@ -38341,10 +38401,6 @@ SidebarRight,
 OpenAI MCP Extensions enables developers to hook their plugins into key surfaces
 of the ChatGPT user experience, including the sidebar, composer, and file viewers.
 
-Plugin extensions on the web are coming soon to ChatGPT Free and Go users.
-Existing plugin functionality is unaffected. Composer mentions are available
-only in the ChatGPT desktop app.
-
 #### Try it out
 
 Get a feel for extensions with [Bits & Bolts](https://github.com/openai/mcp-extensions/tree/main/plugins/bits-and-bolts), our kitchen sink plugin. We'll keep it up to date as new extensions roll out.
@@ -38396,7 +38452,7 @@ Declaring support for an extension takes just a few lines of SDK code.
 |     | [Deep links](https://github.com/openai/mcp-extensions/blob/main/docs/spec.md#deep-links)                                    | Take users directly to a specific page or item within your sidebar app.                                      |
 |     | [Extended model context](https://github.com/openai/mcp-extensions/blob/main/docs/spec.md#uiupdate-model-context-extensions) | Control annotations and how attached context appears in the composer.                                        |
 |     | [Extended message sending](https://github.com/openai/mcp-extensions/blob/main/docs/spec.md#prompt-target-and-send-behavior) | Send messages to the current conversation, or a new one on desktop and Work on the web.                      |
-|     | [Composer mentions](https://github.com/openai/mcp-extensions/blob/main/docs/spec.md#composer-at-mentions)                   | Let users find and select content from your plugin in the ChatGPT desktop composer.                          |
+|     | [Composer mentions](https://github.com/openai/mcp-extensions/blob/main/docs/spec.md#composer-at-mentions)                   | Let users find and select content from your plugin in the ChatGPT composer.                                  |
 |     | [Extended forms](https://github.com/openai/mcp-extensions/blob/main/docs/spec.md#openai-form-elicitation)                   | Ask users for structured input or let them choose from images, then return their response to your tool.      |
 |     | [Plugin onboarding](https://developers.openai.com/plugins/build/plugins#add-an-onboarding-skill)                                                         | Guide users through setup in a new or existing conversation.                                                 |
 
@@ -39011,7 +39067,7 @@ confirmation.
 
 | Name                                        | Requirement                                                                                                                                                                                                            |
 | ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `plugin_manifest_missing`                   | ZIP must contain root `plugin.json` with a supported Agent Plugins schema, `.codex-plugin/plugin.json`, `.agent-plugin/plugin.json`, or `.claude-plugin/plugin.json` at the root or in its single top-level directory. |
+| `plugin_manifest_missing`                   | For Agent Plugins, place `plugin.json` with a supported schema at the ZIP root. Codex and Claude packages use `.codex-plugin/plugin.json` and `.claude-plugin/plugin.json`, respectively, relative to the plugin root. |
 | `plugin_manifest_not_file`                  | Plugin manifest must be a regular JSON file.                                                                                                                                                                           |
 | `plugin_manifest_unreadable`                | Plugin manifest must be readable UTF-8 text.                                                                                                                                                                           |
 | `plugin_manifest_json_malformed`            | Plugin manifest must contain valid JSON; malformed syntax is reported with a line number.                                                                                                                              |
@@ -43375,7 +43431,7 @@ For the Codex example, save this as `.mcp.json` at the plugin root. This format 
 
 #### Agent Plugins format
 
-Save this complete manifest as plugin.json at the plugin root:
+Save this manifest as `plugin.json` at the ZIP root.
 
 ```json
 {
