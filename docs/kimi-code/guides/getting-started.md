@@ -24,11 +24,11 @@ Two installation options are available: the official install script (recommended
 ### Install script (recommended)
 
 ```sh [macOS / Linux]
-curl -fsSL https://code.kimi.com/kimi-code/install.sh | bash
+curl -fsSL https://code.kimi.ai/kimi-code/install.sh | bash
 ```
 
 ```powershell [Windows (PowerShell)]
-irm https://code.kimi.com/kimi-code/install.ps1 | iex
+irm https://code.kimi.ai/kimi-code/install.ps1 | iex
 ```
 
 The script automatically downloads the latest release, verifies the checksum, and places the `kimi` executable on your `PATH`.

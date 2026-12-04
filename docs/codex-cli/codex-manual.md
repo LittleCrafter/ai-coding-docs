@@ -2145,8 +2145,7 @@ Choose the Pro plan that fits your usage.
 Everything in Plus and:
 
 - Plans at $100, $200, or $500 USD per month
-- [Ultrafast mode](./agent-configuration/speed.md#ultrafast-mode)
-  access on Pro $500
+- [Ultrafast](./agent-configuration/speed.md#ultrafast-mode) (on eligible tiers)
 - Other [ChatGPT features](https://chatgpt.com/pricing) as part of the
   Pro plan
 
@@ -2329,9 +2328,8 @@ tokens](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-c
 Codex credit billing has no separate cache-write charge. API-key usage follows
 [API pricing](https://developers.openai.com/api/docs/pricing).
 
-GPT-5.6 Sol, Terra, and Luna rates remain unchanged. Credit prices alone don't determine
-included subscription usage; check your
-[usage dashboard](#where-can-i-see-my-current-usage-limits) for current limits.
+Check your [usage dashboard](#where-can-i-see-my-current-usage-limits) for your
+plan's current limits.
 
 A small subset of Enterprise customers should continue using the legacy rate
 card until we migrate you to the new token-based pricing. For more information,
@@ -2382,14 +2380,14 @@ sales](https://chatgpt.com/contact-sales?utm_internal_source=openai_developers_c
         12.5 credits
 
         GPT-5.6 Sol
-        100 credits
-        10 credits
-        500 credits
+        125 credits
+        12.5 credits
+        750 credits
 
         Daybreak Blue
-        100 credits
-        10 credits
-        500 credits
+        125 credits
+        12.5 credits
+        750 credits
 
         Daybreak Red
         312.5 credits
@@ -2431,7 +2429,7 @@ sales](https://chatgpt.com/contact-sales?utm_internal_source=openai_developers_c
         31.25 credits
         250 credits
 
-          A typical GPT-5.6 Sol task may use 2-15 credits.
+          A typical Codex task with GPT-6.2 Sol may use 2–15 credits.
 
           For USD usage-based billing, GPT-6.2 Astra at Standard speed costs $8
           per million input tokens, $0.40 per million cached input tokens, and
@@ -2447,7 +2445,9 @@ sales](https://chatgpt.com/contact-sales?utm_internal_source=openai_developers_c
 
 \* GPT‑6 Rosalind Research promotional pricing is available at least through December 31, 2026.
 
-_GPT-5.6 Sol’s promotional pricing is available at least through November 21, 2026._
+The GPT-5.6 Sol promotion for purchased credits ran at least through
+November 21, 2026, and has now ended. For past usage, the rates in effect at
+the time still apply.
 
 [Learn more about credits in ChatGPT Plus and
 Pro.](https://help.openai.com/en/articles/12642688)
@@ -2972,10 +2972,10 @@ On GPT-6.2 Astra and GPT-6.2 Sol, Ultrafast generates tokens at up to
 [composer](#choose-a-speed-in-the-composer) in ChatGPT Work or the Codex app,
 or use the [Codex CLI](#codex-cli-controls).
 
-- **Pro.** The models you can use with Ultrafast depend on your plan. See
-  [GPT-6.2 Ultrafast availability by Pro plan](./whats-new/gpt-62-astra-sol.md).
+- **Pro.** On Pro $200, Ultrafast is available only with GPT-6.2 Sol in Codex.
   On Pro $500, both models are available. Ultrafast uses your included
   allowance first, then any available credits.
+  [Compare ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers).
 - **Enterprise and Edu.** Both models support Ultrafast in eligible workspaces.
   If you don't see it, ask your workspace owner to check
   [model access and Ultrafast permissions](#ultrafast-plan-and-workspace-requirements).
@@ -5779,8 +5779,8 @@ deployment steps in separate jobs.
 
 For Daybreak Blue access through [Trusted Access for
 Cyber](./cyber-safety.md#trusted-access-for-cyber), set the GitHub Action's
-`model` input to `gpt-6-sol` and `cyber-access-program` to
-`daybreak_blue`. For direct CLI scans, use `--model gpt-6-sol`
+`model` input to `gpt-5.6-sol` and `cyber-access-program` to
+`daybreak_blue`. For direct CLI scans, use `--model gpt-5.6-sol`
 and `--cyber-access-program daybreak_blue`.
 
 Use an API key from a project that has Daybreak Blue enabled and access to the
@@ -6138,7 +6138,7 @@ npx @openai/codex-security scan "$REPOSITORY" \
 ```
 
 If you have Daybreak Blue access in your ChatGPT workspace, add
-`--model gpt-6-sol --cyber-access-program daybreak_blue` to the scan command.
+`--model gpt-5.6-sol --cyber-access-program daybreak_blue` to the scan command.
 
 An interactive terminal shows a live dashboard. Non-interactive terminals show progress
 lines. Add `--headless` to use progress lines in an interactive terminal too.
@@ -6429,7 +6429,7 @@ npx @openai/codex-security scan . --auth api-key
 ```
 
 To scan with Daybreak Blue, use a key from a project with Blue enabled and add
-`--model gpt-6-sol --cyber-access-program daybreak_blue` to the command.
+`--model gpt-5.6-sol --cyber-access-program daybreak_blue` to the command.
 For other models, see the [model and access program table](https://developers.openai.com/api/docs/guides/daybreak#choose-the-model-and-access-program).
 
 To make stored credentials the automatic default, run
@@ -10929,7 +10929,7 @@ jobs:
         uses: openai/codex-security@a98b35d7eef9f85c298c86229445bb64ac427aaf # action-v0.9.1
         with:
           scope: repository
-          model: gpt-6-sol
+          model: gpt-5.6-sol
           # For approved Daybreak Blue access, uncomment the next input.
           # cyber-access-program: daybreak_blue
           effort: high
@@ -10993,12 +10993,12 @@ Cyber](./cyber-safety.md#trusted-access-for-cyber), select the program and a
 compatible model in the scan step's `with` block:
 
 ```yaml
-model: gpt-6-sol
+model: gpt-5.6-sol
 cyber-access-program: daybreak_blue
 ```
 
 Use an API key from a project enabled for Daybreak Blue with access to
-`gpt-6-sol`.
+`gpt-5.6-sol`.
 
 The input also accepts `daybreak_red` for projects with Red access. To select
 standard safeguards, set `cyber-access-program` to `standard`. Omitting the
@@ -16537,8 +16537,8 @@ problem calls for more careful reasoning. This guide introduces our latest
 models, shows where each one shines, and helps you find a starting point for
 your work.
 
-GPT-5.5 retirement: [See replacement models and migration
-steps](#gpt-55-retirement).
+See the replacement models for [GPT-5.6 Sol and
+Terra](#gpt-56-sol-and-terra-retirement) and [GPT-5.5](#gpt-55-retirement).
 
 #### Choose a model
 
@@ -16724,6 +16724,17 @@ to see its supported Max or Ultra options.
 If your model supports Ultra but it doesn't appear in the desktop app's model
 slider, go to **Settings** > **Configuration**, then turn on
 **Ultra in model picker slider**.
+
+#### GPT-5.6 Sol and Terra retirement
+
+On December 2, 2026, Codex removed GPT-5.6 Sol and GPT-5.6 Terra from the
+model picker for most users. Starting December 23, Codex will automatically
+switch models the next time you send a message in an affected thread.
+
+- GPT-5.6 Sol → **GPT-6.2 Sol**
+- GPT-5.6 Terra → **GPT-6.1 Terra**
+
+The [Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes) list exceptions for Daybreak Blue and workspaces with UAE inference residency.
 
 #### GPT-5.5 retirement
 
@@ -36386,7 +36397,7 @@ In Business or Enterprise, invite teammates through the plugin's sharing control
 
 Teammates need access to the plugin, its app, and the Site (at least viewer access). Each person installs and connects with their own account. Access to records depends on the server's API connection.
 
-To edit this Sites-hosted plugin, return to your Plugin Creator conversation, ask it to update the existing Site, and publish the changes. For other editable plugins, choose **Edit Plugin** to start an editing conversation with Plugin Creator. See [Edit an existing plugin](./build-plugins.md#edit-an-existing-plugin).
+To edit this Sites-hosted plugin, return to your Plugin Creator conversation, ask it to update the existing Site, and publish the changes. For changes to a plugin's details, skills, or bundled files, see [Edit an existing plugin](./build-plugins.md#edit-an-existing-plugin).
 
 #### Replacing a GPT custom action
 
@@ -44071,13 +44082,13 @@ You can create a plugin by describing what you need in ChatGPT. The steps in thi
 
 #### Before you start
 
-These steps cover ChatGPT on the web when plugin creation and editing are enabled in your workspace. You can create and edit through a conversation in Chat or Work.
+These steps cover ChatGPT on the web when plugin creation and editing are enabled in your workspace. You can create and edit through a conversation in Chat or Work. When the visual editor is available in your workspace, you can also edit a plugin's details, skills, and bundled files directly.
 
 Have a specific task in mind, an example of a good result, and any reference files the plugin should use. If it needs an app, check that the app is allowed in your workspace and complete any required connection setup. A plugin does not give you additional access to that app's files, data, or actions.
 
 **Permissions you need**
 
-You need **Use plugins** permission, and Plugin Creator must be available in your workspace. To edit an existing plugin, you also need edit access. A workspace plugin’s creator and workspace owners or admins can edit it.
+You need **Use plugins** permission. For conversational creation or editing, Plugin Creator must be available in your workspace. To edit an existing plugin, you also need edit access.
 
 #### Using a plugin
 
@@ -44185,11 +44196,30 @@ _Test before sharing, and repeat your checks after an update._
 
 #### Edit an existing plugin
 
-#### Step 1: Open the plugin for editing
+You can edit personal and workspace plugins that you have edit access to, including plugins migrated from custom GPTs. Choose the visual editor to make a specific change directly, or use conversational editing to describe the update you want.
 
-Open **Plugins**, select the plugin you want to change, and choose **Edit Plugin**. This opens a conversation for updating it.
+#### Use the visual editor
 
-#### Step 2: Describe what should change
+The visual editor lets you:
+
+- Update the plugin's name and description.
+- Add or remove bundled skills.
+- Edit a bundled skill's instructions and files.
+
+1. Open **Plugins** and select the plugin you want to change.
+2. Click the three dots at the top of the plugin, then select **Edit**.
+3. Update the plugin details, or open a bundled skill to change its instructions and files.
+4. Review your changes, then save the plugin.
+
+Saving makes the updated plugin current immediately for everyone with access. Review changes to a shared plugin before saving. Cancel discards unsaved edits.
+
+After saving, reopen the plugin and check that the requested changes are present and that the instructions and files you intended to keep remain intact. Then [test the updated workflow](#test-again).
+
+#### Edit through a conversation
+
+Conversational editing remains available alongside the visual editor. Open the editor's menu and choose the option to edit in chat, or mention **Plugin Creator** in a conversation and identify the plugin you want to update.
+
+#### Describe what should change
 
 A good editing prompt names the behavior or reference file to update, describes the desired change, and identifies what to preserve. If a result missed the mark, include that result and explain what you expected. Ask for a sample using familiar inputs so you can compare before and after.
 
@@ -44211,11 +44241,11 @@ To replace reference material:
 Replace the existing summary template with the attached revised template. Keep the other reference files and instructions unchanged. Tell me what you changed, then help me test it with this document.
 ```
 
-#### Step 3: Review the update
+#### Review the update
 
 Review the revised instructions and files, then follow the prompts to complete the update. Check that the requested changes are present and that information you still need remains intact.
 
-#### Step 4: Test again
+#### Test again
 
 Open a new conversation and repeat your saved test prompts. Check the updated behavior and the parts of the workflow you intended to preserve. If other people use the plugin, ask a teammate to try a representative task before the wider team relies on the change.
 
@@ -52944,7 +52974,7 @@ private preview
 
 #### Before you begin
 
-Ask your administrator for the project ID, model name, and Vertex AI location to use with Codex. Your user or service account needs permission to invoke the model in that project. For help setting up billing, accepting a Marketplace private offer, and enabling the model, see the [Google Cloud prerequisites](https://developers.openai.com/api/docs/guides/google-cloud#before-you-begin).
+Ask your administrator for the project ID, model name, and Vertex AI location to use with Codex. Your user or service account needs permission to invoke the model in that project. For help setting up billing and enabling the model, see the [Google Cloud prerequisites](https://developers.openai.com/api/docs/guides/google-cloud#before-you-begin).
 
 With the default location, `global`, Google Cloud can process model requests in more than one region. If your organization requires regional processing, confirm which supported location to use with your administrator before you send a request.
 
@@ -57112,8 +57142,15 @@ In the weekly update example, the skill supplies the reporting instructions and
 template. The app retrieves project documents the connected account can access.
 
 You can read a plugin's skills in its preview to check whether they suit the task.
-The preview doesn't let you edit the instructions or select individual skills
-from the plugin. See [Skill controls](./enterprise/skills.md) for more guidance.
+To update a personal or workspace plugin you have edit access to, use the
+[plugin editor](./build-plugins.md#edit-an-existing-plugin). The visual editor
+lets you change the plugin's name and description, add or remove bundled skills,
+and edit their instructions and files. Saving makes the changes current
+immediately for everyone with access, so review them before saving.
+
+Reading a skill in the preview doesn't give you edit access or let you select it
+separately from the plugin. See [Skill controls](./enterprise/skills.md) for more
+guidance.
 
 Before choosing settings, decide who needs the plugin and whether their task
 involves reading information, changing it, or both. A plugin that one department
@@ -57234,6 +57271,60 @@ Plugins in Sites use each visitor's connected accounts and have a separate
 Sites permission. See [Plugin access in
 Sites](./enterprise/sites.md#enable-plugin-use-in-sites) for defaults and
 setup.
+
+#### Manage dynamic tools
+
+Dynamic tools are on by default when you create a custom MCP plugin for your
+workspace. Existing plugins keep their current setting until an admin changes
+it. With dynamic tools on, ChatGPT discovers tools on each member's connection.
+Members can use only the tools their account offers and the workspace allows.
+
+#### Turn dynamic tools on or off
+
+For a new plugin, go to **Plugins** → **Add** → **Create MCP plugin** in the
+Admin console. Enter the plugin name and connection details. Below
+**Authentication**, leave **Use dynamic tools** checked to discover tools for
+each member, or clear it to use a shared tool list. Review the risks. If you
+trust the server, select **I understand and want to continue**, then **Create**.
+
+For an existing plugin, open it under **Plugins** and select **App** → **Tools**.
+Turn on **Dynamic tools** below the tool groups. The switch takes effect
+immediately. If you have unsaved tool changes, save or undo them first.
+
+To return to a shared tool list, connect your own account to the plugin in
+ChatGPT, then turn off **Dynamic tools**. ChatGPT uses the tools it finds on
+your connection as the workspace list. If it can't fetch the list, dynamic
+tools stay on. Switching modes preserves your explicit choices to turn
+individual tools on or off.
+
+#### Choose which tools members can use
+
+Under **App** → **New tools**, choose how to handle newly discovered tools.
+
+- **Enable all new tools** allows new read and write tools.
+- **Only enable new read tools** allows tools the server marks as read-only on
+  that member's connection. An admin must enable write tools.
+- **Disable new tools** keeps new tools off until an admin enables them.
+  If you switch from **Only enable new read tools** to **Disable new tools**,
+  tools that relied on automatic read access also need approval. Tools you
+  explicitly enabled stay on.
+
+The **Tools** row shows **Dynamic tools enabled**. Open it to see tools
+discovered across members' connections. At 1,000 distinct tool names, including
+tools that are off, the row shows **Tool limit reached**.
+
+Search by name or expand **Read tools** or **Write tools**. Turn a tool on or
+off and select **Save changes**. Your choice applies to that tool name across
+the workspace. If the same tool can only read on one connection but can write on
+another, it appears under **Write tools**. To finish a review without changing
+any settings, select **Mark all tools as reviewed** if shown.
+
+#### Refresh tools after a server change
+
+In **Tools**, select **Refresh** next to **Search**. Once the request reaches
+a member's connection, ChatGPT fetches the latest tools the next time the
+member uses that connection. New tools follow your **New tools** policy. A tool
+can stay in the admin list even after a member loses access to it.
 
 #### Review content access
 
@@ -57371,7 +57462,7 @@ For locally configured MCP servers, see [Codex MCP configuration](./extend/mcp.m
 - [Install and use plugins](./plugins.md)
 - [Understand skills and plugins](./skills-and-plugins.md)
 - [Import and sync plugins from GitHub](./enterprise/plugin-management.md)
-- Read the [App Security Whitepaper (PDF, June 2026)](https://cdn.openai.com/business-guides-and-resources/app-security-whitepaper.pdf)
+- Read the [app security whitepaper (PDF, June 2026)](https://cdn.openai.com/business-guides-and-resources/app-security-whitepaper.pdf)
 
 ### Prisma AIRS
 
