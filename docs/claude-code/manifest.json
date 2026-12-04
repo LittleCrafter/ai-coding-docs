@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
-  "version": "2.1.336",
-  "last_updated": "2026-12-04T03:39:00Z",
+  "version": "2.1.337",
+  "last_updated": "2026-12-04T22:14:42Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -540,8 +540,8 @@
       "source_url": "https://code.claude.com/docs/en/changelog",
       "source_md_url": "https://code.claude.com/docs/en/changelog.md",
       "source_id": "changelog",
-      "hash": "9b8463e8c853817c52df0ac3c913894658bca0482d0ac4d931b4367d60ff334f",
-      "last_updated": "2026-12-04T03:39:00Z"
+      "hash": "d12974e20ea3cfa783aefd661f253e217b12ab06e13865988edc92ce8a23104b",
+      "last_updated": "2026-12-04T22:14:42Z"
     },
     "channels": {
       "slug": "channels",
@@ -850,8 +850,8 @@
       "source_url": "https://code.claude.com/docs/en/computer-use",
       "source_md_url": "https://code.claude.com/docs/en/computer-use.md",
       "source_id": "computer-use",
-      "hash": "9eabbd1edaca8c70abe7c74ed4589cbe3f874f518cb90a17b90f7865e90a7394",
-      "last_updated": "2026-12-04T03:39:00Z"
+      "hash": "68049d362a74a5b330955aaed1653c3e549b4d49641df9a727e377f4c8e64d9b",
+      "last_updated": "2026-12-04T22:14:42Z"
     },
     "context-window": {
       "slug": "context-window",
@@ -1030,8 +1030,8 @@
       "source_url": "https://code.claude.com/docs/en/feature-availability",
       "source_md_url": "https://code.claude.com/docs/en/feature-availability.md",
       "source_id": "feature-availability",
-      "hash": "d8aa82f9707d192f728241d633fee4028b459556f3e12d6561ff843a2147f6ca",
-      "last_updated": "2026-12-03T01:10:21Z"
+      "hash": "a2f83d669ef7adbbdca91969955979f73d0b15f7ff4208edb066384bd50f14c4",
+      "last_updated": "2026-12-04T22:14:42Z"
     },
     "features-overview": {
       "slug": "features-overview",
@@ -1300,8 +1300,8 @@
       "source_url": "https://code.claude.com/docs/en/mcp",
       "source_md_url": "https://code.claude.com/docs/en/mcp.md",
       "source_id": "mcp",
-      "hash": "00bda767939f57efa21198511f8dc2de94e24eeae2f9c30b2d0041a885df70d6",
-      "last_updated": "2026-12-04T03:39:00Z"
+      "hash": "6c49c6d48f5e5e07051968231c9526958f75428cca8d217b4a4fb5279d90ae1f",
+      "last_updated": "2026-12-04T22:14:42Z"
     },
     "mcp-quickstart": {
       "slug": "mcp-quickstart",
@@ -2195,8 +2195,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-04T03:39:00Z",
-    "fetch_duration_seconds": 76.393,
+    "last_fetch_completed": "2026-12-04T22:14:42Z",
+    "fetch_duration_seconds": 76.392,
     "total_pages_discovered": 219,
     "pages_fetched_successfully": 219,
     "pages_failed": 0,

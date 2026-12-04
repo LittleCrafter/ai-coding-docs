@@ -606,8 +606,6 @@ OpenBook,
 Settings,
 } from "@components/react/icons/openai/index.react";
 
-{/_ vale alex.Condescending = NO _/}
-
 #### Go from idea to useful result
 
 ChatGPT is an AI agent that you communicate with in natural language:
@@ -2164,7 +2162,7 @@ Great for automation in shared environments like CI.
 
 [Learn more](./auth.md)
 
-**Business** ($20 / user / month\*):
+**Business** ($20 / user / month*):
 
 Bring Codex into your startup or growing business.
 
@@ -2180,7 +2178,7 @@ Bring Codex into your startup or growing business.
 
 [Get Business](https://chatgpt.com/team-sign-up)
 
-\*2+ users, billed annually. $25 per user per month when billed monthly.
+*2+ users, billed annually. $25 per user per month when billed monthly.
 
 **Enterprise & Edu**:
 
@@ -2280,26 +2278,24 @@ usage.
 
     Fast
 
-| Model | Included usage | Credits / PAYG |
-| ----- | -------------- | -------------- |
-
-| GPT-6.2 Astra
-GPT-6.2 Sol | 2x | 2x |
-| GPT-6.1 Sol
-GPT-6.1 Terra | 2.5x | 2x |
-| GPT-6 Astra
-GPT-6 Sol
-GPT-6 Luna | 2.5x | 2x |
+| Model         | Included usage | Credits / PAYG |
+| ------------- | -------------- | -------------- |
+| GPT-6.2 Astra |
+| GPT-6.2 Sol   | 2x             | 2x             |
+| GPT-6.1 Sol   |
+| GPT-6.1 Terra | 2.5x           | 2x             |
+| GPT-6 Astra   |
+| GPT-6 Sol     |
+| GPT-6 Luna    | 2.5x           | 2x             |
 
     Ultrafast
 
-| Model | Included usage | Credits / PAYG |
-| ----- | -------------- | -------------- |
-
-| GPT-6.2 Astra
-GPT-6.2 Sol | 6x | 3x\* / 6x |
-| GPT-6 Astra | 8x | 6x |
-| GPT-6.1 Sol | 8x | 6x |
+| Model         | Included usage | Credits / PAYG |
+| ------------- | -------------- | -------------- |
+| GPT-6.2 Astra |
+| GPT-6.2 Sol   | 6x             | 3x\* / 6x      |
+| GPT-6 Astra   | 8x             | 6x             |
+| GPT-6.1 Sol   | 8x             | 6x             |
 
 \* For GPT-6.2 Astra and GPT-6.2 Sol, eligible overages paid with purchased
 credits and eligible Enterprise pay-as-you-go usage cost 3x the Standard rate
@@ -2613,45 +2609,44 @@ on the web or in the desktop app.
 
 #### Setup
 
-{/_ prettier-ignore _/}
-
 The ChatGPT desktop app is available for macOS, Windows, and Linux. Use it for
 projects, local files, longer tasks, and quick chats. For supported Linux
 distributions and package installation, see the
 [Linux desktop app guide](./linux/linux-app.md).
 
-1.  Install the ChatGPT desktop app
+1. Install the ChatGPT desktop app
 
-    Choose the version for your operating system:
-    2. Open the ChatGPT desktop app and sign in
+   Choose the version for your operating system:
 
-    Open the app, then sign in with your ChatGPT account.
+   2. Open the ChatGPT desktop app and sign in
 
-    You may also use Codex with an API key. [Some features might not be available](./pricing.md#feature-availability).
+   Open the app, then sign in with your ChatGPT account.
 
-2.  Select where ChatGPT should work
+   You may also use Codex with an API key. [Some features might not be available](./pricing.md#feature-availability).
 
-    Start a chat, create a project, or open a folder. ChatGPT can read and modify
-    files in the folder you choose. [Learn more about chats and projects](./projects.md).
+2. Select where ChatGPT should work
 
-3.  Start a chat
+   Start a chat, create a project, or open a folder. ChatGPT can read and modify
+   files in the folder you choose. [Learn more about chats and projects](./projects.md).
 
-                - For research, analysis, or deliverables such as documents, presentations,
-                  spreadsheets, and Sites, select **ChatGPT**, then switch to **Work** at the
-                  top of the new chat page, above the composer.
-                - For software development with codebase context and developer tools, select
-                  **Codex** from the ChatGPT dropdown.
-                - For a quick question or chat, select **ChatGPT**, then select **Chat**
-                  in the switcher at the top of the new chat page, above the composer. In
-                  Codex, point to **New chat**, then select the **Quick chat** icon on its right.
+3. Start a chat
 
-                Learn more about [using ChatGPT](./use-chatgpt.md).
+               - For research, analysis, or deliverables such as documents, presentations,
+                 spreadsheets, and Sites, select **ChatGPT**, then switch to **Work** at the
+                 top of the new chat page, above the composer.
+               - For software development with codebase context and developer tools, select
+                 **Codex** from the ChatGPT dropdown.
+               - For a quick question or chat, select **ChatGPT**, then select **Chat**
+                 in the switcher at the top of the new chat page, above the composer. In
+                 Codex, point to **New chat**, then select the **Quick chat** icon on its right.
 
-4.  Send your first message
+               Learn more about [using ChatGPT](./use-chatgpt.md).
 
-    Describe your goal and add any files or context ChatGPT needs. Try an example:
+4. Send your first message
 
-    Explore more [use cases](https://learn.chatgpt.com/use-cases).
+   Describe your goal and add any files or context ChatGPT needs. Try an example:
+
+   Explore more [use cases](https://learn.chatgpt.com/use-cases).
 
 ChatGPT is available on the web and includes Chat and ChatGPT Work.
 
@@ -3026,11 +3021,7 @@ in with ChatGPT on October 14, 2026, at noon PDT (19:00 UTC).
 
 Source: [From concept art to editable SVGs and 3D scenes](https://learn.chatgpt.com/guides/svg-3d-design.md)
 
-{/_ vale alex.Condescending = NO _/}
-
 In October 2024, Simon Willison asked 16 language models to [draw a pelican riding a bicycle](https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/) as an SVG. Models have come a long way since then, and with GPT-6.2 Astra you can now create beautiful vector graphics and 3D models from a simple prompt.
-
-{/_ vale alex.Condescending = YES _/}
 
 To take those capabilities further, Astra can ask GPT Image for a reference suited to the medium, refine it, and use it as concept art for everything from editable app icons to detailed parametric CAD. [SVG & 3D Design](https://chatgpt.com/plugins/Plugin_13c5903473e081919917a1070fad1dd1?open_in_app) is a Codex plugin that guides Astra through this workflow so you can create richer, more ambitious assets with just a few words of direction.
 
@@ -3056,11 +3047,7 @@ For a seascape that reacts to the weather, ask Astra to make wind speed a value 
 
 GPT-6 Astra can create detailed 3D models, particularly buildings. GPT-6.2 Astra builds on that strength. Organic shapes are harder to specify in words, which is where a visual reference becomes especially useful.
 
-{/_ vale alex.Condescending = NO _/}
-
 With a simple prompt like “A miniature woodland just after the rain,” Astra has a lot of details to fill in on its own. Ask GPT Image the same thing and you get a much richer picture of that little woodland. Even the moss has a pattern to it, growing thick between the wet stones and creeping into cracks in the stump. This is where a picture is worth a thousand words. It gives GPT-6.2 Astra all that detail to work from, and the model can now bring it to life in 3D.
-
-{/_ vale alex.Condescending = YES _/}
 
 Here’s Simon’s pelican on a bicycle again, this time in 3D, with and without the skill.
 
@@ -8527,57 +8514,57 @@ with `xhigh` reasoning effort.
 
     Choose a repository and configure a new security scan before you start it.
 
-1.  Open the scan setup
+1. Open the scan setup
 
-    Select **Security** in the sidebar, open **Scans**, and select **+ Scan**.
+   Select **Security** in the sidebar, open **Scans**, and select **+ Scan**.
 
-2.  Choose the codebase and scan area
+2. Choose the codebase and scan area
 
-    Select an existing repository or use another folder. Choose **Codebase**,
-    leave **Deep scan** off, and select the entire repository or one folder.
-    Confirm that the branch and revision identify the code you intended to scan.
+   Select an existing repository or use another folder. Choose **Codebase**,
+   leave **Deep scan** off, and select the entire repository or one folder.
+   Confirm that the branch and revision identify the code you intended to scan.
 
-3.  Add security context
+3. Add security context
 
-    Choose the model and reasoning effort. Open **Additional context** only when
-    you need to describe an attack vector, security-sensitive area, or
-    repository detail that should guide the review.
+   Choose the model and reasoning effort. Open **Additional context** only when
+   you need to describe an attack vector, security-sensitive area, or
+   repository detail that should guide the review.
 
-        Turn on additional context to describe attack vectors, focus areas, and
-        relevant security guidance.
+       Turn on additional context to describe attack vectors, focus areas, and
+       relevant security guidance.
 
-4.  Start the scan
+4. Start the scan
 
-    Select **Start scan** and follow the scan phases in the Security workbench.
-    Select **View activity** to inspect the Codex task that performs the scan.
+   Select **Start scan** and follow the scan phases in the Security workbench.
+   Select **View activity** to inspect the Codex task that performs the scan.
 
-5.  Review the result
+5. Review the result
 
-    Open the completed scan to inspect findings, coverage, and available report
-    artifacts. Use **Findings** to review issues across scans or **Repositories**
-    to inspect a repository's scan history.
+   Open the completed scan to inspect findings, coverage, and available report
+   artifacts. Use **Findings** to review issues across scans or **Repositories**
+   to inspect a repository's scan history.
 
-        Review scan results, findings, and coverage in the Security workbench.
+       Review scan results, findings, and coverage in the Security workbench.
 
-6.  Ask for a standard scan
+6. Ask for a standard scan
 
-    Send this prompt in the new chat:
+   Send this prompt in the new chat:
 
-    ```text
-    Run a Codex Security scan on this repository.
-    ```
+   ```text
+   Run a Codex Security scan on this repository.
+   ```
 
-7.  Let the scan finish
+7. Let the scan finish
 
-    Codex runs the scan in the terminal without opening a setup workspace. Keep
-    the task running until Codex reports that it is complete. If Codex identifies
-    a configuration limitation, review the limitation and the exact proposed
-    change before you approve a configuration update.
+   Codex runs the scan in the terminal without opening a setup workspace. Keep
+   the task running until Codex reports that it is complete. If Codex identifies
+   a configuration limitation, review the limitation and the exact proposed
+   change before you approve a configuration update.
 
-8.  Review the result
+8. Review the result
 
-    Review the summary in the terminal, then open the generated `report.md` for
-    the complete result.
+   Review the summary in the terminal, then open the generated `report.md` for
+   the complete result.
 
 Run this local plugin workflow in the ChatGPT desktop app or Codex CLI.
 
@@ -12771,8 +12758,6 @@ Trusted Access governs approved model access, but it doesn't configure your envi
 
 Source: [Permissions](./permission-modes.md)
 
-{/_ vale Microsoft.FirstPerson = NO _/}
-
 #### Permission modes
 
 Permissions control how ChatGPT (in the desktop app) and Codex (in the CLI or IDE) handle local actions, such as editing files, running commands, and using the internet. The mode you choose sets the boundary
@@ -12997,7 +12982,7 @@ cycles.
 | `[permissions..filesystem]`                                 | Table                      | None                    | Maps filesystem paths to access values or scoped subpath maps. Missing or empty filesystem tables keep filesystem access restricted and emit a startup warning.                                                                                                                                                                                                                                                               |
 | `permissions..filesystem.glob_scan_max_depth`               | Number                     | None                    | Limits deny-read glob expansion on Linux, WSL, and native Windows when Codex snapshots matches before sandbox startup. Larger values can increase startup scanning work. Use a value of at least `1` when an unbounded `**` pattern needs bounded pre-expansion.                                                                                                                                                              |
 | `[permissions..filesystem].""`                              | `read`, `write`, or `deny` | None                    | Grants direct access for a supported path. `deny` denies access and wins over equally specific `write` or `read` entries. Codex rejects direct write rules that the active runtime cannot enforce.                                                                                                                                                                                                                            |
-| `[permissions..filesystem.""].""`                           | `read`, `write`, or `deny` | None                    | Grants access to a descendant of ``. Use `.`for the base path. Other subpaths must be relative descendants and cannot contain`.`or`..` components.                                                                                                                                                                                                                                                                            |
+| `[permissions..filesystem.""].""`                           | `read`, `write`, or `deny` | None                    | Grants access to a descendant of ``. Use `.` for the base path. Other subpaths must be relative descendants and cannot contain `.` or `..` components.                                                                                                                                                                                                                                                                        |
 | `[permissions..network]`                                    | Table                      | None                    | Configures command network access and the policy that an active network proxy enforces. Enable `features.network_proxy` unless administrator-managed network requirements start the proxy.                                                                                                                                                                                                                                    |
 | `permissions..network.enabled`                              | boolean                    | `false`                 | Enables network access for commands in the profile. It does not start the network proxy; without an active proxy, commands can connect directly without domain restrictions.                                                                                                                                                                                                                                                  |
 | `[permissions..network.domains]`                            | Table                      | None                    | Maps host patterns to `allow` or `deny`. Rules apply only when the network proxy is active. The active proxy blocks domain requests if there are no `allow` entries, and deny entries override allow entries.                                                                                                                                                                                                                 |
@@ -19752,7 +19737,7 @@ The install link accepts only the `marketplace` query parameter. If Codex can't 
 | ------------------ | --------------------- |
 | `codex://plugins/` | A plugin detail page. |
 
-``must identify the plugin. For an OpenAI-curated plugin, use the form`@openai-curated`.
+`` must identify the plugin. For an OpenAI-curated plugin, use the form `@openai-curated`.
 
 Codex-generated plugin links can also include these query parameters. Omit both when you write a link manually.
 
@@ -21453,14 +21438,10 @@ Pressing and holding the dial opens the device settings in every mode except
 
 #### Adjust lighting
 
-{/_ vale Microsoft.Auto = NO _/}
-
 In the device settings, adjust **Brightness** and choose an **Auto-dim**
 interval from 30 seconds to one hour, or turn automatic dimming off. The lights
 come back on when you use the Micro or an Agent Key changes status. By default,
 the lights turn off after three minutes.
-
-{/_ vale Microsoft.Auto = YES _/}
 
 When the Micro reports its battery status, you can see it in the device settings
 and beside the Micro icon in the sidebar.
@@ -21493,15 +21474,11 @@ ChatGPT retries automatically when it detects a Micro but can't connect or loses
 communication. If the problem continues, reconnect the Micro and check whether
 a keyboard utility or security tool blocks access to it.
 
-{/_ vale Vale.Spelling = NO _/}
-
 On macOS, Work Louder notes that Karabiner and Logitech Options+ can interfere
 with Micro communication when those apps have Input Monitoring permission. To
 test for interference, quit the keyboard utility or temporarily turn off its
 Input Monitoring access, then reconnect the Micro. If your organization manages
 your computer, ask your IT administrator to check the device rules.
-
-{/_ vale Vale.Spelling = YES _/}
 
 #### Get more Work Louder help
 
@@ -24514,10 +24491,16 @@ Return to your site in ChatGPT to review its traffic, change its settings, or ma
 
 Sites records traffic automatically, without an analytics SDK. The analytics view shows total unique visitors and page views, plus both metrics over time. Change the date range or granularity to compare periods.
 
+Only the site owner can open a site's **Analytics** view, including in
+Enterprise workspaces. If you're a site editor, workspace owner, or workspace
+admin, you still need to own the site.
+
 Open **sites** in the ChatGPT desktop app, or go to [sites in ChatGPT](https://chatgpt.com/sites) on the web. Find the site, then select **More actions** > **Analytics**.
 
-Analytics is currently available for sites that aren't owned by an Enterprise
-workspace.
+If you own the site, you can [transfer
+ownership](https://help.openai.com/en/articles/20001338-managing-chatgpt-sites-for-your-workspace)
+to another active workspace member in site settings. Workspace owners and
+admins can also transfer ownership. Only the new owner can open **Analytics**.
 
 #### Change a site URL
 
@@ -29157,9 +29140,11 @@ Triggering the tool-level OAuth flow requires both metadata (`securitySchemes` a
    Example: public tool with optional authentication
 
    ```typescript
-   import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
-   import { z } from "zod";
+
    ```
+
+import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import { z } from "zod";
 
 const server = new McpServer({ name: "auth-example", version: "1.0.0" });
 
@@ -29172,7 +29157,7 @@ inputSchema: {
 q: z.string(),
 },
 outputSchema: {},
-\_meta: {
+_meta: {
 securitySchemes: [
 { type: "noauth" },
 { type: "oauth2", scopes: ["search.read"] },
@@ -36751,8 +36736,9 @@ document specific to the MCP server:
 https://chatgpt.com/oauth/codex/<callback_id>/client.json
 ```
 
-Codex derives ``from the MCP server URL and includes it in the
-loopback redirect URI, such as`http://127.0.0.1:/callback/`. The metadata document registers
+Codex derives `` from the MCP server URL and includes it in the
+loopback redirect URI, such as
+`http://127.0.0.1:/callback/`. The metadata document registers
 the matching loopback URI without a port. Authorization servers must accept the
 port selected at login while matching the host and path exactly, as required by
 [RFC 8252](https://www.rfc-editor.org/rfc/rfc8252.html#section-7.3). Custom
@@ -36937,82 +36923,84 @@ Install the OpenAI Developers plugin
 
 1. Open Codex
 
-   Start Codex from your terminal:
+       Start Codex from your terminal:
 
-   ```bash
-   codex
-   ```
+       ```bash
+       codex
+       ```
 
    2. Open the plugin browser
 
-      Run:
+       Run:
 
-      ```text
-      /plugins
-      ```
+       ```text
+       /plugins
+       ```
 
    3. Install the plugin
 
-      Search for **OpenAI Developers**, open it, and select `Install plugin`.
+       Search for **OpenAI Developers**, open it, and select `Install plugin`.
 
    4. Complete any setup prompts
 
-      If Codex asks you to connect the bundled OpenAI Platform app, complete
-      that setup so the plugin can create project API keys when needed.
+       If Codex asks you to connect the bundled OpenAI Platform app, complete
+       that setup so the plugin can create project API keys when needed.
 
    5. Start a new chat
 
-      Start a new chat before using the plugin for the first time.
+       Start a new chat before using the plugin for the first time.
 
 1. Open the plugin settings
 
-   In the Claude app, open **Settings**, then select **Plugins**.
+       In the Claude app, open **Settings**, then select **Plugins**.
+
    2. Add the marketplace
 
-      Select **Add** in the top-right corner, then choose **Add Marketplace**.
-      In the modal, select **Add from a repository**.
+       Select **Add** in the top-right corner, then choose **Add Marketplace**.
+       In the modal, select **Add from a repository**.
 
    3. Add the repository
 
-      Enter `https://github.com/openai/openai-developers-for-claude` and select
-      **Sync**. Do not append a `.git` suffix.
+       Enter `https://github.com/openai/openai-developers-for-claude` and select
+       **Sync**. Do not append a `.git` suffix.
 
    4. Install the plugin
 
-      When **OpenAI Developers** appears, open it and select **Install**.
+       When **OpenAI Developers** appears, open it and select **Install**.
 
 1. Add the plugin marketplace
 
-   In Claude Code, run:
+       In Claude Code, run:
 
-   ```text
-   /plugin marketplace add openai/openai-developers-for-claude
-   ```
+       ```text
+       /plugin marketplace add openai/openai-developers-for-claude
+       ```
 
    2. Install the plugin
 
-      Run:
+       Run:
 
-      ```text
-      /plugin install openai-developers@openai-developers
-      ```
+       ```text
+       /plugin install openai-developers@openai-developers
+       ```
 
    3. Start a new session
 
-      Start a new Claude Code session before using the plugin for the first
-      time.
+       Start a new Claude Code session before using the plugin for the first
+       time.
 
 1. Open the plugin settings
 
-   In Cursor, open **Settings**, then select **Plugins**.
+       In Cursor, open **Settings**, then select **Plugins**.
+
    2. Add the repository
 
-      Paste `https://github.com/openai/openai-developers-for-cursor` into the
-      plugin search box.
+       Paste `https://github.com/openai/openai-developers-for-cursor` into the
+       plugin search box.
 
    3. Install the plugin
 
-      When **OpenAI Developers** appears, open it and select **Install**.
+       When **OpenAI Developers** appears, open it and select **Install**.
 
 #### Use the plugin
 
@@ -37290,11 +37278,7 @@ For each tool:
   such as web search. Use `false` for a tool limited to a bounded private
   account or workspace, even when that service is externally hosted.
 
-{/_ vale Vale.Terms = NO _/}
-
 #### Evaluate your custom MCP server
-
-{/_ vale Vale.Terms = YES _/}
 
 1. [Connect your custom MCP server](https://developers.openai.com/api/docs/guides/custom-mcp-server) in ChatGPT and install the resulting plugin.
 2. Run through the golden prompt set and record the outcome: which tool was selected, what arguments were passed, and whether the component rendered.
@@ -38788,10 +38772,6 @@ If your MCP server requires authentication, the flow must be transparent and exp
 
 #### 5.1. Commerce and monetization
 
-{/_ vale Vale.Spelling = NO _/}
-{/_ vale Vale.Terms = NO _/}
-{/_ vale Microsoft.Foreign = NO _/}
-
 Currently, plugins may conduct commerce only for physical goods. Selling digital products or services—including subscriptions, digital content, tokens, or credits—is not allowed, whether offered directly or indirectly (for example, through freemium upsells).
 
 Users may sign in to an existing paid account and access features already included in their subscription. Plugins must not display subscription plans, initiate new subscriptions, or promote upgrades.
@@ -38859,10 +38839,6 @@ In addition, plugins may not be used to sell, promote, facilitate, or meaningful
   9. Certain legal or quasi-legal services that facilitate fraud, evasion, or misrepresentation
   10. Negative-option billing, telemarketing, or consent-bypass schemes
   11. High-chargeback, fraud-prone, or abusive travel services
-
-{/_ vale Vale.Spelling = YES _/}
-{/_ vale Vale.Terms = YES _/}
-{/_ vale Microsoft.Foreign = YES _/}
 
 #### 5.3. Checkout
 
@@ -44066,8 +44042,6 @@ Custom GPTs in ChatGPT Enterprise are being retired. If you use a custom GPT, fo
 #### What is a plugin?
 
 A plugin is a reusable package that helps ChatGPT do a task. It can include apps, skills, or both.
-
-{/_ prettier-ignore _/}
 
 [Apps](https://help.openai.com/en/articles/11487775) connect ChatGPT to other services. [Skills](./skills-and-plugins.md#use-skills-for-repeatable-work) provide instructions for a task, such as summarizing a document in a consistent format.
 
@@ -49656,20 +49630,19 @@ The orchestrator coordinates the task. An executor is the computer or cloud cont
 
 Configure these controls in Global. For Work with local access and dots, supported Global policy applies through the shared cloud orchestrator when managed policy is enabled. Environment overrides apply to supported execution settings and cannot override orchestrator controls. Of the approval, web search, app, MCP, plugin, and rule requirements listed below, only **Allowed approval policies** and **Allowed web search modes** have dedicated controls in the Agent Security UI. Configure the other fields through TOML.
 
-| Control                      | What this controls                                                            | `requirements.toml` fields  |
-| ---------------------------- | ----------------------------------------------------------------------------- | --------------------------- |
-| Approval policies and review | When the agent needs approval and who reviews it, including automatic review. | `allowed_approval_policies` |
-
-`allowed_approvals_reviewers`
-`auto_review`
-`guardian_policy_config` |
-| Web search modes | Which web search modes the agent may use. | `allowed_web_search_modes` |
-| Apps, MCP servers, and `plugins` | Available apps, MCP servers, and plugins, and their configuration. | `apps`
-`mcp_servers`
-`plugins` |
-| Command `rules` | Which commands the agent can run, which require approval, and which it cannot run. | `rules` |
-| Managed `hooks` | Admin-defined actions at supported task and tool events. | `hooks`
-`allow_managed_hooks_only` |
+| Control                          | What this controls                                                                 | `requirements.toml` fields  |
+| -------------------------------- | ---------------------------------------------------------------------------------- | --------------------------- |
+| Approval policies and review     | When the agent needs approval and who reviews it, including automatic review.      | `allowed_approval_policies` |
+| `allowed_approvals_reviewers`    |
+| `auto_review`                    |
+| `guardian_policy_config`         |
+| Web search modes                 | Which web search modes the agent may use.                                          | `allowed_web_search_modes`  |
+| Apps, MCP servers, and `plugins` | Available apps, MCP servers, and plugins, and their configuration.                 | `apps`                      |
+| `mcp_servers`                    |
+| `plugins`                        |
+| Command `rules`                  | Which commands the agent can run, which require approval, and which it cannot run. | `rules`                     |
+| Managed `hooks`                  | Admin-defined actions at supported task and tool events.                           | `hooks`                     |
+| `allow_managed_hooks_only`       |
 
 #### Hooks in Local computer access with Work Cloud
 
@@ -49686,12 +49659,11 @@ These fields control how work runs on a computer or in a cloud container. Set sh
 | Login shell use                  | Whether shell tools can start a login shell.                               | `allow_login_shell`           |
 | Allowed sandbox modes            | Which sandbox modes the executor can use.                                  | `allowed_sandbox_modes`       |
 | Permission profiles and defaults | Allowed permission profiles, their access limits, and the default profile. | `allowed_permission_profiles` |
-
-`default_permissions`
-`permissions` |
-| Remote sandbox configuration | Host-specific sandbox modes, selected by hostname. | `remote_sandbox_config` |
-| Managed execution networking | Managed network access, including allowed and denied destinations. | `experimental_network` |
-| Windows execution settings | Platform-specific execution and sandbox settings on Windows. | `windows` |
+| `default_permissions`            |
+| `permissions`                    |
+| Remote sandbox configuration     | Host-specific sandbox modes, selected by hostname.                         | `remote_sandbox_config`       |
+| Managed execution networking     | Managed network access, including allowed and denied destinations.         | `experimental_network`        |
+| Windows execution settings       | Platform-specific execution and sandbox settings on Windows.               | `windows`                     |
 
 The table shows which field groups support environment overrides. Supported options within each group can vary by platform, and some requirements combine across policies instead of replacing one another. See the Configuration Reference for supported values and Managed configuration for network exceptions.
 
@@ -53175,8 +53147,6 @@ add a catalog path unless the file exists at that location.
 
 Use native gateway OAuth for browser or device-code sign-in, an API key for a scoped credential, or a credential helper if your organization supplies a command.
 
-{/_ prettier-ignore _/}
-
 #### Use native gateway OAuth
 
 Gateway OAuth works independently of ChatGPT sign-in. Use it when your gateway accepts access tokens issued by your
@@ -53474,8 +53444,6 @@ Before deployment, configure applicable controls using [Managed configuration](.
 
 The MSIX links below download the latest release for each architecture, not a historical version. Review the downloaded package and keep the approved artifact in your deployment system. Follow [Manage app updates](./enterprise/manage-app-updates.md) to coordinate the app's built-in updater with Microsoft Store, Intune, and other deployment tools.
 
-{/_ prettier-ignore _/}
-
 Package source
 
 #### Deploy through Microsoft Store
@@ -53718,7 +53686,7 @@ Prepare the CLI package, apply your device policy, and verify terminal access fr
 
 #### Choose an installation method
 
-Choose an installation method and an explicit CLI release. Review the [CLI releases on GitHub](https://github.com/openai/codex/releases), then replace ``in the examples with your approved version number in`x.y.z` form. Use the same version in your package and detection rule.
+Choose an installation method and an explicit CLI release. Review the [CLI releases on GitHub](https://github.com/openai/codex/releases), then replace `` in the examples with your approved version number in `x.y.z` form. Use the same version in your package and detection rule.
 
 The standalone installer defaults to `latest` when no release is specified. Set `-Release` explicitly to pin the deployment to a release; see the [installer's release parameter](https://github.com/openai/codex/blob/092d3acd6bec3e3a14bdc7e7a2810ab628ab759d/scripts/install/install.ps1#L1-L14). For general installation guidance, see [CLI installation](./codex/cli.md).
 
@@ -54423,34 +54391,33 @@ The following table lists the supported attribute names and the user-payload fie
 
 A plain field name refers to a top-level field. A path beginning with `/` identifies a field inside the named SCIM extension object. For example, `/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/department` refers to `department` inside the `urn:ietf:params:scim:schemas:extension:enterprise:2.0:User` object.
 
-| Attribute name | Recognized fields in the SCIM payload |
-| -------------- | ------------------------------------- |
-| `department`   | `department`                          |
-
-`/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/department`
-`/urn:scim:schemas:extension:enterprise:1.0/department`
-`/urn:scim:schemas:extension:enterprise:2.0/department` |
-| `title` | `title` |
-| `manager` | `manager`
-`/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/manager/value`
-`/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/manager/displayName`
-`/urn:scim:schemas:extension:enterprise:1.0/manager/value`
-`/urn:scim:schemas:extension:enterprise:1.0/manager/displayName`
-`/urn:scim:schemas:extension:enterprise:2.0/manager/value`
-`/urn:scim:schemas:extension:enterprise:2.0/manager/displayName` |
-| `costCenter` | `costCenter`
-`/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/costCenter`
-`/urn:scim:schemas:extension:enterprise:1.0/costCenter` |
-| `division` | `division`
-`/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/division`
-`/urn:scim:schemas:extension:enterprise:1.0/division` |
-| `organization` | `organization`
-`/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/organization`
-`/urn:scim:schemas:extension:enterprise:1.0/organization` |
-| `userType` | `userType` |
-| `country` | `country` |
-| `isAdmin` | `isAdmin` |
-| `location` | `location` |
+| Attribute name                                                                    | Recognized fields in the SCIM payload |
+| --------------------------------------------------------------------------------- | ------------------------------------- |
+| `department`                                                                      | `department`                          |
+| `/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/department`          |
+| `/urn:scim:schemas:extension:enterprise:1.0/department`                           |
+| `/urn:scim:schemas:extension:enterprise:2.0/department`                           |
+| `title`                                                                           | `title`                               |
+| `manager`                                                                         | `manager`                             |
+| `/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/manager/value`       |
+| `/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/manager/displayName` |
+| `/urn:scim:schemas:extension:enterprise:1.0/manager/value`                        |
+| `/urn:scim:schemas:extension:enterprise:1.0/manager/displayName`                  |
+| `/urn:scim:schemas:extension:enterprise:2.0/manager/value`                        |
+| `/urn:scim:schemas:extension:enterprise:2.0/manager/displayName`                  |
+| `costCenter`                                                                      | `costCenter`                          |
+| `/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/costCenter`          |
+| `/urn:scim:schemas:extension:enterprise:1.0/costCenter`                           |
+| `division`                                                                        | `division`                            |
+| `/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/division`            |
+| `/urn:scim:schemas:extension:enterprise:1.0/division`                             |
+| `organization`                                                                    | `organization`                        |
+| `/urn:ietf:params:scim:schemas:extension:enterprise:2.0:User/organization`        |
+| `/urn:scim:schemas:extension:enterprise:1.0/organization`                         |
+| `userType`                                                                        | `userType`                            |
+| `country`                                                                         | `country`                             |
+| `isAdmin`                                                                         | `isAdmin`                             |
+| `location`                                                                        | `location`                            |
 
 For `manager`, the catalog recognizes the top-level field and the nested extension `value` or `displayName` fields. For `country`, send the top-level field shown in the table.
 
@@ -55826,9 +55793,6 @@ See [how Agent Security applies to Work Cloud](./enterprise/agent-security.md#ho
 
 #### Configure browser access
 
-{/_ Preserve the console label "Auto-approve requests". _/}
-{/_ vale Microsoft.Auto = NO _/}
-
 1. Open **Admin Console > Agent security**. Use **Workspace default** for the
    workspace baseline, or open the relevant policy under **Overrides**. In
    **Requirements**, go to **Desktop browser controls**.
@@ -55852,8 +55816,6 @@ See [how Agent Security applies to Work Cloud](./enterprise/agent-security.md#ho
 1. Choose **Add rule**, review validation messages, and select **Save changes**.
    Test an allowed site and a blocked site on a supported client that receives the policy. Test
    uploads, downloads, and other restricted actions separately.
-
-{/_ vale Microsoft.Auto = YES _/}
 
 Disabling Auto-review for browser actions sends those actions to the user for
 approval instead. It doesn't disable model safety monitoring.
@@ -56438,15 +56400,10 @@ Command networking and desktop-app networking use different controls. Start with
 
 #### Use the system proxy for native client requests
 
-{/_ Preserve the standard technical term "proxy auto-configuration". _/}
-{/_ vale Microsoft.Auto = NO _/}
-
 The experimental `features.respect_system_proxy` setting lets the native Codex
 runtime used by ChatGPT desktop and Codex use operating-system proxy settings
 for its own network requests. Enable it on devices that need a system proxy or
 proxy auto-configuration (PAC). The setting defaults to `false`.
-
-{/_ vale Microsoft.Auto = YES _/}
 
 Add the following to a supported `config.toml` defaults source or to
 [`managed_config.toml`](#locations):
@@ -58991,8 +58948,6 @@ Keep company-managed access separate from personal authorization:
 
 2. **Shared company access:** Surface plugins use the configured company account’s permissions, which may differ from participants’ personal access. Members do not each authenticate the shared account.
 
-{/\* \*/}
-
 1. Check the surface’s connected Slack workspace or Teams tenant.
 
 2. Have the connection owner verify the approved company account’s permissions. Use the [Workspace connections guide](./enterprise/shared-connections.md#create-a-workspace-connection) for setup and authorization.
@@ -59421,18 +59376,17 @@ Understand what your plan includes, how members get access, and how to use multi
 
 #### Compare plans
 
-| Plan | Availability | End-user access | What’s included | Guidance |
-| ---- | ------------ | --------------- | --------------- | -------- |
-
-| **ChatGPT Edu**
-Credit-based pricing | Contact your OpenAI account team | Access provided through a designated Edu workspace | Eligible metered usage draws on workspace credits. | Review your agreement and [Pricing and usage](./pricing.md) for included usage and credit rules. |
-| **Edu Plus** | Contact your OpenAI account team | Access provided through a designated Edu Plus workspace | Included usage aligns with [ChatGPT Plus](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) rate limits.
-Additional credits can be purchased as needed. | See [ChatGPT Plus](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) for current usage guidance. |
-| **Edu Pro** | Contact your OpenAI account team | Access provided through a designated Edu Pro workspace | Included usage aligns with [ChatGPT Pro](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) rate limits.
-Additional credits can be purchased as needed. | See [ChatGPT Pro](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) for current usage guidance. |
-| **ChatGPT for Teachers** | Self-serve with verification | Eligible U.S. K–12 educators verify eligibility, then create or join a school or district workspace. | Tools for writing, file analysis, and research, with collaboration features and school or district admin controls. | See the [Teachers guide](https://help.openai.com/en/articles/12844995-chatgpt-for-teachers) for eligibility, included features, and setup. |
-| **ChatGPT for Academic Researchers** | Self-serve with verification
-**Currently closed to new applications** | Approved participants verify eligibility, then follow their workspace setup instructions. New signups join an informational waitlist. | Dedicated researcher workspace with Pro-level rate limits and [business data protections](https://openai.com/enterprise-privacy/). See the Researchers guide for current offers and limits. | No institutional contract required. Existing Edu or Enterprise members use an institution-managed process. See the [Researchers guide](https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers) for current terms and setup. |
+| Plan                                           | Availability                                                                                                                          | End-user access                                                                                                                                                                             | What’s included                                                                                                                                                                                                                                    | Guidance                                                                                                                                   |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| **ChatGPT Edu**                                |
+| Credit-based pricing                           | Contact your OpenAI account team                                                                                                      | Access provided through a designated Edu workspace                                                                                                                                          | Eligible metered usage draws on workspace credits.                                                                                                                                                                                                 | Review your agreement and [Pricing and usage](./pricing.md) for included usage and credit rules.                                         |
+| **Edu Plus**                                   | Contact your OpenAI account team                                                                                                      | Access provided through a designated Edu Plus workspace                                                                                                                                     | Included usage aligns with [ChatGPT Plus](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) rate limits.                                                                                                                           |
+| Additional credits can be purchased as needed. | See [ChatGPT Plus](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) for current usage guidance.                      |
+| **Edu Pro**                                    | Contact your OpenAI account team                                                                                                      | Access provided through a designated Edu Pro workspace                                                                                                                                      | Included usage aligns with [ChatGPT Pro](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) rate limits.                                                                                                                         |
+| Additional credits can be purchased as needed. | See [ChatGPT Pro](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) for current usage guidance.                    |
+| **ChatGPT for Teachers**                       | Self-serve with verification                                                                                                          | Eligible U.S. K–12 educators verify eligibility, then create or join a school or district workspace.                                                                                        | Tools for writing, file analysis, and research, with collaboration features and school or district admin controls.                                                                                                                                 | See the [Teachers guide](https://help.openai.com/en/articles/12844995-chatgpt-for-teachers) for eligibility, included features, and setup. |
+| **ChatGPT for Academic Researchers**           | Self-serve with verification                                                                                                          |
+| **Currently closed to new applications**       | Approved participants verify eligibility, then follow their workspace setup instructions. New signups join an informational waitlist. | Dedicated researcher workspace with Pro-level rate limits and [business data protections](https://openai.com/enterprise-privacy/). See the Researchers guide for current offers and limits. | No institutional contract required. Existing Edu or Enterprise members use an institution-managed process. See the [Researchers guide](https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers) for current terms and setup. |
 
 ChatGPT Edu includes file uploads, data analysis, web browsing, custom GPTs, and admin controls. See the [Edu overview](https://help.openai.com/en/articles/9377311-chatgpt-edu-at-openai).
 
@@ -61354,7 +61308,7 @@ Until retirement, the original GPT stays usable, and you can continue editing an
 
 Find answers to common questions about preparing your workspace and helping your team switch.
 
-h3]:mb-5 [&>h3]:mt-12 [&>h3]:text-xl [&>h3:first-child]:mt-0 [&_summary]:gap-3 [&_summary]:px-5 [&_summary]:py-4 [&_.toggle-section-content]:px-5 [&\_details[open]>.toggle-section-content]:border-t [&\_details[open]>.toggle-section-content]:border-default [&\_details[open]>.toggle-section-content]:pt-4 [&\_details[open]>summary>span>svg]:rotate-90">
+h3]:mb-5 [&>h3]:mt-12 [&>h3]:text-xl [&>h3:first-child]:mt-0 [&_summary]:gap-3 [&_summary]:px-5 [&_summary]:py-4 [&_.toggle-section-content]:px-5 [&_details[open]>.toggle-section-content]:border-t [&_details[open]>.toggle-section-content]:border-default [&_details[open]>.toggle-section-content]:pt-4 [&_details[open]>summary>span>svg]:rotate-90">
 
 #### Preparing your workspace
 
@@ -61434,10 +61388,6 @@ The original GPT remains usable until retirement. At retirement, custom GPTs sto
 
 Owners should maintain the plugin going forward. See [What happens to the original GPT?](#what-happens-to-the-original-gpt).
 
-### Can we still migrate a GPT after retirement?
-
-Yes. You will still be able to migrate a GPT after retirement, although the GPT itself will no longer run.
-
 ### Which admin controls apply after migration?
 
 Migrated plugins follow the workspace’s [plugin permissions](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt-and-codex). Admins can control who uses and shares plugins, as well as who publishes them to the workspace. You can review role permissions and manage individual plugins.
@@ -61493,34 +61443,67 @@ accept external code contributions or pull requests. Read its [contribution guid
 
 Source: [Run Codex with an NFS home directory](./environments/network-file-systems.md)
 
-When Linux hosts share a [Codex home](./config-file/config-advanced.md#config-and-state-locations) (`~/.codex` by default) over Network File System (NFS), they can corrupt a SQLite database if they open it in write-ahead log (WAL) mode at the same time. For interactive work in the CLI or the [Codex app over SSH](./remote-connections.md#connect-to-an-ssh-host), [migrate the shared home](#migrate-an-existing-nfs-home). For [independent batch jobs](#run-independent-batch-jobs), keep each host’s Codex home or SQLite directory on local disk.
+If Linux hosts share a [Codex home](./config-file/config-advanced.md#config-and-state-locations) (`~/.codex` by default) over Network File System (NFS), migrate its SQLite databases before using the CLI or the [Codex app over SSH](./remote-connections.md#connect-to-an-ssh-host) across hosts. For [independent batch jobs](#run-independent-batch-jobs), keep SQLite local.
+
+#### Migrate an existing NFS home
+
+Stop Codex on **every host**, then migrate **once per shared home**. If you’re recovering from a migration error, follow the [recovery steps](#frequently-asked-questions).
+
+- Check `codex --version` on each host. Use a build with `codex migrate-nfs-db`, such as [Codex CLI 0.166.0](https://github.com/openai/codex/releases/tag/rust-v0.166.0).
+- Confirm that all hosts use the same [SQLite directory](./config-file/environment-variables.md#core-locations). Ask your storage administrator to verify that a lock on one host blocks conflicting locks on another. If it doesn’t, keep SQLite local.
+
+#### 1. Stop Codex on every host
+
+Pause scheduled jobs and anything that might restart Codex. Check every host,
+including SSH backends. A single writer can corrupt the database during
+migration and lose changes to goals or memories.
+
+On each host, you can start a helper in a temporary local home. Confirm that managed storage settings won’t redirect it to the shared home. You may need to sign in again.
+
+```sh
+helper_home=$(mktemp -d /tmp/codex-nfs-helper.XXXXXXXX) &&
+  CODEX_HOME="$helper_home" CODEX_SQLITE_HOME="$helper_home" \
+  codex --no-daemon --cd "$helper_home" \
+    'Help me stop Codex on this host before an NFS migration.
+Ask which shared home and SQLite directory I use. Identify my other
+Codex sessions, app servers, daemons, and jobs that use them.
+Show me what is running. Help me close apps and sessions normally.
+Ask before stopping anything. Use the original home for daemon commands.
+Never force quit or stop unrelated or unidentified processes.
+Do not restart anything or run the migration. Report any remaining writers.'
+```
+
+`--no-daemon` bypasses an existing daemon and leaves it running. To stop a daemon that uses the shared home, run `codex app-server daemon stop` in your usual shell on that host.
+
+#### 2. Exit the helpers and migrate on one host
+
+Exit every helper. Confirm that all clients using the shared home have stopped. Keep them stopped until migration succeeds.
+
+In the home owner’s usual shell, check that `CODEX_HOME` selects the intended shared home (`~/.codex` if unset). Leave the SQLite and log directories unchanged. Preserve existing backups and run this command once.
+
+```sh
+codex migrate-nfs-db
+```
+
+Keep each backup directory listed under `WAL backup` intact, including the database and its sidecar files. If migration fails, leave clients stopped and follow the [recovery steps](#frequently-asked-questions).
+
+#### Resume a conversation
+
+If the command reports `Skipped logs database`, check its location. A logs database on local disk needs no further action. If it’s on NFS, confirm it uses `DELETE` journal mode or move it to local disk before reopening Codex on another host.
+
+After migration succeeds, open the same project on another host as the same user. Resume a familiar conversation in the app or run [`codex --no-daemon resume`](./developer-commands.md#cli-codex-resume). Check that your last turn is there and that you can continue the conversation.
 
 #### Why NFS can break SQLite
 
-The Codex app and terminal UI use a SQLite index to list conversations. The databases also store goals and memory-processing state. On local disk, Codex normally uses WAL mode. Processes on different hosts can’t share the memory that WAL needs.
+The Codex app and terminal UI use a SQLite index to list conversations. The databases also store goals and memory-processing state. On local disk, Codex normally uses write-ahead log (WAL) mode. Processes on different hosts can’t share the memory that WAL needs.
 
 When Codex detects Linux NFS, it creates databases in rollback-journal mode (`DELETE`), which uses file locks instead. Migrate existing WAL databases before opening them from another host.
 
 Codex also saves conversation events in `rollout-*.jsonl` files. These can already live on NFS because one process writes each rollout at a time. Migrating SQLite leaves those files in place.
 
-#### Migrate an existing NFS home
+#### Run without the daemon
 
-#### 1. Check the shared home
-
-Run `codex --version` on each host, including any SSH backend. Use a build that includes `codex migrate-nfs-db`, such as [Codex CLI 0.166.0](https://github.com/openai/codex/releases/tag/rust-v0.166.0). Confirm that all hosts using this shared home use the same [SQLite directory](./config-file/environment-variables.md#core-locations). Ask your storage administrator to verify that a file lock held on one host blocks a conflicting lock on the other. Keep SQLite local if the mount can’t do this.
-
-During migration, do not set or change the SQLite home or log directory.
-
-#### 2. Stop Codex on every host
-
-End active turns, close the app and CLI, and stop remote app servers,
-background daemons, and scheduled jobs that use this home. Keep them stopped
-on every host until migration completes. A concurrent writer can corrupt the
-database and lose changes to goals or memories.
-
-Session rollouts are separate files and can’t restore all database state.
-
-In [daemon mode](./developer-commands.md#cli-manage-the-background-server-with-daemon), the CLI connects to a background server that stays running between sessions. Its Unix socket works only on the host that started it. We recommend running the CLI without the daemon when hosts share a Codex home over NFS. Stop the daemon on each host that runs it with `codex app-server daemon stop`.
+In [daemon mode](./developer-commands.md#cli-manage-the-background-server-with-daemon), the CLI connects to a background server that stays running between sessions. Its Unix socket works only on the host that started it. We recommend running the CLI without the daemon when hosts share a Codex home over NFS.
 
 To keep the CLI from starting it again, set `daemon_auto_start` to `false` under `[features]` in your shared `config.toml`.
 
@@ -61530,20 +61513,6 @@ daemon_auto_start = false
 ```
 
 For a single CLI session, pass [`--no-daemon`](./developer-commands.md#cli-global-flags). This flag also bypasses a daemon that’s already running.
-
-#### 3. Run the migration
-
-Run the migration on just one Linux host per shared Codex home. Use the home owner’s account and usual configuration. Keep Codex stopped on the other hosts until the migration finishes.
-
-```sh
-codex migrate-nfs-db
-```
-
-#### 4. Resume a conversation
-
-If the command reports `Skipped logs database`, check its location. A logs database on local disk needs no further action. If it’s on NFS, confirm it uses `DELETE` journal mode or move it to local disk before reopening Codex on another host.
-
-After migration succeeds, open the same project on another host as the same user. Resume a familiar conversation in the app or run [`codex --no-daemon resume`](./developer-commands.md#cli-codex-resume). Check that your last turn is there and that you can continue the conversation.
 
 #### Move diagnostic logs to local disk
 
@@ -61606,13 +61575,28 @@ If you see `No databases found.`, check the [effective SQLite directory](./confi
 
 Keep other clients stopped. Save the exact error, the database path, and the printed backup path. Some databases may already have migrated. Keep the original database and its sidecar files together in their backup directory. After resolving a lock or space error, rerun `codex migrate-nfs-db` on the same host. For an integrity error or a missing replacement, work from copies before restoring anything. Session rollouts can help rebuild conversation history. Recovering SQLite-only state, including goals, requires an intact database.
 
-Before starting a separate CLI session, confirm that managed storage settings won’t redirect writes to the affected home. Then start Codex using a temporary directory on local disk. The new home may require sign-in.
+To have Codex recover the database, first confirm that managed storage settings won’t redirect writes to the affected home. Run this command on the same host. It starts a separate CLI session in a temporary workspace on local disk. You may need to sign in again.
+
+Codex can repair local copies and ask for permission to restore them. Check the destination path before you approve the restore.
 
 ```sh
 recovery_home=$(mktemp -d /tmp/codex-nfs-recovery.XXXXXXXX) &&
   CODEX_HOME="$recovery_home" CODEX_SQLITE_HOME="$recovery_home" \
-  codex --no-daemon --sandbox read-only \
-    "Help me recover a failed Codex NFS migration, run `$ codex doctor` to get the information about corrupted databases. Backup paths for databases should be in the original database with `_wal_migration_backup` in the end of the file. Ask user for the original error. Plan a recovery using copies and leave the originals untouched."
+  codex --no-daemon --cd "$recovery_home" \
+    --sandbox workspace-write --ask-for-approval on-request \
+    'Recover my database after a failed Codex NFS migration.
+Ask me for the error, database path, and backup path. If the backup
+path is unknown, look for <database_filename>_wal_migration_backup.
+Confirm all clients using the shared home have stopped.
+Run codex doctor with my original CODEX_HOME and CODEX_SQLITE_HOME
+settings for that command only. Ask me for those settings if needed.
+
+Keep the backups intact. Copy the database and its sidecar files into
+a new local directory. Repair the copy and migrate it to DELETE mode.
+Check SQLite integrity and confirm DELETE mode. Stop if either check fails.
+Show me the destination and ask for permission to restore the database.
+Once approved, move any existing database and sidecars aside, install
+the recovered copy, and repeat both checks.'
 ```
 
 ### Use ChatGPT Work and Codex with Amazon Bedrock

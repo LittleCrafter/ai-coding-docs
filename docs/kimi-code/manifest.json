@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.6.0",
-  "last_updated": "2026-12-04T14:10:08Z",
+  "last_updated": "2026-12-04T22:16:40Z",
   "files": {
     "configuration/config-files": {
       "slug": "configuration/config-files",
@@ -10,8 +10,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/configuration/config-files.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/configuration/config-files.md",
       "source_id": "docs/en/configuration/config-files.md",
-      "hash": "fd0975ae816137256b98356e5bee786ca5f856ee7252a257b30f21d408238c4c",
-      "last_updated": "2026-12-04T14:10:08Z"
+      "hash": "49e03931c3e58bff46aceb84445354fa6d1eab6195955a667576155b83798a38",
+      "last_updated": "2026-12-04T22:16:40Z"
     },
     "configuration/data-locations": {
       "slug": "configuration/data-locations",
@@ -325,8 +325,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-04T14:10:08Z",
-    "fetch_duration_seconds": 10.963,
+    "last_fetch_completed": "2026-12-04T22:16:40Z",
+    "fetch_duration_seconds": 10.992,
     "total_pages_discovered": 32,
     "pages_fetched_successfully": 32,
     "pages_failed": 0,
