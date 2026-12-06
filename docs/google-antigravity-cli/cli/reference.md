@@ -30,7 +30,7 @@ Type `/` inside the prompt box to open the typeahead command selection menu.
 | **[`/effort`](./commands/effort.md) `[level]`** | Configurations | — | Set or inspect the active model’s [reasoning effort level](./commands/effort.md) (`low` through `max`, depending on the model). |
 | **`/exit`** | Core | `/quit` | Close the TUI session and restore your host shell. |
 | **`/feedback`** | Utilities | — | Open the feedback submission panel. |
-| **`/fork`** | Conversations | `/branch` | Clone the current conversation thread into a new parallel session. |
+| **[`/fork`](https://antigravity.google/docs/fork?tab=cli)** `[project_id]` | Conversations | `/branch` | [Branch the current conversation](https://antigravity.google/docs/fork?tab=cli) into a new parallel session, optionally in another project. |
 | **[`/goal`](https://antigravity.google/docs/commands/goal)** `<objective>` | Reasoning | — | Run autonomously until the [goal is verified complete](https://antigravity.google/docs/commands/goal), without intermediate pauses. |
 | **[`/grill-me`](https://antigravity.google/docs/commands/grill-me)** `[task]` | Planning | — | Have the agent [interview you](https://antigravity.google/docs/commands/grill-me) one question at a time, with a recommended answer for each, before it starts work. |
 | **`/help`** | Utilities | — | Open the help panel showing commands and shortcuts. |

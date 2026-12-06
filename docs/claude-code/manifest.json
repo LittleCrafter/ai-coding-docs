@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.337",
-  "last_updated": "2026-12-05T22:03:50Z",
+  "last_updated": "2026-12-06T22:08:13Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -740,8 +740,8 @@
       "source_url": "https://code.claude.com/docs/en/code-mode",
       "source_md_url": "https://code.claude.com/docs/en/code-mode.md",
       "source_id": "code-mode",
-      "hash": "a1d8ef7b1e861cf5b5f5f3bff8440827302511f60b0552081736cfb16d8b78b9",
-      "last_updated": "2026-12-04T03:39:00Z"
+      "hash": "6dea4556f6c92996a4aab9edc407e8b558989a06f2976f832c46202f500ff14f",
+      "last_updated": "2026-12-06T22:08:13Z"
     },
     "code-review": {
       "slug": "code-review",
@@ -1000,8 +1000,8 @@
       "source_url": "https://code.claude.com/docs/en/env-vars",
       "source_md_url": "https://code.claude.com/docs/en/env-vars.md",
       "source_id": "env-vars",
-      "hash": "94f40a90735f351675c5c3d99c4658820a3e6f0a34d57aab07500c94a656ce1b",
-      "last_updated": "2026-12-05T22:03:50Z"
+      "hash": "bf70ad9a4307013a44006a898894b14811da44779b54a51e04ab79375be4f3c0",
+      "last_updated": "2026-12-06T22:08:13Z"
     },
     "errors": {
       "slug": "errors",
@@ -1010,8 +1010,8 @@
       "source_url": "https://code.claude.com/docs/en/errors",
       "source_md_url": "https://code.claude.com/docs/en/errors.md",
       "source_id": "errors",
-      "hash": "7f1f93c57889419219422e9d398a334d5308e9347600e194f67287b77039f426",
-      "last_updated": "2026-12-05T22:03:50Z"
+      "hash": "412270b0b400e08b547b075d3449e060f7c60c70594cc041019fcfb91e3bf847",
+      "last_updated": "2026-12-06T22:08:13Z"
     },
     "fast-mode": {
       "slug": "fast-mode",
@@ -1300,8 +1300,8 @@
       "source_url": "https://code.claude.com/docs/en/mcp",
       "source_md_url": "https://code.claude.com/docs/en/mcp.md",
       "source_id": "mcp",
-      "hash": "6c49c6d48f5e5e07051968231c9526958f75428cca8d217b4a4fb5279d90ae1f",
-      "last_updated": "2026-12-04T22:14:42Z"
+      "hash": "1e0841ccf9f112aaccdc839104b9c7055b4c5eadae8b1f58f48c969808e62338",
+      "last_updated": "2026-12-06T22:08:13Z"
     },
     "mcp-quickstart": {
       "slug": "mcp-quickstart",
@@ -1400,8 +1400,8 @@
       "source_url": "https://code.claude.com/docs/en/permission-modes",
       "source_md_url": "https://code.claude.com/docs/en/permission-modes.md",
       "source_id": "permission-modes",
-      "hash": "ea95d31452fb9cfe93198b5d08be921d845f07d41d0ff9fdfd4d8ef0583ed3ae",
-      "last_updated": "2026-12-05T22:03:50Z"
+      "hash": "3fc91727aa2bfc40773b3584cf88acd4457e3b47553abf3ae1c8e6471358ca11",
+      "last_updated": "2026-12-06T22:08:13Z"
     },
     "permissions": {
       "slug": "permissions",
@@ -1970,8 +1970,8 @@
       "source_url": "https://code.claude.com/docs/en/sessions",
       "source_md_url": "https://code.claude.com/docs/en/sessions.md",
       "source_id": "sessions",
-      "hash": "ccd49c7d1dc8d131135bae2c6fd67fbdfa5540859abad211e967cc6f6c6ea65b",
-      "last_updated": "2026-12-05T22:03:50Z"
+      "hash": "46f04ac38eeca4673d4724b3fc51c13d76d1d084e0b973bd2de1bc6651be3ab0",
+      "last_updated": "2026-12-06T22:08:13Z"
     },
     "settings": {
       "slug": "settings",
@@ -2040,8 +2040,8 @@
       "source_url": "https://code.claude.com/docs/en/ship-command-troubleshooting",
       "source_md_url": "https://code.claude.com/docs/en/ship-command-troubleshooting.md",
       "source_id": "ship-command-troubleshooting",
-      "hash": "55c5aba970236aed2b663f4185f67ba9a7dce981f7a24075547559f7550fa883",
-      "last_updated": "2026-12-04T03:39:00Z"
+      "hash": "734dd55f0eb3417a98250b42a219185eeeef8662c997a02cd5cbd73a23dc84a3",
+      "last_updated": "2026-12-06T22:08:13Z"
     },
     "skills": {
       "slug": "skills",
@@ -2195,8 +2195,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-05T22:03:50Z",
-    "fetch_duration_seconds": 76.399,
+    "last_fetch_completed": "2026-12-06T22:08:13Z",
+    "fetch_duration_seconds": 76.391,
     "total_pages_discovered": 219,
     "pages_fetched_successfully": 219,
     "pages_failed": 0,

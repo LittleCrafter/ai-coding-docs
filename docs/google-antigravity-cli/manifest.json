@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.2.0",
-  "last_updated": "2026-12-06T14:44:31Z",
+  "last_updated": "2026-12-06T22:06:47Z",
   "files": {
     "cli/acp": {
       "slug": "cli/acp",
@@ -170,8 +170,8 @@
       "source_url": "https://antigravity.google/docs/cli/conversations",
       "source_md_url": "https://antigravity.google/docs/cli/conversations.md",
       "source_id": "cli/conversations",
-      "hash": "ab268544eca023537c584e9162dea50ab775ed8ff3ae3447ae9e105803021904",
-      "last_updated": "2026-12-01T05:14:39Z"
+      "hash": "a0b92caa6b21bff528c7d2e24d78aa514a8dae983c505cbfaee7a296a4cbe06b",
+      "last_updated": "2026-12-06T22:06:47Z"
     },
     "cli/credits": {
       "slug": "cli/credits",
@@ -230,8 +230,8 @@
       "source_url": "https://antigravity.google/docs/cli/reference",
       "source_md_url": "https://antigravity.google/docs/cli/reference.md",
       "source_id": "cli/reference",
-      "hash": "2b9b2197083b290f1cd54eead33d71a0e79b60eea6558c89baeaa896d049b3b8",
-      "last_updated": "2026-12-06T14:44:31Z"
+      "hash": "ba1eb93ca8da9639f152984fa17829abfb5268e5e77c848c465bfe785fb9ab56",
+      "last_updated": "2026-12-06T22:06:47Z"
     },
     "cli/statusline": {
       "slug": "cli/statusline",
@@ -285,8 +285,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-06T14:44:31Z",
-    "fetch_duration_seconds": 9.518,
+    "last_fetch_completed": "2026-12-06T22:06:47Z",
+    "fetch_duration_seconds": 9.511,
     "total_pages_discovered": 28,
     "pages_fetched_successfully": 28,
     "pages_failed": 0,

@@ -31,7 +31,7 @@ Run `/fork` with no arguments to branch in your current project, or pass a confi
 
 _(Alias: `/branch`)_
 
-The `/fork` command clones your entire conversation history up to the current turn into a new, independent session and prints a `/resume <conversation-id>` command so you can jump back to the original thread at any time.
+The `/fork` command clones your entire conversation history up to the current turn into a new, independent session and prints a `/resume <conversation-id>` command so you can jump back to the original thread at any time. For a full walkthrough covering both the Antigravity App and the Antigravity CLI, see [Fork conversations](https://antigravity.google/docs/fork?tab=cli).
 
 ### Forking workflow
 
