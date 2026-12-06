@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.2.0",
-  "last_updated": "2026-12-02T00:30:10Z",
+  "last_updated": "2026-12-06T14:44:31Z",
   "files": {
     "cli/acp": {
       "slug": "cli/acp",
@@ -230,8 +230,8 @@
       "source_url": "https://antigravity.google/docs/cli/reference",
       "source_md_url": "https://antigravity.google/docs/cli/reference.md",
       "source_id": "cli/reference",
-      "hash": "e84473cb2a849311e9dcea5353968924e775c9043d6c05ecab7f01bfbfc34810",
-      "last_updated": "2026-12-01T05:14:39Z"
+      "hash": "2b9b2197083b290f1cd54eead33d71a0e79b60eea6558c89baeaa896d049b3b8",
+      "last_updated": "2026-12-06T14:44:31Z"
     },
     "cli/statusline": {
       "slug": "cli/statusline",
@@ -285,8 +285,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-02T00:30:10Z",
-    "fetch_duration_seconds": 9.527,
+    "last_fetch_completed": "2026-12-06T14:44:31Z",
+    "fetch_duration_seconds": 9.518,
     "total_pages_discovered": 28,
     "pages_fetched_successfully": 28,
     "pages_failed": 0,

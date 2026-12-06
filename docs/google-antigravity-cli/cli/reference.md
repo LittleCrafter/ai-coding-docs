@@ -45,7 +45,7 @@ Type `/` inside the prompt box to open the typeahead command selection menu.
 | **[`/plan`](https://antigravity.google/docs/plan)** `[task]` | Planning | — | Explore the codebase, clarify requirements, and draft a reviewable [Implementation Plan](https://antigravity.google/docs/implementation-plan). |
 | **[`/plugin`](https://antigravity.google/docs/plugins?tab=cli)** | Tools & Tasks | `/plugins` | Open the interactive [Plugins Manager](https://antigravity.google/docs/marketplace?tab=cli) or run inline `install`, `uninstall`, `enable`, `disable`, and `list` commands. |
 | **`/rename <name>`** | Conversations | — | Rename the current session thread. |
-| **[`/remote-control`](https://antigravity.google/docs/remote-control?tab=cli#interactive-mode) \[on/off\]** | Utilities | — | Toggle Remote Control for the active terminal session. |
+| **[`/remote-control`](https://antigravity.google/docs/remote-control?tab=cli#interactive-mode) `[on/off]`** | Utilities | — | Toggle Remote Control for the active terminal session. |
 | **[`/resume`](./commands/resume.md)** | Conversations | `/switch`, `/conversation` | Open the [conversation picker overlay](./commands/resume.md) to select and load previous threads. |
 | **`/rewind`** | Conversations | `/undo` | Roll back your conversation history to a previous message. |
 | **[`/schedule`](https://antigravity.google/docs/commands/schedule)** `<when> <task>` | Tools & Tasks | — | Set a [one-shot timer or recurring cron schedule](https://antigravity.google/docs/commands/schedule) that wakes the agent with an instruction. |
@@ -55,7 +55,7 @@ Type `/` inside the prompt box to open the typeahead command selection menu.
 | **[`/swarm`](https://antigravity.google/docs/swarm)** `<task>` | Reasoning | — | Run a [swarm](https://antigravity.google/docs/swarm) of named workers and a verifier that coordinate on a shared message board. |
 | **[`/swarm board`](https://antigravity.google/docs/swarm#live-board)** | Reasoning | — | Open the [live swarm board](https://antigravity.google/docs/swarm#live-board) full screen (Alt+S). |
 | **[`/teamwork`](https://antigravity.google/docs/teamwork)** `<task>` | Reasoning | — | Launch [collaborative multi-agent teams](https://antigravity.google/docs/teamwork) for long-horizon projects (paid plans). |
-| **[`/title`](./commands/title.md) \[on/off\]** | Configurations | — | Toggle or set terminal window title updates. |
+| **[`/title`](./commands/title.md) `[on/off]`** | Configurations | — | Toggle or set terminal window title updates. |
 | **[`/usage`](./commands/usage.md)** | Utilities | `/quota` | Display model quota usage. |
 | **[`/voice`](./commands/voice.md)** | Utilities | — | Talk with the agent by voice (`/voice live`) or dictate a prompt (`/voice dictate`). `/record` always dictates. |
 
