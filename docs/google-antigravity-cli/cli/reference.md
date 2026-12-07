@@ -70,6 +70,7 @@ These hotkeys are always active regardless of which panel, overlay, or prompt is
 | Key | TUI Command | Action Behavior |
 | --- | --- | --- |
 | Esc | `cli.escape` | Closes active panels, halts active streams, or clears empty prompts. |
+| Esc twice | `cli.escape` | On an empty prompt while the agent is idle, opens [transcript mode](./conversations.md#browsing-and-rewinding-with-transcript-mode) in full-screen mode, or the chat-only rewind picker in inline mode (`v1.5.19+`). |
 | Ctrl + C | `cli.escape` | Interrupts the agent’s current turn. When nothing is running, press it twice to exit the CLI. |
 | Ctrl + D | `cli.exit` | Exits the CLI session (only when the prompt box is empty). |
 | Ctrl + L | `cli.clear_screen` | Refreshes and clears the visual terminal buffer. |
@@ -97,6 +98,9 @@ These keys are active when writing instructions inside the prompt box.
 | Ctrl + Shift + Z | `edit.redo` | Redoes the last undone text operation. |
 | Ctrl + D | `—` | Forward delete (only when the prompt box is non-empty). |
 | F5 | `voice.start_dictation` | Starts or stops [voice dictation](./commands/voice.md). |
+| F6 | `live.toggle` | Starts a live voice call, or toggles mute during an active call. |
+| Shift + F6 | `live.mute` | Mutes or unmutes an active live voice call. |
+| F7 | `live.stop` | Ends an active live voice call. |
 
 ### Navigation and scrolling
 
@@ -166,6 +170,7 @@ Run standalone `agy <subcommand>` commands directly from your shell without star
 | **`agy plugin`** (`plugins`) | Manage [plugins](https://antigravity.google/docs/plugins?tab=cli) (`install`, `uninstall`, `list`, `enable`, `disable`). |
 | **`agy remote-control`** | Manage the [Remote Control](https://antigravity.google/docs/remote-control?tab=cli) background daemon (`start`, `status`, `stop`). |
 | **`agy update`** | Update Antigravity CLI to the latest version. |
+| **`agy usage`** | Show your [model quota](./commands/usage.md) without starting the TUI (`v1.5.22+`). Add `--json` or `--output-format` (`text`, `json`, `stream-json`) for scripts. |
 
 ## Configuration keys (`settings.json`)
 
@@ -189,7 +194,9 @@ To get autocomplete and validation in editors such as VS Code, add `"$schema": "
 | Option Key Name | Value Type | System Default | Parameter Characteristics & Options |
 | --- | --- | --- | --- |
 | **`agentMode`** | string | `"auto"` where available (`v1.5.7+`), otherwise `""` (default mode) | Default startup [execution mode](./modes.md): `""` (standard `default` mode), `"accept-edits"` (auto-approve workspace file edits), `"auto"` (`v1.3.5+` on macOS and Linux, `v1.4.4+` on Windows; requires the terminal sandbox; auto-approves workspace edits, allows reading files outside the workspace without prompting in `v1.5.14+` while outside-workspace writes still prompt, runs commands in the terminal sandbox by default, and automatically checks any command that needs to run outside the sandbox so safe, reversible commands run without prompting while irreversible actions still prompt; not available for business or enterprise accounts; if it isn’t available, the CLI runs in `default` mode and `auto` is hidden from Shift + Tab and `/config`), or `"plan"` (research and outline steps before writing code). Can be overridden per session with `--mode`. |
-| **`colorScheme`** | string | `"terminal"` | Color theme: `"light"`, `"solarized light"`, `"colorblind-friendly light"`, `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, or `"terminal"` (inherits native shell colors). |
+| **`colorScheme`** | string | `"terminal"` | Color theme: `"light"`, `"solarized light"`, `"colorblind-friendly light"`, `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, `"terminal"` (inherits native shell colors), or `"adaptive"` (`v1.5.23+`; switches between `lightColorScheme` and `darkColorScheme` when your terminal’s background changes between light and dark). |
+| **`lightColorScheme`** | string | `"light"` | The scheme `"adaptive"` uses on a light terminal background: `"light"`, `"solarized light"`, `"colorblind-friendly light"`, or `"terminal"` (`v1.5.23+`). Ignored by other color schemes. |
+| **`darkColorScheme`** | string | `"dark"` | The scheme `"adaptive"` uses on a dark terminal background: `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, or `"terminal"` (`v1.5.23+`). Ignored by other color schemes. |
 | **`altScreenMode`** | string | `"default"` | Screen buffer usage: `"default"` (renders the conversation inline and opens full-screen views in the alternate screen), `"always"` (runs the whole TUI in the alternate screen), or `"never"` (never uses the alternate screen; available only in `settings.json`). |
 | **`toolPermission`** | string | `"request-review"` | Global safety presets: `"request-review"` (prompts for write, bash, web, and MCP tools unless an allow rule covers them), `"proceed-in-sandbox"` (runs terminal commands without prompting when the sandbox is on and the command runs inside it; in `v1.4.4+`, behaves like `"request-review"` if the sandbox isn’t available), `"always-proceed"` (runs commands, web requests, and MCP tools without prompting unless an ask or deny rule matches), or `"strict"` (prompts before every tool action, including file reads, even if an allow rule matches). Deny rules apply in every mode. |
 | **`artifactReviewPolicy`** | string | `"asks-for-review"` | Whether the agent waits for your review when it asks for feedback on an artifact, such as an implementation plan: `"asks-for-review"` (always waits), `"agent-decides"` (currently the same as `"asks-for-review"`), or `"always-proceed"` (never waits). Doesn’t affect file edits. |

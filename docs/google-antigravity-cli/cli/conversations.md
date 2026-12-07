@@ -62,7 +62,28 @@ Caution
 
 Note
 
-**Conversation-only revert in the Antigravity App**: In the Antigravity App, clicking **Undo** on an earlier turn opens the **Confirm Undo** dialog with a **Revert file changes** checkbox. Uncheck **Revert file changes** to rewind only the conversation history while keeping your workspace file edits intact. The CLI doesn’t have a conversation-only option.
+**Conversation-only revert in the Antigravity App**: In the Antigravity App, clicking **Undo** on an earlier turn opens the **Confirm Undo** dialog with a **Revert file changes** checkbox. Uncheck **Revert file changes** to rewind only the conversation history while keeping your workspace file edits intact. In the CLI, use [transcript mode](#browsing-and-rewinding-with-transcript-mode) to rewind only the conversation.
+
+## Browsing and rewinding with transcript mode
+
+In Antigravity CLI `v1.5.19` and later, press Esc twice on an empty prompt while the agent is idle to look back through the conversation, or to rewind it without touching your files. The first Esc shows a hint below the prompt, and the second one opens the view:
+
+*   **Full-screen (alt-screen) mode**: Opens transcript mode, where you can scroll, search, and rewind the conversation.
+*   **Inline mode**: Opens the chat-only rewind picker. It works like `/rewind` but leaves your files as they are, and only opens when the conversation has prompts to rewind to.
+
+In transcript mode, use these keys:
+
+| Key | Action |
+| --- | --- |
+| / | Search the conversation. Press n or Shift + N to go to the next or previous match. |
+| \[ / \] | Jump to the previous or next prompt that you sent. |
+| r | Rewind the conversation to a prompt. |
+| j / k | Scroll down or up. |
+| g / Shift + G | Jump to the top or bottom of the conversation. |
+| Esc | Clear the search. If there’s no search, close transcript mode. |
+| q | Close transcript mode. |
+
+To rewind, press r once to highlight the prompt to rewind to (the latest prompt, or the nearest one at or above the top of the view if you scrolled up), then press r again. If you already picked a prompt with \[ or \], one r rewinds right away. The CLI puts that prompt back in the input box so you can edit and resend it, and your workspace files stay as they are.
 
 ## Compacting long sessions with `/compact`
 

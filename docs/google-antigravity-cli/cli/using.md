@@ -19,12 +19,12 @@ The following table summarizes common shortcuts and commands:
 | Action/Feature | Tip/Command |
 | --- | --- |
 | **Auto-complete to file paths** | `@` triggers path suggestions |
-| **Clear prompt** | Press Esc twice to clear your prompt box (when no streaming is active) |
+| **Clear prompt or open transcript** | Press Esc twice to clear your prompt box (when no streaming is active). On an empty prompt while the agent is idle, this opens [transcript mode](./conversations.md#browsing-and-rewinding-with-transcript-mode) in full-screen mode, or the chat-only rewind picker in inline mode (`v1.5.19+`) |
 | **Terminal commands** | Use `!` at the start of your prompt to run terminal commands directly |
 | **Help** | Type `?` to get help and list all slash commands |
 | **Reduce noise from tool calls** | Set verbosity to **low** in `/config` to minimize outputs from numerous tool calls |
 | **Manage permissions** | Control permissions using `/config` or `/permissions` |
-| **Go back in conversation** | Use `/rewind` or `/undo` to rewind the conversation history |
+| **Go back in conversation** | Use `/rewind` or `/undo` to rewind the conversation history and your files, or press Esc twice on an empty prompt and pick a prompt to rewind only the conversation |
 | **Fork conversation** | Use `/fork` to branch the conversation at the current point while keeping the existing workspace |
 | **Clear conversation** | Use `/clear` to clear the prompt and start a new conversation session |
 | **Resume conversation** | Use `/resume` to list and resume previous conversation logs |
@@ -64,7 +64,7 @@ These keybindings apply to Antigravity CLI only. They don’t work in the Antigr
 | **Paste text** | Ctrl + V / Alt + V | Paste text or media from your clipboard |
 | **Redo text edit** | Ctrl + Shift + Z | Redo last undone text change |
 | **Undo text edit** | Ctrl + \_ / Ctrl + Shift + \- | Undo last text change |
-| **Yank (copy)** | Ctrl + Y | Yank/copy selected text |
+| **Yank (paste)** | Ctrl + Y | Paste from the kill ring |
 | **Navigate down** | ↓ | Scroll down in menu lists |
 | **Go to bottom** | Ctrl + End | Jump TUI view directly to the bottom |
 | **Go to top** | Ctrl + Home | Jump TUI view directly to the top |

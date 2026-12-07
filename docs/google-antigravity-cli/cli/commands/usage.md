@@ -39,6 +39,22 @@ Use the following keyboard shortcuts to navigate the panel:
 | G / Shift + G | Jump to the top or bottom of the list. |
 | Esc (or Q) | Close the panel and return to the prompt. |
 
+## Checking usage from your shell
+
+In Antigravity CLI `v1.5.22` and later, run `agy usage` to check your quota without starting an interactive session. It prints one row per quota limit, showing the model group, the limit, how much is left (a percentage or a count), and when it resets:
+
+```bash
+agy usage
+```
+
+For scripts, add `--json` or `--output-format` (`text`, `json`, or `stream-json`):
+
+```bash
+agy usage --json
+```
+
+This produces the same output as `agy -p "/usage"`. The `agy usage` command isn’t available when you sign in with a Gemini API key. Check your key’s usage in [Google AI Studio](https://aistudio.google.com/usage) instead.
+
 ## Next steps
 
 Explore the following guides to learn more about CLI commands and settings:
