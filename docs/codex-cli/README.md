@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 214
+- **Pages mirrored:** 215
 - **Version:** 0.174.0
-- **Last updated:** 2026-12-08T05:51:14Z
+- **Last updated:** 2026-12-08T17:18:09Z
 - **Official docs:** https://github.com/openai/codex
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -188,6 +188,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Roles and workspace permissions | [enterprise/roles-and-workspace-permissions.md](./enterprise/roles-and-workspace-permissions.md) | [source](<https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions>) |
 | Roll out a gateway | [enterprise/roll-out-a-gateway.md](./enterprise/roll-out-a-gateway.md) | [source](<https://learn.chatgpt.com/docs/enterprise/roll-out-a-gateway>) |
 | Codex security cookbook | [enterprise/security-cookbook.md](./enterprise/security-cookbook.md) | [source](<https://learn.chatgpt.com/docs/enterprise/security-cookbook>) |
+| Advanced deployments | [enterprise/self-managed-overview.md](./enterprise/self-managed-overview.md) | [source](<https://learn.chatgpt.com/docs/enterprise/self-managed-overview>) |
 | Service accounts | [enterprise/service-accounts.md](./enterprise/service-accounts.md) | [source](<https://learn.chatgpt.com/docs/enterprise/service-accounts>) |
 | Workspace connections | [enterprise/shared-connections.md](./enterprise/shared-connections.md) | [source](<https://learn.chatgpt.com/docs/enterprise/shared-connections>) |
 | Sites administration | [enterprise/sites.md](./enterprise/sites.md) | [source](<https://learn.chatgpt.com/docs/enterprise/sites>) |

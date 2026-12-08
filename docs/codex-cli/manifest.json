@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "0.174.0",
-  "last_updated": "2026-12-08T05:51:14Z",
+  "last_updated": "2026-12-08T17:18:09Z",
   "files": {
     "CLA": {
       "slug": "CLA",
@@ -20,8 +20,8 @@
       "source_url": "https://learn.chatgpt.com/docs/administration",
       "source_md_url": "https://learn.chatgpt.com/docs/administration.md",
       "source_id": "llms:administration",
-      "hash": "4e69cdb386dc271dcd6d1efaf09ce88ca34c6ead4eaa38f77bee458b2a6cb346",
-      "last_updated": "2026-11-17T22:46:13Z"
+      "hash": "e5244376d81b3758a9faae36bdc3c451da9b46f56237e19437fa2a31f840abfa",
+      "last_updated": "2026-12-08T17:18:09Z"
     },
     "agent-approvals-security": {
       "slug": "agent-approvals-security",
@@ -250,8 +250,8 @@
       "source_url": "https://learn.chatgpt.com/docs/codex-manual",
       "source_md_url": "https://learn.chatgpt.com/docs/codex-manual.md",
       "source_id": "llms:codex-manual",
-      "hash": "0d0d317e053f89025ea70d72dc5281bb5a6146da3d002ed625001a37fa9e59e2",
-      "last_updated": "2026-12-08T05:51:14Z"
+      "hash": "49d69562e27ca86797f824ac446309dfa2f5ec41f3abb4c54b69c95a91938922",
+      "last_updated": "2026-12-08T17:18:09Z"
     },
     "codex-sdk": {
       "slug": "codex-sdk",
@@ -680,8 +680,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway.md",
       "source_id": "llms:enterprise/connect-to-a-gateway",
-      "hash": "78742c132c1fd1921589e2f05d1479bc26798f8509156191d446336344091b81",
-      "last_updated": "2026-11-21T04:23:01Z"
+      "hash": "20898731f65a10b20b66078534caa0d12c7288cd5d79e946c6fcbfe9548958f0",
+      "last_updated": "2026-12-08T17:18:09Z"
     },
     "enterprise/connect-to-vertex-ai": {
       "slug": "enterprise/connect-to-vertex-ai",
@@ -750,8 +750,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/gateway-compatibility",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/gateway-compatibility.md",
       "source_id": "llms:enterprise/gateway-compatibility",
-      "hash": "e855c16192b7c3769ccb8e5f3c0bb7ed1cb7a3334d29d81d1c44766fdcea7c1e",
-      "last_updated": "2026-10-27T19:49:18Z"
+      "hash": "a6ca30c86df0b70aae6c947562057eadd8aa16af1e9523448fc9ce2671fe62e4",
+      "last_updated": "2026-12-08T17:18:09Z"
     },
     "enterprise/governance": {
       "slug": "enterprise/governance",
@@ -850,8 +850,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/roll-out-a-gateway",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/roll-out-a-gateway.md",
       "source_id": "llms:enterprise/roll-out-a-gateway",
-      "hash": "35f396cef2bfc44b2136344eebbfe6f6a07d04d13896df0728fc8b499bb3539d",
-      "last_updated": "2026-11-16T21:19:26Z"
+      "hash": "6fa77a7947959447bdb2347e646ece7ca55509cbed1a1784776868a79462417f",
+      "last_updated": "2026-12-08T17:18:09Z"
     },
     "enterprise/security-cookbook": {
       "slug": "enterprise/security-cookbook",
@@ -862,6 +862,16 @@
       "source_id": "llms:enterprise/security-cookbook",
       "hash": "76ae19ceefd472b6fd3b3b2f0f6a59be67011c70970f208850ea9184687fbac5",
       "last_updated": "2026-11-26T20:37:58Z"
+    },
+    "enterprise/self-managed-overview": {
+      "slug": "enterprise/self-managed-overview",
+      "title": "Advanced deployments",
+      "group": "enterprise",
+      "source_url": "https://learn.chatgpt.com/docs/enterprise/self-managed-overview",
+      "source_md_url": "https://learn.chatgpt.com/docs/enterprise/self-managed-overview.md",
+      "source_id": "llms:enterprise/self-managed-overview",
+      "hash": "8ee932d352160ef7f33ac899b3302c1009083270c2454fe7cc8325e6f8eb6f1e",
+      "last_updated": "2026-12-08T17:18:09Z"
     },
     "enterprise/service-accounts": {
       "slug": "enterprise/service-accounts",
@@ -1740,8 +1750,8 @@
       "source_url": "https://learn.chatgpt.com/docs/security/scanner-imports",
       "source_md_url": "https://learn.chatgpt.com/docs/security/scanner-imports.md",
       "source_id": "llms:security/scanner-imports",
-      "hash": "5aa9b37a1be83cb5fce366fdae681a03a396925cb2dc659f728eadb0ddc4de18",
-      "last_updated": "2026-11-18T22:26:29Z"
+      "hash": "7a700e9853597721c4ba50014cb04144fbaf2055a6f25252dee1a1790e79f44e",
+      "last_updated": "2026-12-08T17:18:09Z"
     },
     "security/sdk": {
       "slug": "security/sdk",
@@ -2145,10 +2155,10 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-08T05:51:14Z",
-    "fetch_duration_seconds": 74.629,
-    "total_pages_discovered": 214,
-    "pages_fetched_successfully": 214,
+    "last_fetch_completed": "2026-12-08T17:18:09Z",
+    "fetch_duration_seconds": 74.976,
+    "total_pages_discovered": 215,
+    "pages_fetched_successfully": 215,
     "pages_failed": 0,
     "failed_pages": []
   }

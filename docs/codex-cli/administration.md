@@ -57,6 +57,7 @@ Manage app installation, updates, runtime settings, remote connections, and work
 
 Configure a direct cloud connection or an organization gateway, then choose which models your users can access.
 
+- [Advanced deployments](./enterprise/self-managed-overview.md) — Choose how local Codex clients authenticate and where model requests go.
 - [Amazon Bedrock](./amazon-bedrock.md) — Configure supported local clients to use models available through Bedrock.
 - [Google Cloud](./enterprise/connect-to-vertex-ai.md) — Configure Codex CLI for the Vertex AI preview using your Google Cloud project and credentials.
 - [GovCloud deployment](https://developers.openai.com/codex/enterprise/govcloud-configuration) — Configure local Codex workflows with Amazon Bedrock in AWS GovCloud.

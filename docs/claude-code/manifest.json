@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.337",
-  "last_updated": "2026-12-08T05:49:59Z",
+  "last_updated": "2026-12-08T17:16:53Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -1390,8 +1390,8 @@
       "source_url": "https://code.claude.com/docs/en/overview",
       "source_md_url": "https://code.claude.com/docs/en/overview.md",
       "source_id": "overview",
-      "hash": "d2160902b6c55f5efed8a85e30b6ab68d072e2f93498f0a66e908bbe4b24f6fc",
-      "last_updated": "2026-12-04T03:39:00Z"
+      "hash": "91fe04e64383a64ccb3e3ff78b3932797f6896c34fb9fbc6f7a8081c65ccb4d1",
+      "last_updated": "2026-12-08T17:16:53Z"
     },
     "permission-modes": {
       "slug": "permission-modes",
@@ -2195,8 +2195,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-08T05:49:59Z",
-    "fetch_duration_seconds": 76.38,
+    "last_fetch_completed": "2026-12-08T17:16:53Z",
+    "fetch_duration_seconds": 76.379,
     "total_pages_discovered": 219,
     "pages_fetched_successfully": 219,
     "pages_failed": 0,

@@ -75,6 +75,8 @@ For AWS Continuum, [collect code issues or an individual finding](./cli/referenc
 
 For CrowdStrike Falcon Cloud Security infrastructure-as-code scans, [import the saved JSON report into your local workbench](./cli/reference.md#preview-and-save-a-local-report).
 
+For SonarQube Cloud, sign in with the Sonar CLI, then use `codex-security import sonar` with `--sonar-branch` or `--sonar-pull-request`. Follow the [SonarQube Cloud import guide](https://github.com/openai/codex-security/blob/main/docs/scanner-imports/sonar.md) to preview and save security issues from that branch or pull request.
+
 ## Reopen an import
 
 Open **My recent imports** from **Settings → Integrations** or **Findings → Import** in the workspace where you made the import. You can also reopen a private import from its row in **Scans**. The summary accounts for each row, including rejected inputs and their reasons. Open an accepted row to see its scanner ID and saved evidence, along with any assessment or published finding. Disconnecting the scanner stops new reads through that connection. You can still reopen your saved imports.
