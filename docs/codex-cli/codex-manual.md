@@ -20087,6 +20087,9 @@ app, you can configure the task without leaving the chat.
 Choose the named environment when you start another task. Reopen the original
 chat to continue working with that task's files.
 
+To check which plugin tools a running task can use, see
+[Check a plugin in an existing Codex Cloud chat](./plugins.md#check-a-plugin-in-an-existing-codex-cloud-chat).
+
 #### Create and publish an environment
 
 Create a reusable environment on the web or in the [desktop app](./app.md)
@@ -20582,6 +20585,24 @@ sidebar from your installed plugins.
 3. Select a pull request from the sidebar, or enter its link in the search field.
 4. Read **Summary** for the description, activity, comments, and checks. Open
    **Changes** to inspect changed files and comments alongside the diff.
+
+#### Show a visual change with Capture
+
+Install [Capture](https://chatgpt.com/plugins/plugin_connector_1p_278dbe8efe8881918f033811c3d6c37f?open_in_app) from **Plugins**.
+In a Codex chat, describe what changed in your project and ask for a short video
+or screenshots that show it.
+
+You can also start from a GitHub pull request you created. Open **Summary** and
+select **Record a demo** if it appears. Codex installs Capture and starts a new
+chat to record a draft video.
+
+```text
+@Capture Record a short demo of the new filters on the issue board.
+Switch from Open to Closed. Let me review the video before posting.
+```
+
+Check the video or screenshots for anything private before sharing. If you're
+working on a pull request, you can ask Codex to add them there.
 
 #### Find reviews that need attention
 
@@ -28420,6 +28441,10 @@ WWW-Authenticate: Bearer resource_metadata="https://your-mcp.example.com/.well-k
 That single header lets ChatGPT discover the metadata URL even if it has not seen it before.
 
 #### Publish OAuth metadata from your authorization server
+
+If you submit a new public plugin with a fixed MCP URL, also list your
+[OAuth endpoints and client mode](https://developers.openai.com/plugins/deploy/submission#configure-authentication-for-submission)
+in the ZIP. Publishing discovery metadata doesn't replace this step.
 
 - Your identity provider must expose one of the well-known discovery documents so ChatGPT can read its configuration:
   - OAuth 2.0 metadata at `https://auth.yourcompany.com/.well-known/oauth-authorization-server`
@@ -37939,7 +37964,7 @@ Plugins containing lifecycle hooks aren't eligible for the
 Configure portable MCP servers in root `mcp.json`. Include the Agent Plugins
 MCP schema and a named entry under `mcpServers`.
 
-Remote HTTP server:
+This remote server doesn't require sign-in, so its `auth.type` is `"none"`.
 
 ```json
 {
@@ -37947,43 +37972,44 @@ Remote HTTP server:
   "mcpServers": {
     "docs": {
       "type": "streamable-http",
-      "url": "https://example.com/mcp"
+      "url": "https://example.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": { "type": "none" }
+        }
+      }
     }
   }
 }
 ```
 
-For public submission, submit the remote HTTPS endpoint through **With MCP**.
-For local MCP servers, follow
-[Submit desktop-only plugins](https://developers.openai.com/plugins/deploy/desktop-only).
-
 #### Configure MCP authentication
 
-Declare authentication under each server's
-`extensions["com.openai"].auth` object in `mcp.json`. These settings belong to
-the MCP server, not the OpenAI extension in `plugin.json`.
+For a new public submission, set `extensions["com.openai"].auth.type` on the
+remote server entry in `mcp.json`.
 
-Choose an authentication method for your server:
+| Server access                   | `auth.type` |
+| ------------------------------- | ----------- |
+| No sign-in required             | `"none"`    |
+| OAuth required                  | `"oauth"`   |
+| Both anonymous and OAuth access | `"mixed"`   |
 
-| Method                            | Configuration                                                    |
-| --------------------------------- | ---------------------------------------------------------------- |
-| No authentication                 | `auth.type: "none"`                                              |
-| OAuth                             | `auth.type: "oauth"`, with optional client registration settings |
-| Public and OAuth-protected access | `auth.type: "mixed"`                                             |
-| API key                           | `auth.type: "api_key"`, with a header scheme                     |
+For `oauth` and `mixed`, include `authorizationUrl`, `tokenUrl`, and `client.mode`
+in `auth`. For dynamic client registration, also include `registrationUrl`.
+Use HTTPS for all endpoints. Include these URLs even if your server publishes
+them in its [OAuth metadata](https://developers.openai.com/plugins/build/auth#publish-oauth-metadata-from-your-authorization-server).
 
-The manifest declares connection settings, not secret credentials. For portal
-setup, client secret entry, and supported submission methods, see
-[Configure authentication for submission](https://developers.openai.com/plugins/deploy/submission#configure-authentication-for-submission).
+These [upload requirements](https://developers.openai.com/plugins/deploy/submission#configure-authentication-for-submission)
+don't apply to local development or [desktop-only MCP servers](https://developers.openai.com/plugins/deploy/desktop-only).
+For [plugin templates](#package-plugin-templates), OpenAI can discover endpoints
+from each customer's server.
 
 #### Use a registered OAuth client
 
-Use `client.mode: "provided"` when you have registered an OAuth application
-with your provider. Set `clientId` to that application's client ID. This
-configures the plugin's OAuth client.
-
-For example, configure a remote server with a registered client and explicit
-OAuth endpoints:
+If you registered an OAuth client with your provider, set `client.mode` to
+`"provided"` and put its ID in `client.clientId`. If the client needs a secret,
+enter it in the dashboard when you connect the server. Never include a client
+secret in the ZIP.
 
 ```json
 {
@@ -37996,13 +38022,13 @@ OAuth endpoints:
         "com.openai": {
           "auth": {
             "type": "oauth",
+            "authorizationUrl": "https://example.com/oauth/authorize",
+            "tokenUrl": "https://example.com/oauth/token",
             "client": {
               "mode": "provided",
               "clientId": "docs-client",
               "tokenEndpointAuthMethod": "client_secret_basic"
             },
-            "authorizationUrl": "https://example.com/oauth/authorize",
-            "tokenUrl": "https://example.com/oauth/token",
             "baseScopes": ["docs:read"]
           }
         }
@@ -38012,88 +38038,80 @@ OAuth endpoints:
 }
 ```
 
-Replace the URL, client ID, endpoints, and scopes with your provider's values.
-Omit endpoint overrides when OAuth discovery supplies them. Register the
-callback URL used by the connection flow with your OAuth provider.
+Register the callback URL from the dashboard with your OAuth provider.
+If you set `client.tokenEndpointAuthMethod`, choose a method your provider supports.
 
-Keep the client secret out of the package. The manifest doesn't accept a
-`clientSecret` field; supply it through the connection setup flow.
-
-Choose the token endpoint authentication method your provider supports:
-
-- `client_secret_basic`: Send client credentials using HTTP Basic authentication.
-- `client_secret_post`: Send client credentials in the token request body.
-- `none`: Use a public client without a client secret.
-
-The schema also accepts `private_key_jwt`. Declaring that method doesn't
-configure signing keys. Check the [submission requirements](https://developers.openai.com/plugins/deploy/submission#configure-authentication-for-submission)
-before choosing it for a public plugin.
+- Use `client_secret_basic` to send credentials with HTTP Basic authentication.
+- Use `client_secret_post` to send credentials in the token request body.
+- Use `none` for a public client that has no secret.
+- Use `private_key_jwt` to sign a client assertion. Keep the private key out of the ZIP.
 
 #### Use automatic OAuth client registration
 
-For Dynamic Client Registration (DCR), use this `auth` object at the same
-location as the previous example.
-Omit `registrationUrl` if discovery supplies it.
+For Dynamic Client Registration (DCR), include your provider's registration
+endpoint in the server's `auth` object.
 
 ```json
 {
   "type": "oauth",
+  "authorizationUrl": "https://example.com/oauth/authorize",
+  "tokenUrl": "https://example.com/oauth/token",
+  "registrationUrl": "https://example.com/oauth/register",
   "client": {
     "mode": "dcr"
-  },
-  "registrationUrl": "https://example.com/oauth/register"
+  }
 }
 ```
 
-To prefer Client Identifier Metadata Document (CIMD), use:
+To use a Client ID Metadata Document (CIMD), set `client.mode` to `"cimd"`.
 
 ```json
 {
   "type": "oauth",
+  "authorizationUrl": "https://example.com/oauth/authorize",
+  "tokenUrl": "https://example.com/oauth/token",
   "client": {
     "mode": "cimd"
   }
 }
 ```
 
-Don't include `clientId` or client credentials in a `dcr` or `cimd` client
-object. CIMD preference doesn't disable the DCR fallback.
+For `dcr` and `cimd`, include only `mode` in the `client` object.
 
 #### OAuth configuration reference
 
-These fields belong inside `extensions["com.openai"].auth`. Use
-`type: "oauth"`, or `type: "mixed"` for both unauthenticated and OAuth access.
-Mixed authentication doesn't combine OAuth with a fixed API key. Omitted
-optional values remain available for discovery.
+For a new public submission with a fixed MCP URL, put these OAuth fields
+in the server's `extensions["com.openai"].auth` object. For customer-specific
+URLs, see [plugin templates](#package-plugin-templates).
 
-| Field                            | Type             | Description                                                                                                         |
-| -------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------- |
-| `client`                         | Object           | Optional client registration configuration.                                                                         |
-| `client.mode`                    | String           | `provided`, `dcr`, or `cimd`. Required when `client` is present.                                                    |
-| `client.clientId`                | String           | Required for a `provided` client.                                                                                   |
-| `client.tokenEndpointAuthMethod` | String           | Optional method for a provided client: `none`, `client_secret_basic`, `client_secret_post`, or `private_key_jwt`.   |
-| `authorizationUrl`               | String           | Authorization endpoint override.                                                                                    |
-| `tokenUrl`                       | String           | Token endpoint override.                                                                                            |
-| `registrationUrl`                | String           | Dynamic registration endpoint override.                                                                             |
-| `authorizationServerBase`        | String           | Authorization server base override.                                                                                 |
-| `resource`                       | String           | OAuth resource identifier override.                                                                                 |
-| `baseScopes`                     | Array of strings | Scopes included on every OAuth request.                                                                             |
-| `defaultScopes`                  | Array of strings | Default scope override. An empty array requests no default scopes; omit the field to use client or server defaults. |
-| `oidcEnabled`                    | boolean          | OpenID Connect (OIDC) override.                                                                                     |
-| `oidcConfigurationUrl`           | String           | OIDC discovery endpoint override.                                                                                   |
-| `oidcUserinfoEndpoint`           | String           | OIDC user information endpoint override.                                                                            |
-| `oidcScopesSupported`            | Array of strings | Supported OIDC scope override.                                                                                      |
+| Field                            | Type             | Description                                                                                             |
+| -------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------- |
+| `type`                           | String           | Required. Use `oauth` for OAuth access or `mixed` for both anonymous and OAuth access.                  |
+| `authorizationUrl`               | String           | Required. Your provider's authorization endpoint (`authorization_endpoint`).                            |
+| `tokenUrl`                       | String           | Required. Your provider's token endpoint (`token_endpoint`).                                            |
+| `registrationUrl`                | String           | Required for `dcr`. Your provider's registration endpoint (`registration_endpoint`).                    |
+| `client`                         | Object           | Required. Specifies how the client identifies itself.                                                   |
+| `client.mode`                    | String           | Required. Use `provided`, `dcr`, or `cimd`.                                                             |
+| `client.clientId`                | String           | Required for `provided`. Use the ID from your OAuth provider.                                           |
+| `client.tokenEndpointAuthMethod` | String           | Optional for `provided`. Use `none`, `client_secret_basic`, `client_secret_post`, or `private_key_jwt`. |
+| `authorizationServerBase`        | String           | Optional. Base URL of the authorization server.                                                         |
+| `resource`                       | String           | Optional. OAuth resource identifier.                                                                    |
+| `baseScopes`                     | Array of strings | Optional. Scopes to include on every OAuth request.                                                     |
+| `defaultScopes`                  | Array of strings | Optional. Omit to use the client or server defaults. Use `[]` to request no default scopes.             |
+| `oidcEnabled`                    | boolean          | Optional. Whether to use OpenID Connect (OIDC).                                                         |
+| `oidcConfigurationUrl`           | String           | Optional. OIDC discovery endpoint.                                                                      |
+| `oidcUserinfoEndpoint`           | String           | Optional. OIDC UserInfo endpoint.                                                                       |
+| `oidcScopesSupported`            | Array of strings | Optional. OIDC scopes the provider supports.                                                            |
 
-Use scope strings containing at least one non-whitespace character and absolute
-HTTP or HTTPS URLs without embedded
-credentials or fragments for endpoint overrides. Public submission still
-requires a remote HTTPS MCP endpoint. Field names are case-sensitive: use
-`clientId` inside `client`, not a top-level `oauth.client_id`.
+Use absolute HTTPS URLs without credentials or fragments for the MCP server
+and all OAuth and OIDC endpoints, including optional ones. Field names are
+case-sensitive. Each scope must contain at least one non-whitespace character.
 
 #### Fixed bearer tokens and API keys
 
-A server that accepts a fixed bearer token without an OAuth authorization
-flow uses API-key authentication. Its manifest `auth` declaration is:
+Public remote MCP submissions don't support API keys or fixed bearer tokens.
+For other uses, the manifest supports the following `auth` declaration for a
+fixed bearer token.
 
 ```json
 {
@@ -38107,12 +38125,9 @@ it doesn't contain the token. The schema also accepts `headerScheme: "basic"`
 and `headerScheme: "custom_header"`. A custom header requires `headerName`,
 which is only allowed with `custom_header`; `Host` isn't allowed.
 
-API-key declarations aren't supported by the submission portal's connection
-form. See [Authentication limitations](https://developers.openai.com/plugins/deploy/submission#authentication-limitations)
-before submitting a plugin that requires an API key.
-
 An OAuth access token may also use the bearer scheme. A fixed token doesn't
-replace OAuth client registration or user authorization.
+replace OAuth client registration or user authorization. See
+[Authentication limitations](https://developers.openai.com/plugins/deploy/submission#authentication-limitations).
 
 #### Configure installed server policy
 
@@ -38254,7 +38269,7 @@ Provide a nonempty array of distinct HTTPS patterns, each describing an alternat
 
 #### Authentication defaults
 
-Set `auth.type` to `oauth`; see the [OAuth configuration reference](#oauth-configuration-reference) for optional settings. For editable instance settings, the first available value wins in this order:
+Set `auth.type` to `oauth`. In a plugin template, you can omit endpoints that vary by customer. OpenAI checks these sources in order and uses the first value it finds for each editable [OAuth setting](#oauth-configuration-reference).
 
 1. Explicit settings for the instance
 2. Template defaults
@@ -39013,8 +39028,8 @@ confirmation.
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `plugin_name_mismatch`       | The package name in an update must match the existing plugin name.                                                                                                                                                                                                                          |
 | `plugin_version_unchanged`   | A new release must use a different manifest `version`; reusing the published version requires confirmation.                                                                                                                                                                                 |
-| `mcp_configuration_excluded` | MCP configuration is excluded unless your organization is approved for [local MCP submissions](https://developers.openai.com/plugins/deploy/desktop-only). For a local MCP plugin, ask your OpenAI representative to confirm the submitting organization is allowlisted. Submit remote MCP servers through **With MCP**. |
-| `app_configuration_excluded` | ZIP uploads must not include `apps` or `.app.json`. Submit remote MCP servers through **With MCP**; for local MCP servers, follow the [desktop-only submission instructions](https://developers.openai.com/plugins/deploy/desktop-only).                                                                                 |
+| `mcp_configuration_excluded` | **Skills only** skips MCP settings unless your organization has approval for [local MCP submissions](https://developers.openai.com/plugins/deploy/desktop-only). For a remote MCP server, include its URL and [authentication settings](https://developers.openai.com/plugins/deploy/submission#configure-authentication-for-submission) in your ZIP. |
+| `app_configuration_excluded` | Remove `apps` and `.app.json` from the ZIP. Declare remote servers in the MCP manifest. For local servers, follow the [desktop-only submission instructions](https://developers.openai.com/plugins/deploy/desktop-only).                                                                                                 |
 | `claude_format_normalized`   | `.claude-plugin/plugin.json` is converted to `.codex-plugin/plugin.json`, with missing interface defaults and normalized text fields added by the portal.                                                                                                                                   |
 | `manifest_normalized`        | The portal saves the normalized manifest as `.codex-plugin/plugin.json`; changed fields require confirmation.                                                                                                                                                                               |
 | `developer_name_defaulted`   | The listing’s developer name is set automatically from your selected verified developer identity, regardless of the name in your ZIP.                                                                                                                                                       |
@@ -39226,6 +39241,27 @@ these generated files. Fix the source portable configuration; don't rename
 | `mcp_server_name_empty`       | Every MCP server name must contain at least one non-whitespace character.             |
 | `mcp_server_wrong_type`       | Each `mcpServers.` value must be an object containing that server's declaration.      |
 
+#### Incomplete MCP authentication
+
+If you see `mcp_auth_incomplete`, the ZIP is missing required authentication
+settings or uses an unsupported method, such as an API key. Edit the remote server's
+`extensions["com.openai"].auth` object in `mcp.json` (Agent Plugins) or
+`.mcp.json` (Codex).
+
+If the server doesn't use authentication, set `type` to `"none"`.
+
+If `type` is `"oauth"` or `"mixed"`, include `authorizationUrl` and `tokenUrl` even if
+your provider publishes them in discovery metadata. Use HTTPS for all OAuth
+endpoints. Set `client.mode` to match your provider.
+
+- For `"dcr"`, add `registrationUrl` to `auth`.
+- For `"provided"`, add `client.clientId`.
+- For `"cimd"`, include only `mode` in `client`.
+
+Check the [MCP authentication examples](https://developers.openai.com/plugins/build/plugins#configure-mcp-authentication),
+rebuild the ZIP, and upload it again. Enter any client secret in the dashboard.
+Never include it in the ZIP.
+
 #### Skill errors
 
 | Name                                      | Requirement                                                                                   |
@@ -39341,8 +39377,10 @@ dimension limits below. These rules apply to packaged branding assets.
 
 The shared package checks validate `.app.json` when a plugin references
 registered MCP servers. The submission portal doesn't publish references to
-existing integrations. A **Skills only** upload removes `.app.json`. Use
-**With MCP** to submit the MCP server directly.
+existing integrations. A **Skills only** upload removes `.app.json`. For a public
+submission, include the remote server's URL and
+[authentication settings](https://developers.openai.com/plugins/deploy/submission#configure-authentication-for-submission)
+in the MCP manifest.
 
 For local or workspace packages, the top-level `apps` object maps each MCP
 server alias to a registered server entry. These configuration names and error
@@ -39361,7 +39399,7 @@ codes retain their literal `app` spelling.
 | `app_id_format`                 | Each server entry's `id` must begin with `asdk_app_`, `connector_`, or `templated_apps_`, followed by a letter or digit and then only letters, digits, `_`, or `-`. |
 | `app_entry_optional_wrong_type` | Each server entry's `optional` value must be `true` or `false` when provided.                                                                                       |
 | `app_entry_required_wrong_type` | Each server entry's `required` value must be `true` or `false` when provided.                                                                                       |
-| `app_not_eligible`              | A local or workspace package must reference an eligible, available MCP server. Directory submissions must use **With MCP** and submit the MCP server directly.      |
+| `app_not_eligible`              | A local or workspace package must reference an eligible, available MCP server. For directory submissions, declare the server in the MCP manifest.                   |
 
 #### Package warnings
 
@@ -41914,9 +41952,11 @@ for review from the [plugin submission portal](https://platform.openai.com/plugi
 
 #### Start the review process
 
-In the plugin submission portal:
+Before you upload the ZIP, include the server URL and
+[authentication settings](https://developers.openai.com/plugins/deploy/submission#configure-authentication-for-submission)
+in the MCP manifest.
 
-1. Add your MCP server details (as well as OAuth credentials if OAuth is selected), and then select **Scan Tools**.
+1. In the dashboard, check the server settings, enter the OAuth client secret if required, and select **Scan Tools**.
 2. Complete the required fields in the submission form and check all confirmation boxes. You will need to provide the plugin name, logo, description, company and privacy policy URLs, MCP and tool information, test prompts and responses, and localization information.
 3. Select **Submit for review**.
 
@@ -43149,9 +43189,10 @@ Before submitting, follow the [plugin package guide](https://developers.openai.c
 
 **_Plugins overview._** _Start a submission and track publication, review progress, and MCP setup from the Plugins page._
 
-Submit remote MCP servers through **With MCP** using a stable, public HTTPS
-endpoint. If your plugin runs a local MCP server or requires desktop execution,
-see [Submit desktop-only plugins](https://developers.openai.com/plugins/deploy/desktop-only).
+For a remote MCP server, include its stable, public HTTPS URL and
+[authentication settings](#configure-authentication-for-submission) in the ZIP
+before you upload it. If your plugin runs a local MCP server or requires
+desktop execution, see [Submit desktop-only plugins](https://developers.openai.com/plugins/deploy/desktop-only).
 
 #### 1. Upload your plugin ZIP
 
@@ -43170,7 +43211,9 @@ If your plugin uses an MCP server, include it in the initial ZIP. Adding an MCP 
 3. Select **Upload plugin** and choose your ZIP file.
 4. After validation, the plugin detail page opens with your new draft.
 
-If validation fails, correct the reported package errors and upload again. Keep private credentials and secrets out of the ZIP.
+If validation fails, correct the reported package errors and upload again.
+For [`mcp_auth_incomplete`](https://developers.openai.com/plugins/deploy/submission-errors#incomplete-mcp-authentication),
+check the server's authentication settings. Keep private credentials and secrets out of the ZIP.
 
 #### 2. Review checks and resolve issues
 
@@ -43199,7 +43242,7 @@ Your package can declare multiple MCP servers, but **only one MCP server can be 
 
 1. Open **MCPs** and select the server you want to connect.
 2. Select **Connect** to open **Connect MCP server**.
-3. Check **MCP Server URL**, **Authentication**, and the applicable settings.
+3. Check **MCP Server URL** and **Authentication**. If the dashboard asks for settings you included in the ZIP, enter the same values.
 4. Complete the domain-verification challenge shown in the portal, then connect the server and complete authentication if required.
 5. Wait for the automated tool scan to finish, then inspect the discovered tools. Open **Issues** to read any findings.
 6. Correct connection problems or server-side findings, then use **Reconnect** or **Rescan**, as applicable, and check the new results.
@@ -43215,59 +43258,40 @@ If connecting or scanning fails, check endpoint availability and authentication,
 
 #### Configure authentication for submission
 
-The portal reads advanced authentication settings from your package's
-`mcp.json`. Configure the authentication method, OAuth client registration,
-endpoints, and scopes using the [MCP authentication reference](https://developers.openai.com/plugins/build/plugins#configure-mcp-authentication).
-The connection panel displays those settings; it doesn't provide an advanced
-OAuth settings editor.
+For a new public submission, set `extensions["com.openai"].auth.type` on the
+remote server entry in `mcp.json` (Agent Plugins) or `.mcp.json` (Codex).
 
-To change the configuration, update `mcp.json`, select **Upload new version**,
-and inspect the saved settings under **MCPs** before connecting. Existing client
-registration can lock credential changes; check the saved connection rather
-than assuming an upload replaces an existing client.
+- Use `"none"` if the server doesn't use authentication.
+- Use `"oauth"` if the server requires OAuth.
+- Use `"mixed"` if the server supports both anonymous and OAuth access.
 
-For OAuth, choose a registration method supported by your provider:
+For `oauth` and `mixed`, include `authorizationUrl`, `tokenUrl`, and `client.mode`
+in `auth`, even if your provider publishes discovery metadata. All OAuth
+endpoints must use HTTPS. Choose a [client mode](https://developers.openai.com/plugins/build/plugins#oauth-configuration-reference)
+that your provider supports.
 
-| Registration method                          | What to provide                                                                                                                     |
-| -------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Registered client (`provided`)               | Declare the client ID and token endpoint authentication method in `mcp.json`. Enter the client secret in the portal when required.  |
-| Dynamic Client Registration (`dcr`)          | Provide a registration endpoint through discovery or a `registrationUrl` override. Don't include client credentials in the package. |
-| Client Identifier Metadata Document (`cimd`) | Configure CIMD preference. The runtime can fall back to DCR according to its registration policy.                                   |
+| `client.mode`                        | What to include in `auth`                                                                              |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `provided` (registered client)       | Set `client.clientId` to your registered client ID. You can also set `client.tokenEndpointAuthMethod`. |
+| `dcr` (Dynamic Client Registration)  | Include `registrationUrl` alongside `authorizationUrl` and `tokenUrl`.                                 |
+| `cimd` (Client ID Metadata Document) | Include only `mode` in the `client` object.                                                            |
 
-For a registered client:
+For `provided`, add the callback URL from the dashboard to your OAuth provider's
+list of allowed redirects. When you connect the server, enter the client secret
+in the dashboard if your client requires one. For `private_key_jwt`, enter the
+signing key when prompted. Never include client secrets or private keys in the ZIP.
 
-1. Register the callback URL used by the connection flow with your OAuth provider.
-2. Open **MCPs**, select your server, and select **Connect**.
-3. Enter **OAuth Client Secret** if your client requires a secret. The field appears for a provided OAuth client unless `tokenEndpointAuthMethod` is `"none"`.
-4. Complete domain verification if needed, select **Connect**, and authorize the account used to connect and scan the server.
-5. Wait for the scan to finish and resolve any connection or tool findings.
+To correct the settings, edit the MCP file and upload the ZIP again. Check
+the saved settings under **MCPs**. A new upload may keep the existing OAuth client.
 
-Don't put the client secret in `mcp.json`; the manifest rejects
-`clientSecret`. The client secret authenticates your OAuth application. It
-isn't the account password, an access token, or reviewer sign-in credentials.
-
-If OAuth discovery doesn't provide the required endpoints, add
-`authorizationUrl` and `tokenUrl` overrides to `mcp.json`. Ensure the client
-ID, token endpoint authentication method, scopes, and callback URL match the
-provider's configuration.
+If each customer supplies their own server URL, follow the
+[plugin template instructions](https://developers.openai.com/plugins/build/plugins#authentication-defaults).
 
 #### Authentication limitations
 
-The portal connection form supports no authentication, OAuth, and mixed
-unauthenticated/OAuth access. Although the manifest schema accepts API-key
-authentication, the portal doesn't provide an API-key connection flow or a
-bearer-token input. This limitation also applies to Basic and custom-header
-API-key declarations. Uploading an API-key declaration alone won't complete
-MCP setup. Contact OpenAI if your submission requires this authentication method.
-
-Don't embed a token in server `headers` to work around this limitation:
-public submission rejects nonempty server headers. Don't configure a protected
-server as `type: "none"`.
-
-The schema accepts `private_key_jwt` for a provided OAuth client, but that
-value alone doesn't configure signing keys. This portal guide doesn't provide
-a signing-key setup procedure; confirm the required setup with OpenAI before
-using that method for submission.
+Public remote MCP submissions don't support API keys, fixed bearer tokens,
+or nonempty server `headers`. Don't set `auth.type` to `"none"` for a protected
+server. Contact OpenAI if your server requires an API key.
 
 #### Domain verification details
 
@@ -43392,7 +43416,11 @@ Include the files referenced by the manifest:
 
 Use your own accessible demo and review attachment URLs. The example.com links show the expected shape and aren’t working submission materials. If your plugin contains only skills, omit review and the MCP configuration, and omit `mcpServers` from the Codex manifest.
 
-Use this companion `mcp.json` for the Agent Plugins example:
+Both examples use OAuth with Dynamic Client Registration. If your server uses
+a different method, change the [authentication settings](#configure-authentication-for-submission)
+before uploading.
+
+For Agent Plugins, save this file as `mcp.json` at the plugin root.
 
 ```json
 {
@@ -43400,19 +43428,41 @@ Use this companion `mcp.json` for the Agent Plugins example:
   "mcpServers": {
     "notes": {
       "type": "streamable-http",
-      "url": "https://example.com/mcp"
+      "url": "https://example.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://example.com/oauth/authorize",
+            "tokenUrl": "https://example.com/oauth/token",
+            "registrationUrl": "https://example.com/oauth/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
     }
   }
 }
 ```
 
-For the Codex example, save this as `.mcp.json` at the plugin root. This format omits the Agent Plugins schema:
+For Codex, save this file as `.mcp.json` at the plugin root. This format omits the Agent Plugins schema.
 
 ```json
 {
   "mcpServers": {
     "notes": {
-      "url": "https://example.com/mcp"
+      "url": "https://example.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://example.com/oauth/authorize",
+            "tokenUrl": "https://example.com/oauth/token",
+            "registrationUrl": "https://example.com/oauth/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
     }
   }
 }
@@ -44399,6 +44449,7 @@ Extend what ChatGPT and Codex can do, for example:
 - Install the Google Drive plugin to work across Drive, Docs, Sheets, and
   Slides.
 - Install the Slack plugin to summarize channels or draft replies.
+- Use Capture in the desktop app to [get a visual demo of your code](./code-review.md#app-show-a-visual-change-with-capture).
 - Use the SVG & 3D Design plugin to [create editable SVG graphics and 3D scenes](https://learn.chatgpt.com/guides/svg-3d-design).
 
 A plugin can contain one or more of these parts:
@@ -44430,6 +44481,39 @@ If you are building an integration, start with
 [Build an MCP server](https://developers.openai.com/plugins/build/mcp-server).
 If the plugin needs custom UI, use the
 [optional UI guide](https://developers.openai.com/plugins/build/chatgpt-ui).
+
+#### Check a plugin in an existing Codex Cloud chat
+
+Ask Codex in the current chat, “Which plugin tools are available here?”
+You can also ask about a specific task, such as “Can you search Google Drive
+in this chat? Don't run a search.”
+
+Local and Cloud chats share the public plugin catalog. Codex Cloud can use
+supported plugins installed and enabled for your account in the current workspace.
+
+If Codex doesn't list a tool you need, look for the plugin that provides it.
+
+1. On the web or in the ChatGPT desktop app, open the **Plugins** tab in the
+   same workspace, even if the chat doesn't show **Sources**. Check
+   **Installed** or browse the tab labeled with your workspace's name.
+2. If you need to install the plugin, open its details and select the plus
+   button. Connect the service when prompted.
+3. Repeat your question in the same chat. If the new tools or skills are still missing,
+   try a new Cloud chat. Return to the original chat to continue working
+   with its files.
+
+**Desktop only** means you need the ChatGPT desktop app. Opening a Cloud chat
+there doesn't give the cloud environment access to plugins installed only on
+your computer or to your local files, credentials, or desktop tools.
+
+If a plugin is missing or a tool can't complete the task, review these settings.
+
+- If the plugin appears under **Installed**, check that it's enabled.
+- If your workspace blocks the plugin
+  or action, ask your admin to review [plugin controls](./enterprise/apps-and-connectors.md).
+- Even if Codex lists the tool, check that the connected account has permission
+  to perform the task.
+- For tools that run in the cloud, check the [cloud environment's permissions](./enterprise/apps-and-connectors.md#review-permissions-for-the-computer-or-cloud-environment).
 
 #### Use and install plugins
 
