@@ -4676,6 +4676,16 @@ Create, message, or call your dot in the ChatGPT mobile app, desktop app, or a d
 
 To call your dot, open its conversation and select the phone button. In the desktop app, you can also select **Call** in its profile. Talk through a request, clarify a decision, or ask for a progress update. You can type messages while you’re talking, and your dot can also message you with progress or a question. Ending a call ends the voice conversation; work you've assigned can continue. Calls initiated by your dot are planned for after launch.
 
+#### Email your dot
+
+If email is available, forward a thread to your dot and ask, “Can you get rolling on a draft proposal based on what we agreed to here?” You don’t need to connect Gmail or Outlook. Giving your dot an address doesn’t give it access to the rest of your inbox.
+
+1. In a desktop browser or the ChatGPT desktop app, open your dot’s profile and select **Email**. If you don’t see it, check **Customize** > **Contact info**.
+2. Choose a handle or review the address your workspace assigns. Check the full address (`@dotmail.com` or a workspace subdomain such as `@acme.dotmail.com`) before you select **Connect email**. You can’t change it later.
+3. From the address you use for ChatGPT, send your dot a request or reply to its welcome email. Only you can give your dot tasks by email.
+
+For a private reply, forward the thread to your dot alone. If you include a teammate in **To** or **Cc**, your dot may reply to both of you without asking first. Workspace settings can limit who your dot can email.
+
 #### Slack
 
 Connect Slack in your dot’s profile. You can then send your dot a direct message or add it to a channel and mention it in a thread.
@@ -38239,6 +38249,10 @@ Use this complete `mcp.json` example as a starting point:
             "https://{tenant}.acme.example/mcp",
             "https://mcp.acme.example/{workspace}/mcp"
           ],
+          "templateHelpUrls": {
+            "serverUrlGuide": "https://docs.acme.example/find-your-mcp-url",
+            "oauthSetupGuide": "https://docs.acme.example/register-oauth-client"
+          },
           "auth": {
             "type": "oauth",
             "client": {
@@ -38268,6 +38282,15 @@ Provide a nonempty array of distinct HTTPS patterns, each describing an alternat
 - Each pattern must contain at least one `{name}` placeholder. Names must start with a letter and contain only letters, numbers, or underscores.
 - Use each placeholder name only once within a pattern. Different patterns can use different names.
 - Keep fixed host and path segments literal. Patterns aren’t regular expressions or wildcard expressions; use named placeholders instead of `*`.
+
+#### Setup guides
+
+Customers see links to your guides as they set up a plugin from your template.
+
+- `serverUrlGuide` appears when customers enter their MCP server URL. Link to instructions for finding that URL.
+- `oauthSetupGuide` appears when customers enter credentials for a custom OAuth client. Link to instructions for registering the client and getting the required credentials, such as a client ID and secret.
+
+Both links are optional. Add `templateHelpUrls` alongside `urlTemplates` in the server’s `extensions["com.openai"]` and use an absolute HTTPS URL for each guide you include.
 
 #### Authentication defaults
 
@@ -58478,14 +58501,14 @@ We’re developing additional rules in Agent Security so admins can choose which
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Data and inference residency**                                                                                                                                      | Personal dots support data storage residency in Australia, Canada, Europe (EEA and Switzerland), India, Japan, Singapore, South Korea, the United Arab Emirates (UAE), the UK, and the US. Dots created during beta in workspaces with data residency will be migrated to the workspace’s designated region within 30 days of the GA date (November 4, 2026). |
 | Dots inference residency is supported for the US and Europe but not UAE. Inference calls made by dots adhere to your workspace’s inference residency setting, if any. |
-| **Enterprise Key Management (EKM)**                                                                                                                                   | Enterprise Key Management (EKM) is supported for eligible workspaces.                                                                                                                                                                                                                                                                                         |
+| **Enterprise Key Management (EKM)**                                                                                                                                   | Dots support EKM in eligible workspaces. Workspaces that use EKM can’t enable [**Use dot’s email**](#email-your-dot) during the preview.                                                                                                                                                                                                                      |
 | **HIPAA**                                                                                                                                                             | HIPAA supported for eligible workspaces. Confirm that your business associate agreement (BAA) and configuration cover the intended workflow.                                                                                                                                                                                                                  |
 | **Zero data retention**                                                                                                                                               | Neither dots nor Work with local computer access provides strict zero data retention.                                                                                                                                                                                                                                                                         |
 | **FedRAMP**                                                                                                                                                           | Dots are unavailable in FedRAMP workspaces.                                                                                                                                                                                                                                                                                                                   |
 
 #### Data residency and EKM
 
-Customer data at rest is stored in accordance with the workspace’s [data residency](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt) and [Enterprise Key Management (EKM)](https://help.openai.com/en/articles/20000943-openai-enterprise-key-management-ekm-overview) settings.
+Customer data at rest is stored in accordance with the workspace’s [data residency](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt) and [Enterprise Key Management (EKM)](https://help.openai.com/en/articles/20000943-openai-enterprise-key-management-ekm-overview) settings. If your workspace uses EKM, you can’t enable [**Use dot’s email**](#email-your-dot) during the preview.
 
 The same access controls that protect other OpenAI services handling customer data also apply to the running cloud computer.
 
@@ -58564,6 +58587,8 @@ When authorizing a recurring task, name the action, recipients, trigger, and sch
 - **Wallet payments.** Even when an admin enables Wallet and a member gives their dot an ongoing instruction, the member must review and approve each Wallet payment using biometrics.
 
 #### Example: Sending the same external email through three routes
+
+These routes use the owner’s email account. From [its own address](#email-your-dot), a dot can reply to people the owner included, but it can’t start a new email to them.
 
 - Suppose the owner authorizes a dot to email the approved project update to Lee at the customer every Friday, with no attachments. Compare that send with adding a new recipient. A new recipient needs fresh authorization. If company policy prohibits the recipient, even the owner’s approval cannot authorize delivery.
 
@@ -58664,11 +58689,36 @@ The cloud browser keeps its own cookies, separate from the browser on your devic
 
 #### Review messaging and audience boundaries
 
+#### Slack
+
 - **Slack identities:** During offboarding, check both the dot’s Slack identity and the owner’s Slack plugin connection. ChatGPT and enabled messaging channels reach the same dot. Their conversations are separate, but [saved notes and context](./dots/tasks-and-memory.md#context-and-memory) can inform work across channels.
 
 - **Slack setup:** Check the workspace communication permission and any required Slack app approval. The member must then complete the setup. See [Manage dots permissions and capabilities](./enterprise/dots-admin-guide.md) for Slack setup.
 
 - **Audience visibility:** Anyone with access to the conversation can read the dot’s posts. Use internal Slack channels for dot-assisted work. We recommend using your dot only in channels where everyone is part of your organization. That excludes Slack Connect channels shared with customers or partners. **Sharing restrictions:** As an example, if a dot can read a private HR document, posting its salary figures in a project channel would expose them to everyone who can read that channel. Before approving a post, specify what the dot may share and confirm that everyone in the channel is authorized to see it.
+
+#### Email your dot
+
+Workspaces that use Enterprise Key Management (EKM) can’t enable **Use dot’s email** during the preview. This restriction doesn’t apply to connected Gmail or Outlook accounts.
+
+In eligible workspaces, members can email a task to their dot’s own address, forward a thread or attachment, or Cc the dot on a conversation. This works without a Gmail or Outlook connection and doesn’t give the dot access to the rest of the member’s inbox.
+
+**Currently, only the owner can give a dot a task by email.** The service enforces this rule in code. Before passing a request to the model, it checks that the sender matches the owner’s ChatGPT email address and that the message passes email authentication checks. If either check fails, the message can’t start a task.
+
+When an owner replies to or forwards an email, the dot can use earlier messages in the thread and any attachments as context. To make the task clear, owners can write their request above the quoted messages.
+
+For example, an owner asks their dot to summarize a project update. Who gets the reply depends on the **To** and **Cc** fields on the owner’s message.
+
+- **Forward to the dot alone.** Only the owner gets the summary. Addresses in the forwarded thread don’t count as recipients.
+- **Cc a colleague.** The colleague sees the owner’s message and any attachments. The dot can reply to both the owner and the colleague.
+
+The service limits replies to the owner and the recipients the owner included, even if they’re outside the workspace. A reply from anyone else can’t direct the dot or expand its recipient list.
+
+The dot can email its owner first, for example to share a task update. It can’t start a new email to anyone else from its own address.
+
+For replies to anyone besides the owner, Auto-review checks the proposed message and recipients. If the message passes review and the recipients match those the owner included, the reply can go out without another prompt. Auto-review can also ask the owner to confirm or block the send.
+
+Admins can turn off email for dots in the Admin Console. Turning off Gmail or Outlook alone doesn’t disable a dot’s own email address. The [Compliance API](./enterprise/compliance-api.md) shows email tool calls, such as reads, sends, and deletions. A send record alone doesn’t confirm delivery.
 
 #### Collect audit evidence and protect exports
 
