@@ -1340,6 +1340,7 @@ Running `codex` with no subcommand launches the interactive terminal UI (TUI). C
   notifications fire
 - `tui.animations`: enable/disable ASCII animations and shimmer effects
 - `tui.alternate_screen`: control alternate screen usage (set to `never` to keep terminal scrollback)
+- `tui.max_conversation_width`: limit the [conversation width](./cli-customization.md#conversation-width) in wide terminals
 - `tui.show_tooltips`: show or hide onboarding tooltips on the welcome screen
 
 `tui.notification_method` defaults to `auto`. In `auto` mode, Codex prefers OSC 9 notifications (a terminal escape sequence some terminals interpret as a desktop notification) when the terminal appears to support them, and falls back to BEL (`\x07`) otherwise.
@@ -1710,6 +1711,7 @@ Set `model` to one available to your signed-in account or workspace. See
 | `tui.disable_paste_burst` | `boolean` | Disable burst-paste detection in the TUI (default: false). Takes precedence over the legacy top-level `disable_paste_burst` setting. |
 | `tui.alternate_screen` | `auto \| always \| never` | Control alternate screen usage for the TUI (default: auto; auto skips it in Zellij to preserve scrollback). |
 | `tui.collapse_turn_details` | `boolean` | Summarize tool calls and fold completed activity beneath each prompt in the full-screen transcript. Answers stay visible. Defaults to `false`. |
+| `tui.max_conversation_width` | `integer (20–65535)` | Maximum width of the conversation and prompt box in terminal columns. If unset, Codex will use the full terminal width. With raw scrollback enabled, inline output still wraps at the terminal width. |
 | `tui.resume_cwd` | `current \| session` | Working directory to use when resuming or forking a session. When unset, Codex asks you to choose if your current directory differs from the session's saved directory. |
 | `tui.vim_mode_default` | `boolean` | Start the composer in Vim normal mode instead of insert mode (default: false). You can still toggle it per session with `/vim`. |
 | `tui.raw_output_mode` | `boolean` | Start the TUI in raw scrollback mode for copy-friendly terminal selection (default: false). You can toggle it with `/raw` or the default `alt-r` key binding. |

@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 219
+- **Pages mirrored:** 222
 - **Version:** 2.1.337
-- **Last updated:** 2026-12-09T15:41:05Z
+- **Last updated:** 2026-12-10T07:12:18Z
 - **Official docs:** https://code.claude.com/docs/en/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -165,6 +165,9 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Find bugs with ultrareview | [ultrareview.md](./ultrareview.md) | [source](<https://code.claude.com/docs/en/ultrareview>) |
 | Voice dictation | [voice-dictation.md](./voice-dictation.md) | [source](<https://code.claude.com/docs/en/voice-dictation>) |
 | Use Claude Code in VS Code | [vs-code.md](./vs-code.md) | [source](<https://code.claude.com/docs/en/vs-code>) |
+| Use the VS Code extension | [vs-code-guide.md](./vs-code-guide.md) | [source](<https://code.claude.com/docs/en/vs-code-guide>) |
+| VS Code extension settings and shortcuts | [vs-code-settings.md](./vs-code-settings.md) | [source](<https://code.claude.com/docs/en/vs-code-settings>) |
+| Troubleshoot the VS Code extension | [vs-code-troubleshooting.md](./vs-code-troubleshooting.md) | [source](<https://code.claude.com/docs/en/vs-code-troubleshooting>) |
 | Get started with Claude Code in the cloud | [web-quickstart.md](./web-quickstart.md) | [source](<https://code.claude.com/docs/en/web-quickstart>) |
 | Orchestrate subagents at scale with dynamic workflows | [workflows.md](./workflows.md) | [source](<https://code.claude.com/docs/en/workflows>) |
 | Run parallel sessions with worktrees | [worktrees.md](./worktrees.md) | [source](<https://code.claude.com/docs/en/worktrees>) |

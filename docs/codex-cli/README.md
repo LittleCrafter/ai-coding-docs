@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 215
+- **Pages mirrored:** 216
 - **Version:** 0.175.0
-- **Last updated:** 2026-12-09T15:42:21Z
+- **Last updated:** 2026-12-10T07:13:34Z
 - **Official docs:** https://github.com/openai/codex
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -208,6 +208,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | --- | --- | --- |
 | Codex Cloud (Legacy) | [environments/cloud-environment.md](./environments/cloud-environment.md) | [source](<https://learn.chatgpt.com/docs/environments/cloud-environment>) |
 | Cloud environments | [environments/cloud-environments.md](./environments/cloud-environments.md) | [source](<https://learn.chatgpt.com/docs/environments/cloud-environments>) |
+| Set up a dev box | [environments/dev-box.md](./environments/dev-box.md) | [source](<https://learn.chatgpt.com/docs/environments/dev-box>) |
 | Worktrees | [environments/git-worktrees.md](./environments/git-worktrees.md) | [source](<https://learn.chatgpt.com/docs/environments/git-worktrees>) |
 | Local environments | [environments/local-environment.md](./environments/local-environment.md) | [source](<https://learn.chatgpt.com/docs/environments/local-environment>) |
 | Codex environments | [environments/modes.md](./environments/modes.md) | [source](<https://learn.chatgpt.com/docs/environments/modes>) |

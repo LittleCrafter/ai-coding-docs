@@ -32,6 +32,7 @@ Choose where development work runs and how it is isolated.
 - [Environments](./environments/modes.md) — Compare local, cloud, and other ways to run a task.
 - [Local environments](./environments/local-environment.md) — Configure setup scripts and actions for projects and worktrees.
 - [Git worktrees](./environments/git-worktrees.md) — Isolate parallel changes in separate working trees.
+- [Dev box](./environments/dev-box.md) — Connect Codex to a private development host over SSH.
 
 ## Codex Cloud
 

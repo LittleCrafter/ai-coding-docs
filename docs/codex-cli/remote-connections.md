@@ -188,6 +188,9 @@ In the ChatGPT desktop app, add remote projects from an SSH host and run chats
 against the remote filesystem and shell. Remote project chats run commands,
 read files, and write changes on the remote host.
 
+For an AWS setup with no public IP address or inbound SSH rule, follow
+[Set up a dev box](./environments/dev-box.md).
+
 Keep the remote host configured with the same security expectations you use for
 normal SSH access: trusted keys, least-privilege accounts, and no
 unauthenticated public listeners.
