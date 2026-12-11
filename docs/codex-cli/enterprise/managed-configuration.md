@@ -314,6 +314,9 @@ this feature.
 <a id="disable-codex-feature-surfaces"></a>
 
 - `in_app_browser = false` disables the built-in browser pane.
+- `pets = false` disables [desktop pets](../pets.md).
+- `pets_creation = false` disables custom pet creation. If you allow pets,
+  users can still choose existing pets or install shared pets.
 - `in_app_updates = false` disables the ChatGPT desktop app's own updater on
   restart, where supported. It doesn't affect external package deployment or
   extend support for older app versions. For setup and rollout guidance, see
@@ -341,6 +344,15 @@ for the controls that apply to each path.
 
 If you omit these keys, policy allows the features, subject to normal client,
 platform, and rollout availability.
+
+#### Disable local Codex sessions
+
+Set `allow_local = false` at the top level of `requirements.toml` to prevent
+Codex from starting sessions on the device that loads the policy. The
+restriction also applies if a session on that device would run commands on
+another computer. In the desktop app, **This computer** is no longer available
+as a location for new tasks. Omitting this key leaves local sessions subject to
+your other policies.
 
 #### Restrict locked computer use
 

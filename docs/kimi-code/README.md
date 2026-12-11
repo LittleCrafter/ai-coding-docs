@@ -4,7 +4,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 
 - **Pages mirrored:** 32
 - **Version:** 1.7.0
-- **Last updated:** 2026-12-11T02:07:38Z
+- **Last updated:** 2026-12-11T18:47:26Z
 - **Official docs:** https://moonshotai.github.io/kimi-code/en
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 

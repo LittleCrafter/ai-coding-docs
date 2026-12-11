@@ -1889,6 +1889,7 @@ from either one wins.
 | `allowed_web_search_modes` | `array<string>` | Allowed values for `web_search` (`disabled`, `cached`, `indexed`, `live`). `disabled` is always allowed; an empty list effectively allows only `disabled`. |
 | `allow_managed_hooks_only` | `boolean` | When `true`, Codex skips user, project, session, and plugin hooks while still allowing managed hooks from `requirements.toml` and other managed config layers. |
 | `allow_appshots` | `boolean` | Set to `false` to disable Appshots for managed users. If omitted, Appshots remain unconstrained by requirements and follow normal product availability. |
+| `allow_local` | `boolean` | Set to `false` to prevent Codex from starting sessions on the device that loads these requirements. This also applies when the session would run commands remotely. If omitted, this requirement doesn't restrict local sessions. |
 | `allow_remote_control` | `boolean` | Set to `false` to disable device remote control for managed users. If omitted, device remote control remains unconstrained by requirements and follows normal product availability. |
 | `allow_browser_and_computer_use` | `boolean` | Set to `false` to block both agent-driven Browser Use and native-app Computer Use. Setting it to `true` or omitting it does not enable either feature; the remaining feature, policy, and approval checks still apply. |
 | `features.plugin_sharing` | `boolean` | Set to `false` in cloud-managed `requirements.toml` to disable workspace sharing for locally built plugins. |
@@ -1902,6 +1903,8 @@ from either one wins.
 | `features.in_app_chat` | `boolean` | Set to `false` to hide ChatGPT and ChatGPT Work conversation screens and related cloud automation UI in the ChatGPT desktop app. This setting does not block ChatGPT Voice or stop existing cloud tasks. Setting it to `true` does not bypass account, workspace-permission, or rollout checks. |
 | `features.in_app_dictation` | `boolean` | Set to `false` to disable in-app dictation in the desktop app. Setting it to `true` does not bypass other availability checks. |
 | `features.in_app_voice` | `boolean` | Set to `false` to disable real-time Codex voice in the desktop app. Use `features.in_app_dictation` to manage dictation separately. |
+| `features.pets` | `boolean` | Set to `false` to disable pets in the desktop app, including pet creation. |
+| `features.pets_creation` | `boolean` | Set to `false` to disable custom pet creation in the desktop app. If you allow pets, users can still choose existing pets or install shared pets. |
 | `features.in_app_local_automation` | `boolean` | Set to `false` to disable local scheduled tasks in the desktop app. Setting it to `true` does not bypass other availability checks. |
 | `features.browser_use` | `boolean` | Set to `false` in `requirements.toml` to disable agent-driven Browser Use. |
 | `features.browser_use_external` | `boolean` | Set to `false` in `requirements.toml` to prevent Codex from operating supported browsers through the ChatGPT browser extension, including existing tabs and signed-in sessions. |
