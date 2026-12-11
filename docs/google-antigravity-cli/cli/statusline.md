@@ -12,6 +12,30 @@ To toggle the status line on or off or configure it from the TUI, refer to the *
 
 The status line is positioned at the bottom of the TUI prompt panel. It provides at-a-glance context regarding active agent cycles, workspace environments, context token window usages, and background execution tasks.
 
+## Built-in usage indicators
+
+Without writing a custom script, you can opt in to live usage indicators around the prompt using the **Usage Indicators** setting in `/config` (stored as `usageIndicators` in `~/.gemini/antigravity-cli/settings.json`, off by default).
+
+In `/config`, select **Usage Indicators**, toggle any combination of checkboxes with Space, and press Enter to save (uncheck all items or set `"usageIndicators": []` to turn them off):
+
+| Option | `settings.json` value | Location and example |
+| --- | --- | --- |
+| **Context window** | `context` | Right side of the bottom prompt divider (for example, `ctx 420k/1M`). Remains visible even when a custom `statusLine` command is configured. |
+| **Model quota** | `quota` | Built-in status line after the active model (for example, `▇ 82%`). |
+| **Quota reset time** | `reset` | Built-in status line after the active model (for example, `▇ 82%(3h)` alongside quota, or `resets 3h` standalone). |
+
+```json
+{
+    "usageIndicators": ["context", "quota", "reset"]
+}
+```
+
+`quota` and `reset` render in the built-in status line and are omitted when a custom `statusLine` command replaces it, unless you set `"stack_with_default": true`.
+
+![Antigravity CLI showing opt-in usage indicators with ctx 25.4k/1M on the bottom prompt divider and a 78% quota bar with a 6h reset countdown in the status line](../assets/image/docs/cli/usage-indicators-statusline.png)
+
+![The Usage Indicators multi-select menu in Antigravity CLI Settings showing Context window, Model quota, and Quota reset time checked](../assets/image/docs/cli/usage-indicators-settings.png)
+
 ## Custom status line scripting
 
 For advanced terminal layouts or custom status bar displays, you can route active agent metadata into a custom script.
@@ -156,6 +180,41 @@ chmod +x ~/.gemini/antigravity-cli/statusline.sh
 With the script configured, your status line replaces the built-in one below the prompt box:
 
 ![A custom status line below the prompt box showing READY, Gemini 4 Argon (Medium), a context usage bar at 1.0%, artifact, subagent, and task counts, and the sandbox state](../assets/image/docs/cli/statusline-custom-script.png)
+
+## Terminal progress bar (OSC 9;4)
+
+Antigravity CLI emits OSC 9;4 progress bar escape sequences in supported terminals so your terminal tab or OS taskbar shows when a session needs your attention:
+
+| Session state | Progress bar state | When it appears |
+| --- | --- | --- |
+| **Needs input** | Steady warning (yellow) | Waiting on tool approval, a clarifying question, sign-in, workspace trust, or plan review. |
+| **Error** | Steady error (red) | Unseen turn failure (clears on your next keypress), settings file error, or sign-in failure (remains until resolved). |
+| **Voice capture** | Indeterminate | Active voice dictation or live call (`/voice`). |
+| **Idle or working** | Hidden | Newly opened idle sessions, active turns, completed turns, and cancelled turns show no bar. |
+
+The progress bar clears automatically when you quit, suspend (Ctrl + Z), or open an external editor (Ctrl + G).
+
+### Terminal support and override
+
+OSC 9;4 support is enabled automatically with no configuration setting required:
+
+*   **Local sessions**: **Ghostty**, **iTerm2 3.6.6+**, **Windows Terminal**, and **ConEmu**.
+*   **SSH sessions**: **Ghostty** and **iTerm2 3.6.6+**.
+*   **Skipped by default**: Terminal multiplexers (`tmux`, `screen`, Zellij, `shpool`) and unrecognized terminals.
+
+To override auto-detection, set the `AGY_CLI_OSC94` environment variable:
+
+```bash
+# Force OSC 9;4 progress bar emission (for example, inside a multiplexer that forwards it)
+export AGY_CLI_OSC94=on
+
+# Disable OSC 9;4 progress bar emission
+export AGY_CLI_OSC94=off
+```
+
+Note
+
+By default, Ghostty and iTerm2 auto-hide an unchanged progress bar after about 15 seconds. Windows Terminal and ConEmu keep the bar visible until the CLI clears it.
 
 ## See also
 

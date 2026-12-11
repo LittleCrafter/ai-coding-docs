@@ -55,6 +55,10 @@ agy usage --json
 
 This produces the same output as `agy -p "/usage"`. The `agy usage` command isn’t available when you sign in with a Gemini API key. Check your key’s usage in [Google AI Studio](https://aistudio.google.com/usage) instead.
 
+Tip
+
+To keep your active model’s remaining quota and reset countdown visible in the built-in status line while you work, turn on **Model quota** and **Quota reset time** under **Usage Indicators** in `/config`. Refer to [Built-in usage indicators](../statusline.md#built-in-usage-indicators).
+
 ## Next steps
 
 Explore the following guides to learn more about CLI commands and settings:

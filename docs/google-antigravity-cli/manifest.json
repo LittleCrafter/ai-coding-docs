@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.2.0",
-  "last_updated": "2026-12-07T17:37:36Z",
+  "last_updated": "2026-12-11T02:04:14Z",
   "files": {
     "cli/acp": {
       "slug": "cli/acp",
@@ -70,8 +70,8 @@
       "source_url": "https://antigravity.google/docs/cli/commands/context",
       "source_md_url": "https://antigravity.google/docs/cli/commands/context.md",
       "source_id": "cli/commands/context",
-      "hash": "c47d3b7c3d3d3f67461733503cbcc4addac2d26fc70b1f80112a591ae7a7b0d8",
-      "last_updated": "2026-11-25T03:50:07Z"
+      "hash": "3816e05d7cc6cfe67024a8d50fbeed0fad9ddfb22689e6150334b2dceb9d78e5",
+      "last_updated": "2026-12-11T02:04:14Z"
     },
     "cli/commands/credits": {
       "slug": "cli/commands/credits",
@@ -150,8 +150,8 @@
       "source_url": "https://antigravity.google/docs/cli/commands/usage",
       "source_md_url": "https://antigravity.google/docs/cli/commands/usage.md",
       "source_id": "cli/commands/usage",
-      "hash": "b2d59e67af9c5f82ed386579bea73ab368cf4949ae6434daa4b142efc843fb37",
-      "last_updated": "2026-12-07T17:37:36Z"
+      "hash": "3de145f1622054fa20857b1bdb877969c26b56608b5d6fd882ae1665d5e064bf",
+      "last_updated": "2026-12-11T02:04:14Z"
     },
     "cli/commands/voice": {
       "slug": "cli/commands/voice",
@@ -170,8 +170,8 @@
       "source_url": "https://antigravity.google/docs/cli/conversations",
       "source_md_url": "https://antigravity.google/docs/cli/conversations.md",
       "source_id": "cli/conversations",
-      "hash": "37638f20a3df68f2d95314849818a31d4b69142c2eb04be75b3b9efc3396a42d",
-      "last_updated": "2026-12-07T17:37:36Z"
+      "hash": "167fafd0f17bd7530e02d18081ef66ddbd34d953000f584ca7ab155d0a0bf6c6",
+      "last_updated": "2026-12-11T02:04:14Z"
     },
     "cli/credits": {
       "slug": "cli/credits",
@@ -230,8 +230,8 @@
       "source_url": "https://antigravity.google/docs/cli/reference",
       "source_md_url": "https://antigravity.google/docs/cli/reference.md",
       "source_id": "cli/reference",
-      "hash": "fea1bdebfe159b050e1640f423326894ffe9e6ac3ebabd9b9122571f8e9e7d47",
-      "last_updated": "2026-12-07T17:37:36Z"
+      "hash": "48c24c9dbfc259e331f5997685db3b906a0b0cb7959433cda2f70832adea9411",
+      "last_updated": "2026-12-11T02:04:14Z"
     },
     "cli/statusline": {
       "slug": "cli/statusline",
@@ -240,8 +240,8 @@
       "source_url": "https://antigravity.google/docs/cli/statusline",
       "source_md_url": "https://antigravity.google/docs/cli/statusline.md",
       "source_id": "cli/statusline",
-      "hash": "d2034a670d409a2fa1955690ea1eb1cc1f4f37956bf9ede67fb29eed8a6ae78d",
-      "last_updated": "2026-11-22T00:43:24Z"
+      "hash": "226467836cd20d9f27cff8db93f729605f0dec71e1f40ba422cbb8d803b82f02",
+      "last_updated": "2026-12-11T02:04:14Z"
     },
     "cli/title": {
       "slug": "cli/title",
@@ -285,8 +285,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-07T17:37:36Z",
-    "fetch_duration_seconds": 9.5,
+    "last_fetch_completed": "2026-12-11T02:04:14Z",
+    "fetch_duration_seconds": 9.498,
     "total_pages_discovered": 28,
     "pages_fetched_successfully": 28,
     "pages_failed": 0,

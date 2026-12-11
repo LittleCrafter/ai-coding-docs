@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
-  "version": "0.175.0",
-  "last_updated": "2026-12-10T07:13:34Z",
+  "version": "0.177.0",
+  "last_updated": "2026-12-11T02:06:57Z",
   "files": {
     "CLA": {
       "slug": "CLA",
@@ -250,8 +250,8 @@
       "source_url": "https://learn.chatgpt.com/docs/codex-manual",
       "source_md_url": "https://learn.chatgpt.com/docs/codex-manual.md",
       "source_id": "llms:codex-manual",
-      "hash": "1b61f3f9c3ed7bc98e07bdd76d7cf5b3c7f7c0d435410ad94fab3cbb3de86637",
-      "last_updated": "2026-12-10T07:13:34Z"
+      "hash": "3c2d2ddc0eb20973fd59b0489d926d4850ae476fd84ca330b89f206b3dc55781",
+      "last_updated": "2026-12-11T02:06:57Z"
     },
     "codex-sdk": {
       "slug": "codex-sdk",
@@ -580,8 +580,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors.md",
       "source_id": "llms:enterprise/apps-and-connectors",
-      "hash": "1bb30510aacee23f34ba8913e525b9d1a9bf90eb5a928ee57661e6e2ccdfd52e",
-      "last_updated": "2026-12-04T03:40:15Z"
+      "hash": "bbbc2776cec47ae0b3c3db93063223715c7ba92aee970a2f40209839201c90fd",
+      "last_updated": "2026-12-11T02:06:57Z"
     },
     "enterprise/chatgpt-slack-and-teams": {
       "slug": "enterprise/chatgpt-slack-and-teams",
@@ -1650,8 +1650,8 @@
       "source_url": "https://learn.chatgpt.com/docs/security/plugin",
       "source_md_url": "https://learn.chatgpt.com/docs/security/plugin.md",
       "source_id": "llms:security/plugin",
-      "hash": "6938640cc33da6b93795a71979b48690c8acd9db029510833c270cedec3a3c1b",
-      "last_updated": "2026-11-11T21:39:35Z"
+      "hash": "4bde8eac90f912e017ad5908028c9525b00b4b11c88bd6ff44831121a70df1c7",
+      "last_updated": "2026-12-11T02:06:57Z"
     },
     "security/plugin/changelog": {
       "slug": "security/plugin/changelog",
@@ -2165,8 +2165,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-10T07:13:34Z",
-    "fetch_duration_seconds": 75.347,
+    "last_fetch_completed": "2026-12-11T02:06:57Z",
+    "fetch_duration_seconds": 75.322,
     "total_pages_discovered": 216,
     "pages_fetched_successfully": 216,
     "pages_failed": 0,

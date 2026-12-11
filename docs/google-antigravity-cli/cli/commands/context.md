@@ -16,6 +16,10 @@ To inspect your current context window usage, run the following command:
 /context
 ```
 
+Tip
+
+To keep live context window usage (for example, `ctx 25.4k/1M`) visible on the bottom prompt divider without opening `/context`, enable **Context window** under **Usage Indicators** in `/config`. Refer to [Built-in usage indicators](../statusline.md#built-in-usage-indicators).
+
 ## Understand the context breakdown
 
 On wide terminals, the **Context Usage** panel renders a proportional cell grid on the left and a token summary on the right. On narrower terminals, the summary stacks above the grid so every metric remains readable.
