@@ -150,6 +150,7 @@ Start with Sol for everyday tasks when your [plan and
 
 ### Model choice
 
+- **`gpt-6.3-astra`**: Use Astra for complex investigations that span several services.
 - **`gpt-6.2-sol`**: Use Sol for everyday agents that plan, use tools, and check their work.
 - **`gpt-6-luna`**: Use for fast, narrowly scoped agents handling clear, repeatable, or high-volume work.
 
@@ -159,10 +160,10 @@ Start with Sol for everyday tasks when your [plan and
 
 ### Reasoning effort (`model_reasoning_effort`)
 
-When the parent agent uses GPT-6.2 Astra or GPT-6.2 Sol, start with the same
+When the parent agent uses GPT-6.3 Astra or GPT-6.2 Sol, start with the same
 model and reasoning effort for its subagents. Raise the effort for a subtask
 that needs deeper investigation, or lower it for a quick scan. If you select
-GPT-6 Luna explicitly, start with `high`. For GPT-6 Astra, start with `low`.
+GPT-6 Luna explicitly, start with `high`.
 
 - **`ultra`**: Use for the deepest reasoning when the selected model supports
   it.
@@ -383,7 +384,7 @@ drifting into adjacent work.
 
 The reviewer and browser debugger examples use Sol in the app or CLI. For a
 custom agent you also run in the IDE extension, choose a `model` available in
-each client, such as `gpt-6.1-sol`.
+each client.
 
 <a id="app-example-1-pr-review"></a>
 <a id="cli-example-1-pr-review"></a>

@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 222
-- **Version:** 2.1.341
-- **Last updated:** 2026-12-11T18:45:32Z
+- **Pages mirrored:** 227
+- **Version:** 2.1.346
+- **Last updated:** 2026-12-12T10:48:19Z
 - **Official docs:** https://code.claude.com/docs/en/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -81,6 +81,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Development containers | [devcontainer.md](./devcontainer.md) | [source](<https://code.claude.com/docs/en/devcontainer>) |
 | Environment variables | [env-vars.md](./env-vars.md) | [source](<https://code.claude.com/docs/en/env-vars>) |
 | Error reference | [errors.md](./errors.md) | [source](<https://code.claude.com/docs/en/errors>) |
+| Test and tune code review with /eval-builder | [eval-builder.md](./eval-builder.md) | [source](<https://code.claude.com/docs/en/eval-builder>) |
 | Speed up responses with fast mode | [fast-mode.md](./fast-mode.md) | [source](<https://code.claude.com/docs/en/fast-mode>) |
 | Feature availability | [feature-availability.md](./feature-availability.md) | [source](<https://code.claude.com/docs/en/feature-availability>) |
 | Extend Claude Code | [features-overview.md](./features-overview.md) | [source](<https://code.claude.com/docs/en/features-overview>) |
@@ -133,8 +134,12 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Quickstart | [quickstart.md](./quickstart.md) | [source](<https://code.claude.com/docs/en/quickstart>) |
 | Continue local sessions from any device with Remote Control | [remote-control.md](./remote-control.md) | [source](<https://code.claude.com/docs/en/remote-control>) |
 | Automate work with scheduled tasks | [routines.md](./routines.md) | [source](<https://code.claude.com/docs/en/routines>) |
+| Require Bash sandboxing for your organization | [sandbox-admin-config.md](./sandbox-admin-config.md) | [source](<https://code.claude.com/docs/en/sandbox-admin-config>) |
 | Choose a sandbox environment | [sandbox-environments.md](./sandbox-environments.md) | [source](<https://code.claude.com/docs/en/sandbox-environments>) |
-| Configure the sandboxed Bash tool | [sandboxing.md](./sandboxing.md) | [source](<https://code.claude.com/docs/en/sandboxing>) |
+| Bash sandboxing reference | [sandbox-reference.md](./sandbox-reference.md) | [source](<https://code.claude.com/docs/en/sandbox-reference>) |
+| Set up Bash sandboxing | [sandbox-setup.md](./sandbox-setup.md) | [source](<https://code.claude.com/docs/en/sandbox-setup>) |
+| Troubleshoot Bash sandboxing | [sandbox-troubleshooting.md](./sandbox-troubleshooting.md) | [source](<https://code.claude.com/docs/en/sandbox-troubleshooting>) |
+| Bash sandboxing overview | [sandboxing.md](./sandboxing.md) | [source](<https://code.claude.com/docs/en/sandboxing>) |
 | Run prompts on a schedule | [scheduled-tasks.md](./scheduled-tasks.md) | [source](<https://code.claude.com/docs/en/scheduled-tasks>) |
 | Security | [security.md](./security.md) | [source](<https://code.claude.com/docs/en/security>) |
 | Catch security issues as Claude writes code | [security-guidance.md](./security-guidance.md) | [source](<https://code.claude.com/docs/en/security-guidance>) |

@@ -157,7 +157,7 @@ Learn more about [plugins](./plugins.md). To make a workflow reusable,
 ## Use ChatGPT Work efficiently
 
 For demanding work that needs careful reasoning, visual judgment, or a polished
-final file, choose [GPT-6.2 Astra](./models.md#app-gpt-62-astra)
+final file, choose [GPT-6.3 Astra](./models.md#app-gpt-63-astra)
 from the model picker. Choose [GPT-6.2 Sol](./models.md#app-gpt-62-sol)
 for everyday coding and writing, or Luna for simpler tasks.
 Check [plan usage](./pricing.md) before starting a large task.

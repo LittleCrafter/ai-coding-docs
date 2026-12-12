@@ -100,7 +100,7 @@ Set `model` to one available to your signed-in account or workspace. See
 
 | Key | Type | Description |
 | --- | --- | --- |
-| `model` | `string` | Model to use (e.g., `gpt-6.1-sol`). |
+| `model` | `string` | Model to use (for example, `gpt-6.2-sol`). |
 | `review_model` | `string` | Optional model override used by `/review` (defaults to the current session model). |
 | `model_provider` | `string` | Provider id from `model_providers` (default: `openai`). |
 | `openai_base_url` | `string` | Base URL override for the built-in `openai` model provider. |

@@ -381,6 +381,60 @@ Sol handles everyday coding, writing, and work that takes several steps. Compare
 
 Explore the benchmarks and safety evaluations in the [release announcement](https://openai.com/index/introducing-gpt-6-2-astra-sol/).
 
+### GPT-6.3 Astra
+
+Source: [GPT-6.3 Astra](./whats-new/gpt-63-astra.md)
+
+import "@styles/gpt-62-release.css";
+
+#### GPT-6.3 Astra in ChatGPT, Codex, and the API
+
+GPT-6.3 Astra is our most capable model yet for coding, visual design, and analysis. It’s rolling out today in ChatGPT, Codex, and the API.
+
+Astra can take an idea from an early design to working software. It follows the conventions of your project and tests the changes it makes. Now that it can understand audio and video directly, it can also watch and listen to what it builds and refine the result.
+
+In the ChatGPT desktop app, [choose GPT-6.3 Astra](./models.md#app-gpt-63-astra) below the message box. If you see the Power slider, open **Advanced**. In Codex, use the app’s model picker or [`/model`](./developer-commands.md#set-the-active-model-with-model) in the CLI. In the Responses API, set the model to [`gpt-6.3-astra`](https://developers.openai.com/api/docs/models/gpt-6.3-astra).
+
+#### Audio & video understanding
+
+GPT-6.3 Astra can analyze speech, music, and background sounds directly from a recording. It can pick up details a transcript misses, like a change in tone or two people speaking at once. In video, Astra follows movement across frames and matches what it hears to what happens on screen.
+
+With the Responses API, you can [analyze a call](https://developers.openai.com/api/docs/guides/audio-perception) to find when a voice agent interrupts a caller or [review a product demo](https://developers.openai.com/api/docs/guides/tools-video-perception) to check that the narration matches each step. Astra can replay a short exchange or inspect a few seconds of video at a higher frame rate to catch a brief movement.
+
+#### Persistent mode
+
+GPT-6.3 Astra can work on a single request for hours, checking its progress and trying different approaches without waiting for another prompt. For example, if you’re building a game, Astra can play through the levels and smooth out sudden jumps in difficulty. Or if you’re making an animation, it can render a scene several times, refining the lighting with each pass. It’s a great way to let Astra handle the trial and error when you have a clear goal in mind.
+
+To [turn on Persistent mode in Codex](./long-running-work.md#app-use-persistent-mode), choose **GPT-6.3 Astra** in the ChatGPT desktop app, then select the infinity button (∞) next to the reasoning slider. Persistent mode can use substantially more tokens.
+
+In the Responses API, [persistent reasoning](https://developers.openai.com/api/docs/guides/persistent-reasoning) is available in beta and gives Astra up to 24 hours to work on a request.
+
+#### Where GPT-6.3 Astra shines
+
+#### Web design
+
+Astra designs websites with a more distinctive visual style. Its layouts adapt more naturally to different screen sizes, from phones to desktop displays.
+
+#### Software engineering
+
+Astra follows the patterns your team uses to write and test code. It’s better at working through problems on its own and recognizing when it needs your input.
+
+#### Video and animation
+
+Movement looks more natural, and scenes follow your storyboard more closely. You have finer control over the pacing of a scene and the details of each shot.
+
+#### 3D design and engineering
+
+Astra has a better grasp of how parts fit together in complex assemblies. It can use simulation results to refine a design and improve its performance.
+
+#### Financial analysis
+
+Astra handles complex financial modeling more reliably. It’s better at identifying what drives a company’s performance and explaining what that means for investors.
+
+#### Research and reporting
+
+Astra can draw on evidence from documents, images, and recordings. Given more time to investigate an open question, it can weigh competing explanations and revisit its assumptions.
+
 ### November 2–6, 2026
 
 Source: [November 2–6, 2026](./whats-new/november-2-6-2026.md)
@@ -876,6 +930,14 @@ Source: [What's new](./whats-new.md)
 import "@styles/gpt-62-release.css";
 
 For every versioned update, bug fix, and minor improvement, see the [ChatGPT and Codex changelog](https://learn.chatgpt.com/docs/changelog) and [API changelog](https://developers.openai.com/api/docs/changelog).
+
+#### [December 11, 2026](./whats-new/gpt-63-astra.md)
+
+#### [GPT-6.3 Astra](./whats-new/gpt-63-astra.md)
+
+Astra is better at writing code and designing interfaces. It can now analyze audio and video directly, including details you’d miss in a transcript or a still image.
+
+[Read the full update →](./whats-new/gpt-63-astra.md)
 
 #### [November 17, 2026](./whats-new/gpt-62-astra-sol.md)
 
@@ -2129,7 +2191,8 @@ Power a few focused coding sessions each week.
 - Codex on the web, in the CLI, in the IDE extension, and on iOS
 - Cloud-based integrations like automatic code review and Slack
   integration
-- GPT-6.1 Sol and GPT-6 Luna
+- [Model options](#feature-availability) include GPT-6.3 Astra,
+  GPT-6.2 Sol, and GPT-6 Luna
 - Flexibly extend usage with [ChatGPT credits](#credits-overview)
 - Other [ChatGPT features](https://chatgpt.com/pricing) as part of the
   Plus plan
@@ -2210,8 +2273,8 @@ Tasks that look similar can consume different amounts of your allowance. Model
 choice, context, reasoning, tool use, retrieval, and caching all affect usage,
 so prompt length alone isn't a reliable estimate.
 
-For model guidance, see [GPT-6.1 Sol](./models.md#gpt-61-sol),
-[GPT-6.2 Sol](./models.md#app-gpt-62-sol), and [Models](./models.md).
+Compare [GPT-6.3 Astra](./models.md#app-gpt-63-astra) and
+[GPT-6.2 Sol](./models.md#app-gpt-62-sol), or see [all models](./models.md).
 
 The estimates below show local messages per five-hour period for Plus and
 Standard Business. Pro plans currently have no five-hour limit. Cloud tasks
@@ -2225,6 +2288,10 @@ and reset times.
         Plus
 
         Standard Business
+
+      GPT-6.3 Astra
+      18-150
+      18-150
 
       GPT-6.2 Astra
       6-50
@@ -2261,7 +2328,8 @@ and reset times.
         Usage scales with [credits](#credits-overview).
 
         Enterprise and Edu plans without flexible pricing have the same per-seat
-        usage limits as Plus for most features.
+        usage limits as Plus for most features. GPT-6.3 Astra usage limits
+        differ on these plans.
 
 Usage limits are shared with other agentic features once pricing for those
 features is effective. This currently includes [ChatGPT for
@@ -2278,8 +2346,11 @@ usage.
 
     Fast
 
+On ChatGPT Business, Fast uses the Standard rate through December 31, 2026.
+
 | Model         | Included usage | Credits / PAYG |
 | ------------- | -------------- | -------------- |
+| GPT-6.3 Astra | 2x             | 2x             |
 | GPT-6.2 Astra |
 | GPT-6.2 Sol   | 2x             | 2x             |
 | GPT-6.1 Sol   |
@@ -2321,6 +2392,10 @@ The rates below are for Standard speed, quoted in credits per million input
 tokens, cached input tokens, and output tokens. [Learn more about
 tokens](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them).
 
+With GPT-6.3 Astra, audio and video use input tokens. For video, sampled frames
+count as image input. Any audio processed counts as 20 input tokens per second.
+There’s no separate video fee.
+
 Codex credit billing has no separate cache-write charge. API-key usage follows
 [API pricing](https://developers.openai.com/api/docs/pricing).
 
@@ -2339,6 +2414,11 @@ sales](https://chatgpt.com/contact-sales?utm_internal_source=openai_developers_c
           Cached input tokens
 
           Output Tokens
+
+        GPT-6.3 Astra
+        200 credits
+        10 credits
+        1,000 credits
 
         GPT-6.2 Astra
         200 credits
@@ -2427,10 +2507,11 @@ sales](https://chatgpt.com/contact-sales?utm_internal_source=openai_developers_c
 
           A typical Codex task with GPT-6.2 Sol may use 2–15 credits.
 
-          For USD usage-based billing, GPT-6.2 Astra at Standard speed costs $8
-          per million input tokens, $0.40 per million cached input tokens, and
-          $40 per million output tokens. GPT-6.2 Sol costs $2, $0.10, and $10
-          per million input, cached input, and output tokens, respectively. See
+          For USD usage-based billing at Standard speed, GPT-6.3 Astra and
+          GPT-6.2 Astra each cost $8 per million input tokens, $0.40 per million
+          cached input tokens, and $40 per million output tokens. GPT-6.2 Sol
+          costs $2, $0.10, and $10 per million input, cached input, and output
+          tokens, respectively. See
           [Speed](./agent-configuration/speed.md) for availability
           and billing details.
 
@@ -2562,15 +2643,13 @@ efficiently](./prompting.md#use-work-efficiently).
 
 #### Feature availability
 
-GPT-6.2 Astra and GPT-6.2 Sol are available on Plus, Pro, Business, Enterprise,
-and Edu in ChatGPT Work on web, mobile, and desktop, and in the Codex app and CLI.
-Both models are off by default in Enterprise and Edu workspaces. An administrator
-must enable them in the [workspace model settings](./enterprise/workspace-model-availability.md#gpt-62-astra-and-gpt-62-sol-in-enterprise-and-edu).
+GPT-6.3 Astra and GPT-6.2 Sol are available on Plus, Pro, Business, Enterprise,
+and Edu in ChatGPT Work on the web, mobile, and desktop, and in the Codex app
+and CLI. As GPT-6.3 Astra rolls out, check the model picker or use `/model` in
+the Codex CLI to see which models you can use.
 
-In ChatGPT, GPT-6.1 Sol is available in Work and Codex, not Chat. For Enterprise
-and Edu, the model is off by default until an administrator enables it. Using
-it in ChatGPT Work or Codex also requires access to the respective surface.
-API-key access follows API model availability.
+In managed workspaces, access depends on [workspace model settings](./enterprise/workspace-model-availability.md).
+API-key access follows [API model availability](https://developers.openai.com/api/docs/models).
 
 [GPT-6.1 Terra](./models.md#app-gpt-61-terra) is available in Work and Codex on
 Plus, Pro, Business, Enterprise, and Edu plans. It does not support
@@ -2716,7 +2795,7 @@ A good default is to include four things in your prompt:
 This helps Codex stay scoped, make fewer assumptions, and produce work that's easier to review.
 
 If GPT-6.2 Sol is available to you, start there for most tasks. For a change
-that spans packages, choose GPT-6.2 Astra from the model picker.
+that spans packages, choose GPT-6.3 Astra from the model picker.
 With either model, start with the reasoning effort your client selects. For GPT-6 Luna,
 start with **High**. For GPT-6 Astra, start with **Light** (`low` in
 configuration). See [Models](./models.md) for available reasoning levels.
@@ -2931,8 +3010,8 @@ A few common mistakes to avoid when first using Codex:
 Source: [Fast and Ultrafast modes](./agent-configuration/speed.md)
 
 In ChatGPT Work and Codex, **Fast** and **Ultrafast** generate tokens faster
-than **Standard** on the same model. Both use more of your plan's allowance
-or credits.
+than **Standard** on the same model. Both can use more of your plan's
+allowance or credits.
 
 #### Choose a speed in the composer
 
@@ -2951,14 +3030,11 @@ Try switching speeds in the desktop picker below.
 
 ## Fast mode
 
-Fast mode supports GPT-6.2 Astra and GPT-6.2 Sol. You can also use it with
-GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Astra, GPT-6 Sol, and GPT-6 Luna. On
-GPT-6.2 Astra and GPT-5.6, Fast generates tokens at about 1.5 times the
-speed of Standard.
+You can use Fast mode with GPT-6.3 Astra and GPT-6.2 Sol. For the full list
+of supported models and their usage rates, see
+[Fast pricing](./pricing.md#speed-multipliers).
 
 With ChatGPT sign-in, you can also use Fast in the Codex CLI and IDE extension.
-See [Fast pricing](./pricing.md#speed-multipliers)
-for the usage rate for your model.
 
 #### Ultrafast mode
 
@@ -3191,15 +3267,16 @@ model from your model picker. Use `gpt-6-luna` for lighter, lower-cost work.
 
 #### Model choice
 
+- **`gpt-6.3-astra`**: Use Astra for complex investigations that span several services.
 - **`gpt-6.2-sol`**: Use Sol for everyday agents that plan, use tools, and check their work.
 - **`gpt-6-luna`**: Use for fast, narrowly scoped agents handling clear, repeatable, or high-volume work.
 
 #### Reasoning effort (`model_reasoning_effort`)
 
-When the parent agent uses GPT-6.2 Astra or GPT-6.2 Sol, start with the same
+When the parent agent uses GPT-6.3 Astra or GPT-6.2 Sol, start with the same
 model and reasoning effort for its subagents. Raise the effort for a subtask
 that needs deeper investigation, or lower it for a quick scan. If you select
-GPT-6 Luna explicitly, start with `high`. For GPT-6 Astra, start with `low`.
+GPT-6 Luna explicitly, start with `high`.
 
 - **`ultra`**: Use for the deepest reasoning when the selected model supports
   it.
@@ -3382,7 +3459,7 @@ drifting into adjacent work.
 
 The reviewer and browser debugger examples use Sol in the app or CLI. For a
 custom agent you also run in the IDE extension, choose a `model` available in
-each client, such as `gpt-6.1-sol`.
+each client.
 
 #### Example 1: PR review
 
@@ -4299,7 +4376,7 @@ Learn more about [plugins](./plugins.md). To make a workflow reusable,
 #### Use ChatGPT Work efficiently
 
 For demanding work that needs careful reasoning, visual judgment, or a polished
-final file, choose [GPT-6.2 Astra](./models.md#app-gpt-62-astra)
+final file, choose [GPT-6.3 Astra](./models.md#app-gpt-63-astra)
 from the model picker. Choose [GPT-6.2 Sol](./models.md#app-gpt-62-sol)
 for everyday coding and writing, or Luna for simpler tasks.
 Check [plan usage](./pricing.md) before starting a large task.
@@ -4389,13 +4466,58 @@ Where a connected source supports it, you can also ask your dot to act when a sp
 
 Source: [Long-running work](./long-running-work.md)
 
+#### Use Persistent mode
+
+**Persistent mode** lets Codex keep working toward your goal over time. When Codex sees an opportunity to improve its work, it can continue iterating without waiting for another prompt.
+
+**Persistent mode can use substantially more tokens on some tasks.** You may reach your [usage limits](./pricing.md) sooner.
+
+#### Get started
+
+Persistent mode is off by default. In the ChatGPT desktop app, go to **Settings > General** and turn on **Persistent mode**. This adds the infinity button (∞) to the model picker.
+
+1. Return to your chat, open the model picker below the prompt, and select **GPT-6.3 Astra**.
+2. Select the infinity button next to the reasoning slider. The picker shows **Persistent**. Reasoning effort is fixed while Persistent mode is active.
+3. Describe what you want Codex to accomplish and then send your prompt.
+
+#### Long-running tasks
+
+Use Persistent mode when you want Codex to work through several stages of a task without waiting for you to start each one.
+
+You can ask Codex to rebuild a React Native app as two native apps, one in Kotlin for Android and one in Swift for iOS. Codex can use the existing app as a reference and work through the migration feature by feature.
+
+#### `/persistent` vs `/goal`
+
+The original `/goal` workflow relied on reminders between turns to resume unfinished work. In Persistent mode, Codex can act on feedback about one feature and continue with the rest of the migration in the same turn.
+
+On supported models, `/persistent` and `/goal` both turn on Persistent mode. You can keep typing `/goal` followed by your request. There’s no separate goal to manage.
+
+Your usual [permissions and approvals](./sandboxing.md) still apply.
+
+#### Wait for new input
+
+Persistent mode can keep a task open while Codex waits for new input. Tell Codex what to check, what to do when something changes, and when to stop.
+
+When the app shows **Resting**, Codex is waiting between checks and uses no model tokens. It resumes on its own and uses tokens to check for changes and act on them.
+
+For example, while you review a [page in ChatGPT Space](./space/pages.md#comment-and-collaborate), Codex can check for new comments, make the edits you request, and reply in each thread. Between comments, it waits for your next revision without a new prompt in chat.
+
+#### Iterate on visual work
+
+For a 3D scene, you can specify what the viewer should see and leave creative decisions to Codex. Changing the camera angle might reveal an area that needs more detail. Codex can inspect the render, adjust the geometry or lighting, and render the scene again to see how the changes work together.
+
+These clips show two results from the same request to animate a proof about the Navier–Stokes equations. Codex spent about 25 minutes in Persistent mode (left) and 7 minutes in Ultra mode (right).
+
+#### Steer Codex while it works
+
+Persistent mode helps Codex stay focused on your original goal through extended conversations. As you [steer Codex](./prompting.md#steering-and-queuing), it can incorporate your feedback and return to unfinished work within the same turn.
+
+If you ask Codex what caused a bug while it’s fixing it, Codex can explain what it found and continue working on the fix without waiting for another prompt.
+
 For work that may take many steps, give ChatGPT a clear outcome, constraints,
 and definition of done. Keep related work in the same chat so
 ChatGPT can use the same context to choose the next step and decide when the
 work is complete.
-
-In the ChatGPT desktop app, enter `/goal` to start Goal mode. The progress row
-lets you pause, resume, edit, or clear the goal while ChatGPT works.
 
 For hosted long-running work in ChatGPT web, use ChatGPT Work and put the
 outcome, constraints, and review criteria directly in your prompt.
@@ -4411,6 +4533,11 @@ the same session to steer the work or ask for a status update.
 
 In the IDE extension chat, enter `/goal` to start Goal mode for the open
 workspace. Continue the same chat to steer the task while it runs.
+
+#### Use Goal mode on other models
+
+If Persistent mode isn't available, enter `/goal` to start Goal mode. The
+progress row lets you pause, resume, edit, or clear the goal while ChatGPT works.
 
 #### Start a goal
 
@@ -4442,9 +4569,9 @@ compile in strict mode without explicit `any` types, and make the full test suit
 
 #### Steer a running goal
 
-In the ChatGPT desktop app, the goal progress row appears above the composer. Use it to
-pause or resume work, edit the goal, or clear it. You can also send follow-up
-messages while the goal runs to add context or adjust constraints.
+In Goal mode, use the progress row above the composer to pause or resume work,
+edit the goal, or clear it. You can also send follow-up messages while the goal
+runs to add context or adjust constraints.
 
 Use a side chat when you want a status recap or an explanation without
 interrupting the main chat. Pause the goal before you expect to lose
@@ -4783,14 +4910,18 @@ model version. Check the [models available in ChatGPT](./models.md) or the
 #### How to think about models and reasoning effort
 
 - For most API workflows, start with **GPT-6.2 Sol** at medium reasoning effort.
-- Choose **GPT-6.2 Astra** for demanding engineering or analysis.
+- Choose **GPT-6.3 Astra** to trace a bug across services, build an interface from a mockup, or test a research hypothesis with code.
 - Use **GPT-6 Luna** for small, repeatable tasks.
 - Choose **GPT-6.1 Terra** to interpret visual information, such as charts and screenshots.
 
+For tasks that need many rounds of testing, use [persistent reasoning](https://developers.openai.com/api/docs/guides/persistent-reasoning) in the Responses API instead of setting a fixed reasoning effort. This gives GPT-6.3 Astra up to 24 hours to work.
+
 - For most tasks in ChatGPT Work or Codex, start with **GPT-6.2 Sol**.
-- Choose **GPT-6.2 Astra** for complex projects.
+- If **GPT-6.3 Astra** appears in your model picker, try it for complex projects. For example, ask it to build a screen from a mockup and test how it works in your app.
 - Use **GPT-6 Luna** for small, repeatable tasks, especially simple automations that run frequently.
 - Choose **GPT-6.1 Terra** when the task requires visual reasoning, such as navigating browser or desktop apps.
+
+If your picker shows **Light**, use it for the **Low** effort suggestions below.
 
 You can find more details on recommended tasks per model and reasoning effort below.
 
@@ -5109,8 +5240,9 @@ A useful Codex prompt names the behavior you want, points to the relevant code o
 reproduction steps, preserves important constraints, and says how to verify the
 change.
 
-For GPT-6.2 guidance on reasoning effort, subagents, and visual work, see
-[Prompting GPT-6.2 in Codex](https://learn.chatgpt.com/guides/prompting-gpt-6-2-astra).
+Start with [GPT-6.2 Sol](./models.md#app-gpt-62-sol) for everyday coding.
+For a bug that spans several services, try [GPT-6.3 Astra](./models.md#app-gpt-63-astra)
+and ask it to trace the failure, fix it, and verify the result.
 
 For a multi-step task, enter `/plan` in the app composer when you want Codex to
 investigate and propose an approach before editing. When [Goal mode](./long-running-work.md)
@@ -14316,7 +14448,7 @@ Set `model` to one available to your signed-in account or workspace. See
 | `memories.min_rollout_idle_hours`                             | `number`                                                                                                                                                      |         | Minimum idle time before a thread is considered for memory generation. Defaults to `6` and is clamped to `1`-`48`.                                                                                                                                                                                                                                                                                                                                                                          |
 | `memories.use_memories`                                       | `boolean`                                                                                                                                                     |         | When `false`, Codex skips injecting existing memories into future sessions. Defaults to `true`.                                                                                                                                                                                                                                                                                                                                                                                             |
 | `memories.version`                                            | `v1 \| v2`                                                                                                                                                    |         | Select the local memory store. With memories enabled, Codex defaults to `v2` for a fresh home and `v1` if `$CODEX_HOME/memories/` exists. Explicitly setting `dual_write = false` keeps the default at `v1`.                                                                                                                                                                                                                                                                                |
-| `model`                                                       | `string`                                                                                                                                                      |         | Model to use (e.g., `gpt-6.1-sol`).                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| `model`                                                       | `string`                                                                                                                                                      |         | Model to use (for example, `gpt-6.2-sol`).                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | `model_auto_compact_token_limit`                              | `number`                                                                                                                                                      |         | Token threshold that triggers automatic history compaction (unset uses model defaults).                                                                                                                                                                                                                                                                                                                                                                                                     |
 | `model_auto_compact_token_limit_scope`                        | `total \| body_after_prefix`                                                                                                                                  |         | Controls whether the auto-compaction threshold counts the full active context (`total`, the default) or only growth after the carried compaction-window prefix (`body_after_prefix`).                                                                                                                                                                                                                                                                                                       |
 | `model_catalog_json`                                          | `string (path)`                                                                                                                                               |         | Optional path to a JSON model catalog loaded on startup. A selected `$CODEX_HOME/profile-name.config.toml` profile file can override this per profile.                                                                                                                                                                                                                                                                                                                                      |
@@ -16581,7 +16713,7 @@ Terra](#gpt-56-sol-and-terra-retirement) and [GPT-5.5](#gpt-55-retirement).
 In Work or Codex in the ChatGPT desktop app, use the model and reasoning control
 beneath the composer to choose an available model and adjust its reasoning effort.
 If you see the Power slider, open **Advanced** to choose a specific model,
-such as GPT-6.2 Astra.
+such as GPT-6.3 Astra.
 
 **Reasoning effort** guides how much work the model puts into thinking through
 your request. Higher effort can improve results for complex tasks, but it takes
@@ -16592,6 +16724,9 @@ Ultra mode goes
 beyond a single-agent run. It uses
 [subagents](./agent-configuration/subagents.md) to accelerate complex work,
 making it useful for larger tasks that can be split across subagents.
+
+With GPT-6.3 Astra, use [Persistent mode](./long-running-work.md#app-use-persistent-mode)
+when you want Codex to work through several stages of a task on its own.
 
 #### Choose a model
 
@@ -16615,7 +16750,8 @@ GPT-6.1 Terra requires Codex CLI 0.159.0 or later. To use it, run
 `codex -m gpt-6.1-terra`.
 
 In an interactive CLI session, use `/model` to switch models or adjust
-reasoning effort. To start Codex with Sol, use `--model` or its `-m` alias:
+reasoning effort. If GPT-6.3 Astra appears in the list, you can start a session
+with `codex -m gpt-6.3-astra`. To start Codex with Sol, use `--model` or its `-m` alias:
 
 ```bash
 codex --model gpt-6.2-sol
@@ -16653,36 +16789,32 @@ beyond a single-agent run. It uses
 making it useful for larger tasks that can be split across subagents.
 
 This example shows the Power slider for a ChatGPT Work account with access to
-both GPT-6.2 models. New Work chats start with GPT-6.2 Sol at **Light** on
-supported consumer plans or **Medium** in Enterprise workspaces with the model
-enabled. Move the Power slider toward **Smarter** for deeper reasoning or
-**Faster** for faster, lower-cost work. Open **Advanced** to choose a specific
-model or reasoning effort from the options available to your account.
+GPT-6.3 Astra and GPT-6.2 Sol. The starting model and effort can vary by plan
+and workspace. Move the Power slider toward **Smarter** for deeper reasoning
+or **Faster** for faster, lower-cost work. Open **Advanced** to choose a
+specific model or reasoning effort from the options available to your account.
 
 #### Recommended models
 
-GPT-6.2 Astra and GPT-6.2 Sol are now available in ChatGPT Work and Codex on
-[supported plans and clients](./pricing.md#feature-availability). For demanding
-work across code, apps, or research, choose GPT-6.2 Astra. In Codex, try Astra to
-trace a bug across services, fix it, and test the change. See
-[Prompting GPT-6.2 in Codex](https://learn.chatgpt.com/guides/prompting-gpt-6-2-astra).
+If [GPT-6.3 Astra](./whats-new/gpt-63-astra.md) appears in your model picker,
+choose it for demanding work across code, apps, or research. In Codex, try
+Astra to trace a bug across services, fix it, and test the change.
 
-Choose GPT-6.2 Sol for
-everyday coding, writing, and work across several sources. It costs fewer credits
-per token than GPT-6.2 Astra at [Standard speed](./pricing.md#token-rates).
+Choose GPT-6.2 Sol for everyday coding, writing, and work across several sources.
 GPT-6.1 Terra is a fast, efficient choice for writing, visual understanding, and
 computer use. Luna suits focused, repeatable tasks.
 
 These recommendations apply to ChatGPT Work and Codex. For Chat availability, see [models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) in the Help Center.
 
-To use a longer context window in Codex, set `model_context_window` in
+#### Additional models
+
+To increase the context window for GPT-6.3 Astra or GPT-6.2 Sol in Codex,
+set `model_context_window` in
 [`config.toml`](./config-file/config-advanced.md#model-reasoning-verbosity-and-limits).
-GPT-6.2 Astra and GPT-6.2 Sol each support a context window of up to 1 million tokens.
+The setting supports up to 872,000 tokens for either model.
 
-GPT-6.1 Sol uses a default context window of 500,000 tokens in Codex and
-ChatGPT Work. See [pricing](./pricing.md) for subscription usage and credit rates.
-
-For model availability, pricing, and usage limits, see [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) in the Help Center.
+See [supported plans and clients](./pricing.md#feature-availability),
+[credit rates](./pricing.md#token-rates), and [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) in the Help Center.
 
 #### Choosing a model
 
@@ -16693,8 +16825,8 @@ work changes.
 
 #### Where each model shines
 
-- **GPT-6.2 Astra or GPT-6 Astra, for the hardest end-to-end work.** Choose an
-  available Astra model for tasks that need sustained reasoning across code,
+- **GPT-6.3 Astra, for the hardest end-to-end work.** Choose Astra
+  for tasks that need sustained reasoning across code,
   apps, or research. Give it the sources, constraints, and checks that define a
   useful result.
 - **GPT-6.2 Sol, for everyday work.** Choose Sol to edit code, draft documents,
@@ -16712,12 +16844,12 @@ work changes.
 Use your own materials with these prompts, and tell ChatGPT what a useful
 result should include.
 
-| Model                        | Task                                           | Example prompt                                                                                                                                                                        |
-| ---------------------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| GPT-6.2 Astra or GPT-6 Astra | Work through a complex decision.               | "Compare these three vendor proposals against our requirements. Explain the tradeoffs, recommend an option, and list the questions we should resolve before deciding."                |
-| GPT-6.2 Sol                  | Bring several sources into a working document. | "Use this project brief, meeting notes, and timeline to draft an implementation plan. Identify dependencies, flag conflicting details, and list the decisions we still need to make." |
-| GPT-6.1 Terra                | Make sense of visual information.              | "Review these dashboard screenshots and summarize the main changes. Refer to the chart labels and values, and flag anything you can't read confidently."                              |
-| Luna                         | Organize information into a consistent format. | "Turn these meeting notes into a table of action items, owners, and due dates. Mark any missing owner or date as unspecified."                                                        |
+| Model         | Task                                           | Example prompt                                                                                                                                                                        |
+| ------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| GPT-6.3 Astra | Work through a complex decision.               | "Compare these three vendor proposals against our requirements. Recommend an option, cite the evidence, and explain which assumptions could change your recommendation."              |
+| GPT-6.2 Sol   | Bring several sources into a working document. | "Use this project brief, meeting notes, and timeline to draft an implementation plan. Identify dependencies, flag conflicting details, and list the decisions we still need to make." |
+| GPT-6.1 Terra | Make sense of visual information.              | "Review these dashboard screenshots and summarize the main changes. Refer to the chart labels and values, and flag anything you can't read confidently."                              |
+| Luna          | Organize information into a consistent format. | "Turn these meeting notes into a table of action items, owners, and due dates. Mark any missing owner or date as unspecified."                                                        |
 
 Review the result against your source materials, especially names, numbers,
 and details taken from images. For tasks on websites or in desktop apps, check
@@ -16729,8 +16861,12 @@ requirements first.
 For example, you might use a lower effort to rewrite a short email and a higher
 effort to compare several proposals with competing requirements.
 
-For GPT-6.2 Astra or GPT-6.2 Sol, start with the effort your client selects
-and adjust it based on the task. For Luna, start with **High**. For GPT-6
+For GPT-6.3 Astra, try **Light** (`low` in configuration) for a quick first pass.
+To generate tokens faster at the same effort, switch from Standard to
+[Fast mode](./agent-configuration/speed.md#fast-mode).
+
+For GPT-6.2 Sol, start with the effort your client selects and adjust it based
+on the task. For Luna, start with **High**. For GPT-6
 Astra, start with **Light** (`low` in configuration). Increase the effort for
 tasks that need more planning, analysis, or checking.
 
@@ -16774,14 +16910,14 @@ The [Model Release Notes](https://help.openai.com/en/articles/9624314-model-rele
 
 #### GPT-5.5 retirement
 
-Effective October 14, 2026, at noon PDT (19:00 UTC), GPT-5.5 retires from
+On October 14, 2026, at noon PDT (19:00 UTC), GPT-5.5 retired from
 Codex for users signed in with ChatGPT. The OpenAI API and Codex sessions
 authenticated with an API key aren't affected.
 
 For Codex with ChatGPT sign-in, choose an available replacement:
 
-- On Plus, Pro, Business, Enterprise, and Edu plans, choose **GPT-6.1 Sol**
-  (`gpt-6.1-sol`) when available.
+- On Plus, Pro, Business, Enterprise, and Edu plans, choose **GPT-6.2 Sol**
+  (`gpt-6.2-sol`) when available.
 - On Free and Go plans, choose **GPT-6 Luna** (`gpt-6-luna`) in the desktop app
   when available.
 
@@ -16811,7 +16947,7 @@ configurations, custom agents, and scripts that select `gpt-5.3-codex-spark`
 to use an [available model](./models.md#recommended-models). See the
 [Spark retirement notice](https://learn.chatgpt.com/docs/changelog#codex-2026-09-14-codex-spark-deprecation).
 
-GPT-5.5 retires from Codex with ChatGPT sign-in on October 14, 2026, at noon
+GPT-5.5 retired from Codex with ChatGPT sign-in on October 14, 2026, at noon
 PDT (19:00 UTC). Replace `gpt-5.5` with a model available to your account and
 client. API-key sessions aren't affected. See
 [GPT-5.5 retirement](./models.md#gpt-55-retirement) for plan-specific
@@ -16838,9 +16974,8 @@ The ChatGPT desktop app, Codex CLI, and IDE extension use the same `config.toml`
 [configuration file](./config-file/config-basic.md). To specify a model, add a
 `model` entry to your configuration file. If you don't specify a model, the
 ChatGPT desktop app, Codex CLI, or IDE extension uses a recommended model.
-This example selects Sol in the app or CLI. When sharing a configuration with
-the IDE extension, pick a model available in every client you use,
-such as `gpt-6.1-sol`.
+This example selects GPT-6.2 Sol in the app or CLI. If you share the file with
+the IDE extension, choose a model available in every client you use.
 
 ```toml
 model = "gpt-6.2-sol"
@@ -19078,7 +19213,7 @@ on a website, or review a page you're building.
 
 Browser is available in ChatGPT on the web and in the ChatGPT desktop app.
 
-For tasks that need visual judgment, choose [GPT-6.2 Astra](./models.md#recommended-models)
+For tasks that need visual judgment, choose [GPT-6.3 Astra](./models.md#recommended-models)
 from the model picker.
 For example, ask ChatGPT to check a page against a screenshot and list any
 differences.
@@ -21626,7 +21761,7 @@ On macOS, grant:
 #### When to use Computer Use
 
 For difficult tasks that depend on screenshots or visual judgment, choose
-[GPT-6.2 Astra](./models.md#recommended-models) from the model picker. For example, ask ChatGPT to reproduce a bug in the app
+[GPT-6.3 Astra](./models.md#recommended-models) from the model picker. For example, ask ChatGPT to reproduce a bug in the app
 and identify the first screen where the result differs from what you expected.
 The same operating-system permissions and app access controls apply.
 
@@ -22516,7 +22651,7 @@ The picker shows the models available to your account and workspace. See
 
 1. Start Codex and open the composer.
 2. Type `/model` and press Enter.
-3. Choose a model from the list. For a complex debugging task, select GPT-6.2 Astra. For everyday coding, select GPT-6.2 Sol.
+3. Choose a model from the list. For a complex debugging task, select GPT-6.3 Astra. For everyday coding, select GPT-6.2 Sol.
 
 Expected: Codex confirms the new model in the transcript. Run `/status` to verify the change.
 
@@ -31832,7 +31967,7 @@ success criteria.
 
 #### Review instruction following
 
-When writing or importing skills for GPT-6 Astra, review the [instruction-following guidance](https://developers.openai.com/api/docs/guides/latest-model#gpt-6-astra-instruction-following).
+When writing or importing skills for GPT-6 Astra, review the [instruction-following guidance](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6-astra#gpt-6-astra-instruction-following).
 Audit skills and supporting files for unclear or conflicting instructions, and
 make the priority of explicit user instructions over skill guidelines clear.
 
@@ -49277,9 +49412,9 @@ scheduled tasks with [skills](./build-skills.md) for more complex work.
 
 **For workspace admins:** See [Set up and manage teams and Team Tasks](./enterprise/teams.md) for recurring or event-triggered work shared by a team, including permissions and connection setup. Team Tasks run in the cloud through the team's service account and configured app connections.
 
-GPT-5.5 retires from Codex with ChatGPT sign-in on October 14, 2026, at noon
+GPT-5.5 retired from Codex with ChatGPT sign-in on October 14, 2026, at noon
 PDT (19:00 UTC). Review scheduled tasks that use GPT-5.5 in Codex and choose
-`gpt-6.1-sol` (GPT-6.1 Sol) if your plan and workspace provide access.
+`gpt-6.2-sol` (GPT-6.2 Sol) if your plan and workspace provide access.
 The OpenAI API and Codex sessions authenticated with an API key aren't
 affected. See [GPT-5.5 retirement](./models.md#gpt-55-retirement) for
 plan-specific replacements.
@@ -50464,21 +50599,21 @@ Open **Policy & security → Models**. Configure **Workspace default**, then use
 | Allow fast mode                     | Off  | Off  | Review   | Review | Review |
 | Allow Ultra Fast mode               | Off  | Off  | Off      | Review | Review |
 
-**Model recommendations:** Keep 5.6 Sol available for ordinary Chat and 6 Luna for routine Work and Codex. Keep 5.6 Luna as a fallback where needed. Enable 6.1 Sol and 6 Sol for Power workflows, and review them for Advanced users. Approve Astra/Pro access and faster modes based on the expected work and budget. Keep Daybreak Blue outside general campus roles; consider a separately approved security role only where eligible.
+**Model recommendations:** Keep 5.6 Sol available for ordinary Chat and 6 Luna for routine Work and Codex. Keep 5.6 Luna as a fallback where needed. For Work and Codex, consider GPT-6.2 Sol for Power users and review access for Advanced users. For complex projects, consider GPT-6.3 Astra where available. Approve faster modes based on the expected work and budget. Keep Daybreak Blue outside general campus roles. Consider a separate security role only where eligible.
 
-A model being listed or enabled in the demo does not establish access for every Edu workspace or every product. In particular, 6.1 Sol and 6 Luna are Work and Codex options, not regular Chat defaults. Use **Models → Test** to check model access for the intended member. See [current model availability](https://help.openai.com/en/articles/11165333-chatgpt-enterprise-and-edu-models-and-limits).
+A model being listed or enabled in the demo does not establish access for every Edu workspace or every product. Use **Models → Test** to check model access for the intended member. See [current model availability](https://help.openai.com/en/articles/11165333-chatgpt-enterprise-and-edu-models-and-limits).
 
 #### Defaults by product
 
-| Console control          | Core and Plus                               | Advanced                                                 | Power                                                        | TEST                        |
-| ------------------------ | ------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------ | --------------------------- |
-| Chat → Model             | 5.6 Sol, or the current approved Chat model | Approved Chat model                                      | Approved Chat model                                          | Match the role being tested |
-| Chat → Effort            | Instant                                     | Medium for reasoning-heavy work                          | Medium                                                       | Match the role being tested |
-| Chat → New chats         | Admin default                               | Admin default                                            | Admin default                                                | Match the role being tested |
-| Work & Codex → Model     | 6 Luna; 5.6 Luna if needed                  | 6 Luna, with an approved Sol override for demanding work | 6.1 Sol when enabled; otherwise, an available approved model | Match the role being tested |
-| Work & Codex → Effort    | Medium                                      | Medium                                                   | Medium                                                       | Match the role being tested |
-| Work & Codex → Speed     | Standard                                    | Standard                                                 | Standard                                                     | Match the role being tested |
-| Work & Codex → New chats | Admin default                               | Admin default                                            | Admin default                                                | Match the role being tested |
+| Console control          | Core and Plus                               | Advanced                                                 | Power                                             | TEST                        |
+| ------------------------ | ------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------- | --------------------------- |
+| Chat → Model             | 5.6 Sol, or the current approved Chat model | Approved Chat model                                      | Approved Chat model                               | Match the role being tested |
+| Chat → Effort            | Instant                                     | Medium for reasoning-heavy work                          | Medium                                            | Match the role being tested |
+| Chat → New chats         | Admin default                               | Admin default                                            | Admin default                                     | Match the role being tested |
+| Work & Codex → Model     | 6 Luna; 5.6 Luna if needed                  | 6 Luna, with an approved Sol override for demanding work | GPT-6.2 Sol if enabled, or another approved model | Match the role being tested |
+| Work & Codex → Effort    | Medium                                      | Medium                                                   | Medium                                            | Match the role being tested |
+| Work & Codex → Speed     | Standard                                    | Standard                                                 | Standard                                          | Match the role being tested |
+| Work & Codex → New chats | Admin default                               | Admin default                                            | Admin default                                     | Match the role being tested |
 
 A starting default does not grant model access. **Allow medium/high/extra high effort** and **Allow Pro models** apply to Chat; **Allow fast mode** and **Allow Ultra Fast mode** apply to Work & Codex. Members can select other permitted options. Review role overrides for each product separately.
 
@@ -57430,10 +57565,10 @@ startup, they override the user's local `config.toml` and any CLI `--config`
 overrides. Users can still change those settings during the current run, and the
 defaults apply again the next time the client starts.
 
-GPT-5.5 retires from Codex with ChatGPT sign-in on October 14, 2026, at noon
+GPT-5.5 retired from Codex with ChatGPT sign-in on October 14, 2026, at noon
 PDT (19:00 UTC). If a managed default, macOS MDM profile, or saved
 configuration pins `gpt-5.5` for those users, replace it with an available
-model. Choose `gpt-6.1-sol` once an administrator has enabled it for the
+model. Choose `gpt-6.2-sol` once an administrator has enabled it for the
 affected users. The OpenAI API and Codex sessions authenticated with an API
 key aren't affected. See [workspace model availability](./enterprise/workspace-model-availability.md#prepare-for-the-gpt-55-retirement).
 
@@ -61053,16 +61188,38 @@ which model, reasoning, and speed options are available. If the result differs
 from the intended configuration, confirm the member's assigned roles and the
 client's support for these controls before making further changes.
 
+#### Admin preview for ChatGPT Enterprise models
+
+During admin preview, you can let selected roles try a model before launch.
+**Preview** controls who can use it during the preview. **Launch** controls
+who gets access when the preview ends.
+
+Starting with GPT-6.3 Astra, the preview period and default launch access
+depend on the model family.
+
+| Release                           | Standard preview | Who gets access at launch if you make no changes             |
+| --------------------------------- | ---------------- | ------------------------------------------------------------ |
+| New version of an existing family | One week         | Only roles with access to any earlier version in that family |
+| First model in a new family       | Two weeks        | All roles                                                    |
+
+For example, a role with access to GPT-6.2 Astra automatically gets GPT-6.3
+Astra when the preview ends. A role with access only to Sol doesn't.
+
 #### Save Preview and Launch access
 
-Where separate Preview and Launch access settings are visible and editable,
-select **Save changes** to save your choices.
+To keep a model off for a role in ChatGPT Enterprise, turn off **Launch**
+for that role before the preview ends, even if you skipped the preview.
 
-If **Sync preview and launch access** is available and editable, turn it on to
-copy your Preview choices to Launch when you save. Sync runs when you save;
-it doesn't continuously update Launch access. Turning optional Sync off and
-saving keeps the latest saved Launch choices unless you also edit them. You
-can edit and save Launch choices separately with Sync off.
+1. Open **Admin Console** > **Workspace settings** > **Models**.
+2. Select the workspace default or the role you want to configure.
+3. Where you can edit both settings, choose **Preview** and **Launch** access
+   for the model. If you want different settings, turn off **Sync preview and
+   launch access** before editing **Launch**.
+4. Select **Save changes**.
+
+When available, **Sync preview and launch access** copies your Preview
+choices to Launch each time you save with sync on. Turning sync off and
+saving keeps your last saved Launch choices unless you edit them.
 
 After a successful save, reopen the access settings to verify the saved choices.
 If the page reports that it couldn't save all changes, some changes may
@@ -61087,10 +61244,10 @@ doesn't override workspace controls.
 
 #### GPT-6.1 Sol in Enterprise
 
-GPT-6.1 Sol has its own planned rollout. The plan keeps it off by default in
-Enterprise and Edu until an administrator enables it.
+GPT-6.1 Sol is off by default in Enterprise and Edu until an administrator
+enables it.
 Check your [workspace model settings](https://help.openai.com/en/articles/8411955)
-and the [Codex model rollout](./models.md#gpt-61-sol) before changing a
+and [model availability](./pricing.md#feature-availability) before changing a
 workspace default. Choosing a model in local configuration doesn't grant access.
 
 #### GPT-6 Astra in Enterprise
@@ -61118,13 +61275,12 @@ model or changing local configuration doesn't grant access by itself.
 
 #### Prepare for the GPT-5.5 retirement
 
-GPT-5.5 retires from Codex with ChatGPT sign-in on October 14, 2026, at noon
+GPT-5.5 retired from Codex with ChatGPT sign-in on October 14, 2026, at noon
 PDT (19:00 UTC). The OpenAI API and Codex sessions authenticated with an API
 key aren't affected.
 
-Review Codex workspace defaults and choose an available replacement. Choose
-`gpt-6.1-sol` (GPT-6.1 Sol) once an administrator has enabled it for the
-affected users. Replace `gpt-5.5` in workspace defaults,
+For Codex workspace defaults, choose GPT-6.2 Sol (`gpt-6.2-sol`) if an
+administrator has enabled it for the affected users. Replace `gpt-5.5` in workspace defaults,
 saved model settings, managed configurations, custom agents, and scheduled
 tasks. Check scripts and commands that explicitly select `gpt-5.5` too.
 

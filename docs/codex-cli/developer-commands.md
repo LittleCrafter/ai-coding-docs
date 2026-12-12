@@ -607,7 +607,7 @@ The picker shows the models available to your account and workspace. See
 
 1. Start Codex and open the composer.
 2. Type `/model` and press Enter.
-3. Choose a model from the list. For a complex debugging task, select GPT-6.2 Astra. For everyday coding, select GPT-6.2 Sol.
+3. Choose a model from the list. For a complex debugging task, select GPT-6.3 Astra. For everyday coding, select GPT-6.2 Sol.
 
 Expected: Codex confirms the new model in the transcript. Run `/status` to verify the change.
 

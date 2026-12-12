@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 216
-- **Version:** 0.177.1
-- **Last updated:** 2026-12-11T18:46:48Z
+- **Pages mirrored:** 217
+- **Version:** 0.177.3
+- **Last updated:** 2026-12-12T10:49:36Z
 - **Official docs:** https://github.com/openai/codex
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -316,6 +316,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Text your dot | [whats-new/dots-october-28-2026.md](./whats-new/dots-october-28-2026.md) | [source](<https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026>) |
 | Create your dot in the ChatGPT mobile app | [whats-new/dots-october-9-2026.md](./whats-new/dots-october-9-2026.md) | [source](<https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026>) |
 | GPT-6.2 | [whats-new/gpt-62-astra-sol.md](./whats-new/gpt-62-astra-sol.md) | [source](<https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol>) |
+| GPT-6.3 Astra | [whats-new/gpt-63-astra.md](./whats-new/gpt-63-astra.md) | [source](<https://learn.chatgpt.com/docs/whats-new/gpt-63-astra>) |
 | November 2–6, 2026 | [whats-new/november-2-6-2026.md](./whats-new/november-2-6-2026.md) | [source](<https://learn.chatgpt.com/docs/whats-new/november-2-6-2026>) |
 | October 26–30, 2026 | [whats-new/october-26-30-2026.md](./whats-new/october-26-30-2026.md) | [source](<https://learn.chatgpt.com/docs/whats-new/october-26-30-2026>) |
 | October 5–9, 2026 | [whats-new/october-5-9-2026.md](./whats-new/october-5-9-2026.md) | [source](<https://learn.chatgpt.com/docs/whats-new/october-5-9-2026>) |

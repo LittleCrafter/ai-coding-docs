@@ -37,7 +37,8 @@ Power a few focused coding sessions each week.
 - Codex on the web, in the CLI, in the IDE extension, and on iOS
 - Cloud-based integrations like automatic code review and Slack
   integration
-- GPT-6.1 Sol and GPT-6 Luna
+- [Model options](#feature-availability) include GPT-6.3 Astra,
+  GPT-6.2 Sol, and GPT-6 Luna
 - Flexibly extend usage with [ChatGPT credits](#credits-overview)
 - Other [ChatGPT features](https://chatgpt.com/pricing) as part of the
   Plus plan
@@ -118,8 +119,8 @@ Tasks that look similar can consume different amounts of your allowance. Model
 choice, context, reasoning, tool use, retrieval, and caching all affect usage,
 so prompt length alone isn't a reliable estimate.
 
-For model guidance, see [GPT-6.1 Sol](./models.md#gpt-61-sol),
-[GPT-6.2 Sol](./models.md#app-gpt-62-sol), and [Models](./models.md).
+Compare [GPT-6.3 Astra](./models.md#app-gpt-63-astra) and
+[GPT-6.2 Sol](./models.md#app-gpt-62-sol), or see [all models](./models.md).
 
 The estimates below show local messages per five-hour period for Plus and
 Standard Business. Pro plans currently have no five-hour limit. Cloud tasks
@@ -130,6 +131,7 @@ and reset times.
 
 | Model | Plus | Standard Business |
 | --- | :---: | :---: |
+| GPT-6.3 Astra | 18-150 | 18-150 |
 | GPT-6.2 Astra | 6-50 | 6-50 |
 | GPT-6.2 Sol | 17-180 | 17-180 |
 | GPT-6 Astra | 5-45 | 5-45 |
@@ -139,7 +141,7 @@ and reset times.
 | GPT-6 Luna | 350-3,000 | 350-3,000 |
 | Local messages and cloud chats share your plan's usage allowance. Weekly limits may also apply. |  |  |
 | Enterprise/Edu users with flexible pricing have no fixed rate limits. Usage scales with [credits](#credits-overview). |  |  |
-| Enterprise and Edu plans without flexible pricing have the same per-seat usage limits as Plus for most features. |  |  |
+| Enterprise and Edu plans without flexible pricing have the same per-seat usage limits as Plus for most features. GPT-6.3 Astra usage limits differ on these plans. |  |  |
 
 Usage limits are shared with other agentic features once pricing for those
 features is effective. This currently includes [ChatGPT for
@@ -156,8 +158,11 @@ usage.
 
 Fast
 
+On ChatGPT Business, Fast uses the Standard rate through December 31, 2026.
+
 | Model                                                                                                                                                           | Included usage | Credits / PAYG |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | -------------- |
+| GPT-6.3 Astra                                                                                                                                                   | 2x             | 2x             |
 | GPT-6.2 Astra<br />GPT-6.2 Sol                                                    | 2x             | 2x             |
 | GPT-6.1 Sol<br />GPT-6.1 Terra                                                    | 2.5x           | 2x             |
 | GPT-6 Astra<br />GPT-6 Sol<br />GPT-6 Luna | 2.5x           | 2x             |
@@ -196,6 +201,10 @@ The rates below are for Standard speed, quoted in credits per million input
 tokens, cached input tokens, and output tokens. [Learn more about
 tokens](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them).
 
+With GPT-6.3 Astra, audio and video use input tokens. For video, sampled frames
+count as image input. Any audio processed counts as 20 input tokens per second.
+There’s no separate video fee.
+
 Codex credit billing has no separate cache-write charge. API-key usage follows
 [API pricing](https://developers.openai.com/api/docs/pricing).
 
@@ -223,6 +232,12 @@ sales](https://chatgpt.com/contact-sales?utm_internal_source=openai_developers_c
       </tr>
     </thead>
     <tbody>
+      <tr>
+        <td>GPT-6.3 Astra</td>
+        <td style="text-align:center">200 credits</td>
+        <td style="text-align:center">10 credits</td>
+        <td style="text-align:center">1,000 credits</td>
+      </tr>
       <tr>
         <td>GPT-6.2 Astra</td>
         <td style="text-align:center">200 credits</td>
@@ -334,10 +349,11 @@ sales](https://chatgpt.com/contact-sales?utm_internal_source=openai_developers_c
       </tr>
       <tr>
         <td colspan="4" style="text-align:center">
-          For USD usage-based billing, GPT-6.2 Astra at Standard speed costs $8
-          per million input tokens, $0.40 per million cached input tokens, and
-          $40 per million output tokens. GPT-6.2 Sol costs $2, $0.10, and $10
-          per million input, cached input, and output tokens, respectively. See
+          For USD usage-based billing at Standard speed, GPT-6.3 Astra and
+          GPT-6.2 Astra each cost $8 per million input tokens, $0.40 per million
+          cached input tokens, and $40 per million output tokens. GPT-6.2 Sol
+          costs $2, $0.10, and $10 per million input, cached input, and output
+          tokens, respectively. See
           [Speed](./agent-configuration/speed.md) for availability
           and billing details.
         </td>
@@ -478,15 +494,13 @@ efficiently](./prompting.md#use-work-efficiently).
 
 ## Feature availability
 
-GPT-6.2 Astra and GPT-6.2 Sol are available on Plus, Pro, Business, Enterprise,
-and Edu in ChatGPT Work on web, mobile, and desktop, and in the Codex app and CLI.
-Both models are off by default in Enterprise and Edu workspaces. An administrator
-must enable them in the [workspace model settings](./enterprise/workspace-model-availability.md#gpt-62-astra-and-gpt-62-sol-in-enterprise-and-edu).
+GPT-6.3 Astra and GPT-6.2 Sol are available on Plus, Pro, Business, Enterprise,
+and Edu in ChatGPT Work on the web, mobile, and desktop, and in the Codex app
+and CLI. As GPT-6.3 Astra rolls out, check the model picker or use `/model` in
+the Codex CLI to see which models you can use.
 
-In ChatGPT, GPT-6.1 Sol is available in Work and Codex, not Chat. For Enterprise
-and Edu, the model is off by default until an administrator enables it. Using
-it in ChatGPT Work or Codex also requires access to the respective surface.
-API-key access follows API model availability.
+In managed workspaces, access depends on [workspace model settings](./enterprise/workspace-model-availability.md).
+API-key access follows [API model availability](https://developers.openai.com/api/docs/models).
 
 [GPT-6.1 Terra](./models.md#app-gpt-61-terra) is available in Work and Codex on
 Plus, Pro, Business, Enterprise, and Edu plans. It does not support
@@ -510,8 +524,7 @@ administrator controls. Overall Work and Codex plan limits are unchanged.
 
 | Feature | ChatGPT Plus | ChatGPT Pro | ChatGPT Business | Enterprise / Education | API Key |
 | --- | --- | --- | --- | --- | --- |
-| [GPT-6.2 Astra and GPT-6.2 Sol](./models.md) | Yes | Yes | Yes | Yes | Yes |
-| [GPT-6.1 Sol](./models.md#gpt-61-sol) | Yes | Yes | Yes | Yes | Yes |
+| [GPT-6.3 Astra and GPT-6.2 Sol](./models.md) | Yes | Yes | Yes | Yes | Yes |
 | [GPT-6.1 Terra](./models.md) | Yes | Yes | Yes | Yes | Yes |
 | [GPT-6 Sol and Luna](./models.md) | Yes | Yes | Yes | Yes | Yes |
 | [Fast mode](./agent-configuration/speed.md) | Yes | Yes | Yes | Yes | Yes |

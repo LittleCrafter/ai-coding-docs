@@ -1342,10 +1342,10 @@ startup, they override the user's local `config.toml` and any CLI `--config`
 overrides. Users can still change those settings during the current run, and the
 defaults apply again the next time the client starts.
 
-GPT-5.5 retires from Codex with ChatGPT sign-in on October 14, 2026, at noon
+GPT-5.5 retired from Codex with ChatGPT sign-in on October 14, 2026, at noon
 PDT (19:00 UTC). If a managed default, macOS MDM profile, or saved
 configuration pins `gpt-5.5` for those users, replace it with an available
-model. Choose `gpt-6.1-sol` once an administrator has enabled it for the
+model. Choose `gpt-6.2-sol` once an administrator has enabled it for the
 affected users. The OpenAI API and Codex sessions authenticated with an API
 key aren't affected. See [workspace model availability](./workspace-model-availability.md#prepare-for-the-gpt-55-retirement).
 
