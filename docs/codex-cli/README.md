@@ -3,8 +3,8 @@
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
 - **Pages mirrored:** 217
-- **Version:** 0.177.3
-- **Last updated:** 2026-12-12T10:49:36Z
+- **Version:** 0.177.4
+- **Last updated:** 2026-12-13T03:24:43Z
 - **Official docs:** https://github.com/openai/codex
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 

@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
-  "version": "0.177.3",
-  "last_updated": "2026-12-12T10:49:36Z",
+  "version": "0.177.4",
+  "last_updated": "2026-12-13T03:24:43Z",
   "files": {
     "CLA": {
       "slug": "CLA",
@@ -2175,8 +2175,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-12T10:49:36Z",
-    "fetch_duration_seconds": 75.696,
+    "last_fetch_completed": "2026-12-13T03:24:43Z",
+    "fetch_duration_seconds": 75.688,
     "total_pages_discovered": 217,
     "pages_fetched_successfully": 217,
     "pages_failed": 0,
