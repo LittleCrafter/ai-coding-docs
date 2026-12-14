@@ -2,6 +2,10 @@
 
 Available on: Antigravity CLI
 
+Removed from Antigravity CLI
+
+The `/codesearch` command (and its aliases `/cs` and `/search`) has been removed from Antigravity CLI. It is no longer listed in `/help` or `/` autocomplete, and running it prints `The code search feature has been removed.` Ask the agent directly to search your workspace instead. The sections below remain as reference for older CLI versions.
+
 Interactively search the code in your workspace from inside the TUI, without leaving your session or interrupting the agent.
 
 ## Overview

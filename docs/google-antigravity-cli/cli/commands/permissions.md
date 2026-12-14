@@ -8,7 +8,7 @@ Manage your fine-grained agent permission rules interactively within the TUI.
 
 Antigravity CLI uses a fine-grained permissions engine to secure your workstation. While you can configure these rules manually in your settings file, the `/permissions` command opens an interactive **Permissions Manager** TUI panel to view, add, edit, and delete rules live.
 
-For details on how the permission engine works, supported actions, and manual configuration, refer to the conceptual **[Permissions guide](https://antigravity.google/docs/cli/permissions)**.
+For details on how the permission engine works, supported actions, and manual configuration, refer to the conceptual **[Permissions guide](https://antigravity.google/docs/permissions?tab=cli)**.
 
 ## Managing permissions interactively
 
@@ -101,6 +101,6 @@ To remove a rule and revert to prompting for those actions, follow these steps:
 
 Explore the following guides to learn more about security and permissions:
 
-*   **[Permissions guide](https://antigravity.google/docs/cli/permissions)**: Learn about the security model, action types, and wildcard matching.
-*   **[Sandbox and security](https://antigravity.google/docs/cli/sandbox)**: Configure the native OS container for running commands.
+*   **[Permissions guide](https://antigravity.google/docs/permissions?tab=cli)**: Learn about the security model, action types, and wildcard matching.
+*   **[Sandbox and security](https://antigravity.google/docs/sandbox?tab=cli)**: Configure the native OS container for running commands.
 *   **[CLI reference](../reference.md)**: View all available slash commands and keybindings.

@@ -64,4 +64,4 @@ To keep your active model’s remaining quota and reset countdown visible in the
 Explore the following guides to learn more about CLI commands and settings:
 
 *   **[CLI reference](../reference.md)**: View all available slash commands and keybindings.
-*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/cli/settings)**: Configure your default models and credit usage preferences.
+*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/settings?tab=cli)**: Configure your default models and credit usage preferences.

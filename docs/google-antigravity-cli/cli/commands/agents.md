@@ -8,8 +8,8 @@ Browse, select, and switch between custom agents, or monitor active and complete
 
 Make sure you meet the following prerequisites:
 
-*   [Install Antigravity CLI](https://antigravity.google/docs/cli/install).
-*   Understand the [asynchronous execution model](https://antigravity.google/docs/cli/subagents).
+*   [Install Antigravity CLI](https://antigravity.google/docs/install?tab=cli).
+*   Understand the [asynchronous execution model](https://antigravity.google/docs/subagents?tab=cli).
 
 ## Overview
 
@@ -20,7 +20,7 @@ The `/agents` command opens the interactive **Agent Manager** panel. This interf
 
 Note
 
-**Subagent specification**: For complete details on subagent lifecycle states, inter-agent communication, and custom Markdown agent specifications (`.md`), refer to the [Antigravity App subagents documentation](https://antigravity.google/docs/subagents) and [CLI subagents guide](https://antigravity.google/docs/cli/subagents).
+**Subagent specification**: For complete details on subagent lifecycle states, inter-agent communication, and custom Markdown agent specifications (`.md`), refer to the [Antigravity App subagents documentation](https://antigravity.google/docs/subagents) and [CLI subagents guide](https://antigravity.google/docs/subagents?tab=cli).
 
 To open the panel inside the TUI, type `/agents` and press Enter:
 
@@ -35,6 +35,8 @@ To open the panel inside the TUI, type `/agents` and press Enter:
 ## Custom agent selection and discovery
 
 Antigravity CLI supports loading custom agent definitions with specialized system instructions and tool permissions. The **Available Agents** section lists all agents currently available to your session.
+
+The CLI scans `.agents/agents/` and `~/.gemini/config/agents/` one level deep for `<name>.md` and `<name>/agent.md` files. To load custom agents from other folders or deeper subdirectories, register them in `.agents/agents.json` or `~/.gemini/config/agents.json` (see [Customization discovery](https://antigravity.google/docs/customization-discovery?tab=cli#discovery-manifests)).
 
 ### Switching between agents
 
@@ -71,7 +73,7 @@ You are an expert code reviewer. Analyze diffs carefully and verify edge cases.
 EOF
 ```
 
-When you reopen `/agents`, the CLI automatically discovers `code-reviewer` and lists it under **Available Agents**. If you need an agent scoped strictly to a single project repository, place it inside that workspace’s `.agents/agents/` directory (for example, `/home/user/projects/my-app/.agents/agents/code-reviewer/agent.md`). You can also package and distribute custom agents inside [plugins](https://antigravity.google/docs/cli/plugins).
+When you reopen `/agents`, the CLI automatically discovers `code-reviewer` and lists it under **Available Agents**. If you need an agent scoped strictly to a single project repository, place it inside that workspace’s `.agents/agents/` directory (for example, `/home/user/projects/my-app/.agents/agents/code-reviewer/agent.md`). You can also package and distribute custom agents inside [plugins](https://antigravity.google/docs/plugins?tab=cli).
 
 * * *
 
@@ -102,6 +104,10 @@ If a background subagent loops or runs longer than needed, you can terminate it 
 
 If a subagent attempts a protected operation (such as modifying a file or running a shell command in a sandboxed environment), the authorization prompt displays inline in the `/agents` panel. You can press A to approve or D to deny directly from the list.
 
+Tip
+
+**Direct subagent messaging**: To steer any running or finished subagent from the main prompt box, start your prompt with `@` followed by the subagent’s name and your message (for example, `@research:Codebase-Researcher Also check the tests.`). Refer to [Mentions and quoting](https://antigravity.google/docs/at-mentions?tab=cli).
+
 * * *
 
 ## Panel keybindings reference
@@ -131,6 +137,6 @@ When focused inside the `/agents` panel, the following keyboard shortcuts apply:
 
 Explore the following guides to learn more about subagents and permissions:
 
-*   **[Background tasks and subagents](https://antigravity.google/docs/cli/subagents)**: Learn more about the multi-threaded asynchronous execution architecture.
-*   **[Plugins and skills](https://antigravity.google/docs/cli/plugins)**: Discover how to bundle custom agents, skills, and MCP configurations into shareable plugins.
-*   **[Permissions and sandbox](https://antigravity.google/docs/cli/sandbox)**: Configure security guardrails and approval rules for background subagents.
+*   **[Background tasks and subagents](https://antigravity.google/docs/subagents?tab=cli)**: Learn more about the multi-threaded asynchronous execution architecture.
+*   **[Plugins and skills](https://antigravity.google/docs/plugins?tab=cli)**: Discover how to bundle custom agents, skills, and MCP configurations into shareable plugins.
+*   **[Permissions and sandbox](https://antigravity.google/docs/sandbox?tab=cli)**: Configure security guardrails and approval rules for background subagents.

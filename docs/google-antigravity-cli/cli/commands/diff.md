@@ -143,6 +143,6 @@ Highlight any commit and press Enter to list the files it changed in the **All C
 Explore the following guides to learn more about CLI customization and conversation management:
 
 *   **[Review changes](https://antigravity.google/docs/review-changes?tab=cli)**: Compare `/diff` with the Review pane in the Antigravity App.
-*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/cli/settings)**: Customize your TUI theme, alt-screen preferences, and keybindings.
+*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/settings?tab=cli)**: Customize your TUI theme, alt-screen preferences, and keybindings.
 *   **[Conversations](../conversations.md)**: Learn how to manage, fork, and rewind conversation threads.
 *   **[CLI reference](../reference.md)**: Quick reference for all slash commands and default shortcuts.

@@ -16,11 +16,11 @@ The status line is positioned at the bottom of the TUI prompt panel. It provides
 
 Without writing a custom script, you can opt in to live usage indicators around the prompt using the **Usage Indicators** setting in `/config` (stored as `usageIndicators` in `~/.gemini/antigravity-cli/settings.json`, off by default).
 
-In `/config`, select **Usage Indicators**, toggle any combination of checkboxes with Space, and press Enter to save (uncheck all items or set `"usageIndicators": []` to turn them off):
+In `/config`, select **Usage Indicators**, toggle checkboxes with Space to preview them live around the prompt, and press Enter to save (press Esc to cancel and clear the preview, or uncheck all items / set `"usageIndicators": []` to turn them off):
 
 | Option | `settings.json` value | Location and example |
 | --- | --- | --- |
-| **Context window** | `context` | Right side of the bottom prompt divider (for example, `ctx 420k/1M`). Remains visible even when a custom `statusLine` command is configured. |
+| **Context window** | `context` | Right side of the bottom prompt divider as a rounded percentage aligned with the model’s auto-compaction ceiling (for example, `ctx 42%`). Remains visible even when a custom `statusLine` command is configured. |
 | **Model quota** | `quota` | Built-in status line after the active model (for example, `▇ 82%`). |
 | **Quota reset time** | `reset` | Built-in status line after the active model (for example, `▇ 82%(3h)` alongside quota, or `resets 3h` standalone). |
 

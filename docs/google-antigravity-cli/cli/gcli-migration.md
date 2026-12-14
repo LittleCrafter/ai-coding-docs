@@ -101,6 +101,6 @@ When manually migrating remote WebSocket or SSE server definitions, update the U
 Begin configuring your new visual parameters and troubleshooting any setup anomalies, or explore other migration guides:
 
 *   **[Migrate from Claude Code](https://antigravity.google/docs/migration/claude-code)**, **[Codex](https://antigravity.google/docs/migration/codex)**, or **[Cursor](https://antigravity.google/docs/migration/cursor)**: Use the built-in `/migrate-agent-settings` skill in the Antigravity App to bring over MCP servers, skills, rules, and instructions into one reversible plugin.
-*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/cli/settings)**: Customize keyboard hotkeys, themes, and screen buffers.
+*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/settings?tab=cli)**: Customize keyboard hotkeys, themes, and screen buffers.
 *   **[Troubleshooting](./troubleshooting.md)**: Learn how to resolve authentication lockouts or path issues.
 *   **[CLI reference](./reference.md)**: Access standard parameter lists and slash command mappings.

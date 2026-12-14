@@ -5,11 +5,11 @@ Auto-generated mirror of documentation for several AI coding tools/CLIs.
 
 | Source | Version | Pages | Last updated | Whats-new |
 | --- | :---: | ---: | --- | :---: |
-| [Google Antigravity CLI](./google-antigravity-cli/) | 1.2.0 | 28 | 2026-12-12T10:46:49Z | yes |
+| [Google Antigravity CLI](./google-antigravity-cli/) | 1.2.0 | 28 | 2026-12-14T09:12:52Z | yes |
 | [Claude Code](./claude-code/) | 2.1.346 | 227 | 2026-12-12T10:48:19Z | no |
 | [Codex CLI](./codex-cli/) | 0.177.4 | 217 | 2026-12-13T03:24:43Z | no |
 | [DeepSeek API](./deepseek-api/) | — | 70 | 2026-11-27T15:42:45Z | no |
-| [Kimi Code](./kimi-code/) | 1.7.0 | 32 | 2026-12-11T18:47:26Z | no |
+| [Kimi Code](./kimi-code/) | 1.7.0 | 32 | 2026-12-14T09:16:31Z | no |
 | [OpenCode](./opencode/) | 1.19.5 | 33 | 2026-11-07T09:22:38Z | no |
 
 Each subfolder has its own `README.md` index and `manifest.json`.

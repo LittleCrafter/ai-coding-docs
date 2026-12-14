@@ -191,6 +191,6 @@ Try any of the following steps to resolve the updater lock:
 Access the quick reference sheets or configure advanced permissions:
 
 *   **[CLI reference](./reference.md)**: Reference tables listing all slash commands and visual settings keys.
-*   **[Permissions](https://antigravity.google/docs/cli/permissions)**: Configure fine-grained allowed and denied action policies.
-*   **[Sandbox](https://antigravity.google/docs/cli/sandbox)**: Enforce OS-level container isolation boundaries.
-*   **[Plugins and skills](https://antigravity.google/docs/cli/plugins)**: Create your own custom skills.
+*   **[Permissions](https://antigravity.google/docs/permissions?tab=cli)**: Configure fine-grained allowed and denied action policies.
+*   **[Sandbox](https://antigravity.google/docs/sandbox?tab=cli)**: Enforce OS-level container isolation boundaries.
+*   **[Plugins and skills](https://antigravity.google/docs/plugins?tab=cli)**: Create your own custom skills.

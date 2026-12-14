@@ -18,7 +18,7 @@ To inspect your current context window usage, run the following command:
 
 Tip
 
-To keep live context window usage (for example, `ctx 25.4k/1M`) visible on the bottom prompt divider without opening `/context`, enable **Context window** under **Usage Indicators** in `/config`. Refer to [Built-in usage indicators](../statusline.md#built-in-usage-indicators).
+To keep live context window usage as a rounded percentage aligned with the model’s auto-compaction ceiling (for example, `ctx 42%`) visible on the bottom prompt divider without opening `/context`, enable **Context window** under **Usage Indicators** in `/config`. Refer to [Built-in usage indicators](../statusline.md#built-in-usage-indicators).
 
 ## Understand the context breakdown
 

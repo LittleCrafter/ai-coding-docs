@@ -162,4 +162,4 @@ Explore the following guides to learn more about managing sessions and settings:
 
 *   **[Managing conversations](../conversations.md)**: Learn about workspace scoping, branching with `/fork`, and listing, cleaning, or compacting saved conversations with `agy conversations`.
 *   **[CLI reference](../reference.md)**: View all available slash commands and default keybindings.
-*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/cli/settings)**: Configure rendering modes and customize keyboard shortcuts.
+*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/settings?tab=cli)**: Configure rendering modes and customize keyboard shortcuts.

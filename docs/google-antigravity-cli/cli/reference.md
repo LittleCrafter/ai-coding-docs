@@ -20,11 +20,12 @@ Type `/` inside the prompt box to open the typeahead command selection menu.
 | **[`/btw`](https://antigravity.google/docs/commands/btw) `<query>`** | Utilities | — | Ask a [side question in the background](https://antigravity.google/docs/commands/btw) without interrupting the main conversation. |
 | **[`/changelog`](./commands/changelog.md)** | Utilities | — | Open the [interactive release notes viewer](./commands/changelog.md) or print CLI changes in headless mode. |
 | **`/clear`** | Utilities | `/new` | Clear the terminal and reset active conversation contexts. |
-| **[`/codesearch`](./commands/codesearch.md) `<query>`** | Utilities | `/cs`, `/search` | Open the [interactive Code Search panel](./commands/codesearch.md) to search code across the workspace. |
+| **[`/codesearch`](./commands/codesearch.md)** | Utilities | `/cs`, `/search` | Removed from Antigravity CLI. Typing `/codesearch`, `/cs`, or `/search` prints a removal notice and no longer opens a search panel. |
 | **[`/compact`](https://antigravity.google/docs/commands/compact) `[message]`** | Conversations | — | Summarize the conversation so far into a [compaction checkpoint](https://antigravity.google/docs/commands/compact) to free up context, and optionally continue with `<message>`. |
 | **`/config`** | Configurations | `/settings` | Open the interactive Settings Editor overlay. |
 | **[`/context`](./commands/context.md)** | Utilities | — | Open the [context usage visualization panel](./commands/context.md). |
 | **`/copy [n|btw]`** | Utilities | — | Copy the last agent response, the n-th most recent response, or the latest [`/btw`](https://antigravity.google/docs/commands/btw) answer. |
+| **`/credentials [list|delete <credential-id>]`** | Account | `/creds` | Manage cloud credentials and secrets in [Remote Agents](https://antigravity.google/docs/remote-agents?tab=cli) sessions. Run without arguments to add or rotate secrets with masked input. |
 | **[`/credits`](./commands/credits.md)** | Account | — | View remaining AI credits and purchase links. |
 | **[`/diff`](./commands/diff.md)** | Utilities | — | Open the [interactive diff viewer](./commands/diff.md) to view changes, turns, and commits. |
 | **[`/effort`](./commands/effort.md) `[level]`** | Configurations | — | Set or inspect the active model’s [reasoning effort level](./commands/effort.md) (`low` through `max`, depending on the model). |
@@ -39,11 +40,13 @@ Type `/` inside the prompt box to open the typeahead command selection menu.
 | **[`/learn`](https://antigravity.google/docs/commands/learn)** `[instruction]` | Tools & Tasks | — | Capture session corrections as persistent [rules or skills](https://antigravity.google/docs/commands/learn) through a reviewable proposal. |
 | **`/logout`** | Account | — | Disconnect your profile and purge authentication tokens from the secure keyring. |
 | **`/mcp`** | Tools & Tasks | — | Open the Model Context Protocol (MCP) server manager. |
+| **`/migrate-agent-settings`** | Configurations | — | Discover and migrate MCP servers, skills, slash commands, subagents, and instruction files from Claude Code, Codex, Cursor, and Gemini CLI into one Antigravity plugin. |
 | **`/model`** | Configurations | — | Choose your preferred reasoning model (persists across sessions). To run a single prompt on another model without changing your default, use `/model <model> <prompt>`. |
 | **`/open <path>`** | Utilities | — | Force the path to open inside your default system editor. |
 | **[`/permissions`](./commands/permissions.md)** | Configurations | — | Open the interactive tool permissions manager panel. |
 | **[`/plan`](https://antigravity.google/docs/plan)** `[task]` | Planning | — | Explore the codebase, clarify requirements, and draft a reviewable [Implementation Plan](https://antigravity.google/docs/implementation-plan). |
 | **[`/plugin`](https://antigravity.google/docs/plugins?tab=cli)** | Tools & Tasks | `/plugins` | Open the interactive [Plugins Manager](https://antigravity.google/docs/marketplace?tab=cli) or run inline `install`, `uninstall`, `enable`, `disable`, and `list` commands. |
+| **`/projects`** | Conversations | — | Create and edit local projects, or cloud projects during [Remote Agents](https://antigravity.google/docs/remote-agents?tab=cli) sessions. |
 | **`/rename <name>`** | Conversations | — | Rename the current session thread. |
 | **[`/remote-control`](https://antigravity.google/docs/remote-control?tab=cli#interactive-mode) `[on/off]`** | Utilities | — | Toggle Remote Control for the active terminal session. |
 | **[`/resume`](./commands/resume.md)** | Conversations | `/switch`, `/conversation` | Open the [conversation picker overlay](./commands/resume.md) to select and load previous threads. |
@@ -55,13 +58,14 @@ Type `/` inside the prompt box to open the typeahead command selection menu.
 | **[`/swarm`](https://antigravity.google/docs/swarm)** `<task>` | Reasoning | — | Run a [swarm](https://antigravity.google/docs/swarm) of named workers and a verifier that coordinate on a shared message board. |
 | **[`/swarm board`](https://antigravity.google/docs/swarm#live-board)** | Reasoning | — | Open the [live swarm board](https://antigravity.google/docs/swarm#live-board) full screen (Alt+S). |
 | **[`/teamwork`](https://antigravity.google/docs/teamwork)** `<task>` | Reasoning | — | Launch [collaborative multi-agent teams](https://antigravity.google/docs/teamwork) for long-horizon projects (paid plans). |
+| **`/thinking [on|off]`** | Configurations | — | Toggle streaming the model’s full thinking in the transcript while it thinks and keeping it expanded when done (saved as `showThinking` in `settings.json`). |
 | **[`/title`](./commands/title.md) `[on/off]`** | Configurations | — | Toggle or set terminal window title updates. |
 | **[`/usage`](./commands/usage.md)** | Utilities | `/quota` | Display model quota usage. |
 | **[`/voice`](./commands/voice.md)** | Utilities | — | Talk with the agent by voice (`/voice live`) or dictate a prompt (`/voice dictate`). `/record` always dictates. |
 
 ## Default keybindings
 
-The following tables list the keyboard shortcut commands mapping global, prompt, navigation, and approval operations.
+The following tables list the keyboard shortcut commands mapping global, prompt, navigation, and approval operations. On macOS, Ctrl shortcuts stay Ctrl, and Alt shortcuts use the Option key out of the box without changing terminal Option-as-Meta settings (set `AGY_CLI_MAC_OPTION_AS_ALT=0` to disable).
 
 ### Global controls
 
@@ -145,6 +149,7 @@ Pass startup flags when launching `agy` to configure the session or run non-inte
 | **`--print-timeout`** | `0s` | Optional time limit for print mode (`0` waits until the turn completes). |
 | **`--disable-slash-commands`** | `false` | Disable slash command and skill expansion in print mode. |
 | **`--sandbox`** | `false` | Run in a terminal sandbox with OS containment restrictions enabled (in `v1.4.4+`, no effect if the sandbox isn’t available on your machine). |
+| **`--settings`** | `""` | Override `settings.json` keys for this session only (never saved to disk). Pass an inline JSON object starting with `{` or a path to a JSON file. |
 | **`--dangerously-skip-permissions`** | `false` | Auto-approve all tool permission requests without prompting. |
 | **`--remote-control`** | `false` | Create a [Remote Control](https://antigravity.google/docs/remote-control?tab=cli) connection for the CLI session on startup. |
 | **`--remote-agent`** | `false` | Run the session’s conversations on [Remote Agents](https://antigravity.google/docs/remote-agents?tab=cli). With `--project`, they open in the remote project with that name or ID; otherwise, they open in this machine’s default remote project. |
@@ -164,6 +169,8 @@ Run standalone `agy <subcommand>` commands directly from your shell without star
 | **`agy conversations`** | [List, clean, and compact saved conversations](./conversations.md#listing-cleaning-and-compacting-saved-conversations) (`list`, `clean`, `compact`). |
 | **`agy help`** | Show help for subcommands. |
 | **`agy install`** | Configure environment paths and shell settings ([Installation](https://antigravity.google/docs/install?tab=cli)). |
+| **`agy login`** | Sign in to your account without starting the TUI. Supports `--no-browser` (print the sign-in URL and paste the authorization code) and `--status` (check authentication status and exit `0` if signed in or `1` otherwise). |
+| **`agy logout`** | Sign out and clear saved credentials from the keyring. |
 | **`agy mcp`** | Manage [MCP servers](https://antigravity.google/docs/mcp?tab=cli) (`add`, `remove`, `list`, `enable`, `disable`). |
 | **`agy mic-serve`** | Serve this machine’s microphone to an Antigravity CLI session on another host. |
 | **`agy models`** | List available [models](https://antigravity.google/docs/models). |
@@ -193,7 +200,7 @@ To get autocomplete and validation in editors such as VS Code, add `"$schema": "
 
 | Option Key Name | Value Type | System Default | Parameter Characteristics & Options |
 | --- | --- | --- | --- |
-| **`agentMode`** | string | `"auto"` where available (`v1.5.7+`), otherwise `""` (default mode) | Default startup [execution mode](./modes.md): `""` (standard `default` mode), `"accept-edits"` (auto-approve workspace file edits), `"auto"` (`v1.3.5+` on macOS and Linux, `v1.4.4+` on Windows; requires the terminal sandbox; auto-approves workspace edits, allows reading files outside the workspace without prompting in `v1.5.14+` while outside-workspace writes still prompt, runs commands in the terminal sandbox by default, and automatically checks any command that needs to run outside the sandbox so safe, reversible commands run without prompting while irreversible actions still prompt; not available for business or enterprise accounts; if it isn’t available, the CLI runs in `default` mode and `auto` is hidden from Shift + Tab and `/config`), or `"plan"` (research and outline steps before writing code). Can be overridden per session with `--mode`. |
+| **`agentMode`** | string | `"auto"` where available (`v1.5.7+`), otherwise `""` (default mode) | Default startup [execution mode](./modes.md): `""` (standard `default` mode), `"accept-edits"` (auto-approve workspace file edits), `"auto"` (`v1.3.5+` on macOS and Linux, `v1.4.4+` on Windows; requires the terminal sandbox; auto-approves workspace edits, allows reading files outside the workspace without prompting in `v1.5.14+`, automatically approves safe edits in other VCS repositories and non-replacing additions on safe non-hidden, non-system paths while other outside-workspace writes still prompt, runs commands in the terminal sandbox by default, and automatically checks any command that needs to run outside the sandbox so safe, reversible commands run without prompting while irreversible actions still prompt; not available for business or enterprise accounts; if it isn’t available, the CLI runs in `default` mode and `auto` is hidden from Shift + Tab and `/config`), or `"plan"` (research and outline steps before writing code). Can be overridden per session with `--mode`. |
 | **`colorScheme`** | string | `"terminal"` | Color theme: `"light"`, `"solarized light"`, `"colorblind-friendly light"`, `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, `"terminal"` (inherits native shell colors), or `"adaptive"` (`v1.5.23+`; switches between `lightColorScheme` and `darkColorScheme` when your terminal’s background changes between light and dark). |
 | **`lightColorScheme`** | string | `"light"` | The scheme `"adaptive"` uses on a light terminal background: `"light"`, `"solarized light"`, `"colorblind-friendly light"`, or `"terminal"` (`v1.5.23+`). Ignored by other color schemes. |
 | **`darkColorScheme`** | string | `"dark"` | The scheme `"adaptive"` uses on a dark terminal background: `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, or `"terminal"` (`v1.5.23+`). Ignored by other color schemes. |
@@ -206,13 +213,13 @@ To get autocomplete and validation in editors such as VS Code, add `"$schema": "
 | **`editor`** | string | `"auto"` | External editor for opening artifacts and files and for composing prompts (Ctrl + G): `"auto"` (uses `$EDITOR`, then falls back to `vim`, or to `edit` and `notepad` on Windows), `"vim"`, `"emacs"`, or any other editor command. |
 | **`editorMode`** | string | `"default"` | Prompt editing model: `"default"` (flat text editing) or `"vim"` (modal editing). Distinct from `editor`, which selects an external program. Refer to [Vim editor mode](./vim-editor-mode.md). |
 | **`vimInsertFirst`** | boolean | `false` | Starts Vim editing in Insert mode and makes a bare Enter submit. Requires `editorMode` set to `"vim"`. |
-| **`allowNonWorkspaceAccess`** | boolean | `false` | Lets the agent read and edit files outside your workspace folders, subject to `toolPermission`, `agentMode`, and your permission rules (in `auto` mode in `v1.5.14+`, reading outside-workspace files is already allowed by default, while creating or editing them still asks unless this setting is `true` or a `write_file` allow rule matches). |
+| **`allowNonWorkspaceAccess`** | boolean | `false` | Lets the agent read and edit files outside your workspace folders, subject to `toolPermission`, `agentMode`, and your permission rules (in `auto` mode in `v1.5.14+`, reading outside-workspace files is already allowed by default, and safe edits in other VCS repositories as well as non-replacing additions on safe non-hidden, non-system paths are automatically approved; other outside-workspace writes still ask unless this setting is `true` or a `write_file` allow rule matches). |
 | **`enableTerminalSandbox`** | boolean | `false` | Restricts all local execution commands launched by agents to OS containment rings (in `v1.4.4+`, no effect if the sandbox isn’t available on your machine). |
 | **`useG1Credits`** | boolean | `false` | Uses your AI credits for model requests after your plan’s quota runs out. Not available for business accounts. |
 | **`verbosity`** | string | `"medium"` | Visual verbosity level: `"high"` (renders every tool call, command, and thought in full), `"medium"` (groups related tool calls and thoughts into summaries while keeping commands and responses visible), or `"low"` (renders only responses and collapses tool activity into a token usage summary). |
 | **`runningLightSpeed`** | string | `"medium"` | Visual running light progress animation speed: `"fast"`, `"medium"`, `"slow"`, or `"off"`. |
 | **`copyOnSelect`** | boolean | `true` | In alt-screen mode, copies text to the clipboard when you release a mouse selection. When `false`, the artifact viewer uses your terminal’s own text selection. |
-| **`usageIndicators`** | string\[\] | `[]` | Opt-in live usage indicators around the prompt (**Usage Indicators** in `/config`): `"context"` (context window usage on the bottom prompt divider, for example `ctx 420k/1M`), `"quota"` (active model’s remaining quota bar and percentage in the built-in status line), and `"reset"` (time until the active model’s quota resets in the built-in status line). |
+| **`usageIndicators`** | string\[\] | `[]` | Opt-in live usage indicators around the prompt (**Usage Indicators** in `/config`; toggle with Space for a live preview): `"context"` (context window usage as a rounded percentage aligned with the auto-compaction ceiling, for example `ctx 42%`, on the bottom prompt divider), `"quota"` (active model’s remaining quota bar and percentage in the built-in status line), and `"reset"` (time until the active model’s quota resets in the built-in status line). |
 | **`hideActiveItems`** | boolean | `false` | Hides the list of active subagents and background tasks below the prompt box (**Show Active Tasks** in `/config`). |
 | **`pickerGrouping`** | string | `"none"` | How the [`/resume`](./commands/resume.md) picker lists conversations: `"none"` (one list, most recent first) or `"grouped"` (grouped by workspace). |
 | **`queuedMessages`** | string | `"queue"` | What happens to a message you send while the agent is working: `"queue"` (held until the current turn ends) or `"send-immediately"` (sent into the current turn; the agent reads it after its current step). |
@@ -221,6 +228,7 @@ To get autocomplete and validation in editors such as VS Code, add `"$schema": "
 | **`historySize`** | integer | `2000` | Prompt history entries kept on disk, trimmed when the CLI exits: `-1` keeps every entry, and `0` clears the history. |
 | **`model`** | string | `""` | The model you chose with `/model`, saved by its label. |
 | **`modelProvider`** | string | `""` | `"gemini"` sends model requests directly to the Gemini API with the key in `GEMINI_API_KEY` ([Using a Gemini API key](https://antigravity.google/docs/install#using-a-gemini-api-key)). |
+| **`showThinking`** | boolean | `false` | Streams the model’s full thinking in the transcript while it thinks and keeps it expanded when done. Toggled with `/thinking [on|off]`. |
 | **`trustedWorkspaces`** | string\[\] | `[]` | Folders you chose to trust when the CLI asked. The CLI adds entries for you. |
 | **`useTerminalCursor`** | boolean | `false` | Uses your terminal’s own cursor shape instead of a block cursor. |
 | **`permissions`** | object | — | Allow, ask, and deny rules for the agent’s tools. Refer to [`permissions`](https://antigravity.google/docs/settings?tab=cli#permissions). |
@@ -229,8 +237,19 @@ To get autocomplete and validation in editors such as VS Code, add `"$schema": "
 | **`sandboxProxy`** | object | — | HTTP proxy for sandboxed terminal commands. Refer to [`sandboxProxy`](https://antigravity.google/docs/settings?tab=cli#sandboxproxy). |
 | **`customModelsConfig`** | object | — | Extra models for the Gemini API key setup. Refer to [`customModelsConfig` and `gcp`](https://antigravity.google/docs/settings?tab=cli#custommodelsconfig-and-gcp). |
 | **`gcp`** | object | — | Saved by the **Use a Google Cloud project** sign-in. Refer to [`customModelsConfig` and `gcp`](https://antigravity.google/docs/settings?tab=cli#custommodelsconfig-and-gcp). |
+| **`orchestrator`** | object | — | Model overrides (`planner` and `executor`) for Orchestrator mode. Refer to [`orchestrator`](https://antigravity.google/docs/settings?tab=cli#orchestrator). |
+| **`voice`** | object | — | Persistent [`/voice`](./commands/voice.md) preferences (`voiceMode`, `voice`, `fullDuplex`, `volume`, `playbackSpeed`). Also reads the legacy `live` key when `voice` is absent. Refer to [`voice`](https://antigravity.google/docs/settings?tab=cli#voice). |
 
 **Enable Telemetry** in `/config` has no `settings.json` key: the CLI saves that choice with your account.
+
+## Environment variables
+
+The following environment variables override terminal rendering behavior for Antigravity CLI:
+
+| Variable | Values | Description |
+| --- | --- | --- |
+| **`AGY_CLI_GRAPHICS`** | `kitty`, `iterm2`, `off`, `none`, `false`, `0` | Force an inline terminal graphics protocol or disable inline graphics (replaces `CLI_GRAPHICS`). Inside `tmux` 3.3+, set `AGY_CLI_GRAPHICS=kitty` with `set -g allow-passthrough on` to enable opt-in Kitty graphics passthrough. |
+| **`AGY_CLI_OSC94`** | `on`, `off` | Override auto-detection for [OSC 9;4 terminal progress bars](./statusline.md#terminal-progress-bar-osc-94). |
 
 ## Next steps
 

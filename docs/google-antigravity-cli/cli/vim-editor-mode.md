@@ -41,7 +41,7 @@ Set `editorMode` in your configuration profile:
 
 The CLI loads this file from `~/.gemini/antigravity-cli/settings.json` at startup. `editorMode` accepts `"default"` and `"vim"`. `vimInsertFirst` controls which mode each new prompt starts in and applies only when `editorMode` is `"vim"`; refer to [Start in insert mode](#start-in-insert-mode).
 
-> **Note:** `editorMode` is unrelated to the [`editor` setting](https://antigravity.google/docs/cli/settings). `editor` picks the external program that Ctrl + G launches, so setting `editor` to `"vim"` opens Vim in a separate window and does nothing to the prompt. `editorMode` is the one that controls modal editing inside the CLI prompt itself.
+> **Note:** `editorMode` is unrelated to the [`editor` setting](https://antigravity.google/docs/settings?tab=cli). `editor` picks the external program that Ctrl + G launches, so setting `editor` to `"vim"` opens Vim in a separate window and does nothing to the prompt. `editorMode` is the one that controls modal editing inside the CLI prompt itself.
 
 ## Switch between modes
 
@@ -296,10 +296,12 @@ echo "$input" | jq -r '.model.display_name'
 
 > **Note:** `vim.mode` reports `NORMAL`, unlike the built-in badge, which renders nothing in that mode. A script that prints every mode shows a `-- NORMAL --` badge the built-in line never displays.
 
+## Quick reference
+
 ## Next steps
 
 Explore the following guides to further customize your editing experience:
 
-*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/cli/settings)**: Configure the rest of your preferences and remap keys.
+*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/settings?tab=cli)**: Configure the rest of your preferences and remap keys.
 *   **[Status line customization](./statusline.md)**: Control what the status line reports alongside the Vim mode badge.
 *   **[CLI reference](./reference.md)**: Look up every configuration key and default keybinding.

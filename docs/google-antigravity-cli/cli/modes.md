@@ -8,7 +8,7 @@ Control whether Antigravity CLI pauses to ask before modifying files or executin
 
 Make sure you meet the following prerequisites:
 
-*   [Install Antigravity CLI](https://antigravity.google/docs/cli/install).
+*   [Install Antigravity CLI](https://antigravity.google/docs/install?tab=cli).
 *   Have an active project repository with source code to edit.
 
 ## Available modes
@@ -18,7 +18,7 @@ Each execution mode makes a different tradeoff between conversational autonomy a
 | Mode | Behavior | Best for |
 | --- | --- | --- |
 | `default` | Pauses for interactive diff review before modifying or creating files, and asks before running terminal commands. | Standard development, reviewing sensitive code changes, and careful refactoring. |
-| `auto` _(default where available)_ | Automatically approves workspace file edits, reads files outside the workspace without prompting (`v1.5.14+`; outside-workspace writes still prompt), runs terminal commands in the sandbox by default, and automatically evaluates commands outside the sandbox so safe, reversible commands run without prompting. Available in `v1.3.5+` on macOS and Linux and `v1.4.4+` on Windows; requires the terminal sandbox and a personal account. | Autonomous workflows where safe edits and commands proceed without interruption while irreversible actions still prompt for confirmation. |
+| `auto` _(default where available)_ | Automatically approves workspace file edits, reads files outside the workspace without prompting (`v1.5.14+`), automatically approves safe outside-workspace edits inside other version-controlled repositories and non-replacing additions on safe, non-hidden, non-system paths (while other outside-workspace writes still prompt), runs terminal commands in the sandbox by default, and automatically evaluates commands outside the sandbox so safe, reversible commands run without prompting. Available in `v1.3.5+` on macOS and Linux and `v1.4.4+` on Windows; requires the terminal sandbox and a personal account. | Autonomous workflows where safe edits and commands proceed without interruption while irreversible actions still prompt for confirmation. |
 | `accept-edits` | Automatically approves file creations and edits inside your workspace, but still asks before running terminal commands. | Iterating on trusted code when you still want to approve every shell command manually. |
 | `plan` | Prepends the `/plan` instruction prefix to analyze and outline steps before writing code. | Exploring unfamiliar architecture or designing complex multi-step features. |
 
@@ -103,7 +103,7 @@ agy --mode=auto
 When `auto` mode is active:
 
 *   **Workspace file edits**: File creations and modifications inside your active workspace are approved automatically, including pending writes from background subagents.
-*   **Outside-workspace file reads (`v1.5.14+`)**: Reading files outside your workspace is allowed without prompting, while creating or editing files outside your workspace still asks for approval (unless `allowNonWorkspaceAccess` is enabled or a `write_file` allow rule matches). Your `ask` and `deny` permission rules, protected configuration files such as `mcp_config.json`, other projects’ conversations, and organization policies requiring outside-workspace file review still apply.
+*   **Outside-workspace file access (`v1.5.14+`)**: Reading files outside your workspace is allowed without prompting. For outside-workspace writes, `auto` mode also automatically approves safe edits inside other version-controlled repositories and non-replacing additions on safe, non-hidden, non-system paths, while other outside-workspace writes still ask for approval (unless `allowNonWorkspaceAccess` is enabled or a `write_file` allow rule matches). Your `ask` and `deny` permission rules, protected configuration files such as `mcp_config.json`, other projects’ conversations, and organization policies requiring outside-workspace file review still apply.
 *   **Sandboxed execution by default**: Terminal commands run inside the native OS terminal sandbox (`sandbox-exec` on macOS, kernel namespaces on Linux, process security environments on Windows) by default.
 *   **Automatic safety evaluation for commands outside the sandbox**: Any command that needs to run outside the terminal sandbox is automatically evaluated before execution. Safe, reversible commands (such as workspace build, test, lint, and format commands) run automatically without asking for approval, while irreversible or high-risk actions still pause and prompt for your confirmation.
 
@@ -194,6 +194,6 @@ agy --mode=plan
 
 Explore the following guides to further customize your CLI workflow:
 
-*   **[Permissions](https://antigravity.google/docs/cli/permissions)**: Configure fine-grained tool approval rules and wildcard matching.
-*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/cli/settings)**: Customize configuration overrides and interactive preferences.
-*   **[Background tasks and subagents](https://antigravity.google/docs/cli/subagents)**: Manage parallel subagent execution and asynchronous task queues.
+*   **[Permissions](https://antigravity.google/docs/permissions?tab=cli)**: Configure fine-grained tool approval rules and wildcard matching.
+*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/settings?tab=cli)**: Customize configuration overrides and interactive preferences.
+*   **[Background tasks and subagents](https://antigravity.google/docs/subagents?tab=cli)**: Manage parallel subagent execution and asynchronous task queues.

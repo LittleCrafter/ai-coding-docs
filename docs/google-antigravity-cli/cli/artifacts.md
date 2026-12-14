@@ -171,5 +171,5 @@ Press Esc to close the detail viewer and return to the primary picker checklist.
 Configure settings preferences and review agent autonomy parameters:
 
 *   **[Managing conversations](./conversations.md)**: Resume prior sessions and fork branches.
-*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/cli/settings)**: Customize keyboard hotkeys and visual buffers.
-*   **[Permissions and sandbox](https://antigravity.google/docs/cli/sandbox)**: Configure security parameters and containment lists.
+*   **[Settings, rendering, and keybindings](https://antigravity.google/docs/settings?tab=cli)**: Customize keyboard hotkeys and visual buffers.
+*   **[Permissions and sandbox](https://antigravity.google/docs/sandbox?tab=cli)**: Configure security parameters and containment lists.
