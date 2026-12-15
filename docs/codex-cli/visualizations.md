@@ -23,7 +23,7 @@ preview reaches your account.
 
 **Surface: Web**
 
-In a supported Chat or ChatGPT Work chat, type `@` in the composer,
+In a supported ChatGPT chat, type `@` in the composer,
 start entering `Visualize`, and select **Visualize** under **Plugins**. Its
 description is **Create visualizations and interactive tools**. The composer
 adds a **Visualize** tag before your request.
@@ -34,7 +34,7 @@ You can also type `@Visualize` and select the matching suggestion.
 
 | Surface                     | Current availability                                                          |
 | --------------------------- | ----------------------------------------------------------------------------- |
-| ChatGPT on the web          | Available to supported accounts in Chat and ChatGPT Work                      |
+| ChatGPT on the web          | Available to supported accounts                                               |
 | ChatGPT desktop app         | Rolling out in preview                                                        |
 | ChatGPT mobile apps         | Rolling out to eligible accounts; composer controls can differ by app version |
 | Codex CLI and IDE extension | Visualization rendering isn't supported                                       |

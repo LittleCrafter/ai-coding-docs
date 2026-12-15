@@ -263,4 +263,4 @@ Before retrying a failed write or send, check the destination. The action may ha
 
 - [Plugin controls](./apps-and-connectors.md)
 
-- [ChatGPT Work cloud security](./chatgpt-work-cloud-security.md)
+- [ChatGPT cloud security](./chatgpt-work-cloud-security.md)

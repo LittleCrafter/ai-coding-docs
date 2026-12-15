@@ -27,7 +27,7 @@ the app running when a scheduled task needs local files.
 **Surface: Web**
 
 When scheduled tasks are enabled for your workspace, create them from Chat or
-ChatGPT Work on the web and manage their runs from **Scheduled**. Web tasks
+ChatGPT on the web and manage their runs from **Scheduled**. Web tasks
 can use uploaded context and connected tools, but they can't work directly in
 a folder on your computer.
 
@@ -172,7 +172,7 @@ checkout, keeping in mind that it can change files you are actively editing.
 In non-version-controlled projects, scheduled tasks run directly in the project
 directory. You can have the same scheduled task run on more than one project.
 
-Scheduled tasks created with ChatGPT Work on the web, or with ChatGPT Work or
+Scheduled tasks created with ChatGPT on the web, or with ChatGPT or
 Codex in the desktop app, can use plugins. Scheduled tasks can also use skills.
 To keep scheduled tasks maintainable and shareable across teams, use
 [skills](./build-skills.md) to define the action and provide tools and context.

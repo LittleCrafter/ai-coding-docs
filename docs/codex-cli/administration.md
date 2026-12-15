@@ -71,15 +71,15 @@ Compare education plans and configure access for your institution.
 - [Education plans](./enterprise/education-plans.md) — Compare plans, help members get access, and manage multiple workspaces.
 - [Higher education setup](./enterprise/higher-education-roles-and-permissions.md) — Choose campus roles, compare recommended permissions, and verify access.
 
-## ChatGPT Work
+## ChatGPT
 
-Review the ChatGPT Work overview and administration reference.
+Review the ChatGPT task overview and administration reference.
 
 - [Overview](./enterprise/chatgpt-work-overview.md) — Understand local and cloud execution, Local computer access with Work Cloud, network controls, and data boundaries.
 - [Cloud security](./enterprise/chatgpt-work-cloud-security.md) — Review hosted execution, connected accounts, access controls, retention, and audit visibility.
 - [Local security](./enterprise/chatgpt-work-local-security.md) — Review local execution, device and browser access, managed policies, data handling, and audit limitations.
 - [Usage and cost](./enterprise/chatgpt-work-usage-and-cost.md) — Understand shared credits, billing impact, spending controls, and adoption planning.
-- [Admin FAQ](./enterprise/work-admin-faq.md) — Review access, data, governance, usage, and incident controls for ChatGPT Work.
+- [Admin FAQ](./enterprise/work-admin-faq.md) — Review access, data, governance, usage, and incident controls for ChatGPT.
 
 ## Collaboration and sharing
 
@@ -101,7 +101,7 @@ Control plugin installation, bundled skills, connector-backed capabilities, and 
 Review workspace usage and adoption, and automate reporting.
 
 - [Workspace analytics](./enterprise/workspace-analytics.md) — Review workspace-level ChatGPT adoption and Codex usage.
-- [Usage Insights](./enterprise/usage-insights.md) — Explore usage across ChatGPT Work and Codex and assess workflow results with your team.
+- [Usage Insights](./enterprise/usage-insights.md) — Explore usage across ChatGPT and Codex and assess workflow results with your team.
 - [Analytics API](./enterprise/analytics-api.md) — Automate developer activity and code review reporting with the Codex Analytics API.
 
 ## Security and compliance

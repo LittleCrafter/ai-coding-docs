@@ -1,4 +1,4 @@
-# Using the Admin plugin in ChatGPT Work
+# Using the Admin plugin in ChatGPT
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
@@ -8,7 +8,7 @@ Use this guide to understand how the Admin plugin supports common administration
 
 ## 1. Understand what the Admin plugin is for
 
-The Admin plugin is designed to help manage settings, permissions, and controls directly inside ChatGPT Work. You describe the goal in everyday language, and the plugin gathers the right inputs, reads the current state, explains what it finds, and guides the next supported step.
+The Admin plugin is designed to help manage settings, permissions, and controls directly inside ChatGPT. You describe the goal in everyday language, and the plugin gathers the right inputs, reads the current state, explains what it finds, and guides the next supported step.
 
 ### What the Admin plugin is designed to solve
 

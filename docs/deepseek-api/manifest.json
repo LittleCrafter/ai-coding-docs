@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "—",
-  "last_updated": "2026-11-27T15:42:45Z",
+  "last_updated": "2026-12-15T09:01:56Z",
   "files": {
     "api/asr": {
       "slug": "api/asr",
@@ -193,6 +193,16 @@
       "hash": "4d54a3810034f09bf33da8251c51a227da1ec711a97441c280672aaae752b723",
       "last_updated": "2026-11-13T21:05:01Z"
     },
+    "guides/computer_use": {
+      "slug": "guides/computer_use",
+      "title": "Computer Use",
+      "group": "guides",
+      "source_url": "https://api-docs.deepseek.com/guides/computer_use",
+      "source_md_url": "https://api-docs.deepseek.com/guides/computer_use",
+      "source_id": "guides/computer_use",
+      "hash": "b85177a1ad46c9a4e21e8a2fad6f9ce071185a5fac999e6a81fa6afc014fc0cc",
+      "last_updated": "2026-12-15T09:01:56Z"
+    },
     "guides/conversation_title": {
       "slug": "guides/conversation_title",
       "title": "Conversation Title",
@@ -370,8 +380,8 @@
       "source_url": "https://api-docs.deepseek.com",
       "source_md_url": "https://api-docs.deepseek.com",
       "source_id": "index",
-      "hash": "77cc22300fa71148f8fd04fd922146ab13541d649593755c424200f0880ca0a6",
-      "last_updated": "2026-10-30T11:45:47Z"
+      "hash": "2c23bb6456faa5470665bb255447671d2644f9e215cb95aa6033b9a62030e54a",
+      "last_updated": "2026-12-15T09:01:56Z"
     },
     "news/news0725": {
       "slug": "news/news0725",
@@ -410,8 +420,8 @@
       "source_url": "https://api-docs.deepseek.com/news/news1120",
       "source_md_url": "https://api-docs.deepseek.com/news/news1120",
       "source_id": "news/news1120",
-      "hash": "469dfea44297e1a28d66feca7affcd5d987b4310ed80fe702d94539f21e723e4",
-      "last_updated": "2026-08-02T00:45:00Z"
+      "hash": "624006ebc0d8b76fe70157ff597b05067c6a6bbce081c7fd9a81e5545e20fd46",
+      "last_updated": "2026-12-15T09:01:56Z"
     },
     "news/news1210": {
       "slug": "news/news1210",
@@ -430,8 +440,8 @@
       "source_url": "https://api-docs.deepseek.com/news/news1226",
       "source_md_url": "https://api-docs.deepseek.com/news/news1226",
       "source_id": "news/news1226",
-      "hash": "8633fa2d9820b764648ae880c3cd79be64a4ab38efffae1642898ddccd2a4952",
-      "last_updated": "2026-11-23T01:13:51Z"
+      "hash": "05ea4fb7453d3a245631ed1865639ea2d8a70133a3f5371b9aa169ca251e89e7",
+      "last_updated": "2026-12-15T09:01:56Z"
     },
     "news/news250115": {
       "slug": "news/news250115",
@@ -520,8 +530,8 @@
       "source_url": "https://api-docs.deepseek.com/news/news260424",
       "source_md_url": "https://api-docs.deepseek.com/news/news260424",
       "source_id": "news/news260424",
-      "hash": "7cbc73f128eaf6dad04ca77511ff55223c51a56d0faaf19218edcb407f8e5205",
-      "last_updated": "2026-10-30T11:45:47Z"
+      "hash": "566b2a408555699d2fbc54a750c8057617143bfffd9ec16056fad45cff8f7b9c",
+      "last_updated": "2026-12-15T09:01:56Z"
     },
     "news/news260813": {
       "slug": "news/news260813",
@@ -573,6 +583,16 @@
       "hash": "9a52e8ef6d7c7edbcf7201f25485a78444d7136e1856c641b4462be4f4c62e88",
       "last_updated": "2026-11-13T21:05:01Z"
     },
+    "news/news261214": {
+      "slug": "news/news261214",
+      "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+      "group": "news",
+      "source_url": "https://api-docs.deepseek.com/news/news261214",
+      "source_md_url": "https://api-docs.deepseek.com/news/news261214",
+      "source_id": "news/news261214",
+      "hash": "e9e23c7d12bcc25d3afdf63be22fad19a59898e23199eafc8c8a8e5a7f3d22a4",
+      "last_updated": "2026-12-15T09:01:56Z"
+    },
     "quick_start/agent_integrations/claude_code": {
       "slug": "quick_start/agent_integrations/claude_code",
       "title": "Integrate with Claude Code",
@@ -590,8 +610,8 @@
       "source_url": "https://api-docs.deepseek.com/quick_start/agent_integrations/codex",
       "source_md_url": "https://api-docs.deepseek.com/quick_start/agent_integrations/codex",
       "source_id": "quick_start/agent_integrations/codex",
-      "hash": "480c499ab35a908e5aa661d4c4a9d2bc68879659d0507836313e518be29b602d",
-      "last_updated": "2026-11-18T14:41:04Z"
+      "hash": "27d975288e6533a0aae00c86d11ce39f0c68b852be3e6ccfec984da31142857b",
+      "last_updated": "2026-12-15T09:01:56Z"
     },
     "quick_start/agent_integrations/hermes": {
       "slug": "quick_start/agent_integrations/hermes",
@@ -670,8 +690,8 @@
       "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
       "source_md_url": "https://api-docs.deepseek.com/quick_start/pricing",
       "source_id": "quick_start/pricing",
-      "hash": "7e007cc5234abc589cb4895fcb1ba2130c993078bd728e1e2a1d4658b56784db",
-      "last_updated": "2026-11-23T11:26:20Z"
+      "hash": "753e668e9588df64932705bfacadc15e833dc55d0ef9d45e3805581e26f58b8c",
+      "last_updated": "2026-12-15T09:01:56Z"
     },
     "quick_start/rate_limit": {
       "slug": "quick_start/rate_limit",
@@ -700,15 +720,15 @@
       "source_url": "https://api-docs.deepseek.com/updates",
       "source_md_url": "https://api-docs.deepseek.com/updates",
       "source_id": "updates",
-      "hash": "9c53020ed31905fd9fa5c563513aad41d8c357f287e7b4992f241dbe43befa71",
-      "last_updated": "2026-11-13T21:05:01Z"
+      "hash": "071792c545d44aa2f5c1983f3690da2f5eb04387702c69855cb311debcbaf904",
+      "last_updated": "2026-12-15T09:01:56Z"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-11-27T15:42:45Z",
-    "fetch_duration_seconds": 26.002,
-    "total_pages_discovered": 70,
-    "pages_fetched_successfully": 70,
+    "last_fetch_completed": "2026-12-15T09:01:56Z",
+    "fetch_duration_seconds": 39.171,
+    "total_pages_discovered": 72,
+    "pages_fetched_successfully": 72,
     "pages_failed": 0,
     "failed_pages": []
   }

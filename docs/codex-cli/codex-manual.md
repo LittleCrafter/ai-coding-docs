@@ -19,6 +19,28 @@
 
 Entry points, plans, supported surfaces, maturity, and high-level product framing.
 
+### Chat and Work are now in one place
+
+Source: [Chat and Work are now in one place](./whats-new/chat-and-work.md)
+
+The tools you used in the Work tab are now available in any ChatGPT conversation. You can go from a quick question to building a site, creating slides, or taking action on the web without switching modes.
+
+Codex remains separate in the ChatGPT desktop app.
+
+This change is rolling out to Plus, Pro, and Business users on the web, desktop, and mobile. On Enterprise, the rollout will start in beta, and admins can choose which roles get access.
+
+#### Choose how long ChatGPT thinks
+
+You can start on **Instant**. For more complex tasks, ChatGPT can switch to higher reasoning automatically or suggest it and let you decide.
+
+To [choose a reasoning level](./use-chatgpt-for-work.md#choose-how-long-chatgpt-thinks) yourself, select the model name in the message box and move the slider. At **Medium** or higher, ChatGPT can create and edit files in the cloud and use its built-in browser to take action on the web. You can switch back to **Instant** at any point.
+
+#### Check your shared usage
+
+On Plus, Pro, and Business, ChatGPT and Codex now share a [usage allowance](./pricing.md#included-usage). Text replies on Instant don’t count toward it. If ChatGPT switches to higher reasoning or generates an image, that step counts even if you started on Instant.
+
+Go to **Settings** → **Usage** to see how much you have left and when your allowance resets. You can keep chatting on Instant after you reach your limit.
+
 ### ChatGPT on the web
 
 Source: [ChatGPT on the web](./web.md)
@@ -84,7 +106,7 @@ Dots are always-on agents that take on ongoing responsibility. Give your dot a g
 
 Start a new synced ChatGPT Work task on desktop and continue on web or mobile. An online, connected computer can run steps that need its local files and tools. Existing tasks keep their original mode.
 
-[Get started with Work](./get-started-with-work.md#continue-work-across-devices)
+[Continue a chat across devices](./use-chatgpt-for-work.md#continue-work-across-devices)
 [Set up sync](./enterprise/cloud-local-access.md)
 
 #### ChatGPT Space
@@ -239,7 +261,9 @@ Tools ChatGPT can use to understand, create, and take action.
 
 - [Computer use](./computer-use.md): Let ChatGPT interact with apps through the visual interface.
 
-- [ChatGPT Voice](./features/voice.md): Try voice in Chat, Work, and Codex in the ChatGPT desktop app.
+- [Skydive](./features/skydive.md): Control your Mac by voice and steer ChatGPT as it works.
+
+- [ChatGPT Voice](./features/voice.md): Talk to ChatGPT or Codex in the desktop app.
 
 - [Composer Predictions](./features/composer-predictions.md): Get suggestions for your next message in Codex.
 
@@ -317,6 +341,277 @@ Find commands and settings for the ChatGPT desktop app.
 
 - [Troubleshooting](./reference/troubleshooting.md): Resolve common issues in the ChatGPT desktop app.
 
+### Get started with ChatGPT
+
+Source: [Get started with ChatGPT](./get-started-with-chatgpt.md)
+
+import {
+Chat,
+OpenBook,
+Settings,
+} from "@components/react/icons/openai/index.react";
+
+#### Go from idea to useful result
+
+ChatGPT is an AI agent that you communicate with in natural language:
+
+1. Start with a question, an idea, rough notes, a file, or a task you need to
+   complete.
+
+2. Ask ChatGPT to explain information, develop ideas, draft content, research a
+   topic, analyze materials, or create something new.
+
+3. Add the context and tools it needs, such as files, web search, projects, or
+   plugins.
+
+4. Review the result, correct the direction, and ask for changes. You don't need
+   a perfect first prompt or special commands.
+
+#### Choose how you want to work
+
+Ask a question and follow up with a task in the same chat. For example,
+ask ChatGPT to summarize an interview, then turn the main findings into
+a presentation. Review the result and tell ChatGPT what to change.
+
+Use **Instant** for a quick reply. ChatGPT may spend more time reasoning
+through a complex request. You can also choose a setting yourself.
+
+- **On the web**, select the model or reasoning control in the message box.
+- **On desktop**, select **ChatGPT** and open the control in the message box. Select **Codex** for developer tools such as diffs and code review.
+- **On mobile**, tap the message box and open the reasoning control if it appears.
+
+The [models and settings](./models.md) you see depend on your account.
+In supported chats, you can change the setting for a follow-up and keep
+your earlier messages. Temporary chats and custom GPTs can have different controls.
+
+#### Delegate a task
+
+Describe the result you need and give ChatGPT the files or tools to do the work.
+See [Use ChatGPT for work](./use-chatgpt-for-work.md) for example prompts.
+
+Ask it to:
+
+- **Research and analyze information.** Search the web, browse websites,
+  compare sources, read files, analyze data, and summarize findings.
+- **Use your files and tools.** Bring in uploaded files,
+  [projects](./projects.md), memories, ChatGPT Library, and installed
+  [plugins](./plugins.md). Plugins can provide connected information, reusable
+  workflows, and supported actions.
+- **Create finished files.** Draft and refine [documents, presentations,
+  spreadsheets, and PDF files](./artifacts-viewer.md). Review the result, ask
+  for specific changes, and download the completed file.
+- **Create visual and interactive work.** Generate or edit
+  [images](./image-generation.md), make interactive
+  [visualizations](./visualizations.md), and build or share websites and apps
+  with [Sites](./sites.md).
+- **Work across websites and apps.** Use the [browser](./browser.md) to
+  research and interact with websites. In the desktop app, use the
+  [browser extension](./chrome-extension.md),
+  [Computer Use](./computer-use.md), and [appshots](./appshots.md) when
+  those features are available.
+- **Run code and review technical work.** Run code and shell commands, analyze
+  data, inspect files, [review code](./code-review.md), and work with
+  repositories your selected environment can access.
+- **Delegate and continue longer tasks.** Split independent work across
+  [subagents](./agent-configuration/subagents.md), follow their progress, and
+  keep [long-running work](./long-running-work.md) active.
+- **Repeat useful workflows.** Set up [scheduled
+  tasks](./automations.md) for recurring work and use
+  [skills](./skills-and-plugins.md) to reuse a workflow.
+- **Talk through a task.** On supported plans in the desktop app, use
+  [ChatGPT Voice](./features/voice.md) to start work, check progress, or
+  change direction.
+
+Features depend on your plan, platform, region, rollout, and workspace
+settings. Your workspace administrator can control access to tools for work,
+plugins, browser use, and network access. See [pricing and
+usage](./pricing.md) for how higher reasoning and tools count toward your
+plan.
+
+#### Where your task runs
+
+On the web, tasks run in the cloud. You can close the desktop app and
+[continue a cloud chat on another device](./use-chatgpt-for-work.md#continue-work-across-devices).
+
+In a managed workspace, your permissions determine where new desktop tasks run.
+
+- **Work Cloud and Work Local.** New tasks run in the cloud automatically.
+  To use files or apps on your computer, your admin must also enable
+  [Allow local computer access](./enterprise/cloud-local-access.md#how-to-set-up-local-computer-access)
+  under **Work Cloud**. Keep your computer online and the desktop app open
+  for steps that need it.
+- **Work Local only.** Tasks run on your computer. Keep the desktop app open
+  while ChatGPT works.
+
+ChatGPT shows its progress and pauses when it needs information or approval.
+Review consequential actions before approving them, and check the final result
+before you use or share it.
+
+#### Compare ChatGPT and Codex on desktop
+
+ChatGPT and Codex have overlapping capabilities. If you
+prefer Codex, you can keep using it for research, documents, presentations, and
+other knowledge work. When both are available to you, the desktop app changes
+the interface and how the agent presents its work.
+
+#### Detailed comparison
+
+| Difference          | ChatGPT in the desktop app                                    | Codex in the desktop app                               |
+| ------------------- | ------------------------------------------------------------- | ------------------------------------------------------ |
+| Where to start      | Select **ChatGPT** and choose thinking effort in the composer | Select **Codex** in the product selector               |
+| Chats you see       | Open supported conversations from desktop, web, or mobile     | Focus on Codex chats and development projects          |
+| Technical detail    | Hide technical details like Git or shell commands             | See developer details, including diff and review views |
+| Agent communication | Prefers nontechnical language and finished outputs            | Can include technical and implementation details       |
+| Pull requests pane  | Not available in ChatGPT                                      | Available when enabled                                 |
+
+#### Talk to ChatGPT naturally
+
+Write as if you were explaining the request to a helpful colleague. State what
+you want to accomplish, add the details that change the answer, and describe the
+format you need. Your first prompt is only a starting point—you can add context
+or refine the result with follow-up messages.
+
+You can continue with simple directions such as:
+
+- “Make this shorter.”
+- “Give me three different approaches.”
+- “What assumptions are you making?”
+- “Ask me questions before you continue.”
+
+Learn more about [prompting](./prompting.md), or take the
+[AI Foundations course](https://academy.openai.com/home/courses/ai-foundations-juzjs)
+for guided practice.
+
+#### Bring the right context into ChatGPT
+
+Give ChatGPT the information, tools, and instructions that matter to the task.
+You don't need to provide everything—include the context that changes what a
+good result looks like.
+
+#### Keep related work in a project
+
+Projects help you organize ChatGPT around a topic, goal, or ongoing body of
+work. Keep related chats, files, and instructions in one project
+when the work will continue over time or depend on the same context. [Learn more
+about projects.](./projects.md)
+
+#### Attach files
+
+You can upload or attach documents, presentations, spreadsheets, PDF files, images,
+and data exports. Use them when you want ChatGPT to:
+
+- Summarize or compare them.
+- Find patterns or inconsistencies.
+- Extract, clean, or reorganize information.
+- Use them as source material for a new file.
+
+When ChatGPT creates a file, open the preview and check its contents. You can
+then ask for changes without starting over. Learn more about
+[working with files](./artifacts-viewer.md).
+
+#### Connect tools with plugins
+
+Plugins can connect ChatGPT to the tools and information you use for work, such
+as Google Drive, SharePoint, Salesforce, or Gong. Use them when a task depends
+on information outside the chat, actions in another system, or a
+repeatable workflow.
+
+Plugin availability depends on your plan, workspace settings, and the plugin
+itself. Learn more about [skills and plugins](./skills-and-plugins.md).
+
+#### Share a read-only snapshot of a Codex thread
+
+On all Codex plans, you can create a read-only snapshot of a local Codex thread
+in the ChatGPT desktop app for macOS. The snapshot doesn't give other people
+access to your project or computer.
+
+Before sharing, check who can open the link:
+
+- **Personal account:** Anyone with the link can open the snapshot.
+- **Workspace account:** Only authenticated members of the workspace that
+  created the snapshot can open it. You can allow everyone in that workspace
+  or restrict access to invited people and groups. A workspace administrator
+  can turn off workspace share links.
+
+1. Open the thread and select **Share**. You can also use `/share` where slash
+   commands are available.
+2. For a workspace account, use **Who has access** to choose everyone in your
+   workspace or **Only people and groups invited**. For invited-only access,
+   add existing workspace members by email or choose workspace groups.
+3. Wait for the snapshot to finish uploading, then select **Copy link**.
+   Opening the dialog starts the upload, but Codex publishes the snapshot only
+   when you select **Copy link**, using your chosen audience and recipients.
+4. Open the copied link and review the shared view before sending it to anyone.
+
+A snapshot captures the supported thread content available when you share it.
+Later messages and changes don't update the existing snapshot.
+
+Shared snapshots can include user-visible messages, reasoning summaries, image
+attachments, images viewed or generated by the agent, and file changes,
+including paths and diffs. They don't include the original thread's tool calls,
+shell commands, or tool input or output.
+
+Codex redacts known secret patterns before uploading a snapshot. Review the
+shared view before sending its link because sensitive content, including file
+paths, may remain in messages, images, or diffs.
+
+You can't fork the original thread from a shared snapshot. You can import the
+snapshot as an attachment and refer to it in a new thread.
+
+To view or revoke a shared link, open [ChatGPT data
+controls](https://chatgpt.com/#settings/DataControls) and select **Shared links**.
+
+#### Make the result ready to use
+
+Treat the first result as a draft you can inspect, challenge, and improve. A
+polished response can still be incomplete or wrong, so review the details that
+matter before you use or share it.
+
+**Check the work:**
+
+- Verify important numbers, names, dates, quotes, and claims.
+- Open generated files and inspect every section, tab, slide, or page.
+- Confirm that ChatGPT used the correct and most current source material.
+- Look for missing information and unsupported assumptions.
+- Ask for focused revisions when the result misses the goal.
+
+Then ask ChatGPT to pressure-test the result:
+
+- “What sources did you use for this?”
+- “Cite the source for each major claim.”
+- “What assumptions did you make?”
+- “What information were you unable to access?”
+- “What would change your recommendation?”
+- “Check this result against the original files.”
+
+If ChatGPT couldn't access a source or complete part of the task, ask it to say
+so plainly. An explicit gap is easier to address than a confident guess.
+
+Legal, financial, medical, security, and other high-stakes decisions require
+appropriate expert review. Use ChatGPT to support informed judgment, not
+replace it.
+
+#### Next steps
+
+a]:min-w-0 [&>a]:no-underline">
+[
+
+      Start using ChatGPT with a guided first task.
+
+](./quickstart.md)
+
+[
+
+    Write useful prompts for questions, finished work, and coding tasks.
+
+](./prompting.md)
+
+[
+
+      Set preferences and carry useful context across chats.
+
+](./personalize.md)
+
 ### Glossary
 
 Source: [Glossary](./glossary.md)
@@ -335,6 +630,8 @@ GPT-6.2 Astra and Sol launch in ChatGPT Work, Codex, and the API. Choose Astra f
 
 #### ChatGPT Work
 
+This release describes the earlier Chat and Work options. If you see one message box, [choose a model there](./models.md).
+
 Use Astra or Sol in Work on the web, desktop, or mobile with Plus, Pro, Business, Enterprise, or Edu. Enterprise and Edu admins must first [enable the models in workspace settings](./enterprise/workspace-model-availability.md#gpt-62-astra-and-gpt-62-sol-in-enterprise-and-edu).
 
 On supported consumer plans, new Work chats default to Sol at **Light** reasoning effort. Enterprise workspaces with model access default to Sol at **Medium**. If you see the Power slider, open **Advanced** to [choose a model and reasoning effort](./models.md).
@@ -347,7 +644,7 @@ Codex and Work share usage. Pro $200 subscribers can use Ultrafast with Sol. Pro
 
 #### Chat
 
-To use GPT-6.2 Astra or Sol in ChatGPT, open Work. For the models you can select in Chat, see [models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt).
+If you see separate Chat and Work options, select **Work** to use GPT-6.2 Astra or Sol. For the models you can select in Chat, see [models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt).
 
 #### Responses API
 
@@ -576,7 +873,7 @@ and continue the conversation from web or mobile. Tasks can use approved
 files and tools on a connected computer; keep that computer online for steps
 that need it. Existing tasks keep their original mode.
 
-See [Work across devices](./get-started-with-work.md#continue-work-across-devices)
+See [Work across devices](./use-chatgpt-for-work.md#continue-work-across-devices)
 and the [administrator setup guide](./enterprise/cloud-local-access.md).
 
 #### Work together in ChatGPT Space
@@ -650,279 +947,6 @@ If your dot needs approval, it sends you a link to review the request in ChatGPT
 
 See [texting setup and availability](./dots/channels.md#texting).
 
-### Use ChatGPT
-
-Source: [Use ChatGPT](./use-chatgpt.md)
-
-import {
-Chat,
-OpenBook,
-Settings,
-} from "@components/react/icons/openai/index.react";
-
-#### Go from idea to useful result
-
-ChatGPT is an AI agent that you communicate with in natural language:
-
-1. Start with a question, an idea, rough notes, a file, or a task you need to
-   complete.
-
-2. Ask ChatGPT to explain information, develop ideas, draft content, research a
-   topic, analyze materials, or create something new.
-
-3. Add the context and tools it needs, such as files, web search, projects, or
-   plugins.
-
-4. Review the result, correct the direction, and ask for changes. You don't need
-   a perfect first prompt or special commands.
-
-#### Choose how you want to work
-
-Use Chat for a question or back-and-forth. Turn on Work in the switcher when you
-want ChatGPT to carry a larger task through to a reviewable result. Select Codex
-when you want developer views or more technical detail, especially for software
-development.
-
-| Choose       | When you want to                              | Examples                                                                     |
-| ------------ | --------------------------------------------- | ---------------------------------------------------------------------------- |
-| Chat         | Work through something with ChatGPT           | Ask a question, search the web, brainstorm, draft a message, compare options |
-| ChatGPT Work | Define an outcome and get a reviewable result | Create a deck, analyze files, draft a report, build a project plan           |
-| Codex        | Use developer tools and see technical details | Debug code, run tests, review a PR, implement a feature                      |
-
-Use Chat to ask questions, brainstorm, draft or revise text, summarize files,
-compare options, or clarify a larger task. In Codex, point to **New chat**, then
-select **Quick chat** when that option is available.
-
-When you need a finished, reviewable result, switch to **Work** and describe
-what it should include. See [Get started with ChatGPT
-Work](./get-started-with-work.md) for example tasks, prompts, and best
-practices.
-
-#### What ChatGPT Work can do
-
-ChatGPT Work can plan a task, gather context, use tools, and carry the work
-through to a result you can review.
-
-Ask it to:
-
-- **Research and analyze information.** Search the web, browse websites,
-  compare sources, read files, analyze data, and summarize findings.
-- **Use your files and tools.** Bring in uploaded files,
-  [projects](./projects.md), memories, ChatGPT Library, and installed
-  [plugins](./plugins.md). Plugins can provide connected information, reusable
-  workflows, and supported actions.
-- **Create finished files.** Draft and refine [documents, presentations,
-  spreadsheets, and PDF files](./artifacts-viewer.md). Review the result, ask
-  for specific changes, and download the completed file.
-- **Create visual and interactive work.** Generate or edit
-  [images](./image-generation.md), make interactive
-  [visualizations](./visualizations.md), and build or share websites and apps
-  with [Sites](./sites.md).
-- **Work across websites and apps.** Use the [browser](./browser.md) to
-  research and interact with websites. In the desktop app, use the
-  [browser extension](./chrome-extension.md),
-  [Computer Use](./computer-use.md), and [appshots](./appshots.md) when
-  those features are available.
-- **Run code and review technical work.** Run code and shell commands, analyze
-  data, inspect files, [review code](./code-review.md), and work with
-  repositories your selected environment can access.
-- **Delegate and continue longer tasks.** Split independent work across
-  [subagents](./agent-configuration/subagents.md), follow their progress, and
-  keep [long-running work](./long-running-work.md) active.
-- **Repeat useful workflows.** Set up [scheduled
-  tasks](./automations.md) for recurring work and use
-  [skills](./skills-and-plugins.md) to reuse a workflow.
-- **Talk through a task.** On supported plans in the desktop app, use
-  [ChatGPT Voice](./features/voice.md) to start work, check progress, or
-  change direction.
-
-Features depend on your plan, platform, region, rollout, and workspace
-settings. Your workspace administrator can control access to ChatGPT Work,
-plugins, browser use, and network access. ChatGPT Work and Codex share [usage
-limits](./pricing.md).
-
-#### Choose cloud or local work
-
-On the web, ChatGPT Work runs in a managed cloud environment. In the desktop
-app, you may also be able to choose where a task runs:
-
-- **Cloud:** Run work in an isolated hosted environment. A task can keep going
-  after you close the desktop app and continue from the web or mobile app. Cloud
-  work can use uploaded files, connected tools, and approved websites.
-- **Work locally:** Use files, apps, or the browser on your computer. Local
-  work is available in the desktop app when enabled for your account or
-  workspace.
-
-ChatGPT shows its progress and pauses when it needs information or approval.
-Review consequential actions before approving them, and check the final result
-before you use or share it.
-
-#### Compare ChatGPT Work and Codex on desktop
-
-ChatGPT Work and Codex have overlapping capabilities. If you
-prefer Codex, you can keep using it for research, documents, presentations, and
-other knowledge work. When both are available to you, the desktop app changes
-the interface and how the agent presents its work.
-
-#### Detailed comparison
-
-| Difference          | ChatGPT in Desktop app                                                 | Codex in Desktop app                                              |
-| ------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| Where to start      | Select **ChatGPT**, then switch to **Work**                            | Select **Codex** in the product selector                          |
-| Chats you see       | See chats started with Chat on web and mobile, plus ChatGPT Work chats | Focus on Codex chats and development projects                     |
-| Quick chat          | Not available                                                          | When available, access ChatGPT chats from web and mobile in Codex |
-| Technical detail    | Hide technical details like Git or shell commands                      | See developer details, including diff and review views            |
-| Agent communication | Prefers nontechnical language and finished outputs                     | Can include technical and implementation details                  |
-| Pull requests pane  | Not available when using ChatGPT Work                                  | Available when enabled                                            |
-
-#### Talk to ChatGPT naturally
-
-Write as if you were explaining the request to a helpful colleague. State what
-you want to accomplish, add the details that change the answer, and describe the
-format you need. Your first prompt is only a starting point—you can add context
-or refine the result with follow-up messages.
-
-You can continue with simple directions such as:
-
-- “Make this shorter.”
-- “Give me three different approaches.”
-- “What assumptions are you making?”
-- “Ask me questions before you continue.”
-
-Learn more about [prompting](./prompting.md), or take the
-[AI Foundations course](https://academy.openai.com/home/courses/ai-foundations-juzjs)
-for guided practice.
-
-#### Bring the right context into ChatGPT
-
-Give ChatGPT the information, tools, and instructions that matter to the task.
-You don't need to provide everything—include the context that changes what a
-good result looks like.
-
-#### Keep related work in a project
-
-Projects help you organize ChatGPT around a topic, goal, or ongoing body of
-work. Keep related chats, files, and instructions in one project
-when the work will continue over time or depend on the same context. [Learn more
-about projects.](./projects.md)
-
-#### Attach files
-
-You can upload or attach documents, presentations, spreadsheets, PDF files, images,
-and data exports. Use them when you want ChatGPT to:
-
-- Summarize or compare them.
-- Find patterns or inconsistencies.
-- Extract, clean, or reorganize information.
-- Use them as source material for a new file.
-
-When ChatGPT creates a file, open the preview and check its contents. You can
-then ask for changes without starting over. Learn more about
-[working with files](./artifacts-viewer.md).
-
-#### Connect tools with plugins
-
-Plugins can connect ChatGPT to the tools and information you use for work, such
-as Google Drive, SharePoint, Salesforce, or Gong. Use them when a task depends
-on information outside the chat, actions in another system, or a
-repeatable workflow.
-
-Plugin availability depends on your plan, workspace settings, and the plugin
-itself. Learn more about [skills and plugins](./skills-and-plugins.md).
-
-#### Share a read-only snapshot of a Codex thread
-
-On all Codex plans, you can create a read-only snapshot of a local Codex thread
-in the ChatGPT desktop app for macOS. The snapshot doesn't give other people
-access to your project or computer.
-
-Before sharing, check who can open the link:
-
-- **Personal account:** Anyone with the link can open the snapshot.
-- **Workspace account:** Only authenticated members of the workspace that
-  created the snapshot can open it. You can allow everyone in that workspace
-  or restrict access to invited people and groups. A workspace administrator
-  can turn off workspace share links.
-
-1. Open the thread and select **Share**. You can also use `/share` where slash
-   commands are available.
-2. For a workspace account, use **Who has access** to choose everyone in your
-   workspace or **Only people and groups invited**. For invited-only access,
-   add existing workspace members by email or choose workspace groups.
-3. Wait for the snapshot to finish uploading, then select **Copy link**.
-   Opening the dialog starts the upload, but Codex publishes the snapshot only
-   when you select **Copy link**, using your chosen audience and recipients.
-4. Open the copied link and review the shared view before sending it to anyone.
-
-A snapshot captures the supported thread content available when you share it.
-Later messages and changes don't update the existing snapshot.
-
-Shared snapshots can include user-visible messages, reasoning summaries, image
-attachments, images viewed or generated by the agent, and file changes,
-including paths and diffs. They don't include the original thread's tool calls,
-shell commands, or tool input or output.
-
-Codex redacts known secret patterns before uploading a snapshot. Review the
-shared view before sending its link because sensitive content, including file
-paths, may remain in messages, images, or diffs.
-
-You can't fork the original thread from a shared snapshot. You can import the
-snapshot as an attachment and refer to it in a new thread.
-
-To view or revoke a shared link, open [ChatGPT data
-controls](https://chatgpt.com/#settings/DataControls) and select **Shared links**.
-
-#### Make the result ready to use
-
-Treat the first result as a draft you can inspect, challenge, and improve. A
-polished response can still be incomplete or wrong, so review the details that
-matter before you use or share it.
-
-**Check the work:**
-
-- Verify important numbers, names, dates, quotes, and claims.
-- Open generated files and inspect every section, tab, slide, or page.
-- Confirm that ChatGPT used the correct and most current source material.
-- Look for missing information and unsupported assumptions.
-- Ask for focused revisions when the result misses the goal.
-
-Then ask ChatGPT to pressure-test the result:
-
-- “What sources did you use for this?”
-- “Cite the source for each major claim.”
-- “What assumptions did you make?”
-- “What information were you unable to access?”
-- “What would change your recommendation?”
-- “Check this result against the original files.”
-
-If ChatGPT couldn't access a source or complete part of the task, ask it to say
-so plainly. An explicit gap is easier to address than a confident guess.
-
-Legal, financial, medical, security, and other high-stakes decisions require
-appropriate expert review. Use ChatGPT to support informed judgment, not
-replace it.
-
-#### Next steps
-
-a]:min-w-0 [&>a]:no-underline">
-[
-
-      Start using ChatGPT with a guided first task.
-
-](./quickstart.md)
-
-[
-
-    Write useful prompts for questions, finished work, and coding tasks.
-
-](./prompting.md)
-
-[
-
-      Set preferences and carry useful context across chats.
-
-](./personalize.md)
-
 ### What's new
 
 Source: [What's new](./whats-new.md)
@@ -930,6 +954,18 @@ Source: [What's new](./whats-new.md)
 import "@styles/gpt-62-release.css";
 
 For every versioned update, bug fix, and minor improvement, see the [ChatGPT and Codex changelog](https://learn.chatgpt.com/docs/changelog) and [API changelog](https://developers.openai.com/api/docs/changelog).
+
+#### December 14, 2026
+
+#### Control your Mac by voice with Skydive
+
+[Skydive](./features/skydive.md) can start clicking, typing, and scrolling while you’re still talking. Keep speaking to steer it as it works.
+
+#### [Chat and Work are now in one place](./whats-new/chat-and-work.md)
+
+You no longer have to switch between Chat and Work tabs in ChatGPT. From a quick question to your most ambitious project, you can now do it all in one conversation.
+
+[Read the full update →](./whats-new/chat-and-work.md)
 
 #### [December 11, 2026](./whats-new/gpt-63-astra.md)
 
@@ -1008,7 +1044,7 @@ Give your dot ongoing responsibility. Dots keep making progress between conversa
 
 Start a synced Work task on desktop and continue on web or mobile.
 
-[Get started with Work](./get-started-with-work.md#continue-work-across-devices)
+[Use ChatGPT for work](./use-chatgpt-for-work.md#continue-work-across-devices)
 [Set up sync](./enterprise/cloud-local-access.md)
 
 #### ChatGPT Space
@@ -1310,7 +1346,7 @@ notes](https://learn.chatgpt.com/docs/changelog#codex-2026-08-25-event-triggers)
 
 - **Computer History in Europe:** Use [Computer History](./customization/computer-history.md) in the EEA, Switzerland, and the United Kingdom. It remains off by default for ChatGPT Pro, Business, and Enterprise users on macOS. Business and Enterprise administrators must enable access first.
 
-- **Shared thread snapshots:** [Share a read-only snapshot of a local Codex thread](./use-chatgpt.md#share-a-read-only-snapshot-of-a-codex-thread) from the ChatGPT desktop app for macOS. Personal-account links are viewable by anyone with the link; workspace-account links are limited to the originating workspace. Codex redacts known secret patterns, but review the snapshot before sharing because sensitive content may remain.
+- **Shared thread snapshots:** [Share a read-only snapshot of a local Codex thread](./get-started-with-chatgpt.md#share-a-read-only-snapshot-of-a-codex-thread) from the ChatGPT desktop app for macOS. Personal-account links are viewable by anyone with the link; workspace-account links are limited to the originating workspace. Codex redacts known secret patterns, but review the snapshot before sharing because sensitive content may remain.
 
 - **Unified pinned threads:** Keep your [pinned chats](./projects.md#app-organize-projects-and-chats) in sync between desktop and iOS.
 
@@ -1703,7 +1739,7 @@ in the desktop app. Codex keeps its dedicated view and separate history for
 developer workflows.
 
 [Compare ChatGPT Work and Codex on
-desktop](./use-chatgpt.md#compare-chatgpt-work-and-codex-on-desktop) to choose the
+desktop](./get-started-with-chatgpt.md#compare-chatgpt-work-and-codex-on-desktop) to choose the
 view that fits your task.
 
 **Prompt:**
@@ -1740,7 +1776,7 @@ links to newly created tasks. Read the
 
 #### Take on ambitious work in ChatGPT
 
-[ChatGPT Work](./get-started-with-work.md) in ChatGPT can gather context from
+[ChatGPT Work](./use-chatgpt-for-work.md) in ChatGPT can gather context from
 your files and [plugins](./plugins.md),
 take action across workflows, and create reviewable documents, presentations,
 spreadsheets, Sites, and other finished work. Powered by
@@ -2156,7 +2192,11 @@ Some ChatGPT and Codex features ship behind a maturity label so you can understa
 
 Source: [Pricing](./pricing.md)
 
-ChatGPT Work and Codex share pricing, credits, and usage limits.
+If your Plus, Pro, or Business plan shares an allowance between ChatGPT and
+Codex, text replies on Instant don't count toward it. If ChatGPT switches
+to higher reasoning or generates an image, that step counts even if you
+started on Instant. Check **Settings** > **Usage** for your remaining
+allowance and reset times.
 
 - **Included usage:** Your ChatGPT plan includes a usage allowance. See
   [plan options](#pricing-options) and [included usage](#included-usage).
@@ -2336,7 +2376,7 @@ features is effective. This currently includes [ChatGPT for
 Excel](https://help.openai.com/articles/20001063) on Plus and Pro.
 
 GPT-6.1 Sol usage drawn from your subscription has no long-context surcharge
-in Codex or ChatGPT Work.
+in Codex or ChatGPT.
 
 #### Speed multipliers
 
@@ -2391,6 +2431,8 @@ or agreement.
 The rates below are for Standard speed, quoted in credits per million input
 tokens, cached input tokens, and output tokens. [Learn more about
 tokens](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them).
+
+GPT-6.2 Sol and GPT-6.2 Sol Work have the same token rates at Standard speed.
 
 With GPT-6.3 Astra, audio and video use input tokens. For video, sampled frames
 count as image input. Any audio processed counts as 20 input tokens per second.
@@ -2532,7 +2574,7 @@ Pro.](https://help.openai.com/en/articles/12642688)
 [Learn more about credits in ChatGPT Business, Enterprise, and
 Edu.](https://help.openai.com/en/articles/11487671-flexible-pricing-for-the-enterprise-edu-and-business-plans)
 
-For Business and Enterprise/Edu credit billing, use the [credit-based rate card](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-business-enterpriseedu-credit-based-pricing). If your Enterprise agreement specifies usage-based billing in USD, use the [Enterprise USD rate card](https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing) and your agreement instead. Workspace administrators can also review [ChatGPT Work usage and cost](./enterprise/chatgpt-work-usage-and-cost.md#understand-tokens-and-credits).
+For Business and Enterprise/Edu credit billing, use the [credit-based rate card](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-business-enterpriseedu-credit-based-pricing). If your Enterprise agreement specifies usage-based billing in USD, use the [Enterprise USD rate card](https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing) and your agreement instead. Workspace administrators can also review [ChatGPT usage and cost](./enterprise/chatgpt-work-usage-and-cost.md#understand-tokens-and-credits).
 
 #### Invite friends and coworkers
 
@@ -2576,12 +2618,15 @@ key.
 
 #### What happens when you hit usage limits?
 
-We want you to be able to complete work already in progress. If you reach your
-usage limits during an active turn, the agent will be able to continue working
-on that turn, subject to fair use limits.
+If you reach a limit during a Codex turn, check your [usage
+dashboard](https://chatgpt.com/codex/settings/usage) to see when the limit
+resets. If you use up your shared allowance on Plus, Pro, or Business, you
+can still start a text chat on Instant in ChatGPT.
 
-ChatGPT Plus and Pro users who reach their usage limit can purchase additional
-credits to continue working without needing to upgrade their existing plan.
+On Plus and Pro, if you keep using Codex after you reach your included
+limit, eligible requests can automatically use [credits you already
+have](https://help.openai.com/en/articles/12642688). You can also buy more
+credits without changing plans.
 
 Business, Edu, and Enterprise plans with [flexible
 pricing](https://help.openai.com/en/articles/11487671-flexible-pricing-for-the-enterprise-edu-and-business-plans)
@@ -2592,15 +2637,18 @@ All users may also run extra local chats using an API key, with usage charged at
 
 #### How does image generation count toward usage limits?
 
-Image generation counts toward the same general usage limits as local
-messages and cloud chats. Image generations use included limits 3-5x faster on
-average than similar turns without image generation, depending on
-image quality and size. After you reach your included limits, image generation
-also draws from [credits](#credits-overview).
+Built-in image generation in Codex counts toward the same limits as local
+messages and cloud chats. On average, generating an image uses 3–5 times as
+much of your allowance as a similar turn without an image, depending on image
+quality and size. After you reach your included limits, you can use
+[credits](#credits-overview) on eligible plans.
 
-Image generation isn't available on the Free plan. When you use Codex with an
-API key, API pricing applies to image generation instead of included ChatGPT
-usage limits.
+The Free plan doesn't include built-in image generation in Codex. You can
+still [create images in ChatGPT](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)
+with separate limits.
+
+If you use Codex with an API key, [API pricing](https://developers.openai.com/api/docs/pricing) applies
+instead of your ChatGPT limits.
 
 #### Where can I see my current usage limits?
 
@@ -2638,24 +2686,22 @@ tips:
   [MCP](./extend/mcp.md) server adds more context to your messages and uses
   more of your limit. Disable MCP servers when you don’t need them.
 
-For guidance on choosing and scoping tasks, see [Use Work
+For guidance on choosing and scoping tasks, see [Use ChatGPT
 efficiently](./prompting.md#use-work-efficiently).
 
 #### Feature availability
 
 GPT-6.3 Astra and GPT-6.2 Sol are available on Plus, Pro, Business, Enterprise,
-and Edu in ChatGPT Work on the web, mobile, and desktop, and in the Codex app
+and Edu in ChatGPT on the web, mobile, and desktop, and in the Codex app
 and CLI. As GPT-6.3 Astra rolls out, check the model picker or use `/model` in
 the Codex CLI to see which models you can use.
 
 In managed workspaces, access depends on [workspace model settings](./enterprise/workspace-model-availability.md).
 API-key access follows [API model availability](https://developers.openai.com/api/docs/models).
 
-[GPT-6.1 Terra](./models.md#app-gpt-61-terra) is available in Work and Codex on
+[GPT-6.1 Terra](./models.md#app-gpt-61-terra) is available for supported tasks in ChatGPT and Codex on
 Plus, Pro, Business, Enterprise, and Edu plans. It does not support
-UAE inference residency. It isn't available in Chat. Access requires the corresponding
-surface; Enterprise access also depends on workspace availability and
-administrator controls. Overall Work and Codex plan limits are unchanged.
+UAE inference residency. The models you can select depend on your workspace and administrator controls.
 
 - Feature is currently limited to only specific regions. Check the
   individual feature documentation to learn more about geographic restrictions.
@@ -2673,20 +2719,16 @@ OpenBook,
 
 #### Where to use ChatGPT
 
-ChatGPT is available across different surfaces, including the
-[ChatGPT desktop app](./app.md) and [ChatGPT on the web](./web.md). Choose
-the option that fits your work.
-
-If you're a developer and want to use Codex in your terminal or code editor,
-try [Codex CLI](./codex/cli.md) or the [Codex IDE extension](./codex/ide.md). For remote
-work, choose **Work in** > **Cloud** on the web or in the desktop app, or
-open **Codex** on mobile. If the default environment is available, select
-it and submit a task without choosing a repository. You can also select a
-published environment. To prepare repositories and tools for future tasks,
-[create and publish a reusable environment](./environments/cloud-environments.md#create-and-publish-an-environment)
-on the web or in the desktop app.
+Start [on the web](https://chatgpt.com) or in the [ChatGPT desktop app](./app.md).
+On a phone, use the [ChatGPT app for iOS or Android](./quickstart.md#setup-mobile-sign-in).
 
 #### Setup
+
+Choose your device below. For a first task you can try in the same chat,
+see [Use ChatGPT for work](./use-chatgpt-for-work.md).
+
+The models and tools you see in the message box depend on your plan and
+workspace settings.
 
 The ChatGPT desktop app is available for macOS, Windows, and Linux. Use it for
 projects, local files, longer tasks, and quick chats. For supported Linux
@@ -2703,54 +2745,71 @@ distributions and package installation, see the
 
    You may also use Codex with an API key. [Some features might not be available](./pricing.md#feature-availability).
 
-2. Select where ChatGPT should work
+2. Choose a project or folder
 
-   Start a chat, create a project, or open a folder. ChatGPT can read and modify
-   files in the folder you choose. [Learn more about chats and projects](./projects.md).
+   For a task that needs local files, open a folder you want ChatGPT to use.
+   You can also create a project to keep related chats and files together. [Learn more about chats and projects](./projects.md).
 
 3. Start a chat
 
-               - For research, analysis, or deliverables such as documents, presentations,
-                 spreadsheets, and Sites, select **ChatGPT**, then switch to **Work** at the
-                 top of the new chat page, above the composer.
-               - For software development with codebase context and developer tools, select
-                 **Codex** from the ChatGPT dropdown.
-               - For a quick question or chat, select **ChatGPT**, then select **Chat**
-                 in the switcher at the top of the new chat page, above the composer. In
-                 Codex, point to **New chat**, then select the **Quick chat** icon on its right.
+               - Select **ChatGPT** in the product selector, then start a new chat.
+               - For a quick reply, try **Instant**. To give ChatGPT more time to reason,
+                 choose a higher setting in the message box.
+               - To work on code with developer tools, select **Codex** in the product selector.
 
-               Learn more about [using ChatGPT](./use-chatgpt.md).
+               Learn more about [using ChatGPT](./get-started-with-chatgpt.md).
 
 4. Send your first message
 
-   Describe your goal and add any files or context ChatGPT needs. Try an example:
+   Describe your goal and add any files or context ChatGPT needs. Open an
+   example in the desktop app, review the draft, and send it when you’re ready.
 
    Explore more [use cases](https://learn.chatgpt.com/use-cases).
 
-ChatGPT is available on the web and includes Chat and ChatGPT Work.
+You can start in your browser and return to the conversation later.
 
 1. Open ChatGPT and sign in
 
-Go to [ChatGPT](https://chatgpt.com) and sign in with your ChatGPT account.
+   Go to [ChatGPT](https://chatgpt.com) and sign in with your ChatGPT account.
 
-2.  Start a chat
+2. Start a chat or choose a project
 
-                - Select **Chat** to ask questions, explore ideas, and work through a topic
-                  conversationally.
-                - Select **Work** to research, analyze information, and create documents,
-                  presentations, spreadsheets, Sites, or other finished work.
+   Start a chat or select a project. Projects can include chats, files, and instructions.
 
-                Learn more about [using ChatGPT](./use-chatgpt.md).
+3. Adjust reasoning if needed
 
-3.  Select where ChatGPT should work
+               Try **Instant** for a quick reply. ChatGPT may use higher reasoning
+               for a more involved request. To choose a setting yourself, open
+               the model or reasoning control in the message box.
 
-    Start a chat or select a project. Projects can include chats, files, and instructions.
+               Learn more about [using ChatGPT](./get-started-with-chatgpt.md).
 
-4.  Send your first message
+4. Send your first message
 
-    Describe your goal and add any files or context ChatGPT needs. Try an example:
+   Open an example in ChatGPT, edit the draft, and add any files or context
+   it needs before you send it.
+
+5. Open the ChatGPT app
+
+   On iOS or Android, sign in and start a new chat.
+
+6. Adjust reasoning if needed
+
+   Tap the message box. If you see an effort dial, tap it to review your
+   choices. Try **Instant** for a quick answer or a higher setting for a
+   task such as creating slides from your notes.
+
+7. Send your message
+
+   Describe what you need and attach any source files. In a supported
+   conversation you can change effort again before sending a follow-up.
 
 #### Next steps
+
+For development in a terminal or editor, try [Codex CLI](./codex/cli.md) or the
+[Codex IDE extension](./codex/ide.md). For remote coding tasks, select **Work in** >
+**Cloud** on the web or desktop, or open **Codex** on mobile. Use the default
+environment if available, or [prepare a reusable cloud environment](./environments/cloud-environments.md#create-and-publish-an-environment).
 
 [
 
@@ -3009,38 +3068,46 @@ A few common mistakes to avoid when first using Codex:
 
 Source: [Fast and Ultrafast modes](./agent-configuration/speed.md)
 
-In ChatGPT Work and Codex, **Fast** and **Ultrafast** generate tokens faster
+In ChatGPT and Codex, **Fast** and **Ultrafast** generate tokens faster
 than **Standard** on the same model. Both can use more of your plan's
 allowance or credits.
 
 #### Choose a speed in the composer
 
-In ChatGPT Work on the web or in the Codex desktop app, open the model or
-effort picker at the bottom of the composer.
+To use Fast or Ultrafast with Sol in ChatGPT, select the model name above
+the slider, open **Older Models**, and choose **GPT-6.2 Sol Work**. The
+default **GPT-6.2 Sol** in ChatGPT uses Standard speed. If your workspace
+only gives you **Work Local** access, the Sol settings on the slider already
+use GPT-6.2 Sol Work.
+
+In ChatGPT on the web or in the Codex desktop app, open the model or effort
+picker in the composer. The speeds you see depend on your plan and permissions.
 
 - If **Ultrafast** is available to you, select the lightning bolt to open the
   speed menu, then choose a speed.
 - If your only options are **Standard** and **Fast**, selecting the lightning
   bolt switches between them immediately.
 
-In the advanced picker, select **Speed**. In ChatGPT Work on mobile, open the
+In the advanced picker, select **Speed**. In ChatGPT on mobile, open the
 model picker and use the speed setting.
 
 Try switching speeds in the desktop picker below.
 
 ## Fast mode
 
-You can use Fast mode with GPT-6.3 Astra and GPT-6.2 Sol. For the full list
-of supported models and their usage rates, see
+Fast mode is available with GPT-6.3 Astra, GPT-6.2 Sol in Codex, and
+GPT-6.2 Sol Work in ChatGPT. For the full list of supported models and their
+usage rates, see
 [Fast pricing](./pricing.md#speed-multipliers).
 
 With ChatGPT sign-in, you can also use Fast in the Codex CLI and IDE extension.
 
 #### Ultrafast mode
 
-On GPT-6.2 Astra and GPT-6.2 Sol, Ultrafast generates tokens at up to
-4.5 times the speed of Standard on the same model. Choose Ultrafast in the
-[composer](#choose-a-speed-in-the-composer) in ChatGPT Work or the Codex app,
+On GPT-6.2 Astra and supported versions of GPT-6.2 Sol, Ultrafast generates
+tokens at up to 4.5 times the speed of Standard on the same model. For Sol,
+use **GPT-6.2 Sol Work** in ChatGPT or **GPT-6.2 Sol** in Codex. Choose Ultrafast in the
+[composer](#choose-a-speed-in-the-composer) in ChatGPT or the Codex app,
 or use the [Codex CLI](#codex-cli-controls).
 
 - **Pro.** On Pro $200, Ultrafast is available only with GPT-6.2 Sol in Codex.
@@ -3051,7 +3118,7 @@ or use the [Codex CLI](#codex-cli-controls).
   If you don't see it, ask your workspace owner to check
   [model access and Ultrafast permissions](#ultrafast-plan-and-workspace-requirements).
 
-ChatGPT Work and Codex share pricing, credits, and usage limits. See
+Usage depends on your plan and the speed you select. See
 [Ultrafast pricing](./pricing.md#speed-multipliers)
 for included usage, purchased credits, and eligible pay-as-you-go rates.
 
@@ -3139,7 +3206,7 @@ Try [SVG & 3D Design](https://chatgpt.com/plugins/Plugin_13c5903473e081919917a10
 
 Source: [Subagents](./agent-configuration/subagents.md)
 
-ChatGPT Work and Codex can run subagent workflows by spawning specialized
+ChatGPT and Codex can run subagent workflows by spawning specialized
 agents in parallel and then collecting their results in one response. This can
 be particularly helpful for complex tasks that are highly parallel, such as
 codebase exploration or implementing a multi-step feature plan.
@@ -3149,7 +3216,7 @@ configurations and instructions for different tasks.
 
 #### Availability
 
-ChatGPT Work exposes subagent workflows and activity to eligible accounts.
+ChatGPT exposes subagent workflows and activity to eligible accounts.
 
 Current Codex releases enable subagent workflows by default. Subagent activity
 appears in the ChatGPT desktop app, Codex CLI, and the IDE extension.
@@ -3157,7 +3224,7 @@ appears in the ChatGPT desktop app, Codex CLI, and the IDE extension.
 Because each subagent does its own model and tool work, subagent workflows
 consume more tokens than comparable single-agent runs.
 
-In ChatGPT Work, ask ChatGPT to delegate independent work to subagents. The
+Ask ChatGPT to delegate independent work to subagents. The
 agents run in ChatGPT's hosted environment, and the chat shows their
 activity and results. At most intelligence levels, ask for delegation
 explicitly. With Ultra, ChatGPT can proactively delegate work when parallel
@@ -3242,7 +3309,7 @@ Review this branch with parallel subagents. Spawn one subagent for security risk
 
 Different agents need different model and reasoning settings.
 
-In ChatGPT Work, choose a model and an intelligence level from the composer.
+In ChatGPT, choose a supported model and reasoning level in the message box.
 Available intelligence levels can include **Light**, **Medium**, **High**,
 **Extra High**, and **Max**, depending on the selected model. **Ultra** is
 available only to eligible accounts and supported models. It uses maximum
@@ -3339,7 +3406,7 @@ subagent.
 
 Subagents inherit your current sandbox policy.
 
-ChatGPT Work runs subagents in its hosted environment and doesn't expose a
+For cloud tasks, ChatGPT runs subagents in its hosted environment and doesn't expose a
 local Codex sandbox or approval-mode control. Subagents use the tools available
 to the parent chat. Website and connector permissions remain
 tool-specific.
@@ -3611,7 +3678,6 @@ output, or depend on the same files and sources. Start a chat without a project
 when the work is self-contained and doesn't need shared project context.
 
 Use a project to keep related chats, files, instructions, and sources together.
-The same project can contain chats started with Chat or ChatGPT Work.
 
 #### Choose a project or chat without one
 
@@ -3649,8 +3715,7 @@ focused while the project keeps related work organized.
 #### Work in a project
 
 A ChatGPT project gives its chats access to the same uploaded files, project
-instructions, and connected sources. Use Chat for a quick chat or
-ChatGPT Work for a larger deliverable; both appear as chats in the project's
+instructions, and connected sources. Find your conversations in the project's
 **Chats** section. Start a separate chat for each distinct outcome so its
 messages and results stay focused while the project preserves shared context.
 
@@ -3728,7 +3793,7 @@ For example, you might lock a chat to:
 - Prepare for a difficult conversation.
 - Plan a surprise gift or celebration.
 
-You can lock eligible cloud Chat and Work conversations. Local Work and Codex
+You can lock eligible cloud chats in ChatGPT. Local ChatGPT tasks and Codex
 conversations aren't supported.
 
 1. Open the chat's more menu (…), select **Lock chat**, confirm, and create or enter
@@ -3750,7 +3815,7 @@ for availability, sharing, files, memory, and PIN settings.
 
 #### Use local projects for folders and codebases
 
-To use an approved project folder while you [continue Work across devices](./get-started-with-work.md#continue-work-across-devices),
+To use an approved project folder while you [continue a chat across devices](./use-chatgpt-for-work.md#continue-work-across-devices),
 start a new cloud task after your workspace enables local computer access.
 Keep the computer that holds the folder online and connected.
 
@@ -3758,7 +3823,7 @@ Conversation sync and project-file access are separate:
 
 - Syncing a conversation doesn't upload the entire local folder or make it available to another computer.
 - When you continue a task, review the sources and tools it can access.
-- Work conversation history remains separate from Codex history.
+- ChatGPT conversation history remains separate from Codex history.
 
 Add a local project when ChatGPT needs to read or change files on your computer.
 Projects don’t need a folder, but you can attach folders as needed.
@@ -3801,24 +3866,17 @@ depend on the same context.
 #### Start a chat without a project
 
 Start a chat from ChatGPT Home when the chat doesn't need shared project
-files, instructions, or sources. You can use Chat or ChatGPT Work; on the web,
-both create chats.
+files, instructions, or sources.
 
 If the work grows, move it into a project and use clear chat names for each
 outcome. A project can hold parallel chats for research, drafting, review, and
 follow-up without mixing every message into one context.
 
-#### Use Quick chat for a quick question
+#### Ask a quick question in ChatGPT
 
-Quick chat opens an ordinary ChatGPT chat. ChatGPT chats don't appear in the
-Codex sidebar, which contains your Codex chats and projects.
-
-Point to **New chat**, then select the **Quick chat** icon on its right. You can
-also press
-
-Cmd+Option+N on macOS or Ctrl+Alt+N on Windows and Linux.
-From **New chat**, you can open an existing ChatGPT chat and add it to a Codex
-chat.
+Select **ChatGPT** in the desktop app, then select **New chat**. Use
+**Instant** in the message box for a quick answer. To return to your coding
+projects, select **Codex**.
 
 #### Bring in other tools and context
 
@@ -3851,7 +3909,7 @@ chat.
   should be available across its chats.
 - Attach files or [image inputs](./image-inputs.md) directly to a chat when
   they apply only to that chat.
-- In ChatGPT Work, install [plugins](./plugins.md) to bring in context and
+- Install [plugins](./plugins.md) to bring in context and
   actions from other services.
 - Use [memories](./customization/memories.md), where available, to carry useful context from
   past work into future chats.
@@ -3859,7 +3917,7 @@ chat.
 #### Next steps
 
 - [Learn how to write and refine prompts](./prompting.md)
-- [Learn how to use ChatGPT](./use-chatgpt.md)
+- [Learn how to use ChatGPT](./get-started-with-chatgpt.md)
 - [Continue long-running work](./long-running-work.md)
 
 ### Prompting GPT-6.2 in Codex
@@ -3942,8 +4000,7 @@ Your dot can work on several things in parallel, and you can keep talking to it 
 
 #### Sign in to a website
 
-Your dot uses the same private sign-in flow as ChatGPT Work. When a website
-needs a login, your dot can send a request with a private form. Enter your
+When a website needs a login, your dot can send you a request with a private form. Enter your
 credentials there and complete any verification the website requires, such as
 a verification code. The form sends this information to the remote browser
 outside your conversation.
@@ -3983,7 +4040,7 @@ To connect another computer, repeat these steps in the ChatGPT app on that compu
 Your dot’s cloud computer stays connected. Access to your computer applies
 wherever you message the same dot, including from your phone.
 
-Your dot can create local Work or Codex tasks and continue existing local Codex
+Your dot can create local ChatGPT or Codex tasks and continue existing local Codex
 tasks. A task can be managed
 in the cloud while using files and tools on your connected computer. Open the
 task to inspect where the work is happening or give instructions directly. See
@@ -4236,172 +4293,6 @@ Find commands, settings, and plugin submission errors for developer surfaces.
 
 - [Developer settings](./developer-settings.md): Configure the desktop app, Codex CLI, and IDE extension for development.
 
-### Get started with ChatGPT Work
-
-Source: [Get started with ChatGPT Work](./get-started-with-work.md)
-
-#### Introducing ChatGPT Work
-
-ChatGPT Work is a way to delegate real work to ChatGPT.
-
-Use Chat when you want an answer, explanation, brainstorm, or short draft.
-Use ChatGPT Work when you want ChatGPT to complete a task with a clear outcome, such as a
-brief, deck, analysis, recurring update, workflow, or file you can review and
-use. Learn more about [using Chat and ChatGPT Work together](./use-chatgpt.md).
-
-ChatGPT Work can use your files, plugins, and approved tools to retrieve information,
-create finished files, run workflows, and complete work that is ready for you to
-review. You can follow progress, answer questions, change direction, and
-approve important actions.
-
-On the [desktop app](./app.md), ChatGPT Work can also use local files, apps, and the
-browser when those tools are available.
-
-If you have used Codex for non-coding work, you can stay in Codex or use
-ChatGPT Work instead. ChatGPT Work gives you the same core capabilities with
-an experience designed for everyday work.
-
-{"For general usage and availability, see "}
-[{"ChatGPT Work and Codex"}](https://help.openai.com/articles/20001275)
-{" in the Help Center."}
-
-#### What to try first
-
-First, switch to **Work**. Then choose your first task.
-Good tasks have a clear outcome, a few source materials, and an output you can
-review.
-
-#### Continue Work across devices
-
-If your workspace gives you Work Cloud and local computer access, sign in with
-ChatGPT using the same account and workspace on each device. In the desktop app,
-select **Cloud** in the composer and start a new Work task. You can continue
-that conversation on desktop, mobile, or web.
-Enterprise workspaces keep their existing Local/Cloud selector and default.
-
-For example, start a task with an approved folder on your laptop, then review the
-results from your phone. The cloud coordinates the task. Keep the laptop online
-and connected for steps that need its files or tools.
-
-- **Older tasks:** Tasks created before your workspace enabled local computer
-  access keep their original mode, including tasks in projects.
-- **Computer offline:** If the computer is unavailable at the start of a new turn,
-  an eligible task can continue in a cloud container. The container cannot use
-  the computer's files or tools or enforce its local execution requirements.
-  A running turn cannot switch from local to cloud execution.
-- **Access turned off:** Turning off local computer access interrupts running
-  turns. If you still have Work access, send a new message in the existing cloud
-  conversation to continue without local files.
-
-Without local computer access for Work Cloud, choose **Local** for tasks that need
-your computer. Choose **Cloud** for tasks that can run without it, such as a
-scheduled website check.
-
-Workspace owners can follow the [setup and policy checks](./enterprise/cloud-local-access.md#how-to-set-up-local-computer-access).
-
-Here are three common use cases you can get started with:
-
-#### Create a presentation
-
-Use ChatGPT Work to turn notes, docs, research, or meeting materials into a structured
-deck.
-
-**Example prompt:**
-
-```text
-Review the attached source materials and create an eight-slide presentation for [audience]. Focus on the main themes, include supporting evidence, and flag anything that needs human review. Return a draft for my review.
-```
-
-#### Create a comparison spreadsheet
-
-Use ChatGPT Work to turn notes, files, or research into a spreadsheet that compares
-options and helps you make a decision.
-
-**Example prompt:**
-
-```text
-Create a spreadsheet comparing the options for [decision]. Use the attached notes and source materials. Include the most important criteria, score each option, flag risks or missing information, and add a summary tab with a recommendation and next steps.
-```
-
-#### Set up a recurring update
-
-Use scheduled tasks when you want ChatGPT Work to repeat, monitor, or refresh something
-over time.
-
-**Example prompt:**
-
-```text
-Every Monday morning, review new updates from @Slack and @Google Drive for [project]. Refresh the meeting agenda with decisions, blockers, owners, and open questions. Send me a draft before sharing it.
-```
-
-Learn more about [scheduled tasks](./automations.md).
-
-#### Best practices for using ChatGPT Work
-
-Use ChatGPT Work when you want ChatGPT to complete a task, create a file, or manage work
-over time. Use it for tasks that:
-
-- Use multiple sources, plugins, tools, or steps.
-- Would take meaningful time to complete manually.
-- Produce an output you will review, edit, or reuse.
-- Need to be repeated, monitored, or updated over time.
-
-To get a better result, tell ChatGPT the outcome you need, the sources or plugins
-to use, any constraints to follow, what good looks like, and when to stop for
-review or approval.
-
-**Instead of:** Make me a presentation about our customer research.
-
-**Example prompt:**
-
-```text
-Review the attached interview notes and survey results. Create an eight-slide presentation for the product leadership meeting. Focus on the three most common customer problems, include supporting evidence, separate findings from recommendations, and flag any claims that are not well supported. Use @Google Drive for the source docs. Return a draft for my review before treating it as final.
-```
-
-Learn more about [prompting for ChatGPT Work](./prompting.md#prompting-for-work).
-
-#### Add plugins for more context and better outputs
-
-Plugins connect ChatGPT Work to tools your team uses, like Slack, Google Drive,
-SharePoint, email, calendars, customer relationship management systems, and
-project trackers.
-
-- Select **Customize**, then **Plugins**, in the left navigation to view the plugins library.
-- Install the plugins most relevant to your work.
-- To point ChatGPT to a specific tool, type `@` and the plugin name in your prompt.
-
-Learn more about [plugins](./plugins.md). To make a workflow reusable,
-[create and edit a plugin](./build-plugins.md) through a conversation with ChatGPT.
-
-#### Use ChatGPT Work efficiently
-
-For demanding work that needs careful reasoning, visual judgment, or a polished
-final file, choose [GPT-6.3 Astra](./models.md#app-gpt-63-astra)
-from the model picker. Choose [GPT-6.2 Sol](./models.md#app-gpt-62-sol)
-for everyday coding and writing, or Luna for simpler tasks.
-Check [plan usage](./pricing.md) before starting a large task.
-
-ChatGPT Work is best for substantial tasks that involve multiple steps, sources, or
-tools, or require a completed deliverable. Longer or more complex tasks may use
-more credits because ChatGPT is doing more on your behalf. Focus on the value of
-the completed result, rather than the number of prompts.
-
-Keep the task focused by setting useful boundaries. For example: “use only
-these sources,” “compare the top five options,” or “stop before sending
-anything.”
-
-Use Chat instead for quick questions, short rewrites, and decisions where you
-only need advice.
-
-Learn more about [working efficiently](./prompting.md#prompting-for-work).
-
-If a task pauses for a safety review, follow the notice and review any available
-findings before continuing. See [safety monitoring and paused tasks](./agent-approvals-security.md#safety-monitoring-and-paused-tasks).
-
-#### More use cases
-
-Explore practical ChatGPT Work workflows for common teams and tasks.
-
 ### Get started with your dot
 
 Source: [Get started with your dot](./dots/getting-started.md)
@@ -4450,7 +4341,7 @@ See [Tasks and memory](./dots/tasks-and-memory.md#context-and-memory).
 
 Start with work you want your dot to keep track of, rather than treating each conversation as a fresh request. Describe what matters, share the relevant sources, and explain which decisions need your input. Built-in safeguards and approval checks apply alongside your existing app permissions. For example:
 
-Review the result and correct missing details. Your dot can delegate parts of a request to ChatGPT Work or Codex. In the desktop app, open your dot’s profile and select [Activity](./dots/controls.md#review-work) to inspect delegated work and requests for input.
+Review the result and correct missing details. Your dot can delegate parts of a request to ChatGPT or Codex. In the desktop app, open your dot’s profile and select [Activity](./dots/controls.md#review-work) to inspect delegated work and requests for input.
 
 For a guided walkthrough of sharing context, setting expectations, and giving feedback, see [Personalize your dot](https://developers.openai.com/training/walkthroughs/personalize-your-dot).
 
@@ -4519,8 +4410,8 @@ and definition of done. Keep related work in the same chat so
 ChatGPT can use the same context to choose the next step and decide when the
 work is complete.
 
-For hosted long-running work in ChatGPT web, use ChatGPT Work and put the
-outcome, constraints, and review criteria directly in your prompt.
+For a long-running task in ChatGPT on the web, consider a higher reasoning setting. Include the outcome,
+constraints, and review criteria in your prompt.
 
 Continue in the same web chat to add context, change constraints, or
 ask for a status update. Use separate chats when independent tasks can run in
@@ -4698,7 +4589,7 @@ and their signed-in browser sessions.
 
 #### Signing in to websites
 
-Your dot uses the same private browser sign-in flow as ChatGPT Work. When a website needs a login, it can send you a sign-in request. Open the request to enter your credentials and any requested verification in a private form. Your credentials go to the browser outside the conversation. You can also select **Take over to sign in** to complete the steps on the website yourself, then select **Done** when you’ve finished.
+When a website needs a login, your dot can send you a sign-in request. Open the request to enter your credentials and any requested verification in a private form. Your credentials go to the browser outside the conversation. You can also select **Take over to sign in** to complete the steps on the website yourself, then select **Done** when you’ve finished.
 
 The cloud browser has its own sessions, separate from the browser on your computer. Once you sign in, your dot can use that session for later work until you sign out or the website requires another login. When available, **Save to Passwords** lets you optionally save the login. Using a saved login for a new sign-in requires your confirmation. See [website sign-in](./dots/computers-and-apps.md#sign-in-to-a-website).
 
@@ -4706,7 +4597,7 @@ Some websites block cloud browsers or require extra verification. You can ask yo
 
 #### Tasks and conversations
 
-Your dot can use background agents, start new cloud threads, and create Work or Codex tasks on a connected computer. It can also continue existing local Codex tasks. For cloud coding work that needs your repository and setup, it can use a Codex cloud environment you’ve created.
+Your dot can use background agents, start new cloud threads, and create ChatGPT or Codex tasks on a connected computer. It can also continue existing local Codex tasks. For cloud coding work that needs your repository and setup, it can use a Codex cloud environment you’ve created.
 
 Cloud threads appear as separate conversations in the desktop, web, and mobile apps, where you can review results and give further instructions. Local Codex tasks appear on the connected computer. You can keep talking to your dot while these tasks run.
 
@@ -4720,16 +4611,13 @@ Built-in safeguards, your existing ChatGPT app permissions, and automatic approv
 
 You can add instructions for how you want your dot to work, such as asking it to show you drafts before sending them. Custom rules are optional controls for more specific ongoing boundaries. Neither instructions nor custom rules override built-in safety requirements. See [Control your dot](./dots/controls.md).
 
-#### How dots compare with ChatGPT Work and Codex
+#### When to use ChatGPT, Codex, or a dot
 
-Here's how dots compare with ChatGPT Work and Codex, and how they can work together.
-
-| Experience   | When to use it                                                                                                                                                                                                                           |
-| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Chat         | When you want an answer, an explanation, ideas, or help drafting something in conversation.                                                                                                                                              |
-| ChatGPT Work | When you have a task to delegate, such as research, analysis, or creating a file, either now or on a schedule.                                                                                                                           |
-| Codex        | When you want to build, debug, test, or review software and work directly with code and developer tools.                                                                                                                                 |
-| Your dot     | When you want an agent to keep track of an ongoing responsibility, figure out next steps as things change, and follow up between conversations. It can keep you updated in ChatGPT or Slack and delegate tasks to ChatGPT Work or Codex. |
+| Experience | When to use it                                                                                                                                                                                                                      |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ChatGPT    | Use **Instant** for a quick answer. Choose a higher thinking effort for research, analysis, or creating a file.                                                                                                                     |
+| Codex      | When you want to build, debug, test, or review software and work directly with code and developer tools.                                                                                                                            |
+| Your dot   | When you want an agent to keep track of an ongoing responsibility, figure out next steps as things change, and follow up between conversations. It can keep you updated in ChatGPT or Slack and delegate tasks to ChatGPT or Codex. |
 
 #### Work with your dot
 
@@ -4777,7 +4665,7 @@ Access depends on your plan, region, and workspace settings.
 - **Business Standard:** Dots are available to eligible ChatGPT Business Standard members in supported regions. Each member can create one personal dot in their Business workspace. Usage limits apply.
 - **Enterprise, Edu, and Healthcare:** Generally available in eligible workspaces. For current workspace eligibility and regional availability, see [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) and [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt). During the admin preview, your admin can enable access for your role. Starting November 18, 2026, access is on by default unless your workspace opts out.
 
-For Pro and Business Premium, conversations with your dot don’t count toward your ChatGPT usage limits. Tasks your dot starts or manages in Work or Codex count toward those products’ usage limits as usual. Your plan includes an allowance for deeper work. For Enterprise pricing and delegated task charges, see [Enterprise preview and billing](./enterprise/dots-admin-guide.md#enterprise-preview-and-billing).
+For Pro and Business Premium, conversations with your dot don’t count toward your ChatGPT usage limits. Tasks your dot starts or manages in ChatGPT or Codex count toward those products’ usage limits as usual. Your plan includes an allowance for deeper work. For Enterprise pricing and delegated task charges, see [Enterprise preview and billing](./enterprise/dots-admin-guide.md#enterprise-preview-and-billing).
 
 You can create your dot in the ChatGPT mobile app, desktop app, or a desktop browser. Use the latest version of the mobile app for mobile setup. Mobile web is not supported.
 
@@ -4916,7 +4804,7 @@ model version. Check the [models available in ChatGPT](./models.md) or the
 
 For tasks that need many rounds of testing, use [persistent reasoning](https://developers.openai.com/api/docs/guides/persistent-reasoning) in the Responses API instead of setting a fixed reasoning effort. This gives GPT-6.3 Astra up to 24 hours to work.
 
-- For most tasks in ChatGPT Work or Codex, start with **GPT-6.2 Sol**.
+- For most tasks in ChatGPT or Codex, start with **GPT-6.2 Sol**.
 - If **GPT-6.3 Astra** appears in your model picker, try it for complex projects. For example, ask it to build a screen from a mockup and test how it works in your app.
 - Use **GPT-6 Luna** for small, repeatable tasks, especially simple automations that run frequently.
 - Choose **GPT-6.1 Terra** when the task requires visual reasoning, such as navigating browser or desktop apps.
@@ -5138,9 +5026,9 @@ In the ChatGPT desktop app, select **Dictate** in the composer, then start
 talking. ChatGPT transcribes your speech into the composer
 so you can review and edit it before sending the prompt.
 
-#### Prompting examples for Chat
+#### Ask for a quick answer
 
-Use Chat for questions, ideas, drafts, and everyday decisions. Start with the
+Use **Instant** for questions, ideas, drafts, and everyday decisions. Start with the
 outcome you want, then add detail only when it changes the answer.
 
 #### Understand a topic
@@ -5172,19 +5060,19 @@ Plan five weekday dinners that take less than 30 minutes. Avoid peanuts, reuse
 ingredients across meals, and finish with one consolidated shopping list.
 ```
 
-#### Prompting for ChatGPT Work
+#### Give ChatGPT a multi-step task
 
-Use Chat for quick questions, short rewrites, brainstorming, and lightweight
-drafts. Use ChatGPT Work for tasks that draw on different sources or tools, involve a
-sequence of steps, make changes, or produce a larger deliverable.
+Consider a higher [reasoning setting](./get-started-with-chatgpt.md#choose-how-you-want-to-work)
+for tasks that draw on different sources or tools, involve a
+sequence of steps, or produce a file you want to use.
 
-In ChatGPT Work, describe the result you need, provide the source material, name
+Describe the result you need, provide the source material, name
 the audience, and explain how you'll review the work. Ask ChatGPT to plan,
 gather the needed information, create files, and check them before it finishes.
 
-#### Use ChatGPT Work efficiently
+#### Scope the task
 
-ChatGPT Work is useful for time-consuming or recurring tasks, or for finished files you
+Higher effort is useful for time-consuming or recurring tasks, or for finished files you
 can reuse. A task that uses more credits can still be worthwhile if it saves
 time, improves quality, or helps you make an important decision.
 
@@ -5637,12 +5525,12 @@ Your dot can divide work among background agents that run in parallel and report
 
 New cloud threads appear in your desktop, web, and mobile apps, where you can open them and continue steering the work. Local Codex threads are available on the connected computer. For coding work that needs a particular repository and setup, your dot can use a Codex cloud environment you’ve created.
 
-| Task                         | How your dot can work with it                                                                           |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------- |
-| New local Work or Codex task | Create a task on a computer connected to your dot. Keep that computer online with the ChatGPT app open. |
-| Existing local Codex task    | Continue the task on a connected computer. Identify the task and what you want to change.               |
-| New cloud coding task        | Create a task in a Codex cloud environment you have already set up. Your computer can be offline.       |
-| Task your dot created        | Check results and send follow-up instructions using the task's original computer or cloud environment.  |
+| Task                            | How your dot can work with it                                                                           |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| New local ChatGPT or Codex task | Create a task on a computer connected to your dot. Keep that computer online with the ChatGPT app open. |
+| Existing local Codex task       | Continue the task on a connected computer. Identify the task and what you want to change.               |
+| New cloud coding task           | Create a task in a Codex cloud environment you have already set up. Your computer can be offline.       |
+| Task your dot created           | Check results and send follow-up instructions using the task's original computer or cloud environment.  |
 
 For cloud coding work, create the environment in Codex first, including its
 repository and setup configuration. Changing your dot's selected computer
@@ -5681,7 +5569,7 @@ For example:
 Ask your dot to confirm what it saved. Use **Scheduled** to review recurring
 work, or ask your dot to list, change, or cancel its scheduled tasks.
 
-Your dot can also read and edit your existing ChatGPT Work automations. Ask it
+Your dot can also read and edit your existing ChatGPT automations. Ask it
 to review what's scheduled or change a recurring task's instructions or timing.
 Identify the automation you want to change and ask it to confirm the update.
 
@@ -5763,6 +5651,123 @@ is subject to the permissions and approvals that apply to that work.
 Assigned recurring tasks can include actions you've authorized. Their
 permissions and schedule are separate from proactive research.
 
+### Use ChatGPT for work
+
+Source: [Use ChatGPT for work](./use-chatgpt-for-work.md)
+
+ChatGPT started as an AI assistant you could have a conversation with. Today,
+you can also ask it to take on bigger tasks, including at work. For example,
+you can give ChatGPT a set of customer interviews and ask it to find recurring
+themes, write a report, or put together slides for your team.
+If you’re new to ChatGPT, see [Get started with ChatGPT](./get-started-with-chatgpt.md).
+
+[
+
+Connect your apps and try a prompt with a project of your own.
+
+](https://developers.openai.com/training/walkthroughs/getting-started)
+
+#### What to try first
+
+Open ChatGPT [on the web](https://chatgpt.com), in the [desktop app](./app.md),
+or on your phone. If you need help setting up, see [Quickstart](./quickstart.md).
+
+Try it with notes from a meeting you attended. Even a few rough bullet points will do.
+
+1. Paste your notes into a chat and ask, “What did we decide, and what’s still open?”
+2. Read the answer. If ChatGPT mistook a suggestion for a decision, correct it in the same chat. For example, “Friday was just a suggestion. We haven’t picked a date yet.”
+3. Ask, “Can you turn that into a short email for the people who missed the meeting?” Check the names, dates, and next steps before you send it.
+
+Here are a few more things to try. You can edit any of the prompts to fit your own project.
+
+#### Create a presentation
+
+Have a report you need to present? Attach it and tell ChatGPT who’ll be in the room and how much time you have.
+
+**Example prompt:**
+
+```text
+I have five minutes to walk my team through this report. Make three slides about what changed this quarter. Include the figures that explain the biggest change and put the source page in the speaker notes.
+```
+
+#### Create a comparison spreadsheet
+
+When quotes arrive in different formats, it can be hard to see what each one includes. Attach the quotes and ask ChatGPT to put them side by side.
+
+**Example prompt:**
+
+```text
+Make a spreadsheet comparing these quotes. Give each vendor a row and show the upfront cost, monthly cost, and cancellation terms. If a quote leaves something out, mark it “Not specified” so I know what to ask.
+```
+
+#### Set up a recurring update
+
+If you pull together the same update every week, tell ChatGPT when you need it and where to look. For this example, [connect Slack and Google Drive](#connect-the-apps-you-use) first.
+
+**Example prompt:**
+
+```text
+Every Monday morning, review new updates from @Slack and @Google Drive for [project]. Refresh the meeting agenda with decisions, blockers, owners, and open questions. Send me a draft before sharing it.
+```
+
+Learn more about [scheduled tasks](./automations.md).
+
+#### Best practices for using ChatGPT
+
+- **Say who it’s for.** “Explain this to a new teammate” and “Help me brief our finance lead” give ChatGPT different starting points, even with the same report.
+- **Show it an example.** If you liked the format of last week’s update, attach it and ask ChatGPT to use the same headings.
+- **Be specific about revisions.** “Keep the chart, but replace the second paragraph with the three biggest changes” tells ChatGPT what to keep as well as what to redo.
+- **Ask for sources.** Ask ChatGPT to link to the document or page behind each figure. Check the figures you’ll rely on against the originals.
+- **Set a stopping point.** If you want to review something before ChatGPT takes action, say so. For example, “Draft the reply and wait for my approval before sending it.”
+
+See more [prompting examples](./prompting.md#prompting-for-work).
+
+#### Connect the apps you use
+
+With a [plugin](./plugins.md), ChatGPT can find a file in Google Drive or look up a conversation in Slack. The plugins you can use depend on your plan and workspace.
+
+1. Select **Customize**, then **Plugins**, in the sidebar.
+2. Install the plugin you want and connect your account if prompted.
+3. Type `@` in the chat and select the plugin. For example, ask “Can you find the latest project brief in @Google Drive?”
+
+You can also [create your own plugin](./build-plugins.md) for a task you repeat.
+
+#### Choose how long ChatGPT thinks
+
+For a quick question or a short rewrite, try **Instant**. ChatGPT may spend
+more time reasoning through a complex request. You can also choose a higher
+setting yourself, for example when you want ChatGPT to check figures across
+several spreadsheets.
+
+Try GPT-6.2 Sol for everyday writing and coding. If GPT-6.3 Astra is available,
+try it for a task that needs careful visual judgment, like turning a sketch into
+a working app. See [Models](./models.md) for more options and
+[Pricing](./pricing.md) for how they count toward your plan’s usage.
+
+If a task pauses for a safety review, follow the notice and review any available
+findings before continuing. See [safety monitoring and paused tasks](./agent-approvals-security.md#safety-monitoring-and-paused-tasks).
+
+#### Continue a chat across devices
+
+To pick up a cloud chat on another device, sign in to the same ChatGPT account
+and workspace. For example, you can start a report on your laptop and review
+the draft on your phone.
+
+If a task needs files on your computer, start a new chat in the desktop app
+and choose the folder ChatGPT can use. Keep the computer online and the app
+open while ChatGPT uses those files.
+
+In a workspace with both **Work Cloud** and **Work Local** enabled, new tasks
+run in the cloud. To use files on your computer, your admin also needs to
+enable **Allow local computer access** under **Work Cloud**. If you only have
+**Work Local**, your tasks stay on your computer.
+
+If a task loses access to your files, see what to do when
+[your computer goes offline](./reference/troubleshooting.md#a-synced-task-cannot-use-the-computers-files-or-tools)
+or [your admin turns off access](./reference/troubleshooting.md#a-turn-stopped-after-local-computer-access-was-turned-off).
+
+#### More use cases
+
 ### Working with agents
 
 Source: [Working with agents](./working-with-agents.md)
@@ -5800,7 +5805,7 @@ You'll find these capabilities in several OpenAI products and features. They dif
 
 | Product or feature                                                             | Work it can take on                                                                                                                         | Your focus                                                                         |
 | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| [ChatGPT Work](./get-started-with-work.md)                                   | Tasks with several steps across files, sources, and tools, producing deliverables you can review and refine.                                | Define the finished result, permitted actions, and review points.                  |
+| [ChatGPT](./use-chatgpt-for-work.md)                                         | Tasks with several steps across files, sources, and tools, producing deliverables you can review and refine.                                | Define the finished result, permitted actions, and review points.                  |
 | [dots](./dots.md)                                                            | Ongoing personal assistance across tools and projects, bringing back results and decisions that need you. Rolling out to eligible accounts. | Set priorities, useful updates, boundaries, and stopping conditions.               |
 | [Codex Cloud](./cloud.md)                                                    | Software work that involves inspecting code, making changes, and running commands or tests in a cloud environment.                          | Explain the intended behavior, inspect changes, and verify the checks.             |
 | [OpenAI developer tools](https://developers.openai.com/api/docs/guides/agents) | Custom agents built with OpenAI's APIs and Agents SDK, configured for an application's tools and workflow.                                  | Design permissions, evaluation, monitoring, and human review into the application. |
@@ -12115,7 +12120,7 @@ For a broader enterprise security overview, see the [Codex security white paper]
 
 #### Migrate from the retired `untrusted` approval policy
 
-Codex and ChatGPT Work no longer support `approval_policy = "untrusted"`.
+Codex and ChatGPT no longer support `approval_policy = "untrusted"`.
 The retired setting can prevent either client from starting. Remove it from
 user or project configuration, profile files, startup scripts, and managed
 defaults. For interactive, read-only use:
@@ -12174,7 +12179,7 @@ Codex can also elicit approval for app (connector) tool calls that advertise sid
 
 #### Safety monitoring and paused tasks
 
-GPT-6 Astra includes safety monitoring in Codex and ChatGPT Work. Monitoring
+GPT-6 Astra includes safety monitoring in Codex and ChatGPT. Monitoring
 runs asynchronously and can pause a task if it detects potentially unsafe model
 behavior. A pause can arrive after the activity that triggered it; monitoring
 doesn't replace sandboxing, permissions, or review of the result.
@@ -12184,11 +12189,11 @@ only after checking that the task can safely continue. If the notice says the
 task has ended or doesn't offer an option to resume, you can't resume from that
 surface.
 
-| GPT-6 Astra surface and data controls                                                                   | Findings and resume                                       |
-| ------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| Codex and ChatGPT Work clients with the findings and resume flow, without the data controls listed here | Review the findings before resuming.                      |
-| Codex CLI and mobile                                                                                    | Full findings and resume aren't available. The task ends. |
-| Zero data retention, Modified Abuse Monitoring, or non-US data storage residency                        | Full findings and resume aren't available. The task ends. |
+| GPT-6 Astra surface and data controls                                                              | Findings and resume                                       |
+| -------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| Codex and ChatGPT clients with the findings and resume flow, without the data controls listed here | Review the findings before resuming.                      |
+| Codex CLI and mobile                                                                               | Full findings and resume aren't available. The task ends. |
+| Zero data retention, Modified Abuse Monitoring, or non-US data storage residency                   | Full findings and resume aren't available. The task ends. |
 
 Safety monitoring evaluates model behavior during a task.
 [Automatic approval review](./sandboxing/auto-review.md) evaluates individual actions that
@@ -12208,7 +12213,7 @@ network_access = true
 
 #### Network isolation
 
-On supported managed Codex Cloud execution paths, Agent Security requirements constrain command networking. Codex Cloud environment internet settings apply separately. An allowed domain in Agent Security does not override a restriction in the Cloud environment's internet settings. These command-network controls do not, by themselves, disable hosted web search, apps, or MCP. ChatGPT Work Cloud has separate capability permissions and does not inherit these Agent Security requirements.
+On supported managed Codex Cloud execution paths, Agent Security requirements constrain command networking. Codex Cloud environment internet settings apply separately. An allowed domain in Agent Security does not override a restriction in the Cloud environment's internet settings. These command-network controls do not, by themselves, disable hosted web search, apps, or MCP. ChatGPT Cloud has separate capability permissions and does not inherit these Agent Security requirements.
 
 A managed command allowlist applies to commands using the managed proxy. Where policy permits full sandbox escalation and it is approved, that execution can bypass the command proxy. A narrow network grant is different from full sandbox escalation. Configure enforced approval and sandbox requirements for the intended boundary, and test both ordinary and escalated commands. See [Managed configuration](./enterprise/managed-configuration.md#configure-network-access-requirements).
 
@@ -13887,7 +13892,7 @@ choose the narrowest scope that lets the task continue. Keep the project
 boundary as the default; use separate projects or worktrees instead of
 broadening access across unrelated repositories.
 
-ChatGPT Work runs code and shell commands in a managed, isolated environment.
+For cloud tasks, ChatGPT runs code and shell commands in a managed, isolated environment.
 Workspace policy and tool-specific controls determine which capabilities are
 available. When the setting is available, use **Settings > Data controls > Work
 network access** to manage network access for code and shell commands. Turn on
@@ -13941,7 +13946,7 @@ The common approval policies are:
   needs to go beyond that boundary.
 - `never`: The agent doesn't stop for approval prompts.
 
-Codex and ChatGPT Work no longer support `untrusted` as a selectable approval
+Codex and ChatGPT no longer support `untrusted` as a selectable approval
 policy. If an existing configuration uses that value, see [Migrate from the
 retired `untrusted` approval
 policy](./agent-approvals-security.md#migrate-from-the-retired-untrusted-approval-policy).
@@ -14264,7 +14269,7 @@ keys in user-level config instead. Config [profile files](./config-file/config-a
 
 For sandbox and approval keys (`approval_policy`, `sandbox_mode`, and `sandbox_workspace_write.*`), pair this reference with [Sandbox and approvals](./agent-approvals-security.md#sandbox-and-approvals), [Protected paths in writable roots](./agent-approvals-security.md#protected-paths-in-writable-roots), and [Network access](./agent-approvals-security.md#network-access). For beta permission profiles, see [Permissions](./permissions.md).
 
-Codex and ChatGPT Work no longer support `approval_policy = "untrusted"`.
+Codex and ChatGPT no longer support `approval_policy = "untrusted"`.
 Remove the setting or choose a supported policy. Project entries with
 `trust_level = "untrusted"` in user-level `~/.codex/config.toml` remain supported. See
 [Migrate from the retired `untrusted` approval policy](./agent-approvals-security.md#migrate-from-the-retired-untrusted-approval-policy)
@@ -14768,7 +14773,7 @@ from either one wins.
 | `features.fast_mode`                                         | `boolean`                                   |         | Allow or block Fast mode for managed users. Older app servers also use this setting to control Ultrafast mode.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | `features.guardian_approval`                                 | `boolean`                                   |         | Pin Guardian approval availability on or off for managed users.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | `features.in_app_browser`                                    | `boolean`                                   |         | Set to `false` in `requirements.toml` to disable the built-in browser pane that users open and control directly.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| `features.in_app_chat`                                       | `boolean`                                   |         | Set to `false` to hide ChatGPT and ChatGPT Work conversation screens and related cloud automation UI in the ChatGPT desktop app. This setting does not block ChatGPT Voice or stop existing cloud tasks. Setting it to `true` does not bypass account, workspace-permission, or rollout checks.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| `features.in_app_chat`                                       | `boolean`                                   |         | Set to `false` to hide ChatGPT conversation screens (including the separate Work screen where available) and related cloud automation UI in the ChatGPT desktop app. This setting does not block ChatGPT Voice or stop existing cloud tasks. Setting it to `true` does not bypass account, workspace-permission, or rollout checks.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | `features.in_app_dictation`                                  | `boolean`                                   |         | Set to `false` to disable in-app dictation in the desktop app. Setting it to `true` does not bypass other availability checks.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | `features.in_app_local_automation`                           | `boolean`                                   |         | Set to `false` to disable local scheduled tasks in the desktop app. Setting it to `true` does not bypass other availability checks.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | `features.in_app_updates`                                    | `boolean`                                   |         | Set to `false` in `requirements.toml` to disable in-app updates. Updates remain enabled by default when this requirement is omitted.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
@@ -15250,7 +15255,7 @@ If you omit `profile`, Codex uses the standard AWS credential chain. Set
 `region` to the supported Bedrock region that should handle requests.
 
 For the full setup flow, authentication options, supported models, and feature
-availability, see [Use ChatGPT Work and Codex with Amazon
+availability, see [Use ChatGPT and Codex with Amazon
 Bedrock](./amazon-bedrock.md).
 
 #### Google Cloud Vertex AI provider
@@ -15336,7 +15341,7 @@ Pick approval strictness (affects when Codex pauses) and sandbox level (affects 
 
 For guidance on editing `config.toml`, see [Common sandbox and approval combinations](./agent-approvals-security.md#common-sandbox-and-approval-combinations), [Protected paths in writable roots](./agent-approvals-security.md#protected-paths-in-writable-roots), and [Network access](./agent-approvals-security.md#network-access).
 
-Codex and ChatGPT Work no longer support `approval_policy = "untrusted"`. See
+Codex and ChatGPT no longer support `approval_policy = "untrusted"`. See
 [Migrate from the retired `untrusted` approval policy](./agent-approvals-security.md#migrate-from-the-retired-untrusted-approval-policy)
 for supported settings and stricter project-derived approvals.
 
@@ -16710,39 +16715,21 @@ Terra](#gpt-56-sol-and-terra-retirement) and [GPT-5.5](#gpt-55-retirement).
 
 #### Choose a model
 
-In Work or Codex in the ChatGPT desktop app, use the model and reasoning control
-beneath the composer to choose an available model and adjust its reasoning effort.
-If you see the Power slider, open **Advanced** to choose a specific model,
-such as GPT-6.3 Astra.
+In the desktop app, select **ChatGPT** and open the model control in the
+message box. Move the slider to adjust how much time ChatGPT spends reasoning.
 
-**Reasoning effort** guides how much work the model puts into thinking through
-your request. Higher effort can improve results for complex tasks, but it takes
-longer and uses more tokens. Start with the default effort and increase it when
-the task needs deeper planning or analysis.
+If you use **Codex** in the desktop app, open the model and reasoning control
+beneath the composer. If you see the Power slider, open **Advanced** to choose
+a specific model or reasoning effort.
 
-Ultra mode goes
-beyond a single-agent run. It uses
-[subagents](./agent-configuration/subagents.md) to accelerate complex work,
-making it useful for larger tasks that can be split across subagents.
-
-With GPT-6.3 Astra, use [Persistent mode](./long-running-work.md#app-use-persistent-mode)
+In Codex, **Ultra** mode uses [subagents](./agent-configuration/subagents.md)
+to work on different parts of a task in parallel. With GPT-6.3 Astra, use
+[Persistent mode](./long-running-work.md#app-use-persistent-mode)
 when you want Codex to work through several stages of a task on its own.
 
 #### Choose a model
 
-These recommendations apply to **ChatGPT Work** on the web. Use the
-model and reasoning control beneath the composer to choose an available model
-and adjust its reasoning effort.
-
-**Reasoning effort** guides how much work the model puts into thinking through
-your request. Higher effort can improve results for complex tasks, but it takes
-longer and uses more tokens. Start with the default effort and increase it when
-the task needs deeper planning or analysis.
-
-Ultra mode goes
-beyond a single-agent run. It uses
-[subagents](./agent-configuration/subagents.md) to accelerate complex work,
-making it useful for larger tasks that can be split across subagents.
+On the web, open the model or reasoning control in the message box.
 
 #### Choose a model
 
@@ -16788,11 +16775,18 @@ beyond a single-agent run. It uses
 [subagents](./agent-configuration/subagents.md) to accelerate complex work,
 making it useful for larger tasks that can be split across subagents.
 
-This example shows the Power slider for a ChatGPT Work account with access to
-GPT-6.3 Astra and GPT-6.2 Sol. The starting model and effort can vary by plan
-and workspace. Move the Power slider toward **Smarter** for deeper reasoning
-or **Faster** for faster, lower-cost work. Open **Advanced** to choose a
-specific model or reasoning effort from the options available to your account.
+Use **Instant** for quick replies. ChatGPT may use higher reasoning for a
+more involved request. You can also choose a setting before you send.
+
+With a range of models selected, moving the slider can change the model as well
+as the effort. If you'd like to stay with one model, open the model name in the
+picker and choose an available model. The slider then shows the efforts that
+model supports. Go back to the range to choose across models again.
+
+The example shows a Pro account with **Light**, **Medium**, and **Pro** for
+GPT-6.3 Astra. On Plus, the Astra options are **Light** and **Medium**.
+The models and settings you see depend on your plan, workspace, and rollout.
+You can adjust the effort again before sending a follow-up.
 
 #### Recommended models
 
@@ -16804,7 +16798,7 @@ Choose GPT-6.2 Sol for everyday coding, writing, and work across several sources
 GPT-6.1 Terra is a fast, efficient choice for writing, visual understanding, and
 computer use. Luna suits focused, repeatable tasks.
 
-These recommendations apply to ChatGPT Work and Codex. For Chat availability, see [models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) in the Help Center.
+For more about model availability, see [models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) in the Help Center.
 
 #### Additional models
 
@@ -16814,7 +16808,7 @@ set `model_context_window` in
 The setting supports up to 872,000 tokens for either model.
 
 See [supported plans and clients](./pricing.md#feature-availability),
-[credit rates](./pricing.md#token-rates), and [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) in the Help Center.
+[credit rates](./pricing.md#token-rates), and [ChatGPT and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) in the Help Center.
 
 #### Choosing a model
 
@@ -16870,7 +16864,7 @@ on the task. For Luna, start with **High**. For GPT-6
 Astra, start with **Light** (`low` in configuration). Increase the effort for
 tasks that need more planning, analysis, or checking.
 
-- **Light** in the ChatGPT desktop app, ChatGPT Work on the web, and IDE extension, or **Low** in the
+- **Light** in the ChatGPT desktop app, ChatGPT on the web, and IDE extension, or **Low** in the
   CLI, suits quick, well-scoped tasks.
 - **Medium** balances speed and depth for tasks that need more planning.
 - **High** and **Extra High** suit difficult work with multiple steps, sources,
@@ -16881,8 +16875,7 @@ Learn more in our Model selection guide
 #### Know when to use Max or Ultra
 
 **Max** gives the selected model more time to reason about a single task. Use it
-for the hardest problems, when depth matters more than speed or usage. If you
-don't see Max in the ChatGPT desktop app, check your app settings.
+for the hardest problems, when depth matters more than speed or usage. If you're using Codex and don't see Max in the desktop app, check your app settings.
 
 **Ultra** uses [subagents](./agent-configuration/subagents.md) to handle
 separate parts of a complex task in parallel. Choose it when you can divide the
@@ -16893,7 +16886,7 @@ GPT-6 Luna supports reasoning efforts up to **Max**, but not **Ultra**.
 In the CLI, use `/model`, choose a model, then select **More reasoning…**
 to see its supported Max or Ultra options.
 
-If your model supports Ultra but it doesn't appear in the desktop app's model
+In Codex, if your model supports Ultra but it doesn't appear in the desktop app's model
 slider, go to **Settings** > **Configuration**, then turn on
 **Ultra in model picker slider**.
 
@@ -18436,9 +18429,9 @@ repositories can also provide their own instructions.
 
 [Learn how `AGENTS.md` instructions work](./agent-configuration/agents-md.md).
 
-#### Match your writing style in Work
+#### Match your writing style
 
-In ChatGPT Work on the web, writing style uses your own writing from connected
+In ChatGPT on the web, writing style uses your own writing from connected
 apps to help drafts sound like you.
 
 1. Open [Set up writing style](https://chatgpt.com/?surface=work&writing_style=setup).
@@ -18446,7 +18439,7 @@ apps to help drafts sound like you.
    to use. Available apps depend on your account and workspace.
 3. Select **Use writing style** to enable it. Connecting an app alone doesn't
    complete setup.
-4. Ask Work to draft an email, message, or document.
+4. Ask ChatGPT to draft an email, message, or document.
 
 To turn it off, open **Settings > Personalization > Writing** on the web and
 disable **Reference my writing style**. You can return to setup from the same
@@ -18503,7 +18496,7 @@ Apps with ChatGPT plan usage:
 
         [Dactyl](https://dactyl.dev/)
 
-        [Devin*](https://app.devin.ai/login)
+        [Devin](https://app.devin.ai/login)
 
         [Hermes Agent](https://portal.nousresearch.com/login)
 
@@ -18563,8 +18556,9 @@ to the app, then look for the ChatGPT option in its account or billing settings.
 
 #### Use your ChatGPT plan
 
-Some apps also let you use your ChatGPT plan for eligible AI requests. It uses your
-Codex / ChatGPT work usage included in your plan.
+Some apps let you use your ChatGPT plan for eligible AI requests. These requests
+count toward the [usage allowance](./pricing.md) your plan includes for Codex
+and eligible tasks in ChatGPT.
 
 When an app asks to use your plan, review the **Use your ChatGPT plan** permission
 and choose whether to allow it. Select **Continue** to proceed.
@@ -18619,8 +18613,6 @@ off ChatGPT plan usage for apps they've connected and used.
 #### For developers
 
 To add Sign in with ChatGPT to your app, start with the [Sign in with ChatGPT developer documentation](https://developers.openai.com/siwc).
-
-\* Devin does not support ChatGPT plan usage for ChatGPT Business plans.
 
 ## CLI, IDE, App, and Cloud Behavior
 
@@ -19316,7 +19308,7 @@ information, so allow it only when the task requires that context.
 
 #### Computer Use in the browser
 
-In the desktop app, Computer Use lets ChatGPT Work or Codex operate the
+In the desktop app, Computer Use lets ChatGPT or Codex operate the
 built-in browser directly. The selected experience can open pages, click, type,
 inspect rendered state, take screenshots, and verify the result of its work in
 the page.
@@ -19432,13 +19424,13 @@ This app is slow. Use @Browser to capture a performance trace and inspect
 network traffic, then identify the bottleneck.
 ```
 
-#### Use ChatGPT Work to get things done across the web
+#### Complete tasks on the web
 
-ChatGPT Work can complete tasks across websites, including sites where you need to sign in.
+ChatGPT can complete tasks across websites, including sites where you need to sign in.
 
-Work uses its own browser, running on a separate computer in the cloud, not the browser on your phone or laptop.
+The browser runs on a separate computer in the cloud.
 
-Start a task from ChatGPT Work on web or mobile, and ChatGPT can continue working even if you step away and close your computer. Using its computer, Work can accomplish a wide variety of tasks on the internet by reading, clicking, and typing into web pages. Depending on your request, it may use a plugin, its browser, or both.
+When you start a browser task on web or mobile, ChatGPT can read, click, and type into web pages even after you close your computer. Depending on your request, it may use a plugin, its browser, or both.
 
 For example, ChatGPT can help you:
 
@@ -19450,19 +19442,19 @@ For example, ChatGPT can help you:
 
 You control which websites ChatGPT can access, and it is trained to ask for confirmation before consequential actions, such as completing a booking or payment. If ChatGPT is ever blocked for any reason, you can take over its computer and use it yourself on mobile and desktop.
 
-The ability for ChatGPT Work to navigate to websites that need authentication is available on web and mobile on Plus and Pro plans.
+Website sign-in is available on web and mobile on Plus and Pro plans.
 
 Availability depends on rollout. Website sign-in isn't available for Enterprise or Edu workspaces.
 
-#### How ChatGPT Work's computer works
+#### How the cloud browser works
 
 When your task requires a website, ChatGPT uses its own browser to navigate pages, gather information, and complete steps online.
 
-By default, ChatGPT asks before accessing a new website. You can choose to approve requests individually or adjust your settings to let ChatGPT automatically approve websites relevant to your task. ChatGPT Work will always ask for confirmation before consequential actions, such as submitting your information to book an appointment or completing a payment.
+By default, ChatGPT asks before accessing a new website. You can choose to approve requests individually or adjust your settings to let ChatGPT automatically approve websites relevant to your task. ChatGPT will always ask for confirmation before consequential actions, such as submitting your information to book an appointment or completing a payment.
 
 #### Sign in to a website
 
-If a website requires you to sign in, ChatGPT Work will ask you to sign in. After you authenticate, it will continue working on the signed-in website. Your session will remain active for future tasks, so you do not need to sign in every time.
+When a website requires authentication, ChatGPT asks you to sign in. After you authenticate, it will continue working on the signed-in website. Your session will remain active for future tasks, so you do not need to sign in every time.
 
 #### Use the secure sign-in form
 
@@ -19476,9 +19468,9 @@ Use the sign-in form provided by ChatGPT. Don't send passwords in the chat.
 
 If offered, select **Sign in on web page instead** to sign in directly in the cloud browser. The task pauses while you sign in. Select **I'm done** to return control to ChatGPT, or skip or cancel the request.
 
-#### How to get started with a task in ChatGPT Work
+#### Start a browser task
 
-1. Open ChatGPT on web or mobile and start a task in Work.
+1. Start a chat on the web or in the ChatGPT mobile app.
 2. Describe what you want ChatGPT to do.
 3. Approve website access if prompted.
 4. Sign in directly if a website requires it.
@@ -19505,11 +19497,11 @@ For full transparency, you'll see the website's address and a preview of its sig
 
 #### Privacy and browser data
 
-ChatGPT Work's computer runs separately from the browser on your device. It maintains its own cookies, browser data, and signed-in sessions. Information ChatGPT uses while completing a task follows the ChatGPT data-control settings you choose. You can review these in ChatGPT web and mobile under **Settings** > **Data controls**.
+ChatGPT's computer runs separately from the browser on your device. It maintains its own cookies, browser data, and signed-in sessions. Information ChatGPT uses while completing a task follows the ChatGPT data-control settings you choose. You can review these in ChatGPT web and mobile under **Settings** > **Data controls**.
 
 It doesn't use your personal browser's open tabs, browsing history, saved passwords, cookies, extensions, or existing signed-in sessions.
 
-To clear browser data, go to **Settings** > **Cloud browser** > **Browser data** > **Clear all**. This signs you out of websites in ChatGPT Work's browser, so you'll need to sign in again for future tasks.
+To clear browser data, go to **Settings** > **Cloud browser** > **Browser data** > **Clear all**. This signs you out of websites in ChatGPT's browser, so you'll need to sign in again for future tasks.
 
 #### Limitations
 
@@ -19592,7 +19584,7 @@ in the main list.
 2. Select **Install** beside the browser to open its extension store page.
    Install the ChatGPT extension and review the browser's permission prompts.
 3. Return to **Computer Use** and confirm that the browser shows **Manage**.
-4. Start a ChatGPT Work or Codex chat and select your browser with an
+4. Start a chat with access to your computer in ChatGPT or Codex and select your browser with an
    `@`-mention. Use the browser profile where you installed the extension.
 
 The browser's toggle in **Computer Use** controls whether it appears in the
@@ -19600,7 +19592,7 @@ The browser's toggle in **Computer Use** controls whether it appears in the
 
 #### Start a browser task from ChatGPT
 
-After setup, start a new ChatGPT Work or Codex chat. Select **Chrome**, **Edge**,
+After setup, start a new ChatGPT or Codex chat with access to your computer. Select **Chrome**, **Edge**,
 **Brave Browser**, **Opera**, or **Vivaldi** from the `@`-mention menu to choose
 which browser ChatGPT uses. For example:
 
@@ -19707,7 +19699,7 @@ through these checks:
 4. Make sure you are using the browser profile where the extension is
    installed. If you use more than one profile, install and enable the
    extension in the active profile.
-5. Start a new ChatGPT Work or Codex chat and try the browser task again. This can
+5. Start a new chat with access to your computer and try the browser task again. This can
    clear chat-specific connection state.
 6. Restart the ChatGPT desktop app, then try again. If the extension still
    doesn't connect, reinstall it through **Settings > Computer Use**.
@@ -20046,8 +20038,8 @@ you want the chat to remain visible while you work in another app.
 Source: [ChatGPT Voice](./features/voice.md)
 
 Powered by GPT-Live, ChatGPT Voice lets you talk through ideas and coordinate
-tasks in Chat, Work, and Codex in the ChatGPT desktop app. Start work, check
-progress, or change direction without switching back to typing.
+tasks in ChatGPT and Codex on desktop. Start work, check progress, or change
+direction without switching back to typing.
 
 ChatGPT Voice is available in the ChatGPT desktop app with ChatGPT Plus,
 Pro, Business, Edu, and Enterprise plans. Enterprise and Edu availability
@@ -20104,7 +20096,7 @@ then, “Take me back to the previous task.” The destination task must support
 voice and be available on a connected host.
 
 ChatGPT Voice follows the same [permissions](./permission-modes.md) as
-the tasks it directs in Chat, Work, and Codex in the ChatGPT desktop app.
+the tasks it directs in ChatGPT and Codex on desktop.
 
 #### Show ChatGPT what you see
 
@@ -20902,7 +20894,8 @@ Codex's built-in `/review` command reviews changes in your Git checkout, while
 the Code Review plugin works with pull requests.
 Choose your client for the steps that apply.
 
-In ChatGPT Work, upload the code you want reviewed or make it available through
+In ChatGPT, upload the code
+you want reviewed or make it available through
 an installed source [plugin](./plugins.md). In your prompt, identify the pull
 request, branch, commit, files, and review criteria.
 
@@ -21720,8 +21713,8 @@ For current availability, how to turn predictions on or off, usage limits, billi
 Source: [Computer Use](./computer-use.md)
 
 In supported regions, Computer Use in the ChatGPT desktop app is available on
-macOS and Windows with ChatGPT Work and Codex. Open **Settings > Computer
-use** to see which apps you can control.
+macOS and Windows. Open **Settings > Computer use** to see which apps you can
+control.
 
 With Computer Use, ChatGPT can see and operate graphical user interfaces on macOS
 or Windows. Use it for tasks where command-line tools or structured integrations
@@ -21735,7 +21728,8 @@ continuing.
 
 #### Set up Computer Use
 
-1. In the ChatGPT desktop app, switch to Work or select Codex.
+1. In the desktop app, open a ChatGPT chat and select a thinking effort above
+   **Instant** in the message box. You can also start from Codex.
 2. Open **Settings > Computer use**. Under **Control**, find **Any App**. If the
    row shows **Install**, select it and follow the prompts. If the switch is off,
    turn it on. If your app shows a **Computer Use** plugin page instead, follow
@@ -21944,8 +21938,7 @@ by Computer Use.
 
 Source: [Developer settings](./developer-settings.md)
 
-ChatGPT web stores product and workspace preferences in ChatGPT settings. ChatGPT Work
-chats run in a managed environment and don't read local Codex
+On the web, manage product and workspace preferences in ChatGPT settings. Cloud tasks run in a managed environment and don't read local Codex
 configuration files. Use the controls your workspace exposes in ChatGPT
 settings; workspace administrators may manage some settings for you.
 
@@ -22202,7 +22195,7 @@ permissions, plugins, Computer Use, browser setup, and local tools.
 #### Local computer access with Work Cloud and Remote connections
 
 To continue a Work conversation on desktop, mobile, or web, follow
-[Continue Work across devices](./get-started-with-work.md#continue-work-across-devices). Work Cloud can use approved local
+[Continue a chat across devices](./use-chatgpt-for-work.md#continue-work-across-devices). Work Cloud can use approved local
 resources through a connected computer. The instructions below cover connecting
 to a desktop host from Codex or opening a project on an SSH host.
 
@@ -22476,6 +22469,72 @@ admin to confirm that they've enabled Remote Control access.
 - [Chrome extension](./chrome-extension.md)
 - [Command line options](./developer-commands.md)
 - [Authentication](./auth.md)
+
+### Skydive
+
+Source: [Skydive](./features/skydive.md)
+
+Skydive is a new interface for your computer that turns words into actions.
+Tell it what you want to do by speaking or typing, and watch it work across
+apps on your Mac in real time. Skydive can show text, add annotations, and
+draw directly on your screen.
+
+In voice mode, Skydive sees live video of your screen and hears audio from your
+microphone in real time. It can start clicking, typing, or scrolling while you’re
+still talking.
+
+#### Access
+
+Skydive is rolling out gradually in the ChatGPT desktop app for macOS.
+Eligible accounts may not have access yet.
+
+- **ChatGPT Pro:** Default model speed is available on Pro 100, Pro 200, and
+  Pro 500. Fastest is available only on Pro 500. At launch, Skydive is
+  available on Pro in supported ChatGPT regions outside the European Economic
+  Area (EEA), the United Kingdom, and Switzerland.
+- **ChatGPT Business:** Default is available to members with a Business
+  Premium seat in all supported ChatGPT regions.
+
+#### Get started
+
+To try Skydive, update your [ChatGPT desktop app](./app.md) for Mac to the latest version.
+
+When macOS prompts you, allow ChatGPT to record your screen and
+control your Mac. The names of these permissions vary by macOS version.
+
+You can type a request without microphone access. The first time you use
+voice, allow ChatGPT to use your microphone.
+
+If the Skydive button is missing, quit and reopen the app.
+
+#### Interrupt and steer
+
+Skydive is designed for low latency, so you can interrupt and steer it during
+any action. If you change your mind, keep talking and tell it what to do
+differently.
+
+You can type follow-up instructions while Skydive works in other apps, even
+if you started with voice. If you switch focus to another app, select the
+Skydive text box again to continue typing instructions.
+
+**You’re always in control.** Move your mouse or start typing in another app
+to take over. Skydive can resume when you pause. **Stop** cancels the current
+action. Time spent listening in the background counts toward your usage, even
+when you’re silent. Select the **waveform** to stop listening. To stop
+Skydive, press **Esc** twice within one second.
+
+#### Configuration
+
+Open **Settings → Integrations → Skydive** on your Mac.
+
+- **Custom instructions.** Select **Edit** to add specific rules and preferences you want Skydive to respect.
+- **Mouse speed.** Choose a slower speed if you’d like more time to follow along and steer.
+
+#### Try it yourself
+
+Pick an everyday task in an app with a complex interface. Format a spreadsheet, adjust a design, or organize your calendar. Start talking, watch what happens, and steer as you go.
+
+ChatGPT can already do things **for you**. With Skydive, it can now do things **with you**.
 
 ### Slash commands in Codex CLI
 
@@ -23190,12 +23249,12 @@ a chat, it reappears in its original sidebar location.
 #### A Work conversation does not appear on another device
 
 - Sign in with ChatGPT to the same account and workspace on each device, and look
-  in Work history. Codex has a separate history.
+  in your ChatGPT history. Codex has a separate history.
 - Ask your workspace owner to verify Work Cloud and **Allow local computer
   access** in [workspace permissions](./enterprise/cloud-local-access.md#how-to-set-up-local-computer-access). A cloud policy with
   `enforce_residency` blocks local computer access.
-- If the task predates local computer access, select **Cloud** in the desktop
-  composer and [start a new Work task](./get-started-with-work.md#continue-work-across-devices).
+- If the task predates local computer access, [start a new cloud task](./use-chatgpt-for-work.md#continue-work-across-devices)
+  in the desktop app. Existing tasks keep their original settings.
 
 #### A synced task cannot use the computer's files or tools
 
@@ -23816,7 +23875,7 @@ the chat history, but the CLI can't create a new appshot.
 
 For some apps and websites, including Google Docs, Gmail, Google Sheets, and
 Google Slides, ChatGPT may receive only the visible screenshot and may not receive
-the full document or off-screen text. In ChatGPT Work or Codex, ChatGPT can use a
+the full document or off-screen text. ChatGPT and Codex can use a
 matching installed plugin to access the relevant app content and help with your
 request.
 
@@ -24220,7 +24279,7 @@ Use a Sign in with ChatGPT (SIWC) bypass token when a script or service needs to
 call a site that requires sign-in. The token lets the request pass the site's
 sign-in gate without an interactive browser session.
 
-As the site owner, ask ChatGPT Work or Codex to generate a token for your site:
+As the site owner, ask ChatGPT or Codex to generate a token for your site:
 
 **Prompt:**
 
@@ -24270,7 +24329,7 @@ sites](./enterprise/sites.md#enable-plugin-use-in-sites).
 
 #### Build a site with connected data
 
-1. Ask ChatGPT Work or Codex to build a site. Name the plugin connector and what it should do, or ask which plugins are available.
+1. Ask ChatGPT to build a site. You can also ask Codex. Name the plugin connector and what it should do, or ask which plugins are available.
 2. Try the preview with real data. The agent uses your available connections
    while building and previewing the site.
 3. Ask the agent to publish the site for your workspace and
@@ -24289,7 +24348,7 @@ project overview that combines tickets and messages.
 
 #### Data loading
 
-On page load, sites reads connected data using the visitor's connection and permissions. Sites manages caching and reloading; ask ChatGPT Work or Codex to add a manual refresh action if needed.
+On page load, sites reads connected data using the visitor's connection and permissions. Sites manages caching and reloading; ask ChatGPT or Codex to add a manual refresh action if needed.
 
 By default, sites uses a **Load more** action to fetch another page when the connector returns a cursor.
 
@@ -25043,7 +25102,7 @@ file storage can contain:
 }
 ```
 
-A site appears in your sites list even after the ChatGPT Work chat that created it ends.
+A site appears in your sites list even after the ChatGPT conversation that created it ends.
 You don't need a local project or manifest to start a site on the web. A site is
 separate from a ChatGPT Project.
 
@@ -25245,7 +25304,7 @@ If Pets are available for your account and workspace, open **Settings >
 Personalization > Pet > Select pet**. Choose a built-in pet, or choose
 **Default** to use ChatGPT without a pet.
 
-A web pet appears inside supported ChatGPT Work chats. It doesn't provide the
+A web pet appears in supported ChatGPT conversations. It doesn't provide the
 desktop app's floating overlay, activity tray, or `/pet` command.
 
 #### Upload a custom pet
@@ -25527,7 +25586,7 @@ The Visualizations preview is rolling out in the ChatGPT desktop app. When
 If **Visualize** doesn't appear, use ChatGPT on the web or try again after the
 preview reaches your account.
 
-In a supported Chat or ChatGPT Work chat, type `@` in the composer,
+In a supported ChatGPT chat, type `@` in the composer,
 start entering `Visualize`, and select **Visualize** under **Plugins**. Its
 description is **Create visualizations and interactive tools**. The composer
 adds a **Visualize** tag before your request.
@@ -25544,7 +25603,7 @@ or the ChatGPT desktop app for this workflow.
 
 | Surface                     | Current availability                                                          |
 | --------------------------- | ----------------------------------------------------------------------------- |
-| ChatGPT on the web          | Available to supported accounts in Chat and ChatGPT Work                      |
+| ChatGPT on the web          | Available to supported accounts                                               |
 | ChatGPT desktop app         | Rolling out in preview                                                        |
 | ChatGPT mobile apps         | Rolling out to eligible accounts; composer controls can differ by app version |
 | Codex CLI and IDE extension | Visualization rendering isn't supported                                       |
@@ -25662,14 +25721,14 @@ untrusted input.
 In the ChatGPT desktop app, ask for current information in a chat. ChatGPT records
 search activity with the other tool calls in the transcript.
 
-#### Research a topic in Work
+#### Research a topic with deep research
 
 Use the Deep research plugin in the desktop app for an investigation across
 multiple sources and a report you can review.
 
-1. Switch to **Work** and open [**Plugins**](./plugins.md).
+1. In ChatGPT, open [**Plugins**](./plugins.md).
 2. Select **Deep research**. Install or enable it if needed, then select
-   **Try now** to start a Work chat.
+   **Try now** to start a chat.
 3. Describe the question, scope, and result you need. Include relevant files
    or connected app context.
 4. Review the report and its sources, then ask follow-up questions in the chat.
@@ -25680,12 +25739,12 @@ In ChatGPT web, ask for current information or sources. Search results and
 citations appear in the chat when ChatGPT uses web search. Workspace
 settings can limit whether search is available.
 
-#### Research a topic in Work
+#### Research a topic with deep research
 
-Use deep research in Work for a question that needs investigation across
+Use deep research for a question that needs investigation across
 multiple sources and a report you can review.
 
-1. Start a chat in **Work**.
+1. Start a chat in ChatGPT.
 2. Open the **+** menu and select **Deep research**, if it's available for
    your account and workspace.
 3. Describe the question, scope, and result you need. Include relevant files
@@ -25862,7 +25921,8 @@ PDF remains visible and your source edits are preserved.
 Use annotations to point at a specific part of a supported preview and request
 a focused revision.
 
-In ChatGPT Work on the web, attach source files or ask ChatGPT to create a
+In ChatGPT on the web, attach
+any source files. Ask ChatGPT to create a
 document, presentation, spreadsheet, or PDF. Review the generated file in the
 chat, download it when needed, and give targeted feedback for the next version.
 
@@ -27972,7 +28032,7 @@ In ChatGPT Enterprise and Edu workspaces, an admin must allow **Site
 annotation customizations** through workspace policy.
 
 [Browser annotations](./browser.md#app-comment-on-the-page) work on your site without any code changes.
-People can select part of a page, add a comment, and send it in Context to Codex or ChatGPT Work.
+People can select part of a page, add a comment, and send it in Context to Codex or ChatGPT.
 
 As a developer, you can use the Browser Annotation API to provide context or controls specific to your application. For
 example, you can attach previews for component variants in a design system preview for developers to know how to update the components on a website.
@@ -31704,33 +31764,24 @@ can follow a workflow reliably. Skills build on the
 
 Skills are the authoring format for reusable workflows. Plugins distribute
 reusable skills and connectors through the universal plugin directory shared
-by ChatGPT and Codex. Plugins work in Chat and Work across ChatGPT on the web,
+by ChatGPT and Codex. Plugins are available in ChatGPT on the web,
 desktop, and mobile, in Codex in the ChatGPT desktop app, and through Codex
 CLI. Use skills to design the workflow itself, then package it as a
 [plugin](https://developers.openai.com/plugins/build/plugins) when you want
 other people to install it.
 
 Standalone skills are available in the ChatGPT desktop app, Codex CLI, and IDE
-extension. Skills bundled in plugins are also available in Chat and Work across
-ChatGPT on the web, desktop, and mobile.
+extension. Skills bundled in plugins are also available in ChatGPT on the web, desktop, and mobile.
 
 In the ChatGPT desktop app, open **Skills** in the sidebar to view and explore skills
 created across your projects.
 
-Skills use **progressive disclosure** to manage context efficiently. ChatGPT and
-Codex start with each skill's name and description, then load the full
-`SKILL.md` instructions when they decide to use that skill.
+Skills use **progressive disclosure**. ChatGPT and Codex start with a list of
+available skills and read the full `SKILL.md` instructions when they select one.
 
-In Codex, the initial list also includes each skill's file path. By default,
-this list uses at most 2% of the model's
-context window, or 8,000 characters when the context window is unknown. If many
-skills are installed, Codex shortens skill descriptions first. For large skill
-sets, Codex may omit some skills from the initial list and show a warning.
-
-Use [`skills.max_context_tokens`](./config-file/config-reference.md) to set a
-different budget, up to 10,000 tokens.
-
-This budget applies only to the initial skills list. When Codex selects a skill, it still reads the full SKILL.md instructions for that skill.
+Starting in version 0.176.0, Codex CLI omits skill descriptions from the
+model's initial skill list by default. [More
+details](#skill-descriptions-in-codex-cli)
 
 A skill is a directory with a `SKILL.md` file plus optional scripts and references. The `SKILL.md` file must include `name` and `description`.
 
@@ -31741,12 +31792,40 @@ ChatGPT and Codex can activate skills in two ways:
 1. **Explicit invocation:** Include the skill directly in your prompt. In
    ChatGPT, type `@` to select a skill. In Codex CLI or the IDE extension, run
    `/skills` or type `$` to mention a skill.
-2. **Implicit invocation:** ChatGPT or Codex can choose a skill when your task
-   matches the skill `description`.
+2. **Implicit invocation:** By default, the model can select a skill when
+   its `name` matches your task.
 
-Because implicit matching depends on `description`, write concise descriptions
-with clear scope and boundaries. Front-load the key use case and trigger words
-so a host can still match the skill if descriptions are shortened.
+#### Skill descriptions in Codex CLI
+
+Codex CLI 0.175.0 included each skill's name, location, and description in
+the model's initial list by default. Starting in 0.176.0, the default list
+includes only names and locations. The goal is to keep the initial prompt
+short and prevent unrelated descriptions from triggering a skill.
+
+If the task appears only in a skill's description, mention the skill
+explicitly or give it a name that describes the task. For example, if
+`release` writes release notes, rename it `write-release-notes`.
+
+Keep the required `description` concise. Explain when to use the skill and
+when to skip it. The CLI skill picker shows this text if the skill has no
+short description.
+
+To include descriptions in the initial list again, set
+`omit_skill_descriptions = false` under `[features]` in `~/.codex/config.toml`
+and restart Codex.
+
+#### Context budget for the initial skill list
+
+By default, Codex uses up to 2% of the model's context window for all skill
+names and locations combined. If you include descriptions, they count toward
+the same limit. If the context window size is unknown, the limit is 8,000
+characters. To set a custom limit of up to 10,000 tokens, use
+[`skills.max_context_tokens`](./config-file/config-reference.md).
+
+If the list exceeds the limit, Codex shortens any descriptions first. If the
+list still doesn't fit, Codex omits some skills and shows a warning. The
+limit doesn't apply to the `SKILL.md` instructions Codex reads after selecting
+a skill.
 
 #### Create a skill
 
@@ -31755,8 +31834,7 @@ If you already know the workflow and it's easier to show than describe, use
 workflow, inspects the steps, and drafts a reusable skill from the
 demonstration.
 
-If you want to describe the skill instead, use the built-in creator. In ChatGPT
-Work, invoke it as `@skill-creator`. In Codex, invoke it as:
+If you want to describe the skill instead, use the built-in creator. In ChatGPT, invoke it as `@skill-creator`. In Codex, invoke it as:
 
 ```text
 $skill-creator
@@ -31883,7 +31961,7 @@ dependencies:
 - Keep each skill focused on one job.
 - Prefer instructions over scripts unless you need deterministic behavior or external tooling.
 - Write imperative steps with explicit inputs and outputs.
-- Test prompts against the skill description to confirm the right trigger behavior.
+- Test prompts that should select the skill and similar prompts that should skip it.
 
 For more examples, see
 [GitHub CI repair](https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci),
@@ -33630,7 +33708,8 @@ inspect their JSON arguments, and, for `PreToolUse`, block or rewrite the call.
 | Shell commands                    | Yes          | Yes           | Match as `Bash`.                                                                                                         |
 | Unified exec (`exec_command`)     | Yes          | Yes           | Match as `Bash`. A later `write_stdin` poll can deliver the original command's `PostToolUse` when that command finishes. |
 | `apply_patch`                     | Yes          | Yes           | Match as `apply_patch`, `Edit`, or `Write`.                                                                              |
-| MCP tools                         | Yes          | Yes           | Match the MCP tool name, such as `mcp__filesystem__read_file`.                                                           |
+| MCP tools called by the model     | Yes          | Yes           | Includes [calls from code mode](#tool-calls-from-code-mode). Match names such as `mcp__filesystem__read_file`.           |
+| Direct calls from MCP Apps        | No           | No            | For example, a widget sends `tools/call` when you click a button.                                                        |
 | Other local function tools        | Yes          | Yes           | Match the function tool name, such as `update_plan`. `spawn_agent` also matches `Agent`.                                 |
 | Hosted tools, such as `WebSearch` | No           | No            | These don't use the local function-tool hook path.                                                                       |
 
@@ -34330,7 +34409,7 @@ MCP Events lets ChatGPT subscribe to updates from your MCP server, such as new m
 
 #### Before you start
 
-MCP Events is available in Work chats on ChatGPT web, in Work chats in the desktop app with **Cloud** selected, and with [dots](./dots.md). Workspace controls for plugins and event-triggered tasks apply.
+MCP Events is available in eligible ChatGPT conversations on the web or in the desktop app when the task runs in the cloud, and with [dots](./dots.md). Workspace controls for plugins and event-triggered tasks apply.
 
 ChatGPT supports MCP Events over Streamable HTTP using `initialize`, or over MCP 2.0 HTTP (protocol version `2026-07-28`). Configure your server in your plugin and provide persistent subscription storage and outbound HTTPS access to callback URLs.
 
@@ -35072,7 +35151,7 @@ With the event methods and webhook delivery in place, connect your MCP server to
 
    **_Plugin events._** _Discovered events appear alongside tools on the plugin page._
 
-3. Start a Work chat on ChatGPT web, or select **Work** and **Cloud** in the desktop app. Ask ChatGPT to subscribe to one of your events and specify what it should do when an event arrives. You can also test with a [dot](./dots.md).
+3. Start a cloud chat with access to your plugin. On the web, tasks run in the cloud. On desktop, check that your workspace has **Work Cloud** enabled. Ask ChatGPT to subscribe to one of your events and specify what it should do when an event arrives. You can also test with a [dot](./dots.md).
 4. Confirm your server receives `events/subscribe` with the expected event name and arguments.
 5. Check that callback verification succeeds and the subscription is stored.
 6. Trigger a matching event in your app and confirm that the webhook delivery receives a `2xx` response.
@@ -36672,7 +36751,7 @@ To reset the selected machine's memory store, select **Delete Codex memories**
 and confirm. On the local machine, this also clears Computer History when that
 feature is available.
 
-Manage ChatGPT memory from **Settings > Personalization**. ChatGPT Work uses
+Manage ChatGPT memory from **Settings > Personalization**. On the web, ChatGPT uses
 the memory settings available to your account and workspace; it doesn't use a
 local Codex memory store or local memory controls.
 
@@ -36810,7 +36889,7 @@ Ask your workspace owner or admin to check **Workspace settings → Permissions 
 
 #### 1. Create your plugin
 
-Start a new Work task, select **@Plugin Creator**, and attach your API documentation. Describe the task:
+Start a ChatGPT chat, select **@Plugin Creator**, and attach your API documentation. Describe the task:
 
 **Create your plugin:**
 
@@ -36841,7 +36920,7 @@ Ask Plugin Creator to publish the server with Sites and give you the plugin link
 
 #### 4. Use your plugin
 
-Start a new Work task, choose your plugin with **@**, and ask **“What's the status of ticket 123?”** using a ticket number from your system. You can use its tools alongside other plugins in the same conversation.
+Start a ChatGPT chat, choose your plugin with **@**, and ask **“What's the status of ticket 123?”** using a ticket number from your system. You can use its tools alongside other plugins in the same conversation.
 
 #### Share or edit your plugin
 
@@ -36866,7 +36945,7 @@ Open the original GPT and ask:
 **Use in the original GPT:**
 
 ```text
-Write a prompt for ChatGPT Work or Codex to rebuild this workflow as MCP tools. Identify which operations read information and which make changes.
+Write a prompt for ChatGPT or Codex to rebuild this workflow as MCP tools. Identify which operations read information and which make changes.
 
 Include the API operation, inputs, returned fields, and answer format. Mark anything you don't know. Leave out credentials, secrets, and hidden instructions.
 
@@ -36879,9 +36958,9 @@ Before migrating, save the action schema, authentication method, and non-secret 
 
 #### 3. Create a new Sites plugin
 
-Start a new task. In Work, select **@Plugin Creator**; in Codex, use [$plugin-creator](https://developers.openai.com/plugins/build/plugins#create-and-test-a-plugin-locally-with-an-mcp-server). Paste the reviewed prompt and attach the schema or API documentation. Ask it to host the server on Sites.
+Start a new task. In ChatGPT, select **@Plugin Creator**. In Codex, use [$plugin-creator](https://developers.openai.com/plugins/build/plugins#create-and-test-a-plugin-locally-with-an-mcp-server). Paste the reviewed prompt and attach the schema or API documentation. Ask it to host the server on Sites.
 
-Follow [Connect your system](#connect-your-system) and [Publish and install](#connect-the-server-in-chatgpt), then choose the new plugin in a Work task and ask it to do your original task. See the [migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) for details.
+Follow [Connect your system](#connect-your-system) and [Publish and install](#connect-the-server-in-chatgpt), then choose the new plugin in a ChatGPT chat and ask it to do your original task. See the [migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) for details.
 
 #### Troubleshooting
 
@@ -36952,9 +37031,8 @@ For enterprise hooks in Local computer access with Work Cloud:
 
 See [Hooks](./hooks.md) and the [Configuration Reference](./config-file/config-reference.md) for support scope.
 
-In a hosted ChatGPT Work chat, install a [plugin](./plugins.md) to use its
-bundled connectors and remote MCP tools. After installation, Chat and Work can
-use those tools. Workspace administrators can control which plugins and tools
+In ChatGPT, install a [plugin](./plugins.md) to use its bundled connectors
+and remote MCP tools. Workspace administrators can control which plugins and tools
 are available.
 
 ChatGPT web doesn't read local Codex configuration files or expose the local
@@ -37869,8 +37947,9 @@ register the MCP server connection in ChatGPT:
 6. After ChatGPT creates the connection, copy its technical ID from the browser
    URL. It starts with `plugin_asdk_app`.
 
-Give that `plugin_asdk_app...` ID to `@plugin-creator` in Work mode in ChatGPT
-or `$plugin-creator` in Codex. For example, in Work mode:
+Give that `plugin_asdk_app...` ID to `@plugin-creator` in ChatGPT
+or `$plugin-creator` in Codex. If you see separate Chat and Work options,
+select **Work**. You can use this prompt in ChatGPT.
 
       Plugin Creator prompt
 
@@ -37905,7 +37984,7 @@ A marketplace is a JSON catalog of plugins. `@plugin-creator` can generate one
 for a single plugin, and you can keep adding entries to that same marketplace
 to build your own curated list for a repo, team, or personal workflow.
 
-In Work mode or Codex in the ChatGPT desktop app, each marketplace appears as a
+In the ChatGPT desktop app, each marketplace appears as a
 selectable source in the Plugins Directory. Use
 `$REPO_ROOT/.agents/plugins/marketplace.json` for a repo-scoped list or
 `~/.agents/plugins/marketplace.json` for a personal list. Add one entry per
@@ -38587,7 +38666,7 @@ approval_mode = "approve"
 
 When your plugin is enabled, the Codex runtime can load lifecycle hooks from
 your plugin alongside user, project, and managed hooks. This includes
-ChatGPT Work and Codex. Hook scripts must exist in the execution environment;
+ChatGPT and Codex. Hook scripts must exist in the execution environment;
 installing a plugin on the web doesn't deploy them. Enterprise admins can
 deploy required scripts through mobile device management (MDM).
 
@@ -38757,7 +38836,7 @@ ChatGPT and Codex. A plugin can contain:
 - **Both skills and an MCP server** when the model needs workflow guidance and
   server-backed capabilities.
 - **Lifecycle hooks** that run commands at configured points in the Codex
-  runtime, including ChatGPT Work and Codex.
+  runtime, including ChatGPT and Codex.
 
 ChatGPT and Codex share one universal plugin directory. When you publish a
 public plugin, people can discover the same listing from supported surfaces in
@@ -39889,7 +39968,7 @@ products.
 
 This tutorial creates a personal plugin by connecting an MCP server. By the
 end, you will find the plugin in your personal Plugins directory and invoke its
-tool from ChatGPT Work on the web. Custom UI is optional and is not part of
+tool from ChatGPT on the web. Custom UI is optional and is not part of
 this quickstart.
 
 This quickstart uses a public example MCP server at
@@ -39912,8 +39991,8 @@ First, connect your MCP server with [Add custom MCP server](https://developers.o
    The plugin you created from the MCP server should appear there.
 2. Open the plugin and select the plus button to install it.
 3. Return to the [ChatGPT homepage](https://chatgpt.com).
-4. At the top of the homepage, switch the tab from **Chat** to **Work**.
-5. Start a new Work chat. In the prompt box, type `@` and select your plugin to
+4. Start a chat with access to plugins. If you see separate Chat and Work options, select **Work**.
+5. In the prompt box, type `@` and select your plugin to
    invoke it directly.
 6. Ask the plugin to roll one 20-sided die. Confirm that it calls `roll_dice`
    once with `sides` set to 20 and returns one value from 1 through 20.
@@ -39961,7 +40040,7 @@ best when the steps are stable and the success criteria are clear.
 
 #### Start a recording
 
-1. In the ChatGPT desktop app, select ChatGPT and turn on Work in the switcher, or select Codex. Then open **Plugins**.
+1. Open **Plugins** in the ChatGPT desktop app.
 2. Open the **+** menu.
 3. Select **Record a skill**.
 4. Review the suggested prompt, add any helpful context, and submit it.
@@ -43154,7 +43233,7 @@ interface people already use. You and the agent can work with the same live
 page and signed-in session.
 
 In the [built-in browser](./browser.md) in the ChatGPT desktop app, ChatGPT
-Work and Codex can discover and use these tools when they are available.
+and Codex can discover and use these tools when they are available.
 
 Site tools require a supported model and a page that provides tools. Your
 account or your managed workspace's browser policy can grant access. Your
@@ -43178,7 +43257,7 @@ that works independently of an open page. A website can support both.
 
 #### How it works in the browser
 
-Open a website in the built-in browser and ask ChatGPT Work or Codex to help
+Open a website in the built-in browser and ask ChatGPT or Codex to help
 with a task. If the page offers site tools, the agent can discover and use the
 relevant actions in the website you're viewing. For example, a document
 editor might let the agent find a section or leave a comment for you to review.
@@ -44561,7 +44640,7 @@ You can create a plugin by describing what you need in ChatGPT. The steps in thi
 
 #### Before you start
 
-These steps cover ChatGPT on the web when plugin creation and editing are enabled in your workspace. You can create and edit through a conversation in Chat or Work. When the visual editor is available in your workspace, you can also edit a plugin's details, skills, and bundled files directly.
+If your workspace allows plugin creation and editing, you can create or edit a plugin in a ChatGPT conversation on the web. If you have access to the visual editor, you can also edit the plugin’s details, skills, and bundled files directly.
 
 Have a specific task in mind, an example of a good result, and any reference files the plugin should use. If it needs an app, check that the app is allowed in your workspace and complete any required connection setup. A plugin does not give you additional access to that app's files, data, or actions.
 
@@ -44571,14 +44650,14 @@ You need **Use plugins** permission. For conversational creation or editing, Plu
 
 #### Using a plugin
 
-Use an installed plugin in Chat or Work when you want ChatGPT to follow its workflow or use its apps. Select it with an **@ mention** to choose the plugin for your task.
+Use an installed plugin when you want ChatGPT to follow its workflow or use its apps. Select it with an **@ mention** to choose the plugin for your task.
 
 1. Start a new conversation in ChatGPT.
 2. Type **@** in the message box, then begin typing the plugin’s name.
 3. Select the plugin under **Plugins** in the menu.
 4. Describe what you need, add any relevant files, and send your message.
 
-_The @ menu in ChatGPT Work shows matching plugins and skills. Select a plugin under Plugins._
+_The @ menu in ChatGPT shows matching plugins and skills. Select a plugin under Plugins._
 
 If the plugin needs an app connection, follow the prompts to connect it. To find and install a plugin, see [Plugins](./plugins.md).
 
@@ -44590,7 +44669,7 @@ This recording shows an initial plugin request and Plugin Creator’s first resp
 
 #### Step 1: Mention Plugin Creator
 
-Start a conversation in Chat or ChatGPT Work. Type **@**, search for **Plugin Creator**, and select it from the menu.
+Start a conversation in ChatGPT. Type **@**, search for **Plugin Creator**, and select it from the menu.
 
 #### Step 2: Describe the workflow
 
@@ -44667,7 +44746,7 @@ Install the plugin if prompted, then start a new conversation. Select it with an
 
 Check that the result follows your format, uses the right reference material, and identifies missing information. Then try a document with missing or unclear details and check that the summary identifies those gaps.
 
-If the plugin uses an app, check that it can access the information or actions the task requires. If you plan to use it in both Chat and Work, test it in each. Available tools and apps can differ.
+If the plugin uses an app, check that it can access the information or actions the task requires. Test it with the tools and workspace permissions your teammates will use.
 
 Keep a few example prompts to reuse after making changes.
 
@@ -44847,7 +44926,7 @@ Review imported setup before you rely on it, especially:
 #### After you import
 
 Once the import finishes, open one of your imported projects and continue from
-there. See [Use ChatGPT](./use-chatgpt.md) for guidance on starting your
+there. See [Get started with ChatGPT](./get-started-with-chatgpt.md) for guidance on starting your
 next task.
 
 ### Plugins
@@ -44861,11 +44940,9 @@ can include skills and MCP servers. Both products use one universal plugin
 directory, so the same public plugins are discoverable from their supported
 surfaces.
 
-Plugins work in Chat and Work across ChatGPT on the web, desktop, and mobile,
+Plugins are available in ChatGPT on the web, desktop, and mobile,
 and in Codex in the ChatGPT desktop app. Codex CLI also has a plugin browser
 for Codex environments. The IDE extension doesn't support plugins.
-
-On mobile, you can use plugins available to your account in Chat or Work.
 
 **For workspace admins:** See [Workspace connections](./enterprise/shared-connections.md) to configure company-managed app accounts and control who can use them. The authentication method determines which external identity and permissions a request uses.
 
@@ -44878,11 +44955,11 @@ available on mobile.
 {" in the Help Center."}
 
 Open the **Plugins** tab to browse and install plugins. After installation, you
-can use plugins in Chat or Work in ChatGPT, or in Codex. Installed plugins can
+can use plugins in ChatGPT or Codex. Installed plugins can
 add skills and MCP tools to new chats.
 
 Open the **Plugins** tab to browse and install plugins. After installation, you
-can use plugins in Chat or Work. A plugin can prompt you to connect an external
+can use them in your chats. A plugin can prompt you to connect an external
 service before its tools become available.
 
 In Codex CLI, enter `/plugins` to open the plugin browser. Install a plugin from
@@ -44917,7 +44994,7 @@ A plugin can contain one or more of these parts:
 - **Browser extensions:** browser capabilities that a plugin needs for its
   workflow.
 - **Hooks:** commands that run at configured lifecycle points in the Codex
-  runtime. Plugin hooks are not supported in cloud-orchestrated ChatGPT Work.
+  runtime. Plugin hooks are not supported in ChatGPT tasks coordinated in the cloud.
   Synced Work supports only admin-defined MCP hooks configured in Agent Security;
   see [Work thread sync compatibility](./enterprise/cloud-local-access.md#check-compatibility-and-data-requirements).
   Hook scripts must be available in the execution environment; installing a
@@ -45039,17 +45116,15 @@ access requirements.
 #### Use Apple Messages from Codex
 
 The Apple Messages plugin is available on all plans in the ChatGPT desktop app
-for macOS. In Codex and ChatGPT Work, it can read and search iMessage, SMS, and
+for macOS. It can read and search iMessage, SMS, and
 RCS chats on your Mac and send messages on your behalf through the Messages app.
-It doesn't let you interact with ChatGPT remotely through Messages, and it
-doesn't work in regular ChatGPT chats.
+Use it from a chat with access to your Mac. The plugin does not provide remote access to ChatGPT through Messages.
 
 For this release, the Messages plugin is included only in the Apple Silicon
 (arm64) build of the ChatGPT desktop app.
 
 1. Open **Plugins**, find the Apple Messages plugin, and install it.
-2. Start a new Codex or ChatGPT Work chat and ask it to find, summarize, draft,
-   or send a message.
+2. Start a new chat in ChatGPT or Codex. Ask it to find, summarize, draft, or send a message.
 3. Grant the requested macOS permissions before ChatGPT reads Messages.
 4. Review the message and its recipients before allowing a send.
 
@@ -45102,8 +45177,7 @@ on the [Platform Usage page](https://platform.openai.com/usage).
 
 #### How permissions and data sharing work
 
-In ChatGPT on the web, Chat and Work use the workspace permissions and tools
-available to that chat. MCP servers still require authorization and access to
+On the web, plugins use the permissions and tools available in your ChatGPT workspace. MCP servers still require authorization and access to
 the connected service. A personal connection uses your own account. A supported
 experience can reuse an authorized shared-account connection without requiring
 you to enter that account's credentials each time. Some methods also require
@@ -45174,7 +45248,7 @@ same prompt, template, requirements, or process into every chat.
 - A **plugin** is an installable bundle that can include skills and Model Context
   Protocol (MCP) servers. MCP servers expose tools and can optionally include
   custom ChatGPT UI. Plugins can also include [lifecycle hooks](./hooks.md)
-  for the Codex runtime, including ChatGPT Work and Codex.
+  for the Codex runtime, including ChatGPT and Codex.
 
 #### Use skills for repeatable work
 
@@ -49424,7 +49498,7 @@ run in the project directory or an isolated worktree. Keep the computer on and
 the app running when a scheduled task needs local files.
 
 When scheduled tasks are enabled for your workspace, create them from Chat or
-ChatGPT Work on the web and manage their runs from **Scheduled**. Web tasks
+ChatGPT on the web and manage their runs from **Scheduled**. Web tasks
 can use uploaded context and connected tools, but they can't work directly in
 a folder on your computer.
 
@@ -49536,7 +49610,7 @@ checkout, keeping in mind that it can change files you are actively editing.
 In non-version-controlled projects, scheduled tasks run directly in the project
 directory. You can have the same scheduled task run on more than one project.
 
-Scheduled tasks created with ChatGPT Work on the web, or with ChatGPT Work or
+Scheduled tasks created with ChatGPT on the web, or with ChatGPT or
 Codex in the desktop app, can use plugins. Scheduled tasks can also use skills.
 To keep scheduled tasks maintainable and shareable across teams, use
 [skills](./build-skills.md) to define the action and provide tools and context.
@@ -50060,7 +50134,7 @@ Before including a plugin or skill in the rollout:
 3. Test it with non-sensitive data and the least access it needs.
 4. Record who owns re-review and retirement.
 
-Plugins work in Chat and Work across ChatGPT on the web, desktop, and mobile,
+Plugins are available in ChatGPT on the web, desktop, and mobile,
 in Codex in the ChatGPT desktop app, and through the Codex CLI plugin browser.
 They aren't available in the IDE extension.
 ChatGPT and Codex share one universal public plugin directory; workspace
@@ -50098,7 +50172,7 @@ Protect the integration boundary:
 
 #### Step 8: Verify and maintain the rollout
 
-Have a pilot user [start a new Work task and continue it on another device](./get-started-with-work.md#continue-work-across-devices).
+Have a pilot user [start a new cloud task in the desktop app and continue it on another device](./use-chatgpt-for-work.md#continue-work-across-devices).
 With the computer connected, check approvals, filesystem access, and network
 restrictions using an allowed action and a blocked action. Disconnect the
 computer and start another turn. Verify that the cloud container cannot access
@@ -50684,73 +50758,22 @@ The comparison view can retain older labels that differ from the editable permis
 | Member has both Core and an additional responsibility role                                                  | Access reflects the combined grants and the intended exception.                                                                      |
 | Work or dots task uses a cloud computer or connected device                                                 | Only the approved browser, network, computer-use, and local-access capabilities work.                                                |
 | A plugin or agent connects to a source system                                                               | The plugin or agent uses the intended account and approved data, performs approved actions, and cannot access unrelated source data. |
-| A member starts Chat and Work/Codex                                                                         | Starting model, effort, speed, and available alternatives match the intended product settings.                                       |
+| A member opens the ChatGPT picker and starts a Codex task                                                   | Starting model, effort, speed, and available alternatives match the intended product settings.                                       |
 | A course, project, or temporary test ends                                                                   | Group membership and direct grants are removed; access and budget match the new responsibilities.                                    |
 
 Review roles each term and whenever a new permission appears. Where **Admin preview** is offered, decide preview access and launch access separately. General workspace settings, identity policies, Agent security, app actions, and retention remain separate from these role matrices.
 
-### ChatGPT usage limits and spend controls
+### ChatGPT admin FAQ
 
-Source: [ChatGPT usage limits and spend controls](./enterprise/usage-limits.md)
+Source: [ChatGPT admin FAQ](./enterprise/work-admin-faq.md)
 
-ChatGPT workspace usage limits and spend controls apply to eligible activity
-under your workspace plan, which can include some Codex activity. They don't
-cover all Codex usage or govern OpenAI API Platform billing.
-
-For the complete administration model, see
-[Roles and workspace permissions](./enterprise/roles-and-workspace-permissions.md).
-
-#### Know when these controls apply
-
-Review ChatGPT workspace usage controls when:
-
-- The organization's agreement uses shared or purchased ChatGPT workspace
-  credits.
-- Eligible Codex activity can consume those credits.
-- Administrators need user guardrails, workspace-level spend controls, or usage
-  notifications supported by the current plan.
-
-Usage controls don't configure feature entitlement or permissions, although
-exhausted limits can pause access to eligible features. They don't affect
-source-system permissions or govern Platform API usage or billing.
-
-#### Ultrafast mode
-
-GPT-6 Astra Ultrafast is off by default in eligible Enterprise workspaces.
-Workspace owners can enable it through
-[workspace permissions](./enterprise/roles-and-workspace-permissions.md).
-Existing per-user spend limits apply to eligible Ultrafast usage. Review
-those limits before enabling access because the higher usage rates can
-consume a user's budget faster.
-
-See [Ultrafast mode](./agent-configuration/speed.md#ultrafast-mode) for plan
-eligibility and billing details.
-
-#### Use current procedures
-
-- [Manage usage limits and overages in ChatGPT Enterprise and Edu](https://help.openai.com/en/articles/20001001)
-- [Manage credits and spend controls in ChatGPT Business](https://help.openai.com/en/articles/20001155-managing-credits-and-spend-controls-in-chatgpt-business)
-
-#### Related docs
-
-- [ChatGPT Work: usage and cost](./enterprise/chatgpt-work-usage-and-cost.md)
-- [Admin rollout guide](./enterprise/admin-setup.md)
-- [Governance](./enterprise/governance.md)
-- [Workspace analytics](./enterprise/workspace-analytics.md)
-- [Codex pricing](./pricing.md)
-
-### ChatGPT Work admin FAQ
-
-Source: [ChatGPT Work admin FAQ](./enterprise/work-admin-faq.md)
-
-ChatGPT Work brings the technology behind Codex into ChatGPT for longer,
-multi-step tasks. It can gather context from chats, files, workspace
+Members can ask ChatGPT to complete multi-step tasks. ChatGPT can gather context from chats, files, workspace
 resources, and connected systems; use approved tools; and create review-ready
 outputs. Access, context, actions, network behavior, and credit use vary by
 plan, workspace settings, source permissions, and surface.
 
 {"For general usage and availability, see "}
-[{"ChatGPT Work and Codex"}](https://help.openai.com/articles/20001275)
+[{"usage and availability for ChatGPT and Codex"}](https://help.openai.com/articles/20001275)
 {" in the Help Center."}
 
 #### Work across devices
@@ -50759,7 +50782,7 @@ plan, workspace settings, source permissions, and surface.
 
 Members can continue an eligible cloud conversation across devices and use
 approved files or tools on a connected computer. For member instructions, see
-[Continue Work across devices](./get-started-with-work.md#continue-work-across-devices).
+[Continue a chat across devices](./use-chatgpt-for-work.md#continue-work-across-devices).
 
 #### How do we enable it?
 
@@ -50809,7 +50832,7 @@ Keep orchestrator controls, including approvals and web search, in Global. Use t
 
 An eligible new turn can run in a cloud container with its own execution
 requirements. Local files, tools, and device policy are unavailable there. See
-[what members experience when their computer is offline](./get-started-with-work.md#continue-work-across-devices).
+[what members experience when their computer is offline](./use-chatgpt-for-work.md#continue-work-across-devices).
 
 #### What happens if an admin turns Local computer access with Work Cloud off?
 
@@ -50820,7 +50843,7 @@ Conversation retention and deletion policies still apply.
 #### What happens to existing chats and tasks in projects when sync is turned on?
 
 Existing tasks keep their original mode. Ask members to
-[start a new cloud task](./get-started-with-work.md#continue-work-across-devices) to use local computer access.
+[start a new cloud task](./use-chatgpt-for-work.md#continue-work-across-devices) to use local computer access.
 
 #### Does this change Codex?
 
@@ -50832,25 +50855,25 @@ No. Local computer access with Work Cloud does not provide strict zero data rete
 
 #### Overview
 
-ChatGPT Work lets users delegate longer, multi-step tasks to ChatGPT. It can gather
+Members can ask ChatGPT to complete a task in the same chat. ChatGPT can gather
 information from connected sources, reason across steps, create documents,
 presentations, or analyses, and return results for review.
 
-ChatGPT Work is available on supported web, mobile, and desktop surfaces for
+Tasks are available on the web, mobile, and desktop for
 eligible plans and workspaces. Where supported, workspace owners or authorized
 admins can manage Work Cloud, Work Local, and Codex Local through distinct
 permissions. For eligible Enterprise and Edu workspaces, the default workspace
 role includes Work unless an authorized administrator turns it off. Browser and
 network controls further restrict Work Cloud, and availability depends on role,
 plan, workspace, and region. See
-[ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
+[usage and availability for ChatGPT and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
 
 For the hosted execution model and security boundaries, see
-[ChatGPT Work Overview](./enterprise/chatgpt-work-overview.md).
+[ChatGPT task overview](./enterprise/chatgpt-work-overview.md).
 
 #### Core administrative controls
 
-Administrators govern ChatGPT Work through these control layers:
+Administrators govern ChatGPT through these control layers:
 
 - **Access to the enterprise workspace:** Identity and access controls manage
   authentication and access to the workspace. Depending on the plan and
@@ -50863,7 +50886,7 @@ Administrators govern ChatGPT Work through these control layers:
   SSO and related identity settings in the
   [Global Admin Console](https://help.openai.com/en/articles/12289294-admin-portal).
   See [Multi-factor authentication](https://help.openai.com/en/articles/7967234-enabling-or-disabling-multi-factor-authentication-mfa).
-- **Access to ChatGPT Work within the workspace:** Where available, Work Cloud
+- **Task permissions:** Where available, Work Cloud
   governs hosted Work across supported web, mobile, and desktop surfaces. Work
   Local governs local desktop Work, while Codex Local controls supported local
   Codex access in desktop, CLI, and IDE clients. Cloud browser and network
@@ -50875,7 +50898,7 @@ Administrators govern ChatGPT Work through these control layers:
   [Groups and provisioning](./enterprise/groups-and-provisioning.md).
 - **Workspace and member roles:** Built-in Enterprise roles include Owner,
   Admin, Member, and Analytics Viewer. On supported plans, custom roles and
-  member RBAC control access to ChatGPT Work, plugins, and other capabilities.
+  member RBAC control access to delegated tasks, plugins, and other capabilities.
   Where seat types apply, members also need a seat that includes ChatGPT; a
   Codex-only seat doesn't grant access to Work. See
   [Roles and workspace permissions](./enterprise/roles-and-workspace-permissions.md).
@@ -50892,7 +50915,7 @@ Administrators govern ChatGPT Work through these control layers:
   admins can allow all actions, read-only actions, or a custom set and decide
   how newly added actions are handled. App permissions separately determine
   when ChatGPT asks before using an app.
-- **Credits:** ChatGPT Work and Codex share pricing, credits, and usage limits.
+- **Credits:** Check which tasks draw from your workspace’s credits under your agreement.
   Eligible Enterprise and Edu admins can set monthly per-user limits through a
   workspace default, group defaults, and individual overrides. Users can
   request increases when the workspace allows it. Business follows a separate
@@ -50909,11 +50932,11 @@ Administrators govern ChatGPT Work through these control layers:
 
 #### How are access to data, systems, and user actions protected?
 
-ChatGPT Work is governed by the identity, access, and permission controls already
+ChatGPT is governed by the identity, access, and permission controls already
 established in your ChatGPT workspace. Administrators use identity management,
 workspace roles, and, on eligible plans,
 [RBAC](https://help.openai.com/en/articles/11750701-rbac) to determine who can
-use ChatGPT Work.
+delegate tasks in ChatGPT.
 
 Where supported, access can be synchronized with your identity provider through
 [SCIM](https://help.openai.com/en/articles/10011769-openai-platform-scim-integration-faq)
@@ -50928,9 +50951,9 @@ actions their own account couldn't access. Restrict the connection's scopes,
 available actions, and agent audience to the intended business need. See
 [Workspace Agent connections and permissions](https://help.openai.com/en/articles/20001143-chatgpt-workspace-agents-for-enterprise-and-business).
 
-#### How does ChatGPT Work access data and context?
+#### How does ChatGPT access data and context?
 
-ChatGPT Work can use the current chat, uploaded files, workspace resources, and
+ChatGPT can use the current chat, uploaded files, workspace resources, and
 connected systems through approved apps and, when applicable, plugins.
 Depending on enabled capabilities and permissions, this can include documents,
 repositories, tickets, channels, email, and calendars. Earlier files can be
@@ -50940,10 +50963,10 @@ own workspace and user controls.
 
 Each context source keeps its own controls: users supply chat context,
 admins manage workspace resources, and connected systems enforce authentication
-and permissions. ChatGPT Work can access only information authorized for the user or an
+and permissions. ChatGPT can access only information authorized for the user or an
 approved shared connection.
 
-ChatGPT Work inherits applicable ChatGPT workspace protections. Residency, retention,
+Delegated tasks inherit the applicable ChatGPT workspace protections. Residency, retention,
 logging, and feature availability vary by plan, region, surface, and connected
 system, so confirm coverage for your configuration.
 
@@ -50975,27 +50998,27 @@ permissions and security controls.
 
 #### Compliance
 
-#### How does ChatGPT Work support enterprise privacy and data commitments?
+#### How does ChatGPT support enterprise privacy and data commitments?
 
-ChatGPT Work uses the privacy, security, and data commitments applicable to the customer's ChatGPT workspace, subject to plan, configuration, surface, feature, and region. For ChatGPT Enterprise, this includes [no training on business data by default](https://help.openai.com/en/articles/8983130-what-if-i-want-to-keep-my-history-on-but-disable-model-training), encryption in transit and at rest, workspace-level access controls, and supported audit logging.
+ChatGPT uses the privacy, security, and data commitments applicable to the customer's ChatGPT workspace, subject to plan, configuration, surface, feature, and region. For ChatGPT Enterprise, this includes [no training on business data by default](https://help.openai.com/en/articles/8983130-what-if-i-want-to-keep-my-history-on-but-disable-model-training), encryption in transit and at rest, workspace-level access controls, and supported audit logging.
 
 For current regional availability and data requirements, use the Help Center as the source of truth: [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt) and [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot). Work with local access does not provide strict zero data retention. Review [compatibility and data requirements](./enterprise/cloud-local-access.md#check-compatibility-and-data-requirements) before enabling local access. Confirm that the features and agreement in use meet your organization’s requirements.
 
-Connected services have their own retention, logging, access, residency, and compliance requirements. When ChatGPT Work uses plugins, repositories, or third-party systems, evaluate both the ChatGPT workspace controls and the connected system's controls.
+Connected services have their own retention, logging, access, residency, and compliance requirements. When ChatGPT uses plugins, repositories, or third-party systems, evaluate both the ChatGPT workspace controls and the connected system's controls.
 
 For Codex activity, enterprise controls can extend to development environments, repositories, configured tools, and related activity. Review [Admin rollout guide](./enterprise/admin-setup.md) and [Governance](./enterprise/governance.md) alongside the workspace controls.
 
 #### What data is stored, retained, or deleted?
 
-Data retention and deletion for ChatGPT Work are governed by the ChatGPT workspace
+Data retention and deletion for ChatGPT are governed by the ChatGPT workspace
 plan, administrative settings, and the capabilities in use. Retention can vary
-across the information ChatGPT Work accesses. Conversations and eligible Library
+across the information ChatGPT accesses. Conversations and eligible Library
 files follow their applicable workspace settings. Project files, transient
 uploads, saved memories, compliance events, synchronized app data, and
 third-party records can have separate retention and deletion rules. See
 [Chat and file retention policies](https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt).
 
-ChatGPT Work can create chat content, uploaded or generated files, artifacts,
+ChatGPT can create chat content, uploaded or generated files, artifacts,
 and execution metadata. Codex chats can also create repository or environment
 metadata, command output, diffs, and logs. Check the current product and
 [Compliance API](./enterprise/compliance-api.md) documentation for exact data
@@ -51038,8 +51061,8 @@ and eligible workspaces can access active Library files through supported
 [Library-specific Compliance API endpoints](https://help.openai.com/en/articles/20001052-library-for-chatgpt).
 These records don't establish a complete audit trail for every hosted file
 operation, shell command, browser interaction, tool invocation, or approval.
-Confirm the current event and product coverage in the authenticated Compliance
-API documentation.
+For supported cloud-agent executions, [verify your first agent trace](./enterprise/compliance-api.md#verify-your-first-agent-trace)
+and review the documented coverage limits.
 
 The Compliance Logs Platform retains data for 30 days. Export records
 continuously to an approved electronic discovery, data loss prevention, SIEM,
@@ -51073,8 +51096,8 @@ metadata, tool-approval decisions, and tool results. Prompt contents are
 redacted unless `otel.log_user_prompt = true` is enabled as a separate explicit
 opt-in. See
 [Monitoring and telemetry](./agent-approvals-security.md#monitoring-and-telemetry).
-This local Codex telemetry doesn't provide an OpenTelemetry export for ChatGPT
-Work on the web.
+This local Codex telemetry doesn't provide an OpenTelemetry export for tasks in
+ChatGPT on the web.
 
 #### Governance
 
@@ -51082,23 +51105,23 @@ Work on the web.
 
 Governance spans three related but separate layers:
 
-- **ChatGPT Work access controls** determine who can use Work and whether local-thread sync is available.
+- **Work access controls** determine who can use Work and whether local-thread sync is available.
 
 - **Workspace Agent controls** determine who can build, publish, share, schedule, or configure reusable agents and shared connections, where available.
 
 - **Agent Security** holds the global cloud policy baseline for supported Work and Codex controls. For Work with local access and dots, supported Global policy applies to cloud orchestration when managed policy is enabled. Local execution requirements govern the connected computer; cloud computers use their own execution configuration and requirements. Codex retains its existing configuration behavior.
 
-[Managed configuration](./enterprise/managed-configuration.md) constrains supported runtime behavior. It doesn't grant workspace access, replace RBAC, or revoke a user's workspace access. These layers aren't one uniform ChatGPT Work policy surface. Analytics and compliance logs provide more visibility within their documented product and event scopes.
+[Managed configuration](./enterprise/managed-configuration.md) constrains supported runtime behavior. It doesn't grant workspace access, replace RBAC, or revoke a user's workspace access. These layers aren't one uniform ChatGPT policy surface. Analytics and compliance logs provide more visibility within their documented product and event scopes.
 
 For supported local Codex clients, enterprise administrators can apply
 [managed configuration](./enterprise/managed-configuration.md) and
 [permission profiles](./permissions.md). Those local-client controls don't
-grant access to, or replace the workspace permissions for, hosted ChatGPT Work.
+grant access to, or replace the workspace permissions for, ChatGPT cloud tasks.
 
 #### Can access be scoped by group, role, workspace, or capability?
 
 Yes. On eligible Enterprise and Edu plans that support custom member RBAC,
-ChatGPT Work capabilities can be scoped with workspace roles, identity groups,
+ChatGPT capabilities can be scoped with workspace roles, identity groups,
 and administrator-defined permissions. ChatGPT Business uses applicable
 workspace-level controls but doesn't include custom member RBAC or SCIM group
 synchronization. Assign supported capabilities based on business need and
@@ -51107,7 +51130,7 @@ organizational policy. See the
 [RBAC walkthrough](https://vimeo.com/1207482321/d1286e4467?share=copy&fl=sv&fe=ci).
 
 Where custom RBAC is available, organizations can use it to determine which
-users can access ChatGPT Work, manage workspace settings, configure approved
+users can delegate tasks in ChatGPT, manage workspace settings, configure approved
 plugins, or use supported Workspace Agent features. For eligible Enterprise and
 Edu workspaces, monthly usage limits can support a phased rollout through a
 workspace default, group defaults, and user overrides.
@@ -51121,7 +51144,7 @@ product-specific controls.
 
 #### How are runtime and network boundaries governed?
 
-The security boundaries for ChatGPT Work depend on the task. A standard Chat conversation, a
+The security boundaries for ChatGPT depend on the task. A standard Chat conversation, a
 connected workflow, a scheduled task, and a Codex chat can run in different
 environments with different permissions, tools, and network access.
 
@@ -51143,9 +51166,9 @@ servers, hooks, command rules, and other supported runtime behavior.
 
 #### Usage and cost
 
-#### How does ChatGPT Work usage translate into spend over time?
+#### How does ChatGPT usage translate into spend over time?
 
-[ChatGPT Work and Codex share pricing, credits, and usage limits](./pricing.md).
+Review [pricing and usage limits](./pricing.md) for eligible ChatGPT and Codex tasks.
 For eligible credit-based agreements, review employees' combined Chat and Work
 usage against the shared workspace credit allocation. Consumption varies with
 the model, applicable reasoning or speed settings, processed input and output,
@@ -51155,7 +51178,7 @@ Using committed credits doesn't automatically increase your invoice. Actual
 charges depend on the remaining credit balance, contracted rates, account
 overage eligibility, and configured workspace overage limit. For planning
 examples, effective user limits, reporting boundaries, and billing details,
-see [ChatGPT Work: usage and cost](./enterprise/chatgpt-work-usage-and-cost.md).
+see [ChatGPT usage and cost](./enterprise/chatgpt-work-usage-and-cost.md).
 
 The highest-variance patterns are often workflows that run frequently,
 retrieve or process large amounts of information, call multiple tools or apps,
@@ -51233,7 +51256,7 @@ Revocation paths include:
 
 | Topic                    | Use this when explaining                                                      | Learn ChatGPT page                                               |
 | ------------------------ | ----------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| Work overview            | How cloud execution, browser access, network policy, and data boundaries work | [ChatGPT Work Overview](./enterprise/chatgpt-work-overview.md) |
+| Work overview            | How cloud execution, browser access, network policy, and data boundaries work | [ChatGPT task overview](./enterprise/chatgpt-work-overview.md) |
 | Workspace setup and RBAC | Who can use and administer Codex                                              | [Admin rollout guide](./enterprise/admin-setup.md)             |
 | Authentication           | How ChatGPT sign-in, API key sign-in, and workspace policy differ             | [Authentication](./auth.md)                                    |
 | Approvals and sandboxing | How Codex controls file, command, network, and side-effecting tool actions    | [Agent approvals and security](./agent-approvals-security.md)  |
@@ -51246,17 +51269,14 @@ Revocation paths include:
 
 #### Recommended admin actions
 
-- **Choose who needs ChatGPT Work.** Identify the users or groups and the tasks they need to complete, then grant access through the supported workspace and role settings.
-- **Set roles and permissions.** In **Permissions & roles**, grant ChatGPT Work access to the intended users or groups. Check all assigned roles to confirm their effective access.
-- **Review plugins and data sources.** ChatGPT Work is most useful with approved
+- **Choose who needs access to delegated tasks.** Identify the users or groups and the tasks they need to complete, then grant access through the supported workspace and role settings.
+- **Set roles and permissions.** In **Permissions & roles**, grant the relevant Work permissions to the intended users or groups. Check all assigned roles to confirm their effective access.
+- **Review plugins and data sources.** ChatGPT is most useful with approved
   business context such as files, email, calendars, Slack, or CRM. Review
   enabled plugins, their audiences, and whether app policies still match how users
   should delegate work.
-- **Set expectations for appropriate use cases.** Position ChatGPT Work for multi-step,
-  higher-value tasks such as research, synthesis, analysis, file creation,
-  workflow updates, and reusable outputs. Use Chat for quick questions,
-  light rewrites, or brainstorming.
-- **Set credit and usage controls.** ChatGPT Work can use more credits than a standard Chat conversation because tasks can run longer. Configure workspace defaults, group defaults, and user overrides. Give users guidance on choosing the right model and effort for each task.
+- **Set expectations for appropriate use cases.** In the combined ChatGPT picker, use **Instant** for quick questions, light rewrites, or brainstorming. Choose a higher thinking effort for multi-step tasks such as research, analysis, or creating a file.
+- **Set credit and usage controls.** Delegated tasks can use more credits than a standard Chat conversation because tasks can run longer. Configure workspace defaults, group defaults, and user overrides. Give users guidance on choosing the right model and effort for each task.
 - **Identify your first high-value workflows.** Start with clear, reviewable
   outcomes such as customer briefings, recurring reports, research synthesis,
   tracker updates, or polished documents and slides.
@@ -51268,11 +51288,11 @@ Revocation paths include:
   and delegated work after rollout. Use the findings to adjust access,
   guidance, training, and expansion.
 
-### ChatGPT Work cloud security
+### ChatGPT cloud security
 
-Source: [ChatGPT Work cloud security](./enterprise/chatgpt-work-cloud-security.md)
+Source: [ChatGPT cloud security](./enterprise/chatgpt-work-cloud-security.md)
 
-ChatGPT Work is part of your existing ChatGPT workspace and follows its
+Cloud tasks in ChatGPT follow your workspace’s
 applicable privacy, security, and data-handling policies. For Business,
 Enterprise, and Edu workspaces, existing protections include encryption in
 transit and at rest, and OpenAI doesn't use business data to train its models by
@@ -51287,7 +51307,7 @@ organization enables.
 
 Capabilities and controls depend on the workspace plan, rollout, configuration,
 and connected integration. For the broader execution model, see the
-[ChatGPT Work Overview](./enterprise/chatgpt-work-overview.md).
+[ChatGPT task overview](./enterprise/chatgpt-work-overview.md).
 
 #### Security at a glance
 
@@ -51308,7 +51328,7 @@ and connected integration. For the broader execution model, see the
 With local computer access enabled, Work Cloud can call approved tools on an
 online, connected computer. If a new turn uses a cloud container while the
 computer is offline, the container uses its own execution requirements and
-cannot reach the computer's files or tools. See [Continue Work across devices](./get-started-with-work.md#continue-work-across-devices).
+cannot reach the computer's files or tools. See [Continue a chat across devices](./use-chatgpt-for-work.md#continue-work-across-devices).
 
 The user's device sits within the organization's own IT-managed trust boundary, outside OpenAI-operated systems. Cloud execution remains in the OpenAI-managed environment. A synced task can separately use approved local tools through a connected computer, subject to its permissions.
 
@@ -51418,13 +51438,13 @@ For a Work task to use the cloud browser in an Enterprise workspace,
 the user needs both Work access and cloud browser access. See
 [Using cloud browser in ChatGPT](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt).
 
-Also review **Allow computer use** under **Admin Console** > **Permissions** > **Workspace default** > **Workspace capabilities** > **Let agents use cloud computers**. This control also applies to ChatGPT Work. **Use password manager** is a separate permission directly under **Workspace capabilities**, outside the **Let agents use cloud computers** group. It governs password-manager access in the local in-app browser and cloud browser.
+Also review **Allow computer use** under **Admin Console** > **Permissions** > **Workspace default** > **Workspace capabilities** > **Let agents use cloud computers**. This control also applies to ChatGPT. **Use password manager** is a separate permission directly under **Workspace capabilities**, outside the **Let agents use cloud computers** group. It governs password-manager access in the local in-app browser and cloud browser.
 
 #### Code and shell networking
 
 Public internet access for code or shell execution follows its own network
 policy. When public internet access is off, network destinations required for
-ChatGPT Work can remain reachable through a managed destination allowlist.
+ChatGPT can remain reachable through a managed destination allowlist.
 
 The allowlist governs network destinations, not shell commands. Disabling
 public internet access for code or shell execution doesn't, by itself, disable
@@ -51464,7 +51484,7 @@ Eligible Enterprise and Edu workspaces can use Enterprise Key Management for sup
 
 For current regional availability, supported content, and processing coverage, consult the Help Center’s [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt). Review connected services separately before rollout.
 
-OpenAI API [Zero Data Retention](https://developers.openai.com/api/docs/guides/your-data#zero-data-retention) is an API-specific control and doesn't define retention for ChatGPT Work.
+OpenAI API [Zero Data Retention](https://developers.openai.com/api/docs/guides/your-data#zero-data-retention) is an API-specific control and doesn't define retention for ChatGPT.
 
 #### Administrator access controls
 
@@ -51509,6 +51529,9 @@ Coverage depends on the event and the system where it occurs. Don't assume
 every shell command, browser interaction, app invocation, file operation, or
 approval appears in a customer-visible compliance export.
 
+For supported cloud-agent executions, [verify your first agent trace](./enterprise/compliance-api.md#verify-your-first-agent-trace)
+and compare the exported spans with the actions performed.
+
 Endpoint monitoring can observe the ChatGPT client or network traffic on managed
 devices, but can't inspect actions inside the hosted execution environment. Use
 supported Work, compliance, and connected-system records instead.
@@ -51529,11 +51552,11 @@ extract directly.
 Enable only the access the task requires. Check connected-account permissions, retention settings, and available audit records. Tell users which results and actions require human review. For rollout planning, see the
 [Admin rollout guide](./enterprise/admin-setup.md).
 
-### ChatGPT Work local security
+### ChatGPT local security
 
-Source: [ChatGPT Work local security](./enterprise/chatgpt-work-local-security.md)
+Source: [ChatGPT local security](./enterprise/chatgpt-work-local-security.md)
 
-ChatGPT Work can use approved files, applications, and browser sessions on a user's computer to complete local tasks. Access depends on workspace permissions, the user's existing account access, operating-system permissions, application approvals, and supported device policies.
+ChatGPT can use approved files, applications, and browser sessions on a user's computer to complete local tasks. Access depends on workspace permissions, the user's existing account access, operating-system permissions, application approvals, and supported device policies.
 
 For an overview of the security controls, see the [ChatGPT Work enterprise security whitepaper](https://cdn.openai.com/pdf/chatgpt-work-enterprise-security.pdf).
 
@@ -51561,7 +51584,7 @@ Local execution accesses approved resources through the desktop app on the user'
 
 Device requirements apply to local execution. If a new turn runs in a cloud
 container while the computer is offline, the container uses its own policies
-and cannot reach local files or tools. See [Continue Work across devices](./get-started-with-work.md#continue-work-across-devices).
+and cannot reach local files or tools. See [Continue a chat across devices](./use-chatgpt-for-work.md#continue-work-across-devices).
 
 Local files can remain on the device, but relevant file excerpts, prompts, screenshots, browser content, or tool results may be sent to OpenAI services to complete a task. Local execution does not mean offline or device-only model inference.
 
@@ -51609,7 +51632,7 @@ A hosted cloud browser is separate from the user's local browsers and does not a
 
 A connected app can provide access to information or actions in another system. A plugin can use an app as an underlying tool. Making a plugin available does not automatically enable the required app, authorize an account, or permit every action.
 
-Plugin and app defaults depend on the plan and whether the workspace is new or existing. New Enterprise and Edu workspaces start with a selected set of apps enabled; those defaults do not change existing workspace settings and do not apply to Healthcare workspaces. In general, new plugins and apps are disabled by default in Enterprise and Edu. Business apps are enabled by default. Administrators can change availability. See the [current plugin and app defaults](https://help.openai.com/en/articles/11509118) and the [ChatGPT Work overview](./enterprise/chatgpt-work-overview.md).
+Plugin and app defaults depend on the plan and whether the workspace is new or existing. New Enterprise and Edu workspaces start with a selected set of apps enabled; those defaults do not change existing workspace settings and do not apply to Healthcare workspaces. In general, new plugins and apps are disabled by default in Enterprise and Edu. Business apps are enabled by default. Administrators can change availability. See the [current plugin and app defaults](https://help.openai.com/en/articles/11509118) and the [ChatGPT task overview](./enterprise/chatgpt-work-overview.md).
 
 Before a task uses a connected system, confirm that the workspace allows the app and any required plugin, the connection is authorized, and the connected account can access the requested information or action. Read-only settings, allowed actions, and confirmation requirements vary by integration.
 
@@ -51719,39 +51742,39 @@ Verify local Work on the managed devices your teams use. Run an approved task, s
 
 Check that approved actions work, restricted actions are blocked, and available records meet your monitoring needs. Have the user review the results and confirm that any changes to files or connected systems match the request.
 
-### ChatGPT Work Overview
+### ChatGPT task overview
 
-Source: [ChatGPT Work Overview](./enterprise/chatgpt-work-overview.md)
+Source: [ChatGPT task overview](./enterprise/chatgpt-work-overview.md)
 
-ChatGPT Work and Codex share core execution, isolation, and permission
+Tasks in ChatGPT and Codex share core execution, isolation, and permission
 mechanisms, and fall within the same security boundaries that are part of your
 ChatGPT Business or Enterprise agreement. The capabilities and controls
 available to each experience depend on whether a task runs locally or in the
 cloud, its available tools, and applicable workspace policies.
 
-ChatGPT Work can complete multi-step tasks using a member's authorized files,
+ChatGPT can complete multi-step tasks using a member's authorized files,
 applications, and tools. With local computer access enabled, the cloud can
 coordinate a task that uses approved tools on a connected computer.
 
 > **Update the desktop app.** Users must update to the latest version of the ChatGPT desktop app for Local computer access with Work Cloud to take effect after it is enabled for their workspace.
 
-Availability and controls depend on your plan, workspace configuration, and rollout.
+When a member has both **Work Cloud** and **Work Local**, new tasks in ChatGPT run in the cloud. To let those tasks use the member’s computer, enable **Allow local computer access** under **Work Cloud**. Members with **Work Local** only continue to run tasks locally. Choosing a higher reasoning level doesn’t change those permissions.
 
 {"For general usage and availability, see "}
-[{"ChatGPT Work and Codex"}](https://help.openai.com/articles/20001275)
+[{"usage and availability for ChatGPT and Codex"}](https://help.openai.com/articles/20001275)
 {" in the Help Center."}
 
 For a focused review of hosted execution, connected-account permissions,
 browser and network settings, retention, and audit visibility, see
-[ChatGPT Work cloud security](./enterprise/chatgpt-work-cloud-security.md).
+[ChatGPT cloud security](./enterprise/chatgpt-work-cloud-security.md).
 
 For device access, local browser sessions, managed policies, and local data
 handling, see
-[ChatGPT Work local security](./enterprise/chatgpt-work-local-security.md).
+[ChatGPT local security](./enterprise/chatgpt-work-local-security.md).
 
 #### Execution isolation, files, and device access
 
-The files and tools available to ChatGPT Work depend on where Work is running,
+The files and tools available to ChatGPT depend on where the task runs,
 user permissions and admin configuration.
 
 #### Local Work
@@ -51772,7 +51795,7 @@ When [Library](https://help.openai.com/en/articles/20001052-file-storage-and-lib
 See [Code and shell sandboxing](./sandboxing.md), [Creating and editing documents, spreadsheets, and presentations](https://help.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt-work), and [File storage and Library in ChatGPT](https://help.openai.com/en/articles/20001052-library-for-chatgpt).
 
 For task eligibility and the experience on each device, see
-[Continue Work across devices](./get-started-with-work.md#continue-work-across-devices).
+[Continue a chat across devices](./use-chatgpt-for-work.md#continue-work-across-devices).
 
 #### Enable and govern Local computer access with Work Cloud
 
@@ -51790,7 +51813,7 @@ Keep orchestrator controls, including approvals and web search, in Global. Use t
 
 Before disabling access, review [what to tell affected users](./enterprise/admin-setup.md#if-you-need-to-turn-local-computer-access-off).
 
-Local computer access with Work Cloud does not change Codex configuration behavior or combine Work history with Codex history. See [Managed configuration](./enterprise/managed-configuration.md) and the [Work admin FAQ](./enterprise/work-admin-faq.md).
+Codex keeps its own configuration and conversation history when you enable local computer access with Work Cloud. See [Managed configuration](./enterprise/managed-configuration.md) and the [Work admin FAQ](./enterprise/work-admin-faq.md).
 
 #### Network access and external destinations
 
@@ -51825,7 +51848,7 @@ which limit incoming access to the ChatGPT workspace or Compliance API.
 
 The
 [Cloud Browser](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt)
-is one of the tools ChatGPT Work can use and is distinct from the
+is one of the tools ChatGPT can use and is distinct from the
 [In-app Browser](https://help.openai.com/en/articles/20001277-using-the-built-in-browser-in-the-chatgpt-desktop-app).
 It operates remotely and uses a browser session separate from the user's local
 browser. It can't access local tabs, extensions, browsing history, saved
@@ -51871,7 +51894,7 @@ For Enterprise and Edu workspaces, plugins and their underlying apps are off by
 default. For Business workspaces, plugins and apps are on by default. Making a
 plugin available doesn't automatically enable its required app or grant access
 to an account. The required connection must be authorized for an individual,
-shared, or agent-owned account before ChatGPT Work can access it. A shared or
+shared, or agent-owned account before ChatGPT can access it. A shared or
 agent-owned connection uses the connected account's source-system permissions,
 which can differ from the requesting user's permissions.
 
@@ -51894,12 +51917,12 @@ See
 
 #### Privacy and data handling
 
-ChatGPT Work follows the privacy, security, and data-handling policies applicable to your ChatGPT workspace. Local computer access with Work Cloud does not provide strict zero data retention. For current regional availability and coverage requirements, consult the Help Center’s [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt). Conversations, uploaded files, generated files, connected applications, and browser data can have different retention and deletion rules. If `enforce_residency` is enabled in any cloud policy, **Allow local computer access** is disabled for both Work and dots. This safeguard does not configure workspace residency or, by itself, disable Work Cloud or dots.
+ChatGPT follows the privacy, security, and data-handling policies applicable to your ChatGPT workspace. Local computer access with Work Cloud does not provide strict zero data retention. For current regional availability and coverage requirements, consult the Help Center’s [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt). Conversations, uploaded files, generated files, connected applications, and browser data can have different retention and deletion rules. If `enforce_residency` is enabled in any cloud policy, **Allow local computer access** is disabled for both Work and dots. This safeguard does not configure workspace residency or, by itself, disable Work Cloud or dots.
 
 For details, see [Enterprise privacy](https://openai.com/enterprise-privacy/),
 [Chat and file retention policies](https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt),
 [Data residency and inference residency](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt),
-and the [ChatGPT Work Admin FAQ](./enterprise/work-admin-faq.md).
+and the [ChatGPT Admin FAQ](./enterprise/work-admin-faq.md).
 
 #### Retention depends on the data type
 
@@ -51932,18 +51955,19 @@ See
 and the
 [OpenAI Compliance Platform](https://help.openai.com/en/articles/9261474-compliance-api-for-chatgpt-enterprise-edu-and-chatgpt-for-teachers).
 
-### ChatGPT Work: usage and cost
+### ChatGPT usage and cost
 
-Source: [ChatGPT Work: usage and cost](./enterprise/chatgpt-work-usage-and-cost.md)
+Source: [ChatGPT usage and cost](./enterprise/chatgpt-work-usage-and-cost.md)
 
-ChatGPT Work helps employees complete multi-step tasks, such as researching a
+ChatGPT helps employees complete multi-step tasks, such as researching a
 topic, analyzing information, or creating a finished document or presentation.
 Completing these tasks can require additional reasoning, tools, and processing,
 which may consume credits. Whether that usage affects your invoice depends on
 your remaining credits, contracted rates, and workspace overage settings.
 
-Use this guide to understand how Work affects usage, plan employee adoption,
-and apply the spending controls available to your organization.
+Your billing reports and settings may still label these tasks **Work**.
+Use this guide to estimate task usage and apply the spending controls
+available under your organization’s agreement.
 
 #### Usage and cost at a glance
 
@@ -51951,8 +51975,7 @@ and apply the spending controls available to your organization.
   of workspace credits.
 - Consuming committed credits differs from incurring new invoiced
   charges.
-- Employees can use both Chat and Work; evaluate their combined eligible usage
-  when estimating adoption.
+- Include both ordinary chats and delegated tasks when estimating eligible usage.
 - Role-based estimates support planning but aren't fixed per-user prices or
   guaranteed billing amounts.
 - User usage limits and workspace overage limits are separate controls. Alerts
@@ -51975,8 +51998,7 @@ Consumption varies with:
   from approved apps and systems the employee is authorized to access.
 - How frequently employees run tasks.
 
-Employees don't need to stop using Chat when they start using Work. To
-understand the change in total consumption, compare the same employees'
+To understand the change in total consumption, compare the same employees'
 earlier Chat usage with their combined Chat and Work usage over a comparable
 period.
 
@@ -52157,9 +52179,59 @@ Before expanding access:
    rollout.
 
 For broader access, data, governance, and rollout guidance, see the
-[ChatGPT Work admin FAQ](./enterprise/work-admin-faq.md). For
+[ChatGPT admin FAQ](./enterprise/work-admin-faq.md). For
 contract-specific pricing, credit availability, and invoicing questions,
 contact your account team.
+
+### ChatGPT usage limits and spend controls
+
+Source: [ChatGPT usage limits and spend controls](./enterprise/usage-limits.md)
+
+ChatGPT workspace usage limits and spend controls apply to eligible activity
+under your workspace plan, which can include some Codex activity. They don't
+cover all Codex usage or govern OpenAI API Platform billing.
+
+For the complete administration model, see
+[Roles and workspace permissions](./enterprise/roles-and-workspace-permissions.md).
+
+#### Know when these controls apply
+
+Review ChatGPT workspace usage controls when:
+
+- The organization's agreement uses shared or purchased ChatGPT workspace
+  credits.
+- Eligible Codex activity can consume those credits.
+- Administrators need user guardrails, workspace-level spend controls, or usage
+  notifications supported by the current plan.
+
+Usage controls don't configure feature entitlement or permissions, although
+exhausted limits can pause access to eligible features. They don't affect
+source-system permissions or govern Platform API usage or billing.
+
+#### Ultrafast mode
+
+GPT-6 Astra Ultrafast is off by default in eligible Enterprise workspaces.
+Workspace owners can enable it through
+[workspace permissions](./enterprise/roles-and-workspace-permissions.md).
+Existing per-user spend limits apply to eligible Ultrafast usage. Review
+those limits before enabling access because the higher usage rates can
+consume a user's budget faster.
+
+See [Ultrafast mode](./agent-configuration/speed.md#ultrafast-mode) for plan
+eligibility and billing details.
+
+#### Use current procedures
+
+- [Manage usage limits and overages in ChatGPT Enterprise and Edu](https://help.openai.com/en/articles/20001001)
+- [Manage credits and spend controls in ChatGPT Business](https://help.openai.com/en/articles/20001155-managing-credits-and-spend-controls-in-chatgpt-business)
+
+#### Related docs
+
+- [ChatGPT usage and cost](./enterprise/chatgpt-work-usage-and-cost.md)
+- [Admin rollout guide](./enterprise/admin-setup.md)
+- [Governance](./enterprise/governance.md)
+- [Workspace analytics](./enterprise/workspace-analytics.md)
+- [Codex pricing](./pricing.md)
 
 ### Codex security cookbook
 
@@ -53470,9 +53542,68 @@ PowerShell 7 to save UTF-8 without a byte-order mark:
   Set-Content -Encoding utf8NoBOM output.jsonl
 ```
 
+#### Verify your first agent trace
+
+In an Enterprise workspace, use Agent Traces to compare a task with the
+activity recorded in your compliance export. Agent Traces covers only
+activity observed on the agent's cloud computer in Dots, ChatGPT Work,
+and Codex cloud. A trace groups related operations. Each span describes
+one operation. See the [Agent Traces reference](https://admin.openai.com/public/admin/api-reference#tag/Agent%20Traces)
+for supported executions and retrieval examples.
+
+1. Prepare your ChatGPT workspace ID and an Admin API key for that workspace.
+   If the key lacks access, ask a workspace owner to grant
+   **Agent traces** > **Read**. Keys with **Compliance logging platform** >
+   **Read** or the legacy Compliance export read permission already have access.
+2. Complete a task using non-sensitive data in a supported execution environment.
+   Record the user, conversation, time window, and tools actually used so you
+   can compare them with the export.
+3. Check for the first trace 10–15 minutes after the turn ends. It may
+   take longer to appear.
+   List files with `event_type=AGENT_TRACES`. Set `after` to an ISO 8601 UTC
+   timestamp before the task started. The filter applies to the file's
+   `end_time`. Individual events can have earlier timestamps. If `has_more`
+   is true, use `last_end_time` as the next `after` value.
+   Download each file by following the redirect to its signed URL. Never
+   forward the Admin bearer token to another host. Treat signed URLs and
+   files as sensitive. Files can include other workspace activity.
+4. Read every JSONL record and find `type: "AGENT_TRACES"` events for your task.
+   Confirm that `principal.id` matches your workspace and check the actor and
+   event timestamp against the recorded task. If the actor is an `AGENT`,
+   check `agent_runtime.delegator` in the actor record when present.
+5. In `payload`, check every entry in `resourceSpans`. For each entry,
+   open each group in `scopeSpans` and inspect its `spans` array.
+   Use `traceId`, `spanId`, and `parentSpanId` to follow related
+   operations, and `gen_ai.conversation.id` when present to match the
+   conversation. Compare the recorded tool names, arguments, and observed
+   results with the actions performed.
+
+Trace construction waits until a turn ends. Exports can be delayed, partial,
+redacted, or empty. Historical traces aren't added retroactively. If you don't find
+the expected activity, check the workspace, key permissions, task completion,
+file pagination, and documented execution coverage. Missing events or fields
+don't prove that an action didn't occur. The freshness endpoint reports the
+latest retained event timestamp. Earlier events can still arrive later.
+
+For ongoing collection, verify file integrity, deduplicate records by
+`event_id`, and save your collection checkpoint only after processing succeeds.
+See the reference for file checksums, pagination, retention, and export limits.
+
+#### Interpret the recorded activity
+
+| Activity                 | What to check and how to interpret it                                                                                                                                                                                                 |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Prompts and responses    | Recorded input and output contain filtered, reconstructed history, not necessarily the full model prompt. Private chain of thought is excluded.                                                                                       |
+| Shell and MCP tool calls | Tool spans describe observed shell commands and MCP calls on the agent's cloud computer. Arguments and results can be absent or redacted. Agent Traces doesn't capture commands run on a member's computer.                           |
+| Network activity         | `network.request` events describe selected proxy exchanges attributed to tools. Background traffic and unsupported environments are excluded. Request URL paths, headers, and bodies are not included.                                |
+| Browser activity         | Check the provenance of browser visits and reported URLs. Runtime observations and unverified tool reports provide different evidence. A URL does not prove navigation succeeded, and reported authority does not verify permissions. |
+
 #### Audit records for Local computer access with Work Cloud
 
 Local computer access with Work Cloud has the same Compliance API support as Work Cloud. Records appear under the `conversation_message` and `codex_log` event types. Local execution also generates OpenTelemetry (OTel) events, which you can collect by configuring an OTel collector endpoint. Collect these local events separately from Compliance API records. These sources do not establish a complete record of every local command, file operation, screenshot, approval, or external action.
+
+For supported hosted executions, [verify your first agent trace](#verify-your-first-agent-trace).
+Keep Agent Traces coverage separate from local telemetry and hook-based logging.
 
 When setting up collection:
 
@@ -55623,7 +55754,7 @@ Enabling local computer access in these features helps teams continue work acros
 
 #### Work
 
-Members can [continue Work across devices](./get-started-with-work.md#continue-work-across-devices) and use approved local
+Members can [continue Work across devices](./use-chatgpt-for-work.md#continue-work-across-devices) and use approved local
 resources through a connected computer. Administrators can manage local
 execution requirements in Agent Security and review cloud execution separately.
 
@@ -55641,7 +55772,7 @@ A task has two parts: coordination and execution. Coordination decides which ste
 
 | **Area**                                                           | **Before you enable this feature**                                                     | **After you enable this feature**                                                                                                                                                                                                |
 | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Continuing a local Work conversation                               | Members choose a local or cloud Work thread, where available.                          | When members select Cloud, eligible new conversations use cloud coordination and can continue across devices. When members select Local, both coordination and execution continue to happen locally.                             |
+| Continuing a conversation across devices                           | Workspace permissions determine where new tasks run.                                   | Eligible new cloud tasks can continue across devices. In a local task, both coordination and execution stay on the computer.                                                                                                     |
 | Task coordination                                                  | The existing local or cloud workflow applies.                                          | OpenAI’s cloud coordinates the Work task.                                                                                                                                                                                        |
 | Steps that need the user’s computer                                | Local Work can use the computer’s tools and files. Cloud Work cannot use the computer. | The computer still provides those tools and files and must be online and connected.                                                                                                                                              |
 | [Enterprise requirements](./enterprise/managed-configuration.md) | Existing local requirements and precedence apply to local Work.                        | Local execution requirements govern the connected computer. Supported Global policy applies to cloud orchestration when managed policy is enabled; Work cloud containers use their own execution configuration and requirements. |
@@ -55743,7 +55874,7 @@ Before rollout, review the policies and compatibility requirements above. Review
 
 1. Have users update to ChatGPT desktop app version 26.929 or higher. The update is required for local computer access with **Work Cloud** to take effect.
 
-1. Have a member with the intended permissions select **Cloud** in the desktop composer and start a new task. Continue the task from another supported device and verify access to an approved local file or tool while the computer is connected.
+1. Have a member with the intended permissions start a new chat in the desktop app and choose an approved folder. Continue the task on another supported device and verify that ChatGPT can use a file in that folder while the computer is connected.
 
 #### Dots
 
@@ -55773,10 +55904,18 @@ For both Work and dots, local steps require the relevant computer to be online a
 
 #### Work
 
-Members must sign in with ChatGPT to the intended workspace. API keys and Codex
-access tokens cannot enable this feature. Share [Continue Work across devices](./get-started-with-work.md#continue-work-across-devices)
-for instructions on starting an eligible task and continuing when the computer
-is offline. Before disabling the feature, review the
+Members must sign in to the intended ChatGPT workspace. API keys and Codex
+access tokens can't enable this feature.
+
+With both **Work Cloud** and **Work Local** enabled, new tasks run in the cloud.
+Members no longer choose where to run each task. To let these tasks use files
+on a connected computer, enable **Allow local computer access** under
+**Work Cloud**. Members with **Work Local** only continue to run tasks locally.
+Existing tasks keep their original settings.
+
+If the computer goes offline, see
+[troubleshooting for synced tasks](./reference/troubleshooting.md#a-synced-task-cannot-use-the-computers-files-or-tools).
+Before disabling the feature, review the
 [rollback instructions](./enterprise/admin-setup.md#if-you-need-to-turn-local-computer-access-off).
 
 #### Dots
@@ -56030,7 +56169,7 @@ saved content.
 
 Source: [Manage dots permissions and capabilities](./enterprise/dots-admin-guide.md)
 
-A dot is a personal agent in ChatGPT that can take on ongoing work, use connected apps, and delegate tasks to Work or Codex. You choose who can use dots, configure their capabilities, and manage personal dots across your workspace. Members connect their accounts and tell their dots what to work on.
+A dot is a personal agent in ChatGPT that can take on ongoing work, use connected apps, and delegate tasks to ChatGPT or Codex. You choose who can use dots, configure their capabilities, and manage personal dots across your workspace. Members connect their accounts and tell their dots what to work on.
 
 **[dots security guide](./enterprise/dots-security.md)**
 
@@ -56053,7 +56192,7 @@ For current availability, supported plans, and workspace settings, see [Manage d
 
 During the preview, admins in eligible ChatGPT Enterprise, Edu, and Healthcare workspaces can enable dots for selected roles. Starting November 18, 2026, members have access by default unless the workspace opts out. Each member chooses whether to create a personal dot.
 
-Workspace access and billing are separate. Eligible Enterprise workspaces can pay a flat rate based on the type of work a dot does or pay based on consumption. The preview is free. Tasks a dot delegates to ChatGPT Work or Codex threads incur separate charges at the standard rates. For billing details, see [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) in the Help Center.
+Workspace access and billing are separate. Eligible Enterprise workspaces can pay a flat rate based on the type of work a dot does or pay based on consumption. The preview is free. Tasks a dot delegates to ChatGPT or Codex threads incur separate charges at the standard rates. For billing details, see [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) in the Help Center.
 
 #### Set up dots for work
 
@@ -56139,15 +56278,15 @@ Compare the result with the requirements approved by your security team. Resolve
 
 #### Available admin controls
 
-| **Area**                            | **Admin capability**                                                                                                   |
-| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Access to dots                      | Grant or revoke dots access through workspace permissions.                                                             |
-| Cloud and connected local computers | Control Use a browser, Allow network access, Allow computer use, Use password manager, and local-computer access.      |
-| Wallet                              | Give eligible members access to Wallet. Off by default for Enterprise workspaces.                                      |
-| Messaging and participation         | Enable or disable Slack participation.                                                                                 |
-| Connected apps                      | Set available apps and allowed actions through [Plugin controls](./enterprise/apps-and-connectors.md).               |
-| Custom dot rules                    | When disabled, members cannot add or edit custom rules, and saved rules do not apply.                                  |
-| Models                              | Enterprise model controls and defaults do not apply to the main dot. Review delegated Work and Codex tasks separately. |
+| **Area**                            | **Admin capability**                                                                                                      |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Access to dots                      | Grant or revoke dots access through workspace permissions.                                                                |
+| Cloud and connected local computers | Control Use a browser, Allow network access, Allow computer use, Use password manager, and local-computer access.         |
+| Wallet                              | Give eligible members access to Wallet. Off by default for Enterprise workspaces.                                         |
+| Messaging and participation         | Enable or disable Slack participation.                                                                                    |
+| Connected apps                      | Set available apps and allowed actions through [Plugin controls](./enterprise/apps-and-connectors.md).                  |
+| Custom dot rules                    | When disabled, members cannot add or edit custom rules, and saved rules do not apply.                                     |
+| Models                              | Enterprise model controls and defaults do not apply to the main dot. Review delegated ChatGPT and Codex tasks separately. |
 
 For cloud-browser site rules and controls still in development, see [browser, network, and device access](./enterprise/dots-security.md#review-browser-network-and-device-access). For connected computers and delegated tasks, see [controls by work environment](./enterprise/dots-security.md#controls-by-work-environment).
 
@@ -56155,7 +56294,7 @@ For cloud-browser site rules and controls still in development, see [browser, ne
 
 Before enabling dots, review current availability in [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) and the workspace notices shown during setup. Use the Help Center’s [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt) for current regional availability and coverage; review the security guide’s [eligibility and data requirements](./enterprise/dots-security.md#confirm-eligibility-and-data-requirements) for additional rollout considerations. Confirm that your workspace configuration, any applicable business associate agreement (BAA), and the intended workflow meet your organization's requirements before enabling access.
 
-Check requirements for the dot itself, tasks it delegates to Work or Codex, and any connected computer. For cloud browser, network, and computer use, see [cloud security](./enterprise/chatgpt-work-cloud-security.md). For work on employee devices, see [local computer access](./enterprise/cloud-local-access.md).
+Check requirements for the dot itself, tasks it delegates to ChatGPT or Codex, and any connected computer. For cloud browser, network, and computer use, see [cloud security](./enterprise/chatgpt-work-cloud-security.md). For work on employee devices, see [local computer access](./enterprise/cloud-local-access.md).
 
 #### Manage dots in your workspace
 
@@ -56194,7 +56333,7 @@ Workspace analytics includes enabled-dot counts and total active users of dots. 
 
 For daily reporting by member or workspace, use the [Analytics API](./enterprise/analytics-api.md). The daily usage endpoint `/v1/analytics/workspaces/{workspace_id}/usage` identifies dots with `client_id = DOTS`.
 
-Tasks a dot starts or manages in Work or Codex count toward those products' usage limits and appear in their reporting. Include those tasks when reviewing usage. See [Work usage and cost](./enterprise/chatgpt-work-usage-and-cost.md) for the available controls, and check the current terms for your plan when setting budgets.
+Tasks a dot starts or manages in ChatGPT or Codex count toward those products' usage limits and appear in their reporting. Include those tasks when reviewing usage. See [Work usage and cost](./enterprise/chatgpt-work-usage-and-cost.md) for the available controls, and check the current terms for your plan when setting budgets.
 
 #### Review admin activity and compliance records
 
@@ -56216,14 +56355,14 @@ When someone changes roles or leaves, check their dot's permissions, connections
 
 1. **Remove dots access.** Check the workspace default and every role assigned directly or through groups. Remove each permission that grants access; any remaining grant can keep it enabled.
 2. **Check connected accounts and devices.** Review plugin authorizations, website sessions, local computer access, and the dot's Slack identity. Each has its own settings.
-3. **Decide what happens to ongoing work.** Review the [pause and deletion controls](#manage-dots-in-your-workspace), then check active tasks, recurring schedules, and tasks delegated to Work or Codex separately. Decide what should stop and who should take over any remaining responsibilities.
+3. **Decide what happens to ongoing work.** Review the [pause and deletion controls](#manage-dots-in-your-workspace), then check active tasks, recurring schedules, and tasks delegated to ChatGPT or Codex separately. Decide what should stop and who should take over any remaining responsibilities.
 4. **Delete data where needed.** Access changes and deletion are separate steps. Follow the deletion process for the dot's context and any files or tasks stored elsewhere.
 
 For adding and removing workspace members, see [User lifecycle management](./enterprise/user-lifecycle.md). For dots access removal, see [Manage dots in ChatGPT workspaces](https://help.openai.com/en/articles/20001554-manage-dots-in-chatgpt-workspaces).
 
 #### Record access-removal results
 
-After completing the access-change checklist, record which permissions, app authorizations, website sessions, computer connections, and messaging identities were removed. Check active work and schedules separately, including work delegated to Work or Codex. Record any work that remains active and its responsible owner.
+After completing the access-change checklist, record which permissions, app authorizations, website sessions, computer connections, and messaging identities were removed. Check active work and schedules separately, including work delegated to ChatGPT or Codex. Record any work that remains active and its responsible owner.
 
 Removing access does not reverse actions already completed in another service. Check the receiving service when an action needs to be undone.
 
@@ -56241,7 +56380,7 @@ For example, “Prepare a weekly project update for me to review” asks for a d
 
 Source: [Managed configuration](./enterprise/managed-configuration.md)
 
-Managed configuration lets enterprise admins set supported requirements and defaults for ChatGPT Work and Codex. Requirements constrain what users and tasks can do. Defaults provide starting values. Support depends on the product, client version, and execution environment.
+Managed configuration lets enterprise admins set supported requirements and defaults for ChatGPT and Codex. Requirements constrain what users and tasks can do. Defaults provide starting values. Support depends on the product, client version, and execution environment.
 
 Start in **Agent security** in the Admin Console for supported cloud-managed
 settings. Use the settings controls for common tasks, or select **Edit as TOML**
@@ -56727,7 +56866,7 @@ supported explicit setting.
 
 #### Migrate the retired `untrusted` approval policy
 
-Codex and ChatGPT Work no longer support `approval_policy = "untrusted"`.
+Codex and ChatGPT no longer support `approval_policy = "untrusted"`.
 Remove it from managed defaults, legacy `managed_config.toml`, and any user,
 project, profile, or startup configuration that sets it.
 
@@ -58214,7 +58353,7 @@ eligible workspaces, and available controls can differ by plan, workspace
 configuration, and rollout. A role can't expand the access allowed by a
 member's seat.
 
-**Work Cloud** governs supported ChatGPT Work tasks in the cloud. When the
+**Work Cloud** governs supported ChatGPT tasks in the cloud. When the
 controls are independent, **Work Local** without **Work Cloud** allows local
 work in the ChatGPT desktop app but doesn't allow members to start cloud tasks.
 Local Codex access uses **Allow members to use Codex locally** in **Codex
@@ -58226,7 +58365,7 @@ that layout, **Allow members to use Codex and Work Locally** controls both
 products.
 
 For current eligibility and settings, see
-[ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
+[usage and availability for ChatGPT and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
 
 Because available seats, roles, and permissions change with product and plan
 updates, use the Help Center for the current permission list and setup
@@ -58887,7 +59026,7 @@ What a dot can do depends on the employee’s permissions, the actions the works
 
 #### Security overview
 
-A personal dot can work on its owner’s behalf between conversations. For example, an employee can ask it to follow a project and prepare a brief as updates come in. The dot works from its own cloud computer and can delegate tasks to Work or Codex. In a connected app, it inherits the permissions of the account its owner authorized. The workspace’s app and action settings apply to both the owner and their dot.
+A personal dot can work on its owner’s behalf between conversations. For example, an employee can ask it to follow a project and prepare a brief as updates come in. The dot works from its own cloud computer and can delegate tasks to ChatGPT or Codex. In a connected app, it inherits the permissions of the account its owner authorized. The workspace’s app and action settings apply to both the owner and their dot.
 
 A project document can supply facts for the brief, but OpenAI trains the models behind dots to resist any hidden instructions in the project document or similar kinds of [prompt injection](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs). Auto-review checks consequential actions before they run, and safety monitoring can pause or stop work if it detects potentially harmful behavior.
 
@@ -58905,7 +59044,7 @@ A project document can supply facts for the brief, but OpenAI trains the models 
 
 **A familiar cloud environment**
 
-Dots build on the same cloud computer infrastructure as ChatGPT Work and follow your workspace’s applicable privacy and security protections. Dots can preserve cloud computer snapshots across sessions, so work can continue without starting from scratch. If your organization has already reviewed Work Cloud, you can use that review as a starting point for evaluating dots. For details about the cloud environment, see [ChatGPT Work cloud security](./enterprise/chatgpt-work-cloud-security.md).
+Dots build on the same cloud computer infrastructure as cloud tasks in ChatGPT and follow your workspace’s applicable privacy and security protections. Dots can preserve cloud computer snapshots across sessions, so work can continue without starting from scratch. If your organization has already reviewed Work Cloud, you can use that review as a starting point for evaluating dots. For details about the cloud environment, see [ChatGPT cloud security](./enterprise/chatgpt-work-cloud-security.md).
 
 **Choose which cloud capabilities to enable**
 
@@ -58913,7 +59052,7 @@ Dots can provide value even if you turn off access to the cloud browser, cloud c
 
 **Understand proactive research**
 
-Proactive research is one way dots differ from a typical user-directed ChatGPT Work task. A dot can look for useful information in permitted connected apps without waiting for a new request from its user. For example, it might review connected information for an update relevant to ongoing work.
+Proactive research is one way dots differ from a typical user-directed ChatGPT task. A dot can look for useful information in permitted connected apps without waiting for a new request from its user. For example, it might review connected information for an update relevant to ongoing work.
 
 During proactive research, a dot can read permitted information and save private notes. Its research tools can’t directly send messages to other people, change content through connected apps, or control a browser or computer. Personal dots will not perform write actions proactively without the user’s instructions. Other dot activities, such as tasks a user explicitly schedules, follow their applicable permissions and action rules.
 
@@ -58943,7 +59082,7 @@ We’re developing additional rules in Agent Security so admins can choose which
 | Dots inference residency is supported for the US and Europe but not UAE. Inference calls made by dots adhere to your workspace’s inference residency setting, if any. |
 | **Enterprise Key Management (EKM)**                                                                                                                                   | Dots support EKM in eligible workspaces. Workspaces that use EKM can’t enable [**Use dot’s email**](#email-your-dot) during the preview.                                                                                                                                                                                                                      |
 | **HIPAA**                                                                                                                                                             | HIPAA supported for eligible workspaces. Confirm that your business associate agreement (BAA) and configuration cover the intended workflow.                                                                                                                                                                                                                  |
-| **Zero data retention**                                                                                                                                               | Neither dots nor Work with local computer access provides strict zero data retention.                                                                                                                                                                                                                                                                         |
+| **Zero data retention**                                                                                                                                               | Strict zero data retention is unavailable for dots and for ChatGPT tasks with local computer access.                                                                                                                                                                                                                                                          |
 | **FedRAMP**                                                                                                                                                           | Dots are unavailable in FedRAMP workspaces.                                                                                                                                                                                                                                                                                                                   |
 
 #### Data residency and EKM
@@ -58972,7 +59111,7 @@ A dot coordinates work in the cloud. For example, if you ask it to summarize a r
 
 To make local work available, an admin enables Allow local computer access for dots. Each employee then chooses whether to connect their computer in ChatGPT.
 
-A dot can [delegate tasks in parallel](./dots/tasks-and-memory.md#assigned-work) while the owner continues the conversation. It can start a Work or Codex thread on the owner’s behalf. When local access is enabled and the owner connects a computer, a task can use files or tools on that computer. For repository work, the dot can also start a Codex Cloud thread in an available cloud coding environment, without using the owner’s computer. Open the task in Activity View to see where it runs. See [Connect computers and apps to your dot](./dots/computers-and-apps.md).
+A dot can [delegate tasks in parallel](./dots/tasks-and-memory.md#assigned-work) while the owner continues the conversation. It can start a ChatGPT or Codex thread on the owner’s behalf. When local access is enabled and the owner connects a computer, a task can use files or tools on that computer. For repository work, the dot can also start a Codex Cloud thread in an available cloud coding environment, without using the owner’s computer. Open the task in Activity View to see where it runs. See [Connect computers and apps to your dot](./dots/computers-and-apps.md).
 
 #### Controls by work environment
 
@@ -58986,7 +59125,7 @@ Start with where the dot takes an action and which account it uses. For example,
 | **Member.** Connect a plugin your workspace admin allows.                                                                                                                                                                                                                                                                                |
 | **Dot’s cloud computer**                                                                                                                                                                                                                                                                                                                 | Cloud computer settings govern browsing, network access for code and shell commands, and computer use. The dot can create, edit, or delete its own cloud files. Websites use the account signed in to the cloud browser. The employee’s laptop sign-ins, VPN, and device policies do not automatically carry over. | **Admin.** In Admin Console → Permissions, select the workspace default or role. Under Workspace capabilities → [Let agents use cloud computers](./enterprise/dots-admin-guide.md#set-up-dots-for-work), set Use a browser, Allow network access (code and shell), and Allow computer use. Set Use password manager separately under Workspace capabilities. Agent Security site rules would let admins allow or block domains in the dot’s cloud browser and choose which sites permit uploads or downloads. |
 | **Member.** Open the cloud computer from your dot’s profile to see what it’s doing. Select Take over to do a step yourself, then Return control when you want the dot to continue. If a site asks you to sign in, use the [private form](./dots/computers-and-apps.md#sign-in-to-a-website) or take over the cloud browser to sign in. |
-| **Delegated Work or Codex task**                                                                                                                                                                                                                                                                                                         | When a dot starts a separate Work or Codex thread, that product’s model controls govern which models the task can use. The task follows the Agent Security requirements and other controls that apply where it runs.                                                                                               | **Admin.** Check access to Work or Codex in Admin Console → Permissions and review the model controls for that product. For a connected computer, check Agent Security → Global and any Local overrides. For Work Cloud, review cloud-computer capabilities. For Codex Cloud, check [Agent Security → Codex Cloud](./enterprise/agent-security.md) and [Settings → Codex Cloud → Environments](./environments/cloud-environments.md).                                                                       |
+| **Delegated ChatGPT or Codex task**                                                                                                                                                                                                                                                                                                      | When a dot starts a separate ChatGPT or Codex thread, that product’s model controls govern which models the task can use. The task follows the Agent Security requirements and other controls that apply where it runs.                                                                                            | **Admin.** Check access to Work or Codex in Admin Console → Permissions and review the model controls for that product. For a connected computer, check Agent Security → Global and any Local overrides. For Work Cloud, review cloud-computer capabilities. For Codex Cloud, check [Agent Security → Codex Cloud](./enterprise/agent-security.md) and [Settings → Codex Cloud → Environments](./environments/cloud-environments.md).                                                                       |
 | **Member.** Open the delegated thread in Activity View. Check where it runs, review its sources and results, and add missing context there.                                                                                                                                                                                              |
 | **Connected employee computer**                                                                                                                                                                                                                                                                                                          | The workspace must allow local computer access for dots, and the employee must connect the computer. Commands on it follow applicable Agent Security and device policies. The dot can use permitted local files, tools, and apps while the cloud continues to coordinate the task and can process its context.     | **Admin.** In Admin Console → Permissions → Use dots, enable [Allow local computer access](./enterprise/cloud-local-access.md#enable-local-computer-access). Connected computers inherit applicable Agent Security → Global settings. Within the same policy, use Local to override supported settings when the computer needs different filesystem or network restrictions. Device permissions also apply to desktop apps and screen access.                                                                 |
 | **Member.** On that computer, open the dot’s profile in the ChatGPT app. Under [Computers → Your computer](./dots/computers-and-apps.md#connect-your-computer), select Allow access and confirm. Keep the computer online with ChatGPT open.                                                                                           |
@@ -59052,7 +59191,7 @@ _Example cloud computer settings; toggle positions illustrate one workspace conf
 
 - **Cloud capabilities:** Use a browser controls access to the dot’s cloud browser. Allow network access (code and shell) controls internet access for commands. Allow computer use controls interaction with desktop apps. Site rules in Agent Security would let admins allow or block domains in the dot’s cloud browser and set upload and download permissions by site. Within an allowed site, the dot’s access also depends on the account signed in there.
 
-- **Password manager:** Review password-manager access separately. Cloud browser, network, and computer-use controls can apply to dots even when ChatGPT Work is disabled. See [Manage dots in ChatGPT workspaces](https://help.openai.com/en/articles/20001554-manage-dots-in-chatgpt-workspaces) for capability settings.
+- **Password manager:** Review password-manager access separately. Cloud browser, network, and computer-use controls can apply to dots even when Work permissions are disabled. See [Manage dots in ChatGPT workspaces](https://help.openai.com/en/articles/20001554-manage-dots-in-chatgpt-workspaces) for capability settings.
 
 - **Local protections:** A dot’s cloud browser has its own session. Signing in to an internal site on a laptop or connecting the laptop to a VPN does not give the cloud browser that session or network route.
 
@@ -59094,21 +59233,21 @@ The cloud browser keeps its own cookies, separate from the browser on your devic
 
 #### Data retention by category
 
-| **Data category**                                      | **Retention policy**                                                                                                                                                                                                                                                                                                                | **Who starts deletion and how**                                                                                                                                                                                                                                                                                                                                                       | **Deadline, remaining copies and exceptions**                                                                                                                                                                                                                                                                                                                                                                                                               |
-| ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Dot chats, native subagent history and scheduled tasks | The main dot keeps its own history, configuration and schedules for its lifetime.                                                                                                                                                                                                                                                   | The member uses Reset to delete their dot, including its conversations, saved memories and schedules. Removing workspace access preserves the dot’s data. A workspace admin can also delete a dot, including when its owner is unavailable.                                                                                                                                           | Dot-owned chats, native subagent history, and scheduled tasks are deleted within 30 days of dot deletion.                                                                                                                                                                                                                                                                                                                                                   |
-| Dot memory, profile and private research notes         | The dot keeps its own context for its lifetime, independently of ChatGPT Memory settings. Background research can save private notes from connected sources.                                                                                                                                                                        | Members cannot remove a specific dot memory or source-derived research note while keeping the dot. To remove the dot’s context, the member can delete the dot.                                                                                                                                                                                                                        | Revoking source access stops future access but can leave a derived note intact. Deleting the dot removes its private research notes and dot-owned backups within 30 days.                                                                                                                                                                                                                                                                                   |
-| Background research threads                            | Background research threads retain the research context associated with the dot for its lifetime.                                                                                                                                                                                                                                   | Deleting the dot also deletes its background research threads and their retained context.                                                                                                                                                                                                                                                                                             | Background research thread history and its dot-owned copies are deleted within 30 days of dot deletion.                                                                                                                                                                                                                                                                                                                                                     |
-| ChatGPT Memory                                         | ChatGPT manages memories contributed by dot conversations separately from the dot’s own memory.                                                                                                                                                                                                                                     | The member removes the saved memory in ChatGPT and deletes any chats that contain it. Turning off sharing leaves context already received by the dot in place.                                                                                                                                                                                                                        | Deleting the dot leaves separately saved ChatGPT memories in place. OpenAI may retain a [log of a deleted saved memory](https://help.openai.com/en/articles/8590148-memory-in-chatgpt) for up to 30 days for safety and debugging.                                                                                                                                                                                                                          |
-| Space files                                            | Saved files follow the Enterprise workspace retention policy. Opening, downloading or reattaching an existing Space file [does not restart its retention period](https://help.openai.com/en/articles/20001052-using-library-to-manage-files-in-chatgpt).                                                                            | The member deletes the file in Space. Compliance admins can delete it through the Space API. The file can also expire under workspace policy.                                                                                                                                                                                                                                         | The Space file survives dot deletion. After Space deletion, permanent removal is scheduled within 30 days, with exceptions for data already de-identified and disassociated, or retained for security or legal obligations. See Backups below.                                                                                                                                                                                                              |
-| Cached files and Outputs                               | The dot chat can keep a separate copy of a Space file. Space’s retention and deletion controls apply to the Space copy.                                                                                                                                                                                                             | Deleting the Space file, even from Trash, does not trigger deletion of the dot-chat cache. No separate self-service removal procedure is confirmed.                                                                                                                                                                                                                                   | A file may remain listed in Outputs after the Space copy is deleted. The dot-owned cached copy is deleted within 30 days of dot deletion. A separate way to clear the listing remains unconfirmed.                                                                                                                                                                                                                                                          |
-| Cloud computer files and browser state                 | The dot’s cloud disk can retain files and browser state. Snapshot expiry depends on workspace configuration.                                                                                                                                                                                                                        | Deleting a dot deletes its cloud browser and computer.                                                                                                                                                                                                                                                                                                                                | The dot’s cloud-computer data, disk, browser state, snapshots, and backups are deleted within 30 days of dot deletion. Copies saved elsewhere follow their destination’s policy.                                                                                                                                                                                                                                                                            |
-| Cloud computer snapshots                               | In eligible workspaces with data residency or Enterprise Key Management (EKM), snapshots are short-lived. In other workspaces, snapshots may remain for as long as the dot exists.                                                                                                                                                  | OpenAI automatically expires snapshots in eligible workspaces. Deleting the dot also starts deletion of its cloud computer and snapshots.                                                                                                                                                                                                                                             | In workspaces without automatic expiry, customers can’t request an early purge. Snapshots are deleted within 30 days after the dot is deleted.                                                                                                                                                                                                                                                                                                              |
-| Backups                                                | Space backups have a separate documented window. Dot-owned backups are deleted within 30 days of dot deletion.                                                                                                                                                                                                                      | When a Space file is deleted, expires or becomes inactive, the active Compliance API stops returning it. The platform manages backup expiry.                                                                                                                                                                                                                                          | A Space backup may remain for up to 30 additional days, or longer for security or legal obligations. Dot-owned backups are deleted within 30 days of dot deletion.                                                                                                                                                                                                                                                                                          |
-| Delegated Work and Codex threads                       | Hosted [Work](./enterprise/chatgpt-work-cloud-security.md#data-handling-and-retention) and [Codex](./auth.md#openai-authentication) threads follow the workspace’s retention policy. [Device-only records](./enterprise/chatgpt-work-local-security.md#data-handling-and-retention) follow local storage and backup policies. | The workspace policy governs when hosted threads expire. For Codex Cloud, see the [workspace retention guidance](./auth.md#openai-authentication). Deleting a dot leaves its delegated Codex and Work threads intact.                                                                                                                                                               | When a Codex chat is deleted in the desktop app, OpenAI schedules it for permanent deletion from its systems within 30 days, subject to [published exceptions](https://help.openai.com/en/articles/20001333-archiving-and-deleting-codex-chats-in-the-chatgpt-app). Work Cloud schedules deleted chats for permanent deletion within 30 days, subject to [published exceptions](./enterprise/chatgpt-work-cloud-security.md#data-handling-and-retention). |
-| Pages in Spaces                                        | Space pages persist until someone deletes them; the workspace chat retention period does not expire them.                                                                                                                                                                                                                           | A page’s [creator or owner](https://help.openai.com/en/articles/20001544-chatgpt-space-sharing-data-and-controls) can move it and its subpages to Trash. Delete separately saved attachments in their own location. Members can delete their own saved Space files. Compliance admins with the [required API permissions](./enterprise/chatgpt-space.md) can delete eligible files. | Space purges a page on permanent deletion or after 30 days in Trash. Pages trashed before the October 1 rollout require manual deletion. Deleting the page leaves separately stored attachments in place.                                                                                                                                                                                                                                                   |
-| Local files and connected-app copies                   | The device or connected service governs files, messages and exports stored there.                                                                                                                                                                                                                                                   | A person with delete permission removes the item in the source app or on the device. The organization manages any separately retained copies.                                                                                                                                                                                                                                         | These copies survive dot deletion. The destination’s retention period, backup rules and any holds determine when deletion finishes.                                                                                                                                                                                                                                                                                                                         |
-| Compliance logs and customer exports                   | The [Compliance Logs Platform](https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-and-edu-customers) retains each event for 30 days from creation. Downloaded copies follow the receiving system’s policy.                                                                                       | Platform expiry is automatic. Your organization manages deletion of downloaded copies in its own system.                                                                                                                                                                                                                                                                              | Dot deletion neither erases emitted events nor restarts their clock. An organization cannot use the Compliance API to erase OpenAI’s internal audit or security logs.                                                                                                                                                                                                                                                                                       |
+| **Data category**                                      | **Retention policy**                                                                                                                                                                                                                                                                                                                         | **Who starts deletion and how**                                                                                                                                                                                                                                                                                                                                                       | **Deadline, remaining copies and exceptions**                                                                                                                                                                                                                                                                                                                                                                                                               |
+| ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Dot chats, native subagent history and scheduled tasks | The main dot keeps its own history, configuration and schedules for its lifetime.                                                                                                                                                                                                                                                            | The member uses Reset to delete their dot, including its conversations, saved memories and schedules. Removing workspace access preserves the dot’s data. A workspace admin can also delete a dot, including when its owner is unavailable.                                                                                                                                           | Dot-owned chats, native subagent history, and scheduled tasks are deleted within 30 days of dot deletion.                                                                                                                                                                                                                                                                                                                                                   |
+| Dot memory, profile and private research notes         | The dot keeps its own context for its lifetime, independently of ChatGPT Memory settings. Background research can save private notes from connected sources.                                                                                                                                                                                 | Members cannot remove a specific dot memory or source-derived research note while keeping the dot. To remove the dot’s context, the member can delete the dot.                                                                                                                                                                                                                        | Revoking source access stops future access but can leave a derived note intact. Deleting the dot removes its private research notes and dot-owned backups within 30 days.                                                                                                                                                                                                                                                                                   |
+| Background research threads                            | Background research threads retain the research context associated with the dot for its lifetime.                                                                                                                                                                                                                                            | Deleting the dot also deletes its background research threads and their retained context.                                                                                                                                                                                                                                                                                             | Background research thread history and its dot-owned copies are deleted within 30 days of dot deletion.                                                                                                                                                                                                                                                                                                                                                     |
+| ChatGPT Memory                                         | ChatGPT manages memories contributed by dot conversations separately from the dot’s own memory.                                                                                                                                                                                                                                              | The member removes the saved memory in ChatGPT and deletes any chats that contain it. Turning off sharing leaves context already received by the dot in place.                                                                                                                                                                                                                        | Deleting the dot leaves separately saved ChatGPT memories in place. OpenAI may retain a [log of a deleted saved memory](https://help.openai.com/en/articles/8590148-memory-in-chatgpt) for up to 30 days for safety and debugging.                                                                                                                                                                                                                          |
+| Space files                                            | Saved files follow the Enterprise workspace retention policy. Opening, downloading or reattaching an existing Space file [does not restart its retention period](https://help.openai.com/en/articles/20001052-using-library-to-manage-files-in-chatgpt).                                                                                     | The member deletes the file in Space. Compliance admins can delete it through the Space API. The file can also expire under workspace policy.                                                                                                                                                                                                                                         | The Space file survives dot deletion. After Space deletion, permanent removal is scheduled within 30 days, with exceptions for data already de-identified and disassociated, or retained for security or legal obligations. See Backups below.                                                                                                                                                                                                              |
+| Cached files and Outputs                               | The dot chat can keep a separate copy of a Space file. Space’s retention and deletion controls apply to the Space copy.                                                                                                                                                                                                                      | Deleting the Space file, even from Trash, does not trigger deletion of the dot-chat cache. No separate self-service removal procedure is confirmed.                                                                                                                                                                                                                                   | A file may remain listed in Outputs after the Space copy is deleted. The dot-owned cached copy is deleted within 30 days of dot deletion. A separate way to clear the listing remains unconfirmed.                                                                                                                                                                                                                                                          |
+| Cloud computer files and browser state                 | The dot’s cloud disk can retain files and browser state. Snapshot expiry depends on workspace configuration.                                                                                                                                                                                                                                 | Deleting a dot deletes its cloud browser and computer.                                                                                                                                                                                                                                                                                                                                | The dot’s cloud-computer data, disk, browser state, snapshots, and backups are deleted within 30 days of dot deletion. Copies saved elsewhere follow their destination’s policy.                                                                                                                                                                                                                                                                            |
+| Cloud computer snapshots                               | In eligible workspaces with data residency or Enterprise Key Management (EKM), snapshots are short-lived. In other workspaces, snapshots may remain for as long as the dot exists.                                                                                                                                                           | OpenAI automatically expires snapshots in eligible workspaces. Deleting the dot also starts deletion of its cloud computer and snapshots.                                                                                                                                                                                                                                             | In workspaces without automatic expiry, customers can’t request an early purge. Snapshots are deleted within 30 days after the dot is deleted.                                                                                                                                                                                                                                                                                                              |
+| Backups                                                | Space backups have a separate documented window. Dot-owned backups are deleted within 30 days of dot deletion.                                                                                                                                                                                                                               | When a Space file is deleted, expires or becomes inactive, the active Compliance API stops returning it. The platform manages backup expiry.                                                                                                                                                                                                                                          | A Space backup may remain for up to 30 additional days, or longer for security or legal obligations. Dot-owned backups are deleted within 30 days of dot deletion.                                                                                                                                                                                                                                                                                          |
+| Delegated ChatGPT and Codex threads                    | Hosted [ChatGPT tasks](./enterprise/chatgpt-work-cloud-security.md#data-handling-and-retention) and [Codex](./auth.md#openai-authentication) threads follow the workspace’s retention policy. [Device-only records](./enterprise/chatgpt-work-local-security.md#data-handling-and-retention) follow local storage and backup policies. | The workspace policy governs when hosted threads expire. For Codex Cloud, see the [workspace retention guidance](./auth.md#openai-authentication). Deleting a dot leaves its delegated Codex and ChatGPT threads intact.                                                                                                                                                            | When a Codex chat is deleted in the desktop app, OpenAI schedules it for permanent deletion from its systems within 30 days, subject to [published exceptions](https://help.openai.com/en/articles/20001333-archiving-and-deleting-codex-chats-in-the-chatgpt-app). Work Cloud schedules deleted chats for permanent deletion within 30 days, subject to [published exceptions](./enterprise/chatgpt-work-cloud-security.md#data-handling-and-retention). |
+| Pages in Spaces                                        | Space pages persist until someone deletes them; the workspace chat retention period does not expire them.                                                                                                                                                                                                                                    | A page’s [creator or owner](https://help.openai.com/en/articles/20001544-chatgpt-space-sharing-data-and-controls) can move it and its subpages to Trash. Delete separately saved attachments in their own location. Members can delete their own saved Space files. Compliance admins with the [required API permissions](./enterprise/chatgpt-space.md) can delete eligible files. | Space purges a page on permanent deletion or after 30 days in Trash. Pages trashed before the October 1 rollout require manual deletion. Deleting the page leaves separately stored attachments in place.                                                                                                                                                                                                                                                   |
+| Local files and connected-app copies                   | The device or connected service governs files, messages and exports stored there.                                                                                                                                                                                                                                                            | A person with delete permission removes the item in the source app or on the device. The organization manages any separately retained copies.                                                                                                                                                                                                                                         | These copies survive dot deletion. The destination’s retention period, backup rules and any holds determine when deletion finishes.                                                                                                                                                                                                                                                                                                                         |
+| Compliance logs and customer exports                   | The [Compliance Logs Platform](https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-and-edu-customers) retains each event for 30 days from creation. Downloaded copies follow the receiving system’s policy.                                                                                                | Platform expiry is automatic. Your organization manages deletion of downloaded copies in its own system.                                                                                                                                                                                                                                                                              | Dot deletion neither erases emitted events nor restarts their clock. An organization cannot use the Compliance API to erase OpenAI’s internal audit or security logs.                                                                                                                                                                                                                                                                                       |
 
 #### Access changes and deletion actions
 
@@ -59207,7 +59346,7 @@ Use this procedure when the employee who owns a personal dot (the dot owner) has
 
 - **Find the employee’s agents in the Admin console.** Workspace admins, including owners, can view a user’s agents and pause or delete a dot.
 
-- **Pause the dot.** This prevents it from starting new work, including its own scheduled runs. If the dot already started a task in a separate Work or Codex thread, that task can keep running. To stop it, cancel that task separately. Check any independent schedules the dot created as well.
+- **Pause the dot.** This prevents it from starting new work, including its own scheduled runs. If the dot already started a task in a separate ChatGPT or Codex thread, that task can keep running. To stop it, cancel that task separately. Check any independent schedules the dot created as well.
 
 - **Resume the dot.** Only an admin can resume a dot paused by an admin. After it resumes, previous sessions respond to messages again; delegated work is unaffected.
 
@@ -59227,7 +59366,7 @@ Use this procedure when the employee who owns a personal dot (the dot owner) has
 - See [Manage dots in ChatGPT workspaces](https://help.openai.com/en/articles/20001554-manage-dots-in-chatgpt-workspaces) for current settings and permissions.
 - See [Manage dots permissions and capabilities](./enterprise/dots-admin-guide.md) for configuration, usage, and compliance guidance.
 - See [Local computer access for Work Cloud and dots](./enterprise/cloud-local-access.md) for eligibility and safeguards for local access.
-- See [ChatGPT Work cloud security](./enterprise/chatgpt-work-cloud-security.md) for controls for delegated Work tasks.
+- See [ChatGPT cloud security](./enterprise/chatgpt-work-cloud-security.md) to review controls for delegated cloud tasks.
 - See [Agent Security](./enterprise/agent-security.md) for policy requirements and execution settings.
 - See [Compliance API and audit events](./enterprise/compliance-api.md) for access to compliance records and exports.
 
@@ -59955,7 +60094,7 @@ surface-specific plugin installation are separate paths. Moving a skill doesn't
 transfer ChatGPT workspace ownership, sharing, role assignments, plugin
 installation state, or connector authorization.
 
-Plugins work in Chat and Work across ChatGPT on the web, desktop, and mobile,
+Plugins are available in ChatGPT on the web, desktop, and mobile,
 in Codex in the ChatGPT desktop app, and through the Codex CLI plugin browser.
 They aren't available in the IDE extension.
 Those supported surfaces draw public plugins from one universal directory
@@ -60031,17 +60170,17 @@ Each workspace has one plan type and its own members, settings, and content. Dif
 
 Related guidance: [Switch workspaces](https://help.openai.com/en/articles/8265430-what-is-a-chatgpt-enterprise-workspace-how-can-i-switch-workspaces) · [User lifecycle management](./enterprise/user-lifecycle.md) · [Pricing and usage](./pricing.md)
 
-### Usage Insights for ChatGPT Work in Codex
+### Usage insights for ChatGPT and Codex
 
-Source: [Usage Insights for ChatGPT Work in Codex](./enterprise/usage-insights.md)
+Source: [Usage insights for ChatGPT and Codex](./enterprise/usage-insights.md)
 
-Insights in the Admin Console helps you understand what teams use ChatGPT Work and Codex for and where credits are spent. Open a category in the workspace overview to see its tasks and usage. Check the scope shown in each view before comparing results.
+Insights in the Admin Console helps you understand what teams use ChatGPT and Codex for and where credits are spent. Open a category in the workspace overview to see its tasks and usage. Check the scope shown in each view before comparing results.
 
 Use these views to identify workflows to assess with the people responsible for them. Pair usage and spend with team records to understand whether the work takes less effort, meets quality standards, or produces better results.
 
 #### Analytics views
 
-The [Admin Console](https://admin.openai.com) includes analytics for ChatGPT Work and Codex. Usage shows activity and consumption. Insights groups usage into categories and tasks. For engineering work, Code review shows review activity and findings.
+The [Admin Console](https://admin.openai.com) includes analytics for ChatGPT and Codex. Usage shows activity and consumption. Insights groups usage into categories and tasks. For engineering work, Code review shows review activity and findings.
 
 If you're looking at tokens, use the token measures available in Usage. Message share, credit share, and token share describe different things; keep those labels intact when comparing or sharing a result.
 
@@ -60079,9 +60218,9 @@ Open a category's details to see its tasks and usage breakdowns in a drawer on t
 
 Review the tasks in the category and the credits used by each one. The model, reasoning, and speed breakdowns show each option's share of credits within the selected category or task. If consumption changes, ask the team whether the work or these settings changed.
 
-Where available, review plugin and skill invocations for the category or task. These counts include activity across ChatGPT Work and Codex within the selected dates and filters. Invocations aren't the same as messages or completed tasks.
+Where available, review plugin and skill invocations for the category or task. These counts include activity across ChatGPT and Codex within the selected dates and filters. Invocations aren't the same as messages or completed tasks.
 
-Keep estimates labeled as estimates when you share a finding. Plugin and skill credit allocations can overlap, so don't add those views together to calculate total investment. For more on interpreting credits and billing impact, see [ChatGPT Work usage and cost](./enterprise/chatgpt-work-usage-and-cost.md).
+Keep estimates labeled as estimates when you share a finding. Plugin and skill credit allocations can overlap, so don't add those views together to calculate total investment. For more on interpreting credits and billing impact, see [ChatGPT usage and cost](./enterprise/chatgpt-work-usage-and-cost.md).
 
 #### Code review
 
@@ -60095,7 +60234,7 @@ A zero count can reflect no activity or a gap in reporting. Check the date range
 
 #### Assessing value
 
-Choose a workflow your team uses in ChatGPT Work or Codex. Agree with the business owner on the result to improve and how you'll measure it. Review Insights alongside team records, such as account briefs, inventory plans, or pull requests. Include the people doing the work in the assessment.
+Choose a workflow your team uses in ChatGPT or Codex. Agree with the business owner on the result to improve and how you'll measure it. Review Insights alongside team records, such as account briefs, inventory plans, or pull requests. Include the people doing the work in the assessment.
 
 Use a consistent reporting period and check any sampling notice. Categories can include several workflows, and activity counts don't measure completed work. The examples below show how to investigate value using both usage data and evidence from the workflow.
 
@@ -60140,7 +60279,7 @@ Choose one bounded change, such as replacing a deprecated API across a package. 
 
 #### Account research
 
-Is ChatGPT Work helping sellers prepare accurate account briefs with less effort?
+Is ChatGPT helping sellers prepare accurate account briefs with less effort?
 
 Choose a sales team that prepares briefs regularly. Agree what each brief should include, such as account history, current priorities, and questions for the customer.
 
@@ -60153,7 +60292,7 @@ Choose a sales team that prepares briefs regularly. Agree what each brief should
 
 #### Inventory planning
 
-Is ChatGPT Work helping the team prepare reliable inventory plans with less manual work?
+Is ChatGPT helping the team prepare reliable inventory plans with less manual work?
 
 Choose a recurring planning cycle, such as stock for an event. Agree which products and locations are in scope and which sales and stock records the team will use.
 
@@ -60168,9 +60307,9 @@ Choose a recurring planning cycle, such as stock for an event. Agree which produ
 
 To assess ROI, compare the value of the improvement with the costs of AI, setup, training, and ongoing support. Include time spent reviewing and correcting the work. Time saved isn't automatically a cash saving; check how the team uses that capacity.
 
-Before raising usage limits, review current limits, consumption, and the work that needs more capacity. Credits consumed aren't automatically an additional invoice charge. See [ChatGPT Work usage and cost](./enterprise/chatgpt-work-usage-and-cost.md).
+Before raising usage limits, review current limits, consumption, and the work that needs more capacity. Credits consumed aren't automatically an additional invoice charge. See [ChatGPT usage and cost](./enterprise/chatgpt-work-usage-and-cost.md).
 
-Usage insights are one part of understanding the return on your investment in ChatGPT Work and Codex. They show usage and credit consumption within the selected scope. The teams doing the work can explain what changed, whether results improved, and what that improvement is worth. Use both to decide which workflows to expand and where the team needs more support.
+Usage insights are one part of understanding the return on your investment in ChatGPT and Codex. They show usage and credit consumption within the selected scope. The teams doing the work can explain what changed, whether results improved, and what that improvement is worth. Use both to decide which workflows to expand and where the team needs more support.
 
 ### User lifecycle management
 
@@ -60568,15 +60707,15 @@ access reviews according to your organization's identity and security policies.
 - [Managed configuration](./enterprise/managed-configuration.md)
 - [Compliance API and audit events](./enterprise/compliance-api.md)
 
-### Using the Admin plugin in ChatGPT Work
+### Using the Admin plugin in ChatGPT
 
-Source: [Using the Admin plugin in ChatGPT Work](./enterprise/admin-plugin.md)
+Source: [Using the Admin plugin in ChatGPT](./enterprise/admin-plugin.md)
 
 Use this guide to understand how the Admin plugin supports common administration work, prepare for a task, and try prompts for key use cases with the right approvals and context.
 
 #### 1. Understand what the Admin plugin is for
 
-The Admin plugin is designed to help manage settings, permissions, and controls directly inside ChatGPT Work. You describe the goal in everyday language, and the plugin gathers the right inputs, reads the current state, explains what it finds, and guides the next supported step.
+The Admin plugin is designed to help manage settings, permissions, and controls directly inside ChatGPT. You describe the goal in everyday language, and the plugin gathers the right inputs, reads the current state, explains what it finds, and guides the next supported step.
 
 #### What the Admin plugin is designed to solve
 
@@ -61114,7 +61253,7 @@ Before retrying a failed write or send, check the destination. The action may ha
 
 - [Plugin controls](./enterprise/apps-and-connectors.md)
 
-- [ChatGPT Work cloud security](./enterprise/chatgpt-work-cloud-security.md)
+- [ChatGPT cloud security](./enterprise/chatgpt-work-cloud-security.md)
 
 ### Workspace model availability
 
@@ -61148,7 +61287,9 @@ Configure [Models settings](https://help.openai.com/en/articles/8411955) for you
 workspace before granting access. Workspace owners and admins can
 configure separate starting defaults for Chat and for Work and Codex. Where
 supported, choose a starting model, reasoning level, speed, and new-chat
-behavior for Chat, Work, and local Codex surfaces.
+behavior. Members with the combined ChatGPT picker see the model and effort
+options available to them in the message box. Workspace controls for Work
+still govern access to its tools.
 
 Treat these choices as defaults, not permissions. Available models still depend
 on the member's seat, role, workspace or API identity, enforced workspace
@@ -61164,7 +61305,7 @@ isn't a starting default and can't override workspace or product availability.
 
 #### Set reasoning and speed limits
 
-For ChatGPT Work and Codex, Enterprise admins can set a maximum reasoning
+For Work and Codex, Enterprise admins can set a maximum reasoning
 level and speed for each supported model. A starting default chooses where a
 member begins. A maximum limits the reasoning levels and speeds the member
 can select without requiring you to disable access to that model.
@@ -61173,7 +61314,7 @@ Choose limits for the workspace or a custom role based on the work those
 members need to do. For example, you might keep a model available for everyday
 work with lower limits and allow a research role to use higher settings.
 Reasoning level and speed affect consumption. For current availability and
-usage guidance, see [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
+usage guidance, see [usage and availability for ChatGPT and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
 
 To configure the limits:
 
@@ -61230,7 +61371,7 @@ remaining changes.
 
 Both models are off by default at launch. To give members access, enable the
 models in your [workspace model settings](https://help.openai.com/en/articles/8411955).
-Members also need access to ChatGPT Work or Codex to select a model there.
+Members also need the corresponding Work or Codex permissions.
 Eligible workspaces can separately enable
 [Ultrafast](./agent-configuration/speed.md#gpt-62-speed-options).
 
@@ -61256,8 +61397,7 @@ Astra is off by default at launch in eligible ChatGPT Enterprise and Edu
 workspaces. A workspace owner must enable access through workspace model
 settings. Access does not automatically turn on after two weeks.
 Existing Early Model Access settings do not grant access to Astra.
-Workspace owners can enable Astra for the workspace or specific roles across
-Chat, Work, and Codex. Existing product eligibility still applies. Review your
+Workspace owners can enable Astra for the workspace or for specific roles. Existing product eligibility still applies. Review your
 [workspace model settings](https://help.openai.com/en/articles/8411955) and
 confirm availability on each client your users rely on.
 
@@ -61442,9 +61582,9 @@ Compare education plans and configure access for your institution.
 
 - [Higher education setup](./enterprise/higher-education-roles-and-permissions.md): Choose campus roles, compare recommended permissions, and verify access.
 
-#### ChatGPT Work
+#### ChatGPT
 
-Review the ChatGPT Work overview and administration reference.
+Review the ChatGPT task overview and administration reference.
 
 - [Overview](./enterprise/chatgpt-work-overview.md): Understand local and cloud execution, Local computer access with Work Cloud, network controls, and data boundaries.
 
@@ -61454,7 +61594,7 @@ Review the ChatGPT Work overview and administration reference.
 
 - [Usage and cost](./enterprise/chatgpt-work-usage-and-cost.md): Understand shared credits, billing impact, spending controls, and adoption planning.
 
-- [Admin FAQ](./enterprise/work-admin-faq.md): Review access, data, governance, usage, and incident controls for ChatGPT Work.
+- [Admin FAQ](./enterprise/work-admin-faq.md): Review access, data, governance, usage, and incident controls for ChatGPT.
 
 #### Collaboration and sharing
 
@@ -61480,7 +61620,7 @@ Review workspace usage and adoption, and automate reporting.
 
 - [Workspace analytics](./enterprise/workspace-analytics.md): Review workspace-level ChatGPT adoption and Codex usage.
 
-- [Usage Insights](./enterprise/usage-insights.md): Explore usage across ChatGPT Work and Codex and assess workflow results with your team.
+- [Usage Insights](./enterprise/usage-insights.md): Explore usage across ChatGPT and Codex and assess workflow results with your team.
 
 - [Analytics API](./enterprise/analytics-api.md): Automate developer activity and code review reporting with the Codex Analytics API.
 
@@ -61786,7 +61926,7 @@ Review required apps separately: check workspace and role access, account sign-i
 
 For workspace admins: Migrate GPTs in bulk
 
-In ChatGPT Work, type **@** and select [ChatGPT Admin](./enterprise/admin-plugin.md). Check that its Admin app shows **Connected**. For Codex, use the open or copy button on a prompt below. Review the prompt and selected plugin before sending.
+In ChatGPT, start a chat with access to plugins. Type **@** and select [ChatGPT Admin](./enterprise/admin-plugin.md). Check that its Admin app shows **Connected**. For Codex, use the open or copy button on a prompt below. Review the prompt and selected plugin before sending.
 
 #### 1. Run the GPT report
 
@@ -61990,7 +62130,7 @@ Any included apps still require the appropriate app access and authorization. Co
 
 ### Can employees use migrated plugins in Chat, or do they need Work?
 
-Migrated plugins can be used in Chat when plugins are enabled for the user, as well as in Work. Available tools still depend on the plugin, workspace settings, and where it is used. For the creation and editing workflow and its prerequisites, see [Build plugins](./build-plugins.md).
+You can use migrated plugins in ChatGPT when plugins are enabled for your account. Available tools still depend on the plugin, workspace settings, and where it is used. For the creation and editing workflow and its prerequisites, see [Build plugins](./build-plugins.md).
 
 Check access for each task separately: using the plugin, creating or editing it, and sharing or publishing it. Before assigning maintainers, ask your admin to confirm that they can access the creation and editing experience; the built-in migration requirements do not answer that question.
 
@@ -62036,7 +62176,7 @@ Included apps retain their own access and action controls, so making a plugin av
 
 Converting a custom GPT to a plugin does not consume credits. Under credit-based pricing, editing or updating a plugin does consume credits. Conversion is separate from using the replacement plugin, so review the usage and costs of the workflow before rolling it out.
 
-Usage depends on whether the plugin runs in Chat or Work, the models and features involved, and your workspace’s agreement. Under credit-based pricing, Instant Chat is generally unlimited, but a request can switch to a reasoning model or use a feature that consumes credits. Work consumes credits based on the model and tokens used. Enterprise agreements billed in USD have different terms, including charges for Instant usage. Review your workspace’s [credit-based rate card](https://help.openai.com/en/articles/11481834) or [USD rate card](https://help.openai.com/en/articles/20001415) before rollout.
+Usage depends on the models and features the plugin uses and your workspace’s agreement. Under credit-based pricing, Instant Chat is generally unlimited, but a request can switch to a reasoning model or use a feature that consumes credits. Work consumes credits based on the model and tokens used. Enterprise agreements billed in USD have different terms, including charges for Instant usage. Review your workspace’s [credit-based rate card](https://help.openai.com/en/articles/11481834) or [USD rate card](https://help.openai.com/en/articles/20001415) before rollout.
 
 Review users’ effective usage limits and workspace spending controls separately. In a credit-based workspace, a zero overage limit prevents spending beyond the shared credit allocation; it does not prevent use of remaining credits. Usage alerts notify admins but do not stop usage. See [Manage usage limits and overages](https://help.openai.com/en/articles/20001001) for the controls that apply to your workspace.
 
@@ -62237,11 +62377,11 @@ Once approved, move any existing database and sidecars aside, install
 the recovered copy, and repeat both checks.'
 ```
 
-### Use ChatGPT Work and Codex with Amazon Bedrock
+### Use ChatGPT and Codex with Amazon Bedrock
 
-Source: [Use ChatGPT Work and Codex with Amazon Bedrock](./amazon-bedrock.md)
+Source: [Use ChatGPT and Codex with Amazon Bedrock](./amazon-bedrock.md)
 
-Configure local ChatGPT Work and Codex surfaces to use OpenAI models available
+Configure local tasks in ChatGPT and Codex to use OpenAI models available
 through Amazon Bedrock. In this setup, the local client sends model requests to
 Bedrock using AWS-managed authentication and access controls.
 
@@ -62260,7 +62400,7 @@ that offering, see the
 
 #### How it works
 
-When you configure a local ChatGPT Work or Codex surface with Amazon Bedrock as
+When you configure a local ChatGPT or Codex client with Amazon Bedrock as
 the model provider, the OpenAI-hosted Responses API isn't in the request path.
 The local client sends model requests to Amazon Bedrock, and Bedrock provides an
 OpenAI-compatible Responses API implementation for supported OpenAI models.
@@ -62320,7 +62460,7 @@ provider selects Mantle; `amazon-bedrock-runtime` selects Runtime.
 
 #### Configure AWS credentials
 
-Local ChatGPT Work and Codex surfaces support two Bedrock authentication paths.
+Local tasks in ChatGPT and Codex support two Bedrock authentication paths.
 They check them in this order:
 
 1. Bedrock API key.
@@ -62419,8 +62559,7 @@ Model availability varies by AWS Region. Refer to AWS [Regional availability by 
 - In Codex CLI, open `/status` and confirm the model provider matches your
   endpoint: `amazon-bedrock` for Mantle in-Region inference, or
   `amazon-bedrock-runtime` for Runtime Global or Geo cross-Region inference.
-- In the ChatGPT desktop app, select Work or Codex and start a new task after
-  restarting the app.
+- Restart the ChatGPT desktop app and start a new local task in ChatGPT or Codex.
 - In the IDE extension, start a new session after restarting the extension.
 - Confirm the selected model is available in the configured AWS Region and that
   the AWS identity has permission to access it.
@@ -62531,8 +62670,8 @@ For approved Daybreak Red access to GPT-5.6 Cyber, replace the model ID with
 
 #### Feature availability
 
-This configuration supports local ChatGPT Work and Codex workflows. Hosted
-ChatGPT Work on the web, Codex cloud, and features that depend on OpenAI-hosted
+This configuration supports local ChatGPT and Codex workflows. Hosted
+ChatGPT on the web, Codex cloud, and features that depend on OpenAI-hosted
 cloud services or cloud-managed discovery aren't currently
 available. Hosted web search is unavailable on Runtime; use
 [Mantle](#use-mantle-for-hosted-web-search) if you need it.
@@ -62586,7 +62725,7 @@ different authentication path.
 
 #### Support boundaries
 
-OpenAI Support can help with ChatGPT Work and Codex client setup,
+OpenAI Support can help with ChatGPT and Codex client setup,
 configuration, local CLI behavior, desktop app behavior, IDE extension behavior,
 and the local product experience.
 

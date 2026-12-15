@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 217
+- **Pages mirrored:** 219
 - **Version:** 0.177.4
-- **Last updated:** 2026-12-13T03:24:43Z
+- **Last updated:** 2026-12-15T09:01:16Z
 - **Official docs:** https://github.com/openai/codex
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -16,7 +16,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Administration | [administration.md](./administration.md) | [source](<https://learn.chatgpt.com/docs/administration>) |
 | Agent approvals &amp; security | [agent-approvals-security.md](./agent-approvals-security.md) | [source](<https://learn.chatgpt.com/docs/agent-approvals-security>) |
 | Custom instructions with AGENTS.md | [agents_md.md](./agents_md.md) | [source](<https://github.com/openai/codex/blob/main/docs/agents_md.md>) |
-| Use ChatGPT Work and Codex with Amazon Bedrock | [amazon-bedrock.md](./amazon-bedrock.md) | [source](<https://learn.chatgpt.com/docs/amazon-bedrock>) |
+| Use ChatGPT and Codex with Amazon Bedrock | [amazon-bedrock.md](./amazon-bedrock.md) | [source](<https://learn.chatgpt.com/docs/amazon-bedrock>) |
 | Annotations Extensibility | [annotations-extensibility.md](./annotations-extensibility.md) | [source](<https://learn.chatgpt.com/docs/annotations-extensibility>) |
 | ChatGPT desktop app | [app.md](./app.md) | [source](<https://learn.chatgpt.com/docs/app>) |
 | Codex App Server | [app-server.md](./app-server.md) | [source](<https://learn.chatgpt.com/docs/app-server>) |
@@ -47,7 +47,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Rules | [execpolicy.md](./execpolicy.md) | [source](<https://github.com/openai/codex/blob/main/docs/execpolicy.md>) |
 | Feature Maturity | [feature-maturity.md](./feature-maturity.md) | [source](<https://learn.chatgpt.com/docs/feature-maturity>) |
 | Features | [features.md](./features.md) | [source](<https://learn.chatgpt.com/docs/features>) |
-| Get started with ChatGPT Work | [get-started-with-work.md](./get-started-with-work.md) | [source](<https://learn.chatgpt.com/docs/get-started-with-work>) |
+| Get started with ChatGPT | [get-started-with-chatgpt.md](./get-started-with-chatgpt.md) | [source](<https://learn.chatgpt.com/docs/get-started-with-chatgpt>) |
 | Codex CLI | [getting-started.md](./getting-started.md) | [source](<https://github.com/openai/codex/blob/main/docs/getting-started.md>) |
 | Codex GitHub Action | [github-action.md](./github-action.md) | [source](<https://learn.chatgpt.com/docs/github-action>) |
 | Glossary | [glossary.md](./glossary.md) | [source](<https://learn.chatgpt.com/docs/glossary>) |
@@ -86,7 +86,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Skills &amp; Plugins | [skills-and-plugins.md](./skills-and-plugins.md) | [source](<https://learn.chatgpt.com/docs/skills-and-plugins>) |
 | Developer commands | [slash_commands.md](./slash_commands.md) | [source](<https://github.com/openai/codex/blob/main/docs/slash_commands.md>) |
 | ChatGPT Space | [space.md](./space.md) | [source](<https://learn.chatgpt.com/docs/space>) |
-| Use ChatGPT | [use-chatgpt.md](./use-chatgpt.md) | [source](<https://learn.chatgpt.com/docs/use-chatgpt>) |
+| Use ChatGPT for work | [use-chatgpt-for-work.md](./use-chatgpt-for-work.md) | [source](<https://learn.chatgpt.com/docs/use-chatgpt-for-work>) |
 | Visualizations | [visualizations.md](./visualizations.md) | [source](<https://learn.chatgpt.com/docs/visualizations>) |
 | ChatGPT on the web | [web.md](./web.md) | [source](<https://learn.chatgpt.com/docs/web>) |
 | Web search | [web-search.md](./web-search.md) | [source](<https://learn.chatgpt.com/docs/web-search>) |
@@ -155,17 +155,17 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Page | Local | Source |
 | --- | --- | --- |
 | Access tokens | [enterprise/access-tokens.md](./enterprise/access-tokens.md) | [source](<https://learn.chatgpt.com/docs/enterprise/access-tokens>) |
-| Using the Admin plugin in ChatGPT Work | [enterprise/admin-plugin.md](./enterprise/admin-plugin.md) | [source](<https://learn.chatgpt.com/docs/enterprise/admin-plugin>) |
+| Using the Admin plugin in ChatGPT | [enterprise/admin-plugin.md](./enterprise/admin-plugin.md) | [source](<https://learn.chatgpt.com/docs/enterprise/admin-plugin>) |
 | Admin rollout guide | [enterprise/admin-setup.md](./enterprise/admin-setup.md) | [source](<https://learn.chatgpt.com/docs/enterprise/admin-setup>) |
 | Agent Security | [enterprise/agent-security.md](./enterprise/agent-security.md) | [source](<https://learn.chatgpt.com/docs/enterprise/agent-security>) |
 | Analytics API | [enterprise/analytics-api.md](./enterprise/analytics-api.md) | [source](<https://learn.chatgpt.com/docs/enterprise/analytics-api>) |
 | Plugin controls | [enterprise/apps-and-connectors.md](./enterprise/apps-and-connectors.md) | [source](<https://learn.chatgpt.com/docs/enterprise/apps-and-connectors>) |
 | Set up and manage @ChatGPT in Slack and Microsoft Teams | [enterprise/chatgpt-slack-and-teams.md](./enterprise/chatgpt-slack-and-teams.md) | [source](<https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams>) |
 | Manage ChatGPT Space, pages, and slides | [enterprise/chatgpt-space.md](./enterprise/chatgpt-space.md) | [source](<https://learn.chatgpt.com/docs/enterprise/chatgpt-space>) |
-| ChatGPT Work cloud security | [enterprise/chatgpt-work-cloud-security.md](./enterprise/chatgpt-work-cloud-security.md) | [source](<https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security>) |
-| ChatGPT Work local security | [enterprise/chatgpt-work-local-security.md](./enterprise/chatgpt-work-local-security.md) | [source](<https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security>) |
-| ChatGPT Work Overview | [enterprise/chatgpt-work-overview.md](./enterprise/chatgpt-work-overview.md) | [source](<https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview>) |
-| ChatGPT Work: usage and cost | [enterprise/chatgpt-work-usage-and-cost.md](./enterprise/chatgpt-work-usage-and-cost.md) | [source](<https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost>) |
+| ChatGPT cloud security | [enterprise/chatgpt-work-cloud-security.md](./enterprise/chatgpt-work-cloud-security.md) | [source](<https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security>) |
+| ChatGPT local security | [enterprise/chatgpt-work-local-security.md](./enterprise/chatgpt-work-local-security.md) | [source](<https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security>) |
+| ChatGPT task overview | [enterprise/chatgpt-work-overview.md](./enterprise/chatgpt-work-overview.md) | [source](<https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview>) |
+| ChatGPT usage and cost | [enterprise/chatgpt-work-usage-and-cost.md](./enterprise/chatgpt-work-usage-and-cost.md) | [source](<https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost>) |
 | Local computer access for Work Cloud and dots | [enterprise/cloud-local-access.md](./enterprise/cloud-local-access.md) | [source](<https://learn.chatgpt.com/docs/enterprise/cloud-local-access>) |
 | Compliance API and audit events | [enterprise/compliance-api.md](./enterprise/compliance-api.md) | [source](<https://learn.chatgpt.com/docs/enterprise/compliance-api>) |
 | Self-host Codex configuration for your team | [enterprise/configuration-server.md](./enterprise/configuration-server.md) | [source](<https://learn.chatgpt.com/docs/enterprise/configuration-server>) |
@@ -194,11 +194,11 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Sites administration | [enterprise/sites.md](./enterprise/sites.md) | [source](<https://learn.chatgpt.com/docs/enterprise/sites>) |
 | Skill controls | [enterprise/skills.md](./enterprise/skills.md) | [source](<https://learn.chatgpt.com/docs/enterprise/skills>) |
 | Set up and manage teams and Team Tasks | [enterprise/teams.md](./enterprise/teams.md) | [source](<https://learn.chatgpt.com/docs/enterprise/teams>) |
-| Usage Insights for ChatGPT Work in Codex | [enterprise/usage-insights.md](./enterprise/usage-insights.md) | [source](<https://learn.chatgpt.com/docs/enterprise/usage-insights>) |
+| Usage insights for ChatGPT and Codex | [enterprise/usage-insights.md](./enterprise/usage-insights.md) | [source](<https://learn.chatgpt.com/docs/enterprise/usage-insights>) |
 | ChatGPT usage limits and spend controls | [enterprise/usage-limits.md](./enterprise/usage-limits.md) | [source](<https://learn.chatgpt.com/docs/enterprise/usage-limits>) |
 | User lifecycle management | [enterprise/user-lifecycle.md](./enterprise/user-lifecycle.md) | [source](<https://learn.chatgpt.com/docs/enterprise/user-lifecycle>) |
 | Deploy the Windows app and Codex CLI | [enterprise/windows-deployment.md](./enterprise/windows-deployment.md) | [source](<https://learn.chatgpt.com/docs/enterprise/windows-deployment>) |
-| ChatGPT Work admin FAQ | [enterprise/work-admin-faq.md](./enterprise/work-admin-faq.md) | [source](<https://learn.chatgpt.com/docs/enterprise/work-admin-faq>) |
+| ChatGPT admin FAQ | [enterprise/work-admin-faq.md](./enterprise/work-admin-faq.md) | [source](<https://learn.chatgpt.com/docs/enterprise/work-admin-faq>) |
 | Workspace analytics | [enterprise/workspace-analytics.md](./enterprise/workspace-analytics.md) | [source](<https://learn.chatgpt.com/docs/enterprise/workspace-analytics>) |
 | Workspace model availability | [enterprise/workspace-model-availability.md](./enterprise/workspace-model-availability.md) | [source](<https://learn.chatgpt.com/docs/enterprise/workspace-model-availability>) |
 
@@ -227,6 +227,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | --- | --- | --- |
 | Codex Micro | [features/codex-micro.md](./features/codex-micro.md) | [source](<https://learn.chatgpt.com/docs/features/codex-micro>) |
 | Composer Predictions | [features/composer-predictions.md](./features/composer-predictions.md) | [source](<https://learn.chatgpt.com/docs/features/composer-predictions>) |
+| Skydive | [features/skydive.md](./features/skydive.md) | [source](<https://learn.chatgpt.com/docs/features/skydive>) |
 | ChatGPT Voice | [features/voice.md](./features/voice.md) | [source](<https://learn.chatgpt.com/docs/features/voice>) |
 
 ## linux
@@ -312,6 +313,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 
 | Page | Local | Source |
 | --- | --- | --- |
+| Chat and Work are now in one place | [whats-new/chat-and-work.md](./whats-new/chat-and-work.md) | [source](<https://learn.chatgpt.com/docs/whats-new/chat-and-work>) |
 | DevDay 2026 | [whats-new/devday-2026.md](./whats-new/devday-2026.md) | [source](<https://learn.chatgpt.com/docs/whats-new/devday-2026>) |
 | Text your dot | [whats-new/dots-october-28-2026.md](./whats-new/dots-october-28-2026.md) | [source](<https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026>) |
 | Create your dot in the ChatGPT mobile app | [whats-new/dots-october-9-2026.md](./whats-new/dots-october-9-2026.md) | [source](<https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026>) |

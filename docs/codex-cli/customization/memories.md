@@ -26,7 +26,7 @@ feature is available.
 
 **Surface: Web**
 
-Manage ChatGPT memory from **Settings > Personalization**. ChatGPT Work uses
+Manage ChatGPT memory from **Settings > Personalization**. On the web, ChatGPT uses
 the memory settings available to your account and workspace; it doesn't use a
 local Codex memory store or local memory controls.
 

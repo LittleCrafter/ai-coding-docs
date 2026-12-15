@@ -2,8 +2,8 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 70
-- **Last updated:** 2026-11-27T15:42:45Z
+- **Pages mirrored:** 72
+- **Last updated:** 2026-12-15T09:01:56Z
 - **Official docs:** https://api-docs.deepseek.com
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -42,6 +42,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Speech to Text | [guides/asr.md](./guides/asr.md) | [source](<https://api-docs.deepseek.com/guides/asr>) |
 | Build a Chatbot | [guides/build_a_chatbot.md](./guides/build_a_chatbot.md) | [source](<https://api-docs.deepseek.com/guides/build_a_chatbot>) |
 | Chat Prefix Completion (Beta) | [guides/chat_prefix_completion.md](./guides/chat_prefix_completion.md) | [source](<https://api-docs.deepseek.com/guides/chat_prefix_completion>) |
+| Computer Use | [guides/computer_use.md](./guides/computer_use.md) | [source](<https://api-docs.deepseek.com/guides/computer_use>) |
 | Conversation Title | [guides/conversation_title.md](./guides/conversation_title.md) | [source](<https://api-docs.deepseek.com/guides/conversation_title>) |
 | File Parsing | [guides/document_parsing.md](./guides/document_parsing.md) | [source](<https://api-docs.deepseek.com/guides/document_parsing>) |
 | Files API | [guides/files_api.md](./guides/files_api.md) | [source](<https://api-docs.deepseek.com/guides/files_api>) |
@@ -84,6 +85,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient | [news/news260910.md](./news/news260910.md) | [source](<https://api-docs.deepseek.com/news/news260910>) |
 | DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real | [news/news261017.md](./news/news261017.md) | [source](<https://api-docs.deepseek.com/news/news261017>) |
 | The full DeepSeek App experience, now via API | [news/news261113.md](./news/news261113.md) | [source](<https://api-docs.deepseek.com/news/news261113>) |
+| DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort | [news/news261214.md](./news/news261214.md) | [source](<https://api-docs.deepseek.com/news/news261214>) |
 
 ## quick_start
 

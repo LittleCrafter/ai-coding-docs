@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 227
-- **Version:** 2.1.346
-- **Last updated:** 2026-12-12T10:48:19Z
+- **Pages mirrored:** 226
+- **Version:** 2.1.347
+- **Last updated:** 2026-12-15T08:59:59Z
 - **Official docs:** https://code.claude.com/docs/en/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -63,7 +63,6 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Troubleshoot Code Review | [code-review-troubleshooting.md](./code-review-troubleshooting.md) | [source](<https://code.claude.com/docs/en/code-review-troubleshooting>) |
 | Commands | [commands.md](./commands.md) | [source](<https://code.claude.com/docs/en/commands>) |
 | Common workflows | [common-workflows.md](./common-workflows.md) | [source](<https://code.claude.com/docs/en/common-workflows>) |
-| Communications kit | [communications-kit.md](./communications-kit.md) | [source](<https://code.claude.com/docs/en/communications-kit>) |
 | Let Claude use your computer from the CLI | [computer-use.md](./computer-use.md) | [source](<https://code.claude.com/docs/en/computer-use>) |
 | Explore the context window | [context-window.md](./context-window.md) | [source](<https://code.claude.com/docs/en/context-window>) |
 | Run Claude Code behind a corporate launcher | [corporate-launcher.md](./corporate-launcher.md) | [source](<https://code.claude.com/docs/en/corporate-launcher>) |
@@ -95,7 +94,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Keep Claude working toward a goal | [goal.md](./goal.md) | [source](<https://code.claude.com/docs/en/goal>) |
 | Claude Code on Google Cloud's Agent Platform | [google-vertex-ai.md](./google-vertex-ai.md) | [source](<https://code.claude.com/docs/en/google-vertex-ai>) |
 | Run Claude Code programmatically | [headless.md](./headless.md) | [source](<https://code.claude.com/docs/en/headless>) |
-| Set up Claude Code (local mode) for a HIPAA-ready organization | [hipaa-setup.md](./hipaa-setup.md) | [source](<https://code.claude.com/docs/en/hipaa-setup>) |
+| Set up Claude Code for a HIPAA-ready organization | [hipaa-setup.md](./hipaa-setup.md) | [source](<https://code.claude.com/docs/en/hipaa-setup>) |
 | Hooks reference | [hooks.md](./hooks.md) | [source](<https://code.claude.com/docs/en/hooks>) |
 | Automate actions with hooks | [hooks-guide.md](./hooks-guide.md) | [source](<https://code.claude.com/docs/en/hooks-guide>) |
 | How Claude Code works | [how-claude-code-works.md](./how-claude-code-works.md) | [source](<https://code.claude.com/docs/en/how-claude-code-works>) |

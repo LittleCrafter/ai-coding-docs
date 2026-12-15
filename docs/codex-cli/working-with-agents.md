@@ -37,7 +37,7 @@ You'll find these capabilities in several OpenAI products and features. They dif
 
 | Product or feature                                                                                                                  | Work it can take on                                                                                                                         | Your focus                                                                         |
 | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| [ChatGPT Work](./get-started-with-work.md)                                                                                        | Tasks with several steps across files, sources, and tools, producing deliverables you can review and refine.                                | Define the finished result, permitted actions, and review points.                  |
+| [ChatGPT](./use-chatgpt-for-work.md)                                                                                              | Tasks with several steps across files, sources, and tools, producing deliverables you can review and refine.                                | Define the finished result, permitted actions, and review points.                  |
 | [dots](./dots.md)                                                                                                                 | Ongoing personal assistance across tools and projects, bringing back results and decisions that need you. Rolling out to eligible accounts. | Set priorities, useful updates, boundaries, and stopping conditions.               |
 | [Codex Cloud](./cloud.md)                                                                                                         | Software work that involves inspecting code, making changes, and running commands or tests in a cloud environment.                          | Explain the intended behavior, inspect changes, and verify the checks.             |
 | [OpenAI developer tools](https://developers.openai.com/api/docs/guides/agents) | Custom agents built with OpenAI's APIs and Agents SDK, configured for an application's tools and workflow.                                  | Design permissions, evaluation, monitoring, and human review into the application. |
@@ -117,11 +117,11 @@ If you want work to continue over time, define when it should run, what deserves
 
 ## Keep learning
 
-### Try ChatGPT Work
+### Give ChatGPT a task
 
 Give your first assignment and review the result.
 
-[Get started](./get-started-with-work.md)
+[Get started](./use-chatgpt-for-work.md)
 
 ### Meet dots
 

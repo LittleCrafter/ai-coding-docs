@@ -20,14 +20,14 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
 | [Scheduled task](./automations.md) | Desktop app, Web | A prompt ChatGPT runs at a future time or on a recurring schedule, with its own settings and run history. |
 | [Scheduled run](./automations.md#managing-tasks) | Desktop app, Web | One execution of a scheduled task, including its status and any resulting findings. |
 | [Computer Use in the browser](./browser.md) | Desktop app | Capability that lets ChatGPT operate the built-in browser directly. |
-| [Chat](./projects.md#start-a-chat) | Desktop app, Web, Mobile, CLI, IDE extension, Cloud | A saved space for exchanging messages with ChatGPT or Codex, including shared context, results, and actions. Quick chat starts a ChatGPT chat from Codex. |
+| [Chat](./projects.md#start-a-chat) | Desktop app, Web, Mobile, CLI, IDE extension, Cloud | A saved space for exchanging messages with ChatGPT or Codex, including shared context, results, and actions. |
 | [ChatGPT sign-in](./auth.md#sign-in-with-chatgpt) | Desktop app, CLI, IDE extension, Cloud | Authentication using a ChatGPT account and workspace permissions. |
 | [Computer History](./customization/computer-history.md) | Desktop app | Opt-in macOS feature that builds memories and a timeline from interaction events across allowed apps and websites. |
 | [Codex Cloud](./cloud.md) | Desktop app, IDE extension, Web | Coding tasks that run in the cloud with their own workspaces, repositories, and tools. |
 | [Cloud environment](./environments/cloud-environments.md) | Cloud | Reusable repositories, dependencies, tools, and access settings for tasks in Codex Cloud. |
 | [Cloud chat](./environments/cloud-environments.md#how-codex-cloud-tasks-run) | Cloud | A Codex chat that runs remotely in a cloud environment. |
 | [Codex](https://developers.openai.com/codex) | Desktop app, CLI, IDE extension, Web, Cloud, SDK | OpenAI's coding agent for software development tasks. |
-| [ChatGPT desktop app](./app.md) | Desktop | Desktop app with ChatGPT and Codex, including Chat and Work, projects, file previews, scheduled tasks, and developer tools. |
+| [ChatGPT desktop app](./app.md) | Desktop | Desktop app with ChatGPT and Codex, including projects, file previews, scheduled tasks, and developer tools. |
 | [Codex app-server](./app-server.md) | Desktop app, IDE extension, SDK | Local JSON-RPC server for embedding Codex threads, turns, approvals, history, and streamed events in custom clients. |
 | [Codex CLI](https://developers.openai.com/codex/cli) | Terminal | Terminal client for running Codex interactively or in scripts. |
 | [codex exec](./non-interactive-mode.md) | CLI | CLI command for running Codex non-interactively from scripts or CI. |
@@ -39,7 +39,7 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
 | [Computer Use](./computer-use.md) | Desktop app | Desktop capability that lets ChatGPT interact with other applications through the UI. |
 | [config.toml](./config-file/config-reference.md#configtoml) | Desktop app, CLI, IDE extension | Local Codex configuration files. |
 | [Connected host](./remote-connections.md#what-comes-from-the-connected-host) | Desktop app, Mobile | Computer or development environment that provides files, tools, and shell access for ChatGPT or Codex chats opened through remote connections. |
-| [Connector](./plugins.md) | Desktop app (ChatGPT Work, Codex), Web (ChatGPT Work) | A component of a plugin that connects ChatGPT or Codex to data and actions in an external service. |
+| [Connector](./plugins.md) | Desktop app, Web | A component of a plugin that connects ChatGPT or Codex to data and actions in an external service. |
 | [Conversation](./projects.md#start-a-chat) | Desktop app, Web, Mobile, CLI, IDE extension, Cloud | The ongoing exchange of messages and shared context between a person and ChatGPT or Codex within a chat. |
 | [Context](./prompting.md#context) | Desktop app, CLI, IDE extension, Cloud, SDK | Information Codex can use while working, such as files, prior messages, tool output, and instructions. |
 | [Context window](https://developers.openai.com/api/docs/guides/conversation-state#managing-the-context-window) | Desktop app, CLI, IDE extension, Cloud, SDK | The maximum amount of information the model can consider at once. |
@@ -78,11 +78,11 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
 | [Output schema](./non-interactive-mode.md#create-structured-outputs-with-a-schema) | CLI | JSON Schema passed to `codex exec` to constrain the final response. |
 | [Permission profile](./permissions.md#define-and-select-a-profile) | Desktop app, CLI, IDE extension | Named least-privilege policy that combines filesystem and network rules for local command execution. |
 | [Plan](https://developers.openai.com/codex/learn/best-practices#plan-first-for-difficult-tasks) | Desktop app, CLI, IDE extension, Cloud | Codex's proposed or tracked steps for completing a task. |
-| [Plugin](./plugins.md) | Desktop app (ChatGPT Work, Codex), Web (ChatGPT Work), CLI | An installable bundle of capabilities, such as skills, connectors, and tools, distributed through the universal directory shared by ChatGPT and Codex. |
+| [Plugin](./plugins.md) | Desktop app, Web, CLI | An installable bundle of capabilities, such as skills, connectors, and tools, distributed through the universal directory shared by ChatGPT and Codex. |
 | [Plugin manifest](https://developers.openai.com/plugins/build/plugins#plugin-structure) | Plugin authoring | Plugin metadata file that identifies a plugin and points to bundled skills, connector mappings, MCP servers, hooks, and metadata. |
 | [Prefix rule](./agent-configuration/rules.md#understand-the-rules-language) | Desktop app, CLI, IDE extension, Enterprise | Command-rule pattern that allows, prompts for, or forbids matching command prefixes. |
 | [Profile](./config-file/config-advanced.md#profiles) | CLI, IDE extension | Named configuration preset for Codex. |
-| [Progressive disclosure](./build-skills.md) | Desktop app, Web (ChatGPT Work), CLI, IDE extension | Loading skill details only when needed to preserve context. |
+| [Progressive disclosure](./build-skills.md) | Desktop app, Web, CLI, IDE extension | Loading skill details only when needed to preserve context. |
 | [Project](./projects.md) | Desktop app | A group of related chats and shared sources, or a local folder used for file-based work. |
 | [Prompt](./prompting.md) | Desktop app, CLI, IDE extension, Cloud, SDK | A question, instruction, or goal sent to ChatGPT or Codex. |
 | [Pull request review](./code-review.md) | Desktop app, CLI, GitHub | Codex review of changes or feedback on a pull request. |
@@ -99,8 +99,8 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
 | [Schedule](./automations.md) | Desktop app | The timing rule for a scheduled task. |
 | [Network secret](./environments/cloud-environments.md#environment-variables-and-secrets) | Codex Cloud | A credential for a specific HTTPS service. Programs receive a placeholder; the proxy substitutes the credential for allowed destinations during setup and tasks. |
 | [Setup script](./environments/local-environment.md#setup-scripts) | Desktop app worktrees | Script run before the agent starts to install dependencies or prepare tools. |
-| [Skill](./build-skills.md) | Desktop app, Web (ChatGPT Work), CLI, IDE extension | Reusable workflow package with instructions and optional scripts or references. |
-| [Skill invocation](./build-skills.md#how-codex-uses-skills) | Desktop app, Web (ChatGPT Work), CLI, IDE extension | Explicit or implicit activation of a skill. |
+| [Skill](./build-skills.md) | Desktop app, Web, CLI, IDE extension | Reusable workflow package with instructions and optional scripts or references. |
+| [Skill invocation](./build-skills.md#how-codex-uses-skills) | Desktop app, Web, CLI, IDE extension | Explicit or implicit activation of a skill. |
 | [Slash command](./developer-commands.md) | CLI | Command entered with a leading slash to control or inspect a Codex CLI session. |
 | [Standalone scheduled task](./automations.md) | Desktop app, Web | Scheduled task whose runs each start a new chat and report findings in Triage. |
 | [STDIO MCP server](./extend/mcp.md#stdio-servers) | CLI, IDE extension | MCP server launched as a local process by a configured command and arguments. |
@@ -114,6 +114,6 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
 | [Thread fork](./app-server.md#start-or-resume-a-thread) | App-server, SDK | New thread branched from the stored history of an existing thread. |
 | [Turn](./app-server.md#core-primitives) | Desktop app, CLI, IDE extension, Cloud, SDK | One exchange in a chat, usually a user prompt plus the agent's response and actions. |
 | [Web search cache](./config-file/config-basic.md#web-search-mode) | Desktop app, CLI, IDE extension | Pre-indexed search results Codex can use without live browsing. |
-| [ChatGPT Work](./get-started-with-work.md) | Desktop app, Web | The agent in ChatGPT for research, analysis, and creating documents, presentations, spreadsheets, and other finished work. |
+| [ChatGPT Work](./use-chatgpt-for-work.md) | Desktop app, Web, Mobile | A name you may still see for tasks such as analyzing files or creating presentations. If Chat and Work appear separately, select Work. Otherwise, ask ChatGPT in the same chat. |
 | [Worktree](./environments/git-worktrees.md) | Desktop app | Mode where Codex isolates changes in a separate Git worktree. |
 | [Writable roots](./agent-approvals-security.md#protected-paths-in-writable-roots) | Desktop app, CLI, IDE extension | Directories Codex is allowed to modify. |

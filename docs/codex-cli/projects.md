@@ -19,7 +19,6 @@ when the work is self-contained and doesn't need shared project context.
 **Surface: Web**
 
 Use a project to keep related chats, files, instructions, and sources together.
-The same project can contain chats started with Chat or ChatGPT Work.
 
 <a id="web-choose-a-project-or-chat-without-one"></a>
 
@@ -75,8 +74,7 @@ focused while the project keeps related work organized.
 ## Work in a project
 
 A ChatGPT project gives its chats access to the same uploaded files, project
-instructions, and connected sources. Use Chat for a quick chat or
-ChatGPT Work for a larger deliverable; both appear as chats in the project's
+instructions, and connected sources. Find your conversations in the project's
 **Chats** section. Start a separate chat for each distinct outcome so its
 messages and results stay focused while the project preserves shared context.
 
@@ -182,7 +180,7 @@ For example, you might lock a chat to:
 - Prepare for a difficult conversation.
 - Plan a surprise gift or celebration.
 
-You can lock eligible cloud Chat and Work conversations. Local Work and Codex
+You can lock eligible cloud chats in ChatGPT. Local ChatGPT tasks and Codex
 conversations aren't supported.
 
 1. Open the chat's more menu (…), select **Lock chat**, confirm, and create or enter
@@ -210,7 +208,7 @@ for availability, sharing, files, memory, and PIN settings.
 
 ## Use local projects for folders and codebases
 
-To use an approved project folder while you [continue Work across devices](./get-started-with-work.md#continue-work-across-devices),
+To use an approved project folder while you [continue a chat across devices](./use-chatgpt-for-work.md#continue-work-across-devices),
 start a new cloud task after your workspace enables local computer access.
 Keep the computer that holds the folder online and connected.
 
@@ -218,7 +216,7 @@ Conversation sync and project-file access are separate:
 
 - Syncing a conversation doesn't upload the entire local folder or make it available to another computer.
 - When you continue a task, review the sources and tools it can access.
-- Work conversation history remains separate from Codex history.
+- ChatGPT conversation history remains separate from Codex history.
 
 Add a local project when ChatGPT needs to read or change files on your computer.
 Projects don’t need a folder, but you can attach folders as needed.
@@ -274,8 +272,7 @@ depend on the same context.
 ## Start a chat without a project
 
 Start a chat from ChatGPT Home when the chat doesn't need shared project
-files, instructions, or sources. You can use Chat or ChatGPT Work; on the web,
-both create chats.
+files, instructions, or sources.
 
 If the work grows, move it into a project and use clear chat names for each
 outcome. A project can hold parallel chats for research, drafting, review, and
@@ -286,20 +283,15 @@ follow-up without mixing every message into one context.
 **Surface: Desktop app**
 
 <a id="use-quick-chat-for-a-quick-conversation"></a>
+<a id="use-quick-chat-for-a-quick-question"></a>
 
-<a id="app-use-quick-chat-for-a-quick-question"></a>
+<a id="app-ask-a-quick-question-in-chatgpt"></a>
 
-## Use Quick chat for a quick question
+## Ask a quick question in ChatGPT
 
-Quick chat opens an ordinary ChatGPT chat. ChatGPT chats don't appear in the
-Codex sidebar, which contains your Codex chats and projects.
-
-Point to **New chat**, then select the **Quick chat** icon on its right. You can
-also press
-
-<kbd>Cmd+Option+N</kbd> on macOS or <kbd>Ctrl+Alt+N</kbd> on Windows and Linux.
-From **New chat**, you can open an existing ChatGPT chat and add it to a Codex
-chat.
+Select **ChatGPT** in the desktop app, then select **New chat**. Use
+**Instant** in the message box for a quick answer. To return to your coding
+projects, select **Codex**.
 
 ## Bring in other tools and context
 
@@ -340,7 +332,7 @@ chat.
   should be available across its chats.
 - Attach files or [image inputs](./image-inputs.md) directly to a chat when
   they apply only to that chat.
-- In ChatGPT Work, install [plugins](./plugins.md) to bring in context and
+- Install [plugins](./plugins.md) to bring in context and
   actions from other services.
 - Use [memories](./customization/memories.md), where available, to carry useful context from
   past work into future chats.
@@ -348,5 +340,5 @@ chat.
 ## Next steps
 
 - [Learn how to write and refine prompts](./prompting.md)
-- [Learn how to use ChatGPT](./use-chatgpt.md)
+- [Learn how to use ChatGPT](./get-started-with-chatgpt.md)
 - [Continue long-running work](./long-running-work.md)

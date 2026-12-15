@@ -59,7 +59,7 @@ and continue the conversation from web or mobile. Tasks can use approved
 files and tools on a connected computer; keep that computer online for steps
 that need it. Existing tasks keep their original mode.
 
-See [Work across devices](../get-started-with-work.md#continue-work-across-devices)
+See [Work across devices](../use-chatgpt-for-work.md#continue-work-across-devices)
 and the [administrator setup guide](../enterprise/cloud-local-access.md).
 
 ## Work together in ChatGPT Space

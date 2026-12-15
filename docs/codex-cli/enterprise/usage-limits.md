@@ -42,7 +42,7 @@ eligibility and billing details.
 
 ## Related docs
 
-- [ChatGPT Work: usage and cost](./chatgpt-work-usage-and-cost.md)
+- [ChatGPT usage and cost](./chatgpt-work-usage-and-cost.md)
 - [Admin rollout guide](./admin-setup.md)
 - [Governance](./governance.md)
 - [Workspace analytics](./workspace-analytics.md)

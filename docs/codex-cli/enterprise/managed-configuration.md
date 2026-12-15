@@ -2,7 +2,7 @@
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-Managed configuration lets enterprise admins set supported requirements and defaults for ChatGPT Work and Codex. Requirements constrain what users and tasks can do. Defaults provide starting values. Support depends on the product, client version, and execution environment.
+Managed configuration lets enterprise admins set supported requirements and defaults for ChatGPT and Codex. Requirements constrain what users and tasks can do. Defaults provide starting values. Support depends on the product, client version, and execution environment.
 
 Start in **Agent security** in the Admin Console for supported cloud-managed
 settings. Use the settings controls for common tasks, or select **Edit as TOML**
@@ -496,7 +496,7 @@ supported explicit setting.
 
 ### Migrate the retired `untrusted` approval policy
 
-Codex and ChatGPT Work no longer support `approval_policy = "untrusted"`.
+Codex and ChatGPT no longer support `approval_policy = "untrusted"`.
 Remove it from managed defaults, legacy `managed_config.toml`, and any user,
 project, profile, or startup configuration that sets it.
 

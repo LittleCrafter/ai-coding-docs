@@ -71,7 +71,7 @@ Use a Sign in with ChatGPT (SIWC) bypass token when a script or service needs to
 call a site that requires sign-in. The token lets the request pass the site's
 sign-in gate without an interactive browser session.
 
-As the site owner, ask ChatGPT Work or Codex to generate a token for your site:
+As the site owner, ask ChatGPT or Codex to generate a token for your site:
 
 **Prompt:**
 
@@ -123,7 +123,7 @@ Plugin use must be enabled in the workspace, and the site must be private to
 
 ### Build a site with connected data
 
-1. Ask ChatGPT Work or Codex to build a site. Name the plugin connector and what it should do, or ask which plugins are available.
+1. Ask ChatGPT to build a site. You can also ask Codex. Name the plugin connector and what it should do, or ask which plugins are available.
 2. Try the preview with real data. The agent uses your available connections
    while building and previewing the site.
 3. Ask the agent to publish the site for your workspace and
@@ -142,7 +142,7 @@ project overview that combines tickets and messages.
 
 ### Data loading
 
-On page load, sites reads connected data using the visitor's connection and permissions. Sites manages caching and reloading; ask ChatGPT Work or Codex to add a manual refresh action if needed.
+On page load, sites reads connected data using the visitor's connection and permissions. Sites manages caching and reloading; ask ChatGPT or Codex to add a manual refresh action if needed.
 
 By default, sites uses a **Load more** action to fetch another page when the connector returns a cursor.
 

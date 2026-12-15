@@ -27,17 +27,17 @@ Open ChatGPT, choose how you want to work, and give it a clear outcome plus the 
 
 Go to [chatgpt.com](https://chatgpt.com) and sign in with your ChatGPT account.
 
-### 2. Select Work
-
-Select **Work** for research, analysis, documents, spreadsheets, presentations, Sites, and other multi-step tasks. For an answer or conversation, select **Chat**.
-
-[Learn how to use ChatGPT](./use-chatgpt.md)
-
-### 3. Start a chat or choose a project
+### 2. Start a chat or choose a project
 
 Use a chat for a one-off task. Use a project to keep related chats, files, and instructions together as your work continues.
 
 [Learn about chats and projects](./projects.md)
+
+### 3. Adjust reasoning if needed
+
+Use Instant for a quick reply. For a longer task, you can choose a higher reasoning setting in the message box. If you see separate Chat and Work options, select Work for the task.
+
+[Learn how to use ChatGPT](./get-started-with-chatgpt.md)
 
 ### 4. Send your first message
 
@@ -47,23 +47,23 @@ Describe the result you want and add any files or context ChatGPT needs. You can
 
 ### Next steps
 
-- [Learn how to use ChatGPT](./use-chatgpt.md)
+- [Learn how to use ChatGPT](./get-started-with-chatgpt.md)
 - [Choose a model and reasoning level](./models.md)
 - [Add skills and plugins](./skills-and-plugins.md)
 - [Create and refine files](./artifacts-viewer.md)
 
 ## See what you can do on the web
 
-Use Chat for quick answers, or use Work with your files, plugins, and reasoning settings for multi-step tasks.
+Ask a quick question or give ChatGPT a task that uses your files and connected apps.
 
-- [Choose Chat or Work](./use-chatgpt.md): Use Chat to explore a question or shape an idea. Switch to Work when you have a clear outcome and want ChatGPT to plan, gather context, and carry a larger task through to a reviewable result.
-- [Choose the right model and reasoning](./models.md): Select a model and reasoning level from the composer. Start with the default effort, then increase it when a task needs deeper planning, analysis, or a larger multi-agent run.
+- [Adjust thinking effort](./get-started-with-chatgpt.md): Choose Instant for quick answers. Try a higher setting for a task such as analyzing a file or creating a presentation. You can change the effort for your next message in the same chat.
+- [Choose a model](./models.md): Open the model picker in the message box to see the models and effort levels available to you.
 - [Bring in tools and repeatable workflows](./skills-and-plugins.md): Install plugins to connect services such as Google Drive, GitHub, or Slack. Add skills when ChatGPT should follow a specific workflow, use team guidance, or produce work in a consistent way.
-- [Create and refine finished files](./artifacts-viewer.md): Use ChatGPT Work to create a document, presentation, spreadsheet, or PDF from your source material. Review the result in the chat, request focused revisions, and download the finished file when it is ready.
+- [Create and refine finished files](./artifacts-viewer.md): Ask ChatGPT to create a document, presentation, spreadsheet, or PDF from your source material. Review the result in the chat, request focused revisions, and download the finished file when it is ready.
 
 ## Use ChatGPT on the web when…
 
-- [You need to complete a multi-step task](#getting-started): ChatGPT Work can plan the task, gather context, and keep multiple steps moving toward a clear result.
+- [You need to complete a multi-step task](#getting-started): ChatGPT can plan a task, gather context, and create a file you can review.
 - [The task needs deeper reasoning](./models.md): Choose a stronger model or increase reasoning effort for complex planning and analysis.
 - [The work depends on your tools and context](./skills-and-plugins.md): Use plugins and skills to bring in connected sources, take action, and follow repeatable workflows.
 - [You need a file you can review and share](./artifacts-viewer.md): Turn source material into a document, presentation, spreadsheet, or PDF, then refine it through feedback.
