@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.2.0",
-  "last_updated": "2026-12-14T09:12:52Z",
+  "last_updated": "2026-12-16T04:03:06Z",
   "files": {
     "cli/acp": {
       "slug": "cli/acp",
@@ -160,8 +160,8 @@
       "source_url": "https://antigravity.google/docs/cli/commands/voice",
       "source_md_url": "https://antigravity.google/docs/cli/commands/voice.md",
       "source_id": "cli/commands/voice",
-      "hash": "6444baf8e0837b1ef38315f3c5afb8ecdd0e1896a21aa4bc0078e5c9b751e70d",
-      "last_updated": "2026-12-14T09:12:52Z"
+      "hash": "ae27d581167bb38c07011a535108a65f7583c619b2b73145f9f8e4fa11478e36",
+      "last_updated": "2026-12-16T04:03:06Z"
     },
     "cli/conversations": {
       "slug": "cli/conversations",
@@ -200,8 +200,8 @@
       "source_url": "https://antigravity.google/docs/cli/headless",
       "source_md_url": "https://antigravity.google/docs/cli/headless.md",
       "source_id": "cli/headless",
-      "hash": "0a046b50847051a5ac2ed60dc4510a46d3874feedd798c7bf522600538bc82de",
-      "last_updated": "2026-12-14T09:12:52Z"
+      "hash": "ac8f9b84e1c36df6680fce9e1f491af9799668bc4f850bc77ceb418d9545e900",
+      "last_updated": "2026-12-16T04:03:06Z"
     },
     "cli/modes": {
       "slug": "cli/modes",
@@ -260,8 +260,8 @@
       "source_url": "https://antigravity.google/docs/cli/troubleshooting",
       "source_md_url": "https://antigravity.google/docs/cli/troubleshooting.md",
       "source_id": "cli/troubleshooting",
-      "hash": "6e9bbc95b28f28603b77e20591e139edd07a7021db890716b7648fb5136c5612",
-      "last_updated": "2026-12-14T09:12:52Z"
+      "hash": "46829ea513bf076206c613d994ddde490c88ee6c183a0b1b7211eb3990f468bf",
+      "last_updated": "2026-12-16T04:03:06Z"
     },
     "cli/using": {
       "slug": "cli/using",
@@ -285,8 +285,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-14T09:12:52Z",
-    "fetch_duration_seconds": 9.522,
+    "last_fetch_completed": "2026-12-16T04:03:06Z",
+    "fetch_duration_seconds": 9.51,
     "total_pages_discovered": 28,
     "pages_fetched_successfully": 28,
     "pages_failed": 0,

@@ -22485,8 +22485,8 @@ still talking.
 
 #### Access
 
-Skydive is rolling out gradually in the ChatGPT desktop app for macOS.
-Eligible accounts may not have access yet.
+Skydive is available in the ChatGPT desktop app for Mac on macOS 26 or
+later.
 
 - **ChatGPT Pro:** Default model speed is available on Pro 100, Pro 200, and
   Pro 500. Fastest is available only on Pro 500. At launch, Skydive is
@@ -43873,6 +43873,8 @@ If the review team rejects your submission, check the rejection email for the re
 
 Once your plugin is approved, you choose when to make it available. Open the approved package version and select **Publish plugin**. Publishing an update replaces the previous package version.
 
+After publishing, [use plugin analytics](https://developers.openai.com/plugins/deploy/analytics) to track usage and adoption.
+
 #### Update your published plugin
 
 To update metadata, assets, or bundled skills, upload a new ZIP to the existing plugin. This creates a package version with its own checks and review outcome. Changes to hosted tools are handled separately through [MCP scans](#update-to-your-mcp-server), so they don’t require a package upload.
@@ -50012,6 +50014,35 @@ procedures:
 - [User lifecycle management](./enterprise/user-lifecycle.md)
 - [Authentication](./auth.md)
 
+#### Model defaults when Chat and Work come together
+
+During the opt-in Enterprise beta, eligible members use one model picker
+for Chat and Work. Their existing permissions still apply. In
+**Admin Console > Workspace settings > Models**, review the
+[starting defaults](./enterprise/workspace-model-availability.md#set-a-clear-starting-experience-for-employees)
+and [reasoning and speed limits](./enterprise/workspace-model-availability.md#set-reasoning-and-speed-limits)
+for each role.
+
+Members with Work access keep their Work defaults. They can select Instant,
+but you can't set it as their workspace default.
+
+- **Work Cloud, with or without Work Local.** For Sol reasoning levels,
+  the slider defaults to **GPT-6.2 Sol**.
+  Members with access to **Fast** or **Ultrafast** can use those speeds by
+  selecting **Older models** → **GPT-6.2 Sol Work** in the model picker.
+- **Work Local only.** Tasks run on the member's computer. The latest
+  ChatGPT desktop app uses **GPT-6.2 Sol Work** by default for Sol reasoning
+  levels. On the web, members can use Instant only.
+- **Chat only.** Members keep their Chat default and can use Instant and
+  any Chat Thinking options still available to their role. The preview
+  doesn't grant Work access.
+
+If a role has both Work Cloud and Work Local, new desktop tasks run in the
+cloud. Members can't switch those tasks to local execution. If they need
+files on their computer, check
+[Allow local computer access](./enterprise/cloud-local-access.md#enable-local-computer-access)
+for their role. Work Local alone doesn't grant cloud tasks access to local files.
+
 Test sign-in and feature access with a member who has the intended permissions. Workspace access doesn't grant repository, file, or action access
 in a connected service.
 
@@ -52014,6 +52045,25 @@ eligible usage from the shared workspace allocation. See
 [token rates](./pricing.md#token-rates) for credit pricing.
 
 If your Enterprise agreement instead specifies usage-based billing in USD, use the [Enterprise USD rate card](https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing) and your agreement. Don't apply the credit calculation to a USD-billed workspace or treat consumed credits as an additional invoice charge.
+
+#### Explain usage in the combined composer
+
+In the combined Chat and Work experience, two requests in the same chat
+can have different rates. For example, a member with Work Cloud access
+asks ChatGPT to summarize an agenda with Instant, then turns the summary
+into slides using Medium reasoning.
+
+- **Credit-based plans.** The Instant text summary uses no workspace credits.
+  The slide task uses credits based on the Work model's token rates.
+  See the [Enterprise credit rate card](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-for-enterprise-and-edu-credit-based-pricing).
+- **Plans billed in USD.** You pay for both requests at the token rates
+  of the model that handles each request.
+  See the [Enterprise USD rate card](https://help.openai.com/en/articles/20001415-chatgpt-rate-card-for-enterprise-usd-pricing).
+
+With Work access, Medium and higher reasoning levels use Work token rates
+even for text replies. If ChatGPT switches from Instant to higher reasoning,
+check which model handled each step. For custom or legacy pricing, check
+your agreement or ask your account team.
 
 #### When usage affects your bill
 
@@ -60958,6 +61008,23 @@ Treat downloaded reports as identifiable organizational data.
 Apply the organization's access, storage, and retention policy instead of
 assuming that an export has the same privacy characteristics as an aggregated
 dashboard.
+
+#### Read Chat and Work usage in the combined view
+
+In **Admin Console > Permissions**, look for **Try new admin experience
+for unified Chat and Work** under the saved preview setting. If available,
+select it to preview reports without enrolling members in the beta.
+In the banner, select **View usage overview**, then open **Chat**.
+
+Under **Daily active users**, select **Group by type** to compare
+**Non-agentic Chat** (Instant) with **Agentic Chat** (higher reasoning).
+
+A member who uses both modes on the same day can appear in both groups.
+Adding the two counts can overstate the number of unique users. To review
+Codex activity, open the **Codex** tab.
+
+These counts measure activity. To estimate costs, check
+[how your plan bills each request](./enterprise/chatgpt-work-usage-and-cost.md#explain-usage-in-the-combined-composer).
 
 #### Review Codex analytics
 

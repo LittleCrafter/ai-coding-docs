@@ -114,7 +114,7 @@ $env:ANTIGRAVITY_MIC = "127.0.0.1:24713"; agy
 Alternatively, if you’re using a Windows remote host with Windows Command Prompt (`cmd.exe`), run the following command:
 
 ```cmd
-set ANTIGRAVITY_MIC=127.0.0.1:24713 && agy
+set "ANTIGRAVITY_MIC=127.0.0.1:24713" && agy
 ```
 
 In the CLI, press F5 or use `/voice`, and speak into your microphone. The local `mic-serve` process logs a confirmation when the CLI initiates an audio connection. For example:

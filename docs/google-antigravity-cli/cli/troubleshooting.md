@@ -176,12 +176,14 @@ Try any of the following steps to resolve the updater lock:
     rm -f ~/.gemini/antigravity-cli/updater/update.lock
     ```
     
+    On Windows PowerShell, run `Remove-Item -Force "$env:USERPROFILE\.gemini\antigravity-cli\updater\update.lock"` (or `del /f "%USERPROFILE%\.gemini\antigravity-cli\updater\update.lock"` in Command Prompt).
 *   **Opt out or disable auto-updates**: Set the `AGY_CLI_DISABLE_AUTO_UPDATE` environment variable to `true` inside your shell profile (`~/.bashrc` or `~/.zshrc`):
     
     ```bash
     export AGY_CLI_DISABLE_AUTO_UPDATE=true
     ```
     
+    On Windows, run `setx AGY_CLI_DISABLE_AUTO_UPDATE true` and open a new terminal.
 *   **Verify directory write permissions**: Ensure your user profile owns and has write permissions inside the target installation directory (`~/.local/bin/` on Unix, or `%LOCALAPPDATA%\agy\bin` on Windows).
 
 * * *

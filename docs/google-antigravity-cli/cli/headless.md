@@ -25,6 +25,8 @@ The response goes to `stdout`. Diagnostics—errors, authentication prompts, pro
 answer=$(agy -p "Name three popular version control systems, comma-separated.")
 ```
 
+The examples on this page use bash syntax. In PowerShell, capture the response with `$answer = agy -p "..."`, and end each continued line with a backtick instead of a backslash.
+
 > **Note:** Headless mode uses your cached credentials. Authenticate once with an interactive `agy` session first. In a non-interactive environment with no terminal (for example, CI), a run that isn’t already authenticated exits with an `authentication required` error instead of hanging.
 
 ## Output formats
@@ -126,6 +128,14 @@ agy -p "Parse the semantic version string v2.14.3 into an object with integer fi
   --output-format json \
   --json-schema '{"type":"object","properties":{"major":{"type":"integer"},"minor":{"type":"integer"},"patch":{"type":"integer"}},"required":["major","minor","patch"]}' \
   | jq '.structured_output'
+```
+
+On Windows, save the schema to a file and pass its path. Windows PowerShell 5.1 and Command Prompt remove the double quotes from an inline JSON string:
+
+```powershell
+agy -p "Parse the semantic version string v2.14.3 into an object with integer fields major, minor, and patch." `
+  --output-format json `
+  --json-schema schema.json
 ```
 
 ### Streaming JSON

@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 226
-- **Version:** 2.1.347
-- **Last updated:** 2026-12-15T08:59:59Z
+- **Pages mirrored:** 229
+- **Version:** 2.1.348
+- **Last updated:** 2026-12-16T04:04:42Z
 - **Official docs:** https://code.claude.com/docs/en/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -76,6 +76,9 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Claude Desktop on Linux (beta) | [desktop-linux.md](./desktop-linux.md) | [source](<https://code.claude.com/docs/en/desktop-linux>) |
 | Get started with the desktop app | [desktop-quickstart.md](./desktop-quickstart.md) | [source](<https://code.claude.com/docs/en/desktop-quickstart>) |
 | Schedule recurring tasks in Claude Code Desktop | [desktop-scheduled-tasks.md](./desktop-scheduled-tasks.md) | [source](<https://code.claude.com/docs/en/desktop-scheduled-tasks>) |
+| SSH sessions in Claude Desktop | [desktop-ssh.md](./desktop-ssh.md) | [source](<https://code.claude.com/docs/en/desktop-ssh>) |
+| Manage SSH sessions for your organization | [desktop-ssh-admin.md](./desktop-ssh-admin.md) | [source](<https://code.claude.com/docs/en/desktop-ssh-admin>) |
+| Troubleshoot SSH sessions in Claude Desktop | [desktop-ssh-troubleshooting.md](./desktop-ssh-troubleshooting.md) | [source](<https://code.claude.com/docs/en/desktop-ssh-troubleshooting>) |
 | Claude Code Desktop in WSL | [desktop-wsl.md](./desktop-wsl.md) | [source](<https://code.claude.com/docs/en/desktop-wsl>) |
 | Development containers | [devcontainer.md](./devcontainer.md) | [source](<https://code.claude.com/docs/en/devcontainer>) |
 | Environment variables | [env-vars.md](./env-vars.md) | [source](<https://code.claude.com/docs/en/env-vars>) |
