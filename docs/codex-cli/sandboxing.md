@@ -12,9 +12,9 @@ can modify and whether commands can use the network. When a task stays inside
 those boundaries, the agent can keep moving without stopping for confirmation. When
 it needs to go beyond them, the approval flow takes over.
 
-Sandboxing and approvals are different controls that work together. The
-  sandbox defines technical boundaries. The approval policy decides when the
-  agent must stop and ask before crossing them.
+The sandbox limits what Codex can do on its own. The approval policy
+  determines when Codex needs permission. You or a separate AI reviewer can
+  review eligible requests.
 
 <a id="app-what-the-sandbox-does"></a>
 <a id="cli-what-the-sandbox-does"></a>
@@ -41,10 +41,8 @@ The sandbox reduces approval fatigue. Instead of asking you to confirm every
 low-risk command, the agent can read files, make edits, and run routine project
 commands within the boundary you already approved.
 
-It also gives you a clearer trust model for agentic work. You aren't just
-trusting the agent's intentions; you are trusting that the agent is operating
-inside enforced limits. That makes it easier to let the agent work independently
-while still knowing when it will stop and ask for help.
+With the standard workspace settings, manual review and
+[Auto-review](./sandboxing/auto-review.md) use the same sandbox.
 
 <a id="app-getting-started"></a>
 <a id="cli-getting-started"></a>
@@ -141,8 +139,8 @@ Review [Managed configuration](./enterprise/managed-configuration.md) for field-
 Use the permissions control for your surface to change how Codex handles local
 actions.
 
-Approvals determine when Codex pauses before an action, while the sandbox
-determines which files and network resources commands can access. When an
+The sandbox determines which files and network resources commands can access.
+Your approval settings determine when an action needs review and who reviews it. When an
 approval offers different scopes, such as approving once or for the session,
 choose the narrowest scope that lets the task continue. Keep the project
 boundary as the default; use separate projects or worktrees instead of
@@ -165,10 +163,11 @@ Codex sandbox or approval-mode selector.
 
 **Surface: Desktop app**
 
-In the ChatGPT desktop app, use the permissions control beneath the composer.
-Depending on your configuration, the menu can include **Ask for approval**,
-**Approve for me** for eligible approval requests, **Full access**, and named or
-custom permissions profiles.
+In the ChatGPT desktop app, Codex defaults to **Approve for me** if you haven't
+chosen an approval setting and no workspace approval policy applies to you.
+To review requests yourself, select **Ask for approval** beneath the composer.
+Depending on your configuration, the menu can also include **Full access**
+and named or custom permission profiles.
 
 **Surface: CLI**
 
@@ -226,7 +225,7 @@ policy](./agent-approvals-security.md#migrate-from-the-retired-untrusted-approva
 When approvals are interactive, you can also choose who reviews them with
 `approvals_reviewer`:
 
-- `user`: approval prompts surface to the user. This is the default.
+- `user`: Codex asks you to review approval requests.
 - `auto_review`: eligible approval prompts go to a reviewer agent (see
   [automatic review](./sandboxing/auto-review.md)).
 

@@ -65,7 +65,7 @@ Review these policy boundaries before enabling sync:
 
 - **Enterprise hooks.** Check [which hooks run with cloud orchestration](../hooks.md#hooks-with-cloud-orchestration). Before rollout, verify callback delivery, failure behavior, and [audit coverage](./cloud-local-access.md#check-hooks-and-network-compatibility) for the events your workspace relies on.
 
-Keep orchestrator controls, including approvals and web search, in Global. Use the dedicated Allowed approval policies and Allowed web search modes controls where available, and TOML for other supported fields. See the [Configuration Reference](../config-file/config-reference.md) for the field list and execution scope.
+Keep orchestrator controls, including approvals and web search, in Global. Use the controls for approval policies, approval reviewers, and web search modes where available. Use TOML for other supported fields. See the [Configuration Reference](../config-file/config-reference.md) for the field list and execution scope.
 
 Before disabling access, review [what to tell affected users](./admin-setup.md#if-you-need-to-turn-local-computer-access-off).
 

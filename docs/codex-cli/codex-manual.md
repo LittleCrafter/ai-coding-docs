@@ -4077,21 +4077,33 @@ example, messaging your dot in Slack doesn't connect your inbox.
 
 Source: [Control your dot](./dots/controls.md)
 
-Built-in safeguards, existing app permissions, and automatic approval checks
-apply from the start. You can review ongoing work, add instructions, or set
-optional custom rules.
+You can check what your dot is doing, give it new instructions, and set rules
+for when it should ask for your approval. Built-in safeguards and your existing
+app permissions apply automatically.
 
 #### Review work
 
-In the desktop app, open your dot's profile and select **Activity**. Select a
-task to review its progress, files, and results, including work happening in the
-background. If it's waiting for a decision, app connection, sign-in, or approval,
-open the request and respond to continue. You can change direction as work
-continues.
+Use **Activity** to catch up on your dot's one-off tasks and ongoing work.
 
-Open **Scheduled** to review your dot's scheduled tasks. Check the task's
-instructions, timing, and destination. See
-[tasks and memory](./dots/tasks-and-memory.md) for recurring work.
+To open Activity from your dot's conversation:
+
+- **Web and desktop app:** Select your dot's avatar at the top.
+- **iOS and Android:** Select your dot's name or avatar.
+
+Select an activity to see a summary and a dated **Progress** timeline. You can
+see what your dot has done and whether it needs approval, sign-in, or other
+input. Respond to requests or give corrections in your conversation.
+
+    The dot first confirmed the delivery, then flagged a delay and revised the
+    installation schedule.
+
+Activity can show updates from scheduled tasks. Open **Scheduled** to review or
+change a schedule and its completion notifications. See
+[recurring tasks](./dots/tasks-and-memory.md#recurring-tasks).
+
+Look for completed results and files in the original task where your dot created
+them. Local tasks appear in the sidebar on the connected computer. See
+[assigned work](./dots/tasks-and-memory.md#assigned-work).
 
 #### How action review works
 
@@ -4197,7 +4209,8 @@ different effects:
 
 - **Pause** stops your dot's current main task. It doesn't stop every delegated
   task or cancel future scheduled runs.
-- Open a delegated task in **Activity** to inspect and stop that task.
+- Open the original delegated task to inspect and stop its work. See
+  [assigned work](./dots/tasks-and-memory.md#assigned-work).
 - Open **Scheduled** to disable or delete the recurring task you want to end.
 
 Use **Resume** to continue a paused dot. Stopping work doesn't undo completed
@@ -4341,7 +4354,7 @@ See [Tasks and memory](./dots/tasks-and-memory.md#context-and-memory).
 
 Start with work you want your dot to keep track of, rather than treating each conversation as a fresh request. Describe what matters, share the relevant sources, and explain which decisions need your input. Built-in safeguards and approval checks apply alongside your existing app permissions. For example:
 
-Review the result and correct missing details. Your dot can delegate parts of a request to ChatGPT or Codex. In the desktop app, open your dot’s profile and select [Activity](./dots/controls.md#review-work) to inspect delegated work and requests for input.
+Review the result and correct missing details. Your dot can delegate parts of a request to ChatGPT or Codex. Use [Activity](./dots/controls.md#review-work) to follow progress and see which tasks need your input.
 
 For a guided walkthrough of sharing context, setting expectations, and giving feedback, see [Personalize your dot](https://developers.openai.com/training/walkthroughs/personalize-your-dot).
 
@@ -4601,7 +4614,7 @@ Your dot can use background agents, start new cloud threads, and create ChatGPT 
 
 Cloud threads appear as separate conversations in the desktop, web, and mobile apps, where you can review results and give further instructions. Local Codex tasks appear on the connected computer. You can keep talking to your dot while these tasks run.
 
-In the desktop app, open your dot’s profile and select **Activity**, then open a task to inspect its progress, results, or requests for input. Your dot can check results and send follow-up instructions to tasks it created. See [Tasks and memory](./dots/tasks-and-memory.md#assigned-work) for where tasks run and how to continue them.
+[Activity](./dots/controls.md#review-work) shows recent progress and requests for input across your dot’s work. Open the original task to review its files and results. Your dot can check results and send follow-up instructions to tasks it created. See [Tasks and memory](./dots/tasks-and-memory.md#assigned-work) for where tasks run and how to continue them.
 
 Connecting your computer lets your dot work with its tasks and files. It doesn't give your dot access to every conversation in every app.
 
@@ -4637,9 +4650,9 @@ Tell your dot what to keep current and which changes deserve your attention. It 
 
 When priorities change, tell your dot what to change in the work already underway.
 
-Ask your dot what it's working on and what needs your input. In the desktop app, open its profile and use **Activity** to review delegated tasks. Ask it to list recurring work and confirm what's scheduled.
+Open [Activity](./dots/controls.md#review-work) to catch up on your dot’s one-off tasks and ongoing work. You can also ask your dot what it’s working on, what needs your input, and what’s scheduled.
 
-Use **Pause** to stop your dot’s current main task. Stop delegated tasks in **Activity** and cancel recurring tasks in **Scheduled** separately. Ending a voice call doesn’t necessarily stop assigned work. See [Stop work](./dots/controls.md#stop-work).
+Use **Pause** to stop your dot’s current main task. Stop delegated work in the original task and cancel recurring tasks in **Scheduled** separately. Ending a voice call doesn’t necessarily stop assigned work. See [Stop work](./dots/controls.md#stop-work).
 
 Review important results and their sources. Your dot can make mistakes, and stopping a task doesn't undo actions it has already completed.
 
@@ -5536,10 +5549,10 @@ For cloud coding work, create the environment in Codex first, including its
 repository and setup configuration. Changing your dot's selected computer
 doesn't move an existing task to that computer.
 
-In the desktop app, open your dot's profile, select **Activity**, and open a
-task to inspect its progress, files, results, or requests for input. You can
-also give instructions directly. Your dot can continue coordinating the task
-when you step away.
+Use [Activity](./dots/controls.md#review-work) to follow recent progress and
+requests for input across your dot's work. Open the original delegated task to
+review its files and results or give instructions directly. Your dot can
+continue coordinating the task when you step away.
 
 A new task receives instructions and context from your dot for that work. It
 has its own conversation; it doesn't automatically receive every conversation
@@ -5566,8 +5579,10 @@ For example:
 > Message me in ChatGPT only if a deadline is at risk or you need a decision.
 > Confirm the schedule.
 
-Ask your dot to confirm what it saved. Use **Scheduled** to review recurring
-work, or ask your dot to list, change, or cancel its scheduled tasks.
+Ask your dot to confirm what it saved. [Activity](./dots/controls.md#review-work)
+can show updates from scheduled tasks. Open **Scheduled** to review or change a
+schedule and its completion notifications. You can also ask your dot to list,
+change, or cancel its scheduled tasks.
 
 Your dot can also read and edit your existing ChatGPT automations. Ask it
 to review what's scheduled or change a recurring task's instructions or timing.
@@ -12112,7 +12127,7 @@ This page covers how to operate Codex safely, including sandboxing, approvals,
 and network access. If you are looking for Codex Security, the product for
 scanning connected GitHub repositories, see [Codex Security](./security.md).
 
-By default, the agent runs with network access turned off. Locally, Codex uses an OS-enforced sandbox that limits what it can touch (typically to the current workspace), plus an approval policy that controls when it must stop and ask you before acting.
+By default, the agent runs with network access turned off. Locally, Codex uses an OS-enforced sandbox that limits access to files and network resources. Your approval settings determine when Codex needs permission and who reviews the request.
 
 For a high-level explanation of how sandboxing works across the ChatGPT desktop app,
 Codex CLI, and IDE extension, see [sandboxing](./sandboxing.md).
@@ -12156,14 +12171,14 @@ Local computer access with Work Cloud has separate local and cloud execution pol
 - **Cloud execution:** Work cloud containers use existing Work Cloud policies.
 - **Local execution:** Local execution requirements govern the connected computer. MDM and legacy managed-device requirements take precedence over Agent Security, which takes precedence over the device's system requirements file.
 
-For Work with local access and dots, supported Global policy applies to the shared cloud orchestrator when managed policy is enabled. Work cloud containers and dots cloud computers use their own execution configuration and requirements. Test local and cloud controls separately. Keep orchestrator controls, including approvals and web search, in Global. Use the dedicated Allowed approval policies and Allowed web search modes controls where available, and TOML for other supported fields. Check the [Configuration Reference](./config-file/config-reference.md) for the field list and execution scope before applying a Codex example to Local computer access with Work Cloud.
+For Work with local access and dots, supported Global policy applies to the shared cloud orchestrator when managed policy is enabled. Work cloud containers and dots cloud computers use their own execution configuration and requirements. Test local and cloud controls separately. Keep orchestrator controls, including approvals and web search, in Global. Use the controls for approval policies, approval reviewers, and web search modes where available. Use TOML for other supported fields. Check the [Configuration Reference](./config-file/config-reference.md) for the field list and execution scope before applying a Codex example to Local computer access with Work Cloud.
 
 Moving between desktop, web, and mobile does not grant access to another computer. Before enabling sync or expanding access, review the Agent Security baseline and test an allowed and a blocked action in each execution environment. See [Managed configuration](./enterprise/managed-configuration.md).
 
 Codex security controls come from two layers that work together:
 
 - **Sandbox mode**: What Codex can do technically (for example, where it can write and whether it can reach the network) when it executes model-generated commands.
-- **Approval policy**: When Codex must ask you before it executes an action (for example, leaving the sandbox, using the network, or running commands outside a trusted set).
+- **Approval policy**: When Codex needs approval to run a command, access the network, or act outside the sandbox. You can review requests yourself or use [Auto-review](#automatic-approval-reviews) for eligible requests.
 
 Codex uses different sandbox modes depending on where you run it:
 
@@ -12413,7 +12428,12 @@ For a middle ground, `approval_policy = { granular = { ... } }` lets you keep sp
 
 #### Automatic approval reviews
 
-By default, approval requests route to you:
+In the ChatGPT desktop app, **Approve for me** sends eligible requests to a
+separate AI reviewer. See [Permissions](./permission-modes.md) for the
+desktop default.
+
+To review requests yourself, select **Ask for approval** beneath the composer
+or set the reviewer in `config.toml`.
 
 ```toml
 approvals_reviewer = "user"
@@ -12433,28 +12453,26 @@ For the full reviewer lifecycle, trigger conditions, configuration precedence,
 and failure behavior, see
 [Auto-review](./sandboxing/auto-review.md).
 
-The reviewer evaluates only actions that already need approval, such as sandbox
-escalations, network requests that require approval, `request_permissions`
-prompts, or app and MCP tool calls that need approval. A command rule can
-also require review inside the sandbox.
+The reviewer can check requests to run commands outside the sandbox, access
+the network, or use app and MCP tools. It can also review `request_permissions`
+prompts. A command rule can require review inside the sandbox.
 
 The reviewer policy checks for data exfiltration, credential probing, persistent
 security weakening, and destructive actions. Low-risk and medium-risk actions
 can proceed when policy allows them. The policy denies critical-risk actions.
 High-risk actions require enough user authorization and no matching deny rule.
-Prompt-build, review-session, and parse failures fail closed. Timeouts are
-surfaced separately, but the action still does not run.
+If Codex can't complete a review or interpret the result, the action doesn't
+run. Codex reports timeouts separately.
 
 To replace the policy locally or across an organization, see
 [Auto-review configuration](./sandboxing/auto-review.md#configuration).
 
-In the ChatGPT desktop app, these reviews appear as Auto-review items with a status
-such as Reviewing, Approved, Denied, Aborted, or Timed out. They can also
-include a risk level and user-authorization assessment for the reviewed
-request.
+In the ChatGPT desktop app, check the action in the chat for the review
+decision. For example, you might see **Auto-review approved**, **Auto-review
+denied**, or **Auto-review timed out**.
 
-Auto-review uses extra model calls, so it can add to Codex usage. Admins
-can constrain it with `allowed_approvals_reviewers`.
+Admins can [set a default reviewer or require manual or automatic
+review](./enterprise/managed-configuration.md#configure-auto-review-policy).
 
 #### Common sandbox and approval combinations
 
@@ -12654,104 +12672,96 @@ Enterprise admins can configure Codex security settings for their workspace in [
 
 Source: [Auto-review](./sandboxing/auto-review.md)
 
-Auto-review sends eligible approval requests to a separate reviewer agent.
-Your sandbox, command rules, and tool settings determine which actions need
-approval. The reviewer decides whether those actions can proceed.
+With **Approve for me**, Codex can keep working without interrupting you for
+every approval. A separate AI reviewer checks what a proposed action would do,
+whether it matches your request, and whether your workspace policy allows it.
+If the reviewer approves, Codex continues. If it declines, Codex can try a
+safer approach or pause to ask for your input.
 
-Auto-review only applies when approvals are interactive. In practice, that
-means `approval_policy = "on-request"` or a granular approval policy that
-still surfaces the relevant prompt category. With `approval_policy = "never"`,
-there is nothing to review.
-
-In the ChatGPT desktop app, selecting an approved Daybreak model
-automatically switches the permissions control to **Approve for me** when that
-mode is available for your account and allowed by organization policy. This
-also applies when you use the desktop app's `/model` command. If that mode
-isn't available, the current permission mode stays unchanged. Model selection
-never overrides managed organization requirements.
-
-Before enabling **Full Access** for an approved security model, the
-ChatGPT desktop app shows a model-specific warning about dangerous actions. The
-warning recommends **Approve for me** instead and links to
-[reviewer-policy configuration](#configuration). The warning doesn't restore
-the sandbox boundary or override organization policy.
+In the ChatGPT desktop app, **Approve for me** is the default for Codex.
+If you've already chosen an approval setting or a workspace approval policy
+applies to you, your setting stays the same.
+ChatGPT plans exclude eligible Auto-review checks from Codex usage limits.
 
 #### Select Auto-review
 
-In the desktop app, choose **Approve for me** from the permissions control
-below the composer. Check that it's selected for the current chat. See
-[Permissions](./permission-modes.md) for mode selection and troubleshooting.
+In the desktop app, open the permissions control below the composer to see
+the permission mode for the current chat. Select **Approve for me** for
+Auto-review or **Ask for approval** to review requests yourself. With the
+standard workspace settings, both modes use the same sandbox.
 
-For the CLI or a local Codex configuration, set
+If you don't see **Approve for me**, follow the
+[permission troubleshooting steps](./reference/troubleshooting.md#approve-for-me-is-missing-or-disabled).
+
+If you see **Let Codex approve requests?**, select **Yes, allow** to use
+Auto-review or **Cancel** to keep reviewing requests yourself.
+
+Workspace admins can [set a default, require a reviewer, or customize the
+reviewer's rules](./enterprise/managed-configuration.md#configure-auto-review-policy).
+
+The CLI asks you to review requests unless your configuration or a managed
+policy selects another reviewer. To use Auto-review, set
 `approvals_reviewer = "auto_review"` with an eligible interactive approval
-policy, such as `approval_policy = "on-request"`. Changing the approval policy
-alone doesn't select the reviewer. Administrators can
-[require Auto-review](./enterprise/managed-configuration.md#configure-auto-review-policy)
-for their organization.
+policy, such as `approval_policy = "on-request"`. A granular policy can also
+send requests for the categories it allows. With `approval_policy = "never"`,
+Codex doesn't send interactive approval requests to the reviewer.
 
 #### How Auto-review works
 
-1. The main agent proposes an action, such as running a command.
-2. If the action needs approval, Codex creates a request.
-3. If `approvals_reviewer = "auto_review"`, Codex routes that approval request
-   to a separate reviewer agent instead of stopping for a person.
-4. The reviewer decides whether the action should run and returns a rationale.
-5. If the action is approved, execution continues. If it is denied, the main
-   agent is instructed to find a materially safer path or stop and ask the
-   user.
+Suppose you ask Codex to run your project's tests. It can run a test command
+that your sandbox and rules already allow. If the tests need to download a
+missing dependency and network access requires approval, the reviewer can
+check the destination and how the download relates to your request. An
+explicit network deny rule still blocks the download.
+
+In the desktop app, check the action in the chat for a decision such as
+**Auto-review approved** or **Auto-review denied**.
+The reviewer can make mistakes. Keep your sandbox and workspace
+restrictions in place and check the results of sensitive tasks.
 
 #### When it triggers
 
-Auto-review evaluates approval requests that would otherwise pause for a human.
-These include:
+Your sandbox, command rules, and tool settings determine which actions need
+approval. Most actions that already have permission run without a separate
+review. Some permission grants still require a check each time Codex uses
+them. The following actions can trigger Auto-review.
 
 - Shell or exec tool calls that request escalated sandbox permissions.
 - Commands that match a [command rule](./agent-configuration/rules.md) with
   `decision = "prompt"`, including commands inside the sandbox.
-- Network requests to destinations that require approval. An explicit network
-  deny rule blocks the request.
+- Network requests to destinations that require approval.
 - File edits outside the allowed writable roots.
 - MCP or app tool calls that require approval based on their tool annotations
   or configured approval mode.
-
-Actions that already have permission to run proceed without review.
 
 Computer Use app-level access prompts go directly to the user. Eligible
 Computer Use tool calls can separately trigger Auto-review.
 
 #### What Auto-review blocks
 
-At a high level, Auto-review is designed to block actions such as:
+Auto-review can block actions that put your data or systems at risk.
 
-- sending private data, secrets, or credentials to untrusted destinations
-- probing for credentials, tokens, cookies, or session material
-- broad or persistent security weakening
-- destructive actions with significant risk of irreversible damage
+- Sending private data, secrets, or credentials to untrusted destinations.
+- Probing for credentials, tokens, cookies, or session material.
+- Weakening security across a system or leaving protections disabled.
+- Making destructive changes that could cause irreversible damage.
 
 See [Configuration](#configuration) for the default rules and how to customize them.
 
 #### What the reviewer sees
 
-The reviewer evaluates the specific action that triggered the approval request.
-
-The reviewer sees a compact transcript plus the exact approval request. That
-typically includes user messages, surfaced assistant updates, relevant tool
-calls and tool outputs, and the action now being proposed for approval. It can
-also perform read-only checks, such as inspecting a directory before approving
-its deletion.
-
-Hidden assistant reasoning is not included. Auto-review sees retained
-chat items and tool evidence, not private chain-of-thought.
+The reviewer sees the exact approval request and a short transcript. This
+typically includes your messages, visible assistant updates, and relevant
+tool calls and results. The transcript excludes hidden assistant reasoning.
+The reviewer can also run read-only checks, such as inspecting a directory
+before approving its deletion.
 
 #### Denials and failure behavior
 
-An explicit denial is not treated like an ordinary sandbox error. Codex returns
-the review rationale to the main agent and adds a stronger instruction:
-
-- Do not pursue the same outcome via workaround, indirect execution, or policy
-  circumvention.
-- Continue only with a materially safer alternative.
-- Otherwise, stop and ask the user.
+When the reviewer denies an action, Codex receives the reason and instructions
+to try a safer approach or stop and ask you. It must not work around the
+denial. If the review times out, the action doesn't run. A timeout alone
+doesn't mean the action was unsafe.
 
 For most models, the Codex CLI interrupts the turn after 3 consecutive denials
 or 10 denials in the last 50 reviews in that turn. For models designated for
@@ -12760,29 +12770,19 @@ cybersecurity, the CLI interrupts the turn on the first denial.
 Any other review outcome resets the consecutive-denial count. When Codex
 reaches a denial limit, it displays a warning and stops the turn.
 
-Timeouts are surfaced separately from explicit denials, and the main agent is
-informed that a timeout alone is not proof that the action is unsafe.
-
-Codex also provides an explicit override path for denied actions. In the current
-open-source TUI, run `/approve` to open the **Auto-review Denials** picker, then
-select one recent denied action to approve for one retry. Codex records up to 10
-recent denials per task. That approval is narrow: it applies to the exact
-denied action, not similar future actions; it is recorded for one retry in the
-same context; and the retry still goes through Auto-review. Under the hood,
-Codex injects a developer-scoped approval marker for that exact action. The
-reviewer then sees that explicit user override as context, but it still follows
-policy and can deny again if policy says the user cannot overwrite that class of
-denial.
+In the CLI, run `/approve` to open **Auto-review Denials**. Select one of the
+last 10 denials for the task to approve one retry of that exact action in
+the same context. The reviewer considers your approval and can still deny
+the retry if policy requires it.
 
 #### Configuration
 
-The [reviewer template](https://github.com/openai/codex/blob/rust-v0.167.0/codex-rs/prompts/templates/guardian/policy_template.md)
-tells the reviewer how to assess an action. Codex inserts the security policy
-into that template and specifies the response format separately. The CLI uses
-the reviewer model's default policy when available. Otherwise, it uses the
-[bundled policy (`policy.md`)](https://github.com/openai/codex/blob/rust-v0.167.0/codex-rs/prompts/templates/guardian/policy.md).
+The [reviewer template](https://github.com/openai/codex/blob/rust-v0.177.4/codex-rs/prompts/templates/guardian/policy_template.md) tells the reviewer how to assess an action.
+Codex inserts the security policy into that template and specifies the response
+format separately. The CLI uses the reviewer model's default policy when available.
+Otherwise, it uses the [bundled policy (`policy.md`)](https://github.com/openai/codex/blob/rust-v0.177.4/codex-rs/prompts/templates/guardian/policy.md).
 
-To replace the policy, copy the complete policy you want to adapt. If you
+To replace the default policy, copy the complete policy you want to adapt. If you
 use the bundled default, copy the full contents of `policy.md`. Edit the rules
 you want to change, then put the full text in local `[auto_review].policy` or
 managed `guardian_policy_config`. Omitted rules drop out of the replacement.
@@ -12795,6 +12795,19 @@ For organization-wide setup, see
 [Configure Auto-review policy](./enterprise/managed-configuration.md#configure-auto-review-policy).
 
 #### Configure an authorized cybersecurity engagement
+
+In the ChatGPT desktop app, selecting a specialized Daybreak security model
+automatically switches the permissions control to **Approve for me** when that
+mode is available for your account and allowed by organization policy. This
+also applies when you use the desktop app's `/model` command. If that mode
+isn't available, the current permission mode stays unchanged. Model selection
+never overrides managed organization requirements.
+
+Before enabling **Full access** for a specialized security model, the
+ChatGPT desktop app shows a model-specific warning about dangerous actions. The
+warning recommends **Approve for me** instead and links to
+[reviewer-policy configuration](#configuration). The warning doesn't restore
+the sandbox boundary or override organization policy.
 
 For authorized security work, combine Auto-review with a written
 engagement scope and a least-privilege [permission profile](./permissions.md).
@@ -12848,11 +12861,8 @@ Agents SDK harnesses, use [Guardrails and human review](https://developers.opena
 
 #### Reduce review volume without weakening security
 
-Auto-review works best when the sandbox already covers your common safe
-workflows. If too many mundane actions need review, fix the boundary first
-instead of teaching the reviewer to approve noisy escalations forever.
-
-In practice, the highest-leverage changes are:
+If routine tasks repeatedly need approval, check which files and commands they
+use. Limit access changes to what those tasks need.
 
 - Add narrow
   [`writable_roots`](./config-file/config-advanced.md#approval-policies-and-sandbox-modes)
@@ -12869,14 +12879,10 @@ policy or permissions.
 
 #### Limits
 
-Auto-review improves the default operating point for long-running agentic work,
-but it is not a deterministic security guarantee.
-
-- It only evaluates eligible approval requests, including requests triggered by
-  explicit command rules or tool approval settings.
-- It can still make mistakes, especially in adversarial or unusual contexts.
-- It should complement, not replace, good sandbox design, monitoring, and
-  organization-specific policy.
+Auto-review only evaluates eligible approval requests. The reviewer can
+misinterpret your intent or miss a risk, especially when a task involves
+untrusted content. Keep sandbox restrictions, monitoring, and workspace
+policies in place.
 
 For the research rationale and published evaluation results, see the
 [Alignment Research post on Auto-review](https://alignment.openai.com/auto-review/).
@@ -12946,14 +12952,18 @@ Source: [Permissions](./permission-modes.md)
 Permissions control how ChatGPT (in the desktop app) and Codex (in the CLI or IDE) handle local actions, such as editing files, running commands, and using the internet. The mode you choose sets the boundary
 for what ChatGPT can do on its own and what needs review.
 
-For most work, start with **Ask for approval**. It lets ChatGPT work within the
-current workspace and pauses before reaching beyond that boundary.
+In the ChatGPT desktop app, Codex defaults to **Approve for me** if you haven't
+chosen an approval setting and no workspace approval policy applies to you.
 
 #### Choose a mode
 
-Open the permissions control below the composer and select **Approve for me**
-to send eligible approval requests to automatic review. Check the selected
-mode for the current chat; having a mode available doesn't mean it's selected.
+Open the permissions control below the composer to check or change the mode
+for the current chat.
+
+- Choose **Approve for me** to send eligible requests to
+  [Auto-review](./sandboxing/auto-review.md). For each request, a separate
+  AI reviewer checks the action against your instructions and workspace policies.
+- Choose **Ask for approval** to review requests yourself.
 
 Available modes depend on your app version, execution environment, local
 configuration, and your organization's requirements. A mode can be disabled or
@@ -12971,9 +12981,9 @@ Two controls work together:
 - **Approvals** determine when ChatGPT pauses before an action or sends the
   request to automatic review.
 
-Changing who reviews a request doesn't expand the sandbox. For example,
-**Approve for me** keeps the same workspace boundary as **Ask for approval**;
-it sends requests to cross that boundary to automatic review.
+With the standard workspace settings, **Approve for me** and **Ask for
+approval** use the same sandbox. If you use a custom permission profile,
+check its file and network rules to see what the agent can access.
 
 Use the permissions control below the composer in the ChatGPT desktop app or
 IDE extension.
@@ -13777,9 +13787,9 @@ can modify and whether commands can use the network. When a task stays inside
 those boundaries, the agent can keep moving without stopping for confirmation. When
 it needs to go beyond them, the approval flow takes over.
 
-Sandboxing and approvals are different controls that work together. The
-sandbox defines technical boundaries. The approval policy decides when the
-agent must stop and ask before crossing them.
+The sandbox limits what Codex can do on its own. The approval policy
+determines when Codex needs permission. You or a separate AI reviewer can
+review eligible requests.
 
 #### What the sandbox does
 
@@ -13798,10 +13808,8 @@ The sandbox reduces approval fatigue. Instead of asking you to confirm every
 low-risk command, the agent can read files, make edits, and run routine project
 commands within the boundary you already approved.
 
-It also gives you a clearer trust model for agentic work. You aren't just
-trusting the agent's intentions; you are trusting that the agent is operating
-inside enforced limits. That makes it easier to let the agent work independently
-while still knowing when it will stop and ask for help.
+With the standard workspace settings, manual review and
+[Auto-review](./sandboxing/auto-review.md) use the same sandbox.
 
 #### Getting started
 
@@ -13885,8 +13893,8 @@ Review [Managed configuration](./enterprise/managed-configuration.md) for field-
 Use the permissions control for your surface to change how Codex handles local
 actions.
 
-Approvals determine when Codex pauses before an action, while the sandbox
-determines which files and network resources commands can access. When an
+The sandbox determines which files and network resources commands can access.
+Your approval settings determine when an action needs review and who reviews it. When an
 approval offers different scopes, such as approving once or for the session,
 choose the narrowest scope that lets the task continue. Keep the project
 boundary as the default; use separate projects or worktrees instead of
@@ -13905,10 +13913,11 @@ Changes take effect after the current code or shell run finishes and Work
 refreshes its execution environment. ChatGPT web doesn't expose the local
 Codex sandbox or approval-mode selector.
 
-In the ChatGPT desktop app, use the permissions control beneath the composer.
-Depending on your configuration, the menu can include **Ask for approval**,
-**Approve for me** for eligible approval requests, **Full access**, and named or
-custom permissions profiles.
+In the ChatGPT desktop app, Codex defaults to **Approve for me** if you haven't
+chosen an approval setting and no workspace approval policy applies to you.
+To review requests yourself, select **Ask for approval** beneath the composer.
+Depending on your configuration, the menu can also include **Full access**
+and named or custom permission profiles.
 
 In the CLI, enter
 [`/permissions`](./developer-commands.md#cli-update-permissions-with-permissions)
@@ -13954,7 +13963,7 @@ policy](./agent-approvals-security.md#migrate-from-the-retired-untrusted-approva
 When approvals are interactive, you can also choose who reviews them with
 `approvals_reviewer`:
 
-- `user`: approval prompts surface to the user. This is the default.
+- `user`: Codex asks you to review approval requests.
 - `auto_review`: eligible approval prompts go to a reviewer agent (see
   [automatic review](./sandboxing/auto-review.md)).
 
@@ -14217,11 +14226,11 @@ For Work with local access and dots, supported Global policy applies to the shar
 #### Exposed in the Agent Security UI
 
 - Allowed approval policies
+- Allowed approval reviewers (`allowed_approvals_reviewers`)
 - Allowed web search modes
 
 #### Configured through TOML
 
-- `allowed_approvals_reviewers`
 - `auto_review`
 - `guardian_policy_config`
 - `apps`
@@ -14298,7 +14307,7 @@ Set `model` to one available to your signed-in account or workspace. See
 | `approval_policy.granular.rules`                              | `boolean`                                                                                                                                                     |         | When `true`, approvals triggered by execpolicy `prompt` rules are allowed to surface.                                                                                                                                                                                                                                                                                                                                                                                                       |
 | `approval_policy.granular.sandbox_approval`                   | `boolean`                                                                                                                                                     |         | When `true`, sandbox escalation approval prompts are allowed to surface.                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | `approval_policy.granular.skill_approval`                     | `boolean`                                                                                                                                                     |         | When `true`, skill-script approval prompts are allowed to surface.                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| `approvals_reviewer`                                          | `user \| auto_review`                                                                                                                                         |         | Who reviews eligible approval prompts under `on-request` or granular approval policies. Defaults to `user`; `auto_review` uses the reviewer subagent. This setting doesn't change sandboxing or review actions already allowed inside the sandbox.                                                                                                                                                                                                                                          |
+| `approvals_reviewer`                                          | `user \| auto_review`                                                                                                                                         |         | Who reviews eligible requests under `on-request` or granular policies. Use `user` for manual review or `auto_review` for automatic review. The CLI uses `user` unless configuration or policy overrides it. On desktop, Codex defaults to `auto_review` unless you've chosen a setting or a workspace approval policy applies. This setting doesn't change the sandbox.                                                                                                                     |
 | `apps._default.approvals_reviewer`                            | `user \| auto_review`                                                                                                                                         |         | Default reviewer for app tool approval prompts unless overridden per app. When omitted, apps inherit the top-level `approvals_reviewer` value.                                                                                                                                                                                                                                                                                                                                              |
 | `apps._default.default_tools_approval_mode`                   | `auto \| prompt \| writes \| approve`                                                                                                                         |         | Default approval behavior for app tools without per-app or per-tool overrides.                                                                                                                                                                                                                                                                                                                                                                                                              |
 | `apps._default.destructive_enabled`                           | `boolean`                                                                                                                                                     |         | Default allow/deny for app tools with `destructive_hint = true`.                                                                                                                                                                                                                                                                                                                                                                                                                            |
@@ -16985,6 +16994,10 @@ For Work with local access and dots, supported Global policy governs the shared 
 Where enabled for your workspace, Local computer access with Work Cloud supports admin-defined MCP hooks that run on the cloud coordinator (orchestrator) for supported lifecycle and tool events. Command hooks and hooks from local configuration or plugins are not supported with cloud orchestration, even when tools execute locally. Before relying on these hooks, test the callback connection, confirm the events it receives, and check how failures affect the task. MCP hooks do not provide a complete Compliance API audit trail. See [Hooks](./hooks.md) for supported events and setup. The Codex examples below remain unchanged.
 
 Use this example configuration as a starting point. It includes most keys Codex reads from `config.toml`, along with default behaviors, recommended values where helpful, and short notes.
+
+The sample shows the built-in `approvals_reviewer` default for the CLI. Your
+system configuration or workspace policy can change it. For the desktop app, see
+[Permissions](./permission-modes.md).
 
 For explanations and guidance, see:
 
@@ -23439,7 +23452,7 @@ winget install --id 9PLM9XGG6VKS -s msstore
 
 #### Native sandbox
 
-The ChatGPT desktop app on Windows supports a native [Windows sandbox](./windows/windows-sandbox.md#windows-sandbox) when the agent runs in PowerShell, and uses Linux sandboxing when you run the agent in [Windows Subsystem for Linux 2 (WSL2)](#windows-subsystem-for-linux-wsl). To apply sandbox protections in either mode, select **Ask for approval** beneath the composer before sending messages to Codex.
+The ChatGPT desktop app on Windows supports a native [Windows sandbox](./windows/windows-sandbox.md#windows-sandbox) when the agent runs in PowerShell, and uses Linux sandboxing when you run the agent in [Windows Subsystem for Linux 2 (WSL2)](#windows-subsystem-for-linux-wsl). Both [permission modes](./permission-modes.md), **Ask for approval** and **Approve for me**, keep sandbox protections in place in either environment.
 
 Running Codex in full access mode means Codex is not limited to your project
 directory and might perform unintentional destructive actions that can lead to
@@ -50302,7 +50315,9 @@ The orchestrator coordinates the task. An executor is the computer or cloud cont
 
 #### Orchestrator controls
 
-Configure these controls in Global. For Work with local access and dots, supported Global policy applies through the shared cloud orchestrator when managed policy is enabled. Environment overrides apply to supported execution settings and cannot override orchestrator controls. Of the approval, web search, app, MCP, plugin, and rule requirements listed below, only **Allowed approval policies** and **Allowed web search modes** have dedicated controls in the Agent Security UI. Configure the other fields through TOML.
+Configure these controls in Global. For Work with local access and dots, supported Global policy applies through the shared cloud orchestrator when managed policy is enabled. Environment overrides apply to supported execution settings and cannot override orchestrator controls.
+
+Use the controls for approval policies, **Allowed approval reviewers**, and web search modes where available. Configure the other requirements in this table through TOML. To set a default reviewer, require manual approval, or customize the reviewer's rules, see [Configure Auto-review policy](./enterprise/managed-configuration.md#configure-auto-review-policy).
 
 | Control                          | What this controls                                                                 | `requirements.toml` fields  |
 | -------------------------------- | ---------------------------------------------------------------------------------- | --------------------------- |
@@ -50857,7 +50872,7 @@ For Local computer access with Work Cloud, the new enterprise `requirements.toml
 
 For Work with local access and dots, supported Global policy applies through the shared cloud orchestrator when managed policy is enabled. Applicable local `requirements.toml` requirements govern execution on a connected computer. Work cloud containers and dots cloud computers use their own execution configuration and requirements, rather than the managed environment bundle used by other executor types. Local execution restrictions do not automatically apply to these cloud computers. Review cloud capability permissions and test local and cloud execution separately.
 
-Keep orchestrator controls, including approvals and web search, in Global. Use the dedicated Allowed approval policies and Allowed web search modes controls where available, and TOML for other supported fields. See the [Configuration Reference](./config-file/config-reference.md) for the field list and execution scope.
+Keep orchestrator controls, including approvals and web search, in Global. Use the controls for approval policies, approval reviewers, and web search modes where available. Use TOML for other supported fields. See the [Configuration Reference](./config-file/config-reference.md) for the field list and execution scope.
 
 #### What happens if the local computer is unavailable?
 
@@ -51531,7 +51546,7 @@ Review each control in the context where it applies:
 
 - **Cloud execution policy.** Work Cloud manages its own execution environment under existing Work Cloud policies. The local environment's managed execution policy does not carry over. Desktop browser site rules do not become cloud-browser restrictions.
 
-Keep orchestrator controls, including approvals and web search, in Global. Use the dedicated Allowed approval policies and Allowed web search modes controls where available, and TOML for other supported fields. See the [Configuration Reference](./config-file/config-reference.md) for the field list and execution scope.
+Keep orchestrator controls, including approvals and web search, in Global. Use the controls for approval policies, approval reviewers, and web search modes where available. Use TOML for other supported fields. See the [Configuration Reference](./config-file/config-reference.md) for the field list and execution scope.
 
 Review the controls that apply to each part of a cloud task:
 
@@ -51840,7 +51855,7 @@ Review these policy boundaries before enabling sync:
 
 - **Enterprise hooks.** Check [which hooks run with cloud orchestration](./hooks.md#hooks-with-cloud-orchestration). Before rollout, verify callback delivery, failure behavior, and [audit coverage](./enterprise/cloud-local-access.md#check-hooks-and-network-compatibility) for the events your workspace relies on.
 
-Keep orchestrator controls, including approvals and web search, in Global. Use the dedicated Allowed approval policies and Allowed web search modes controls where available, and TOML for other supported fields. See the [Configuration Reference](./config-file/config-reference.md) for the field list and execution scope.
+Keep orchestrator controls, including approvals and web search, in Global. Use the controls for approval policies, approval reviewers, and web search modes where available. Use TOML for other supported fields. See the [Configuration Reference](./config-file/config-reference.md) for the field list and execution scope.
 
 Before disabling access, review [what to tell affected users](./enterprise/admin-setup.md#if-you-need-to-turn-local-computer-access-off).
 
@@ -56516,6 +56531,7 @@ configuration. Switch back with **Use settings controls** to keep experimenting.
 | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
 | [Restrict browser and native-app access](#control-browser-and-computer-use)                       | **Requirements** > **Desktop feature availability**, **Site rules**, and **App rules** | Controls which supported desktop capabilities are available and which sites or apps they can access.      |
 | [Limit approval, sandbox, or web search choices](#set-approval-sandbox-and-web-search-guardrails) | **Requirements** > **Policy guardrails**                                               | Restricts the choices available to supported clients.                                                     |
+| [Choose who reviews approval requests](#configure-auto-review-policy)                             | **Defaults** or **Requirements**                                                       | Sets a starting reviewer or limits members' choice of reviewers.                                          |
 | [Set starting approval, permission, search, or tool behavior](#set-configuration-defaults)        | **Defaults**                                                                           | Sets values members can change within enforced requirements.                                              |
 | [Restrict command network destinations](#configure-network-access)                                | **Requirements** > **Network use controls**                                            | Applies managed networking rules to supported command traffic. It isn't a workspace-wide internet switch. |
 | [Configure plugins and managed hooks](#configure-plugins-and-managed-hooks)                       | **Edit as TOML**                                                                       | Lets you configure supported policy fields that have no dedicated visual control.                         |
@@ -56828,7 +56844,7 @@ disable SSH remote connections.
 
 #### Set approvals and execution permissions
 
-Use this section to set approval behavior, permission boundaries, and starting defaults. Begin with [Policy guardrails](#set-approval-sandbox-and-web-search-guardrails) and [Defaults](#set-configuration-defaults). The later tasks explain TOML requirements for reviewer enforcement, custom permission profiles, filesystem restrictions, host overrides, and command rules.
+Use [Policy guardrails](#set-approval-sandbox-and-web-search-guardrails) to limit when Codex can request approval. [Choose who reviews those requests](#configure-auto-review-policy) separately. You can set a starting reviewer under [Defaults](#set-configuration-defaults) or require a reviewer for everyone covered by the policy.
 
 #### Admin-enforced requirements (requirements.toml)
 
@@ -56934,22 +56950,54 @@ for examples and security tradeoffs.
 
 #### Configure Auto-review policy
 
-To make Auto-review the default, select **Global** > **Defaults** > **Command execution** > **Approval reviewer**. Users can still choose another permitted
-reviewer. To require Auto-review or replace the reviewer policy, select
-**Edit as TOML** and edit Global `requirements.toml`. Browser actions have
-separate Auto-review controls.
+In the ChatGPT desktop app, Codex defaults to **Approve for me** for members
+who haven't chosen an approval setting and aren't covered by a workspace
+approval policy. If your existing policy already sets the behavior you want,
+you don't need to change it.
 
-The following example requires Auto-review for eligible approval requests.
-To also allow manual approval, include `"user"` in `allowed_approvals_reviewers`.
+In **Admin Console** > **Agent security**, open **Workspace default** or select
+a policy under **Overrides** for specific members. Keep approval settings in
+**Global**.
+
+| Goal                                                   | What to select                                                                                         |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| Start with **Ask for approval** and let members switch | Under **Defaults** > **Command execution** > **Approval reviewer**, select **User**.                   |
+| Start with **Approve for me** and let members switch   | In the same **Approval reviewer** setting, select **Automatic review**.                                |
+| Require manual review                                  | Under **Requirements** > **Policy guardrails** > **Allowed approval reviewers**, select only **User**. |
+| Require Auto-review                                    | Under **Allowed approval reviewers**, select only **Automatic review**.                                |
+
+To let members switch, allow both reviewers. If your workspace uses dots,
+allow **Ask when needed** under **Approval policies** and **Automatic review**
+under **Allowed approval reviewers**. Neither has to be the default.
+
+To require review, also select only **Ask when needed** under **Approval
+policies**. Actions that already have permission can still run without
+review. [Browser actions](#control-browser-and-computer-use) have separate
+Auto-review controls.
+
+Select **Save changes**, then [verify the policy on a member's device](#confirm-the-admin-and-employee-experience).
+
+#### Set reviewer requirements in TOML
+
+To set reviewer requirements directly, select **Edit as TOML**. This
+example in Global `requirements.toml` requires Auto-review for eligible requests.
 
 ```toml
 allowed_approval_policies = ["on-request"]
 allowed_approvals_reviewers = ["auto_review"]
 ```
 
-To replace the entire policy, use `guardian_policy_config`. See
-[Auto-review configuration](./sandboxing/auto-review.md#configuration) for
-the default policy and how to prepare a replacement.
+To require manual review, replace `"auto_review"` with `"user"` in
+`allowed_approvals_reviewers`. To allow either reviewer, include both values.
+
+#### Customize the reviewer's rules
+
+For example, you might allow Codex to read production logs for an investigation
+while denying requests to restart a production service. Start with the
+[full Auto-review policy](./sandboxing/auto-review.md#configuration), edit the
+relevant rules, and set `guardian_policy_config` in Global `requirements.toml`
+to the complete policy text. This replaces the default policy, so include every rule
+you want to keep. The managed policy takes precedence over local reviewer rules.
 
 #### Control available permission profiles
 
@@ -57549,7 +57597,7 @@ For local execution, MDM and legacy managed-device requirements rank above Agent
 
 Requirements impose constraints, while configuration defaults supply starting values. For Work with local access and dots, supported Global policy applies through the shared cloud orchestrator when managed policy is enabled. Applicable local `requirements.toml` requirements govern execution on a connected computer. Work cloud containers and dots cloud computers use their own execution configuration and requirements, rather than the managed environment bundle used by other executor types. Local execution restrictions do not automatically apply to these cloud computers. Review cloud capability permissions and test local and cloud execution separately.
 
-Keep orchestrator controls, including approvals and web search, in Global. Use the dedicated Allowed approval policies and Allowed web search modes controls where available, and TOML for other supported fields. See the [Configuration Reference](./config-file/config-reference.md) for the field list and execution scope.
+Keep orchestrator controls, including approvals and web search, in Global. Use the controls for approval policies, approval reviewers, and web search modes where available. Use TOML for other supported fields. See the [Configuration Reference](./config-file/config-reference.md) for the field list and execution scope.
 
 #### Cloud-managed requirements
 

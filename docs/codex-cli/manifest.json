@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "0.178.0",
-  "last_updated": "2026-12-16T04:05:59Z",
+  "last_updated": "2026-12-16T23:39:22Z",
   "files": {
     "CLA": {
       "slug": "CLA",
@@ -30,8 +30,8 @@
       "source_url": "https://learn.chatgpt.com/docs/agent-approvals-security",
       "source_md_url": "https://learn.chatgpt.com/docs/agent-approvals-security.md",
       "source_id": "llms:agent-approvals-security",
-      "hash": "c4e7416172223bee9b29cf32af3a0eb680731b8b0fb30d48dc72210474031cde",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "039afe0de5a5e0f923cf16612da1254e1a69656cdf2c219dff2b1669f973e178",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "agent-configuration/agents-md": {
       "slug": "agent-configuration/agents-md",
@@ -250,8 +250,8 @@
       "source_url": "https://learn.chatgpt.com/docs/codex-manual",
       "source_md_url": "https://learn.chatgpt.com/docs/codex-manual.md",
       "source_id": "llms:codex-manual",
-      "hash": "937dc30418f370b70d0881be00bf26e757a2ae1239a3f4e0ba05b893d3221f7a",
-      "last_updated": "2026-12-16T04:05:59Z"
+      "hash": "ccba7c7def6bfbb83abc6bde4b87289eb24e77ea9be61b4e4d83f65e6c5d8938",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "codex-sdk": {
       "slug": "codex-sdk",
@@ -300,8 +300,8 @@
       "source_url": "https://github.com/openai/codex/blob/main/docs/config.md",
       "source_md_url": "https://raw.githubusercontent.com/openai/codex/main/docs/config.md",
       "source_id": "docs/config.md",
-      "hash": "f0f9c2c195d4701bcb1ba3a05853de95700e3baecdcafe72b2d41fd64410cb7a",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "71ac0b5ca61f9e0f3e0c2e95600f679db8b78b7d672b42a8de0044fc83b75d57",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "config-file/config-advanced": {
       "slug": "config-file/config-advanced",
@@ -330,8 +330,8 @@
       "source_url": "https://learn.chatgpt.com/docs/config-file/config-reference",
       "source_md_url": "https://learn.chatgpt.com/docs/config-file/config-reference.md",
       "source_id": "llms:config-file/config-reference",
-      "hash": "3d7a26ba3075b6d21967f6716223880607da387dd75e1bb206d3c2a1c6fdebfe",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "7476bb9274db0e0e59d4f6e5a772d665b8a666952af9184da861a9b3098ed107",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "config-file/config-sample": {
       "slug": "config-file/config-sample",
@@ -340,8 +340,8 @@
       "source_url": "https://learn.chatgpt.com/docs/config-file/config-sample",
       "source_md_url": "https://learn.chatgpt.com/docs/config-file/config-sample.md",
       "source_id": "llms:config-file/config-sample",
-      "hash": "0ccdedd8b07e7ac22ed6483bee3d6577ccd49d69cffdec0d34c306cbaf1a4358",
-      "last_updated": "2026-11-24T19:47:25Z"
+      "hash": "774ac993c9ea77aa1d1b86bc2920aba584f9cd2ef950971811fd281160030d6e",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "config-file/environment-variables": {
       "slug": "config-file/environment-variables",
@@ -470,8 +470,8 @@
       "source_url": "https://learn.chatgpt.com/docs/dots",
       "source_md_url": "https://learn.chatgpt.com/docs/dots.md",
       "source_id": "llms:dots",
-      "hash": "22c759e5704f0748dd5d8fb35edd154c8295d76dc364e30a83e94a344664f1dc",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "6d4e1c198a1899fb6135cdcda964f5aa2d4624549d081452fc49bfce20885085",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "dots/channels": {
       "slug": "dots/channels",
@@ -500,8 +500,8 @@
       "source_url": "https://learn.chatgpt.com/docs/dots/controls",
       "source_md_url": "https://learn.chatgpt.com/docs/dots/controls.md",
       "source_id": "llms:dots/controls",
-      "hash": "6afb47afcea4c944f20343f89ed4e335ead99085e583981b4668a4c941410723",
-      "last_updated": "2026-11-18T22:26:29Z"
+      "hash": "a9af0007f748e3e6e19ee84339cc383bd2783358318123db22e7160206711ca0",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "dots/getting-started": {
       "slug": "dots/getting-started",
@@ -510,8 +510,8 @@
       "source_url": "https://learn.chatgpt.com/docs/dots/getting-started",
       "source_md_url": "https://learn.chatgpt.com/docs/dots/getting-started.md",
       "source_id": "llms:dots/getting-started",
-      "hash": "de21c26c11a38557016bfef13e404a7b5bd5b5f9c3971d24cb516aecfaf1ef17",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "ea94af593cddd46dea2301c9b6a30c2e46e99d59e1e4161c770c49d53fd0f038",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "dots/tasks-and-memory": {
       "slug": "dots/tasks-and-memory",
@@ -520,8 +520,8 @@
       "source_url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory",
       "source_md_url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory.md",
       "source_id": "llms:dots/tasks-and-memory",
-      "hash": "e2400d83beb7394ce48d4f35ba93b98aa11d6dee2b9b2cb054da1d6b5f14577f",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "4984e27ba9b909b5eac34765c1e4600c9c7e13216b7988c5f10b86d1d8adb800",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "enterprise/access-tokens": {
       "slug": "enterprise/access-tokens",
@@ -560,8 +560,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/agent-security",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/agent-security.md",
       "source_id": "llms:enterprise/agent-security",
-      "hash": "f497d42b137fa51b5cb6881b42371434c0e7bb188a28a7bfb8b9b5d2270d410f",
-      "last_updated": "2026-11-06T18:35:30Z"
+      "hash": "77c5ae2cb0e7c402268ef4ba12c60bad985aae6c802100867708c7dc856f0243",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "enterprise/analytics-api": {
       "slug": "enterprise/analytics-api",
@@ -610,8 +610,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security.md",
       "source_id": "llms:enterprise/chatgpt-work-cloud-security",
-      "hash": "a80fb9f6554ec8fb3d31efa3ad401ac61dda15d330021308b770a3eeded5756e",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "bb86c07692a28fa548b5e2155163c4460cf432a27fd6b1d8c9098a9d315394cc",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "enterprise/chatgpt-work-local-security": {
       "slug": "enterprise/chatgpt-work-local-security",
@@ -630,8 +630,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview.md",
       "source_id": "llms:enterprise/chatgpt-work-overview",
-      "hash": "64039ad5cf9d6c963a1dd6f46e98205cf5046cebe3a66036e26929a68d40dedd",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "dd7d433ec711ffe755f2b98e0c1e5d5bfca4ba083602638f61d373e4e5699314",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "enterprise/chatgpt-work-usage-and-cost": {
       "slug": "enterprise/chatgpt-work-usage-and-cost",
@@ -810,8 +810,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/managed-configuration",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/managed-configuration.md",
       "source_id": "llms:enterprise/managed-configuration",
-      "hash": "d40065c847b4f5e0c756f2a0c4738eec35b7e18085ebb8406a529799a4e06ec0",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "332176d66f00a9550010c492b1bc1cc3d1f7d8826aac1f3afba8f19b0174dc04",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "enterprise/plugin-management": {
       "slug": "enterprise/plugin-management",
@@ -970,8 +970,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/work-admin-faq",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/work-admin-faq.md",
       "source_id": "llms:enterprise/work-admin-faq",
-      "hash": "4de150baab0b4d4632aff37da8a1eb88dcb270f2b32ad7f79c1051be42da9c00",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "d4da9cb737b1adde96c7d6d0aa04f8f0e0751ddd840100b54a2d48783b885bba",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "enterprise/workspace-analytics": {
       "slug": "enterprise/workspace-analytics",
@@ -1070,8 +1070,8 @@
       "source_url": "https://github.com/openai/codex/blob/main/docs/example-config.md",
       "source_md_url": "https://raw.githubusercontent.com/openai/codex/main/docs/example-config.md",
       "source_id": "docs/example-config.md",
-      "hash": "51a34612145435e57fb0104f29be3f75cce056e3d8f05582024f2731a84a9ca3",
-      "last_updated": "2026-11-24T19:47:25Z"
+      "hash": "d6738ebb6584f40b23523011b363463e34658508bbcfaf13892772b4a5d499aa",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "execpolicy": {
       "slug": "execpolicy",
@@ -1250,8 +1250,8 @@
       "source_url": "https://github.com/openai/codex/blob/main/docs/install.md",
       "source_md_url": "https://raw.githubusercontent.com/openai/codex/main/docs/install.md",
       "source_id": "docs/install.md",
-      "hash": "1126ec733921878a40720e139ba7be88e325ecf9fa5b113de2cc636bc71a1f5a",
-      "last_updated": "2026-07-18T18:10:50Z"
+      "hash": "590a383e68f54831ec73cc6738c64ac0175c8f864757e9c616ea928c51f5fcac",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "integrated-terminal": {
       "slug": "integrated-terminal",
@@ -1390,8 +1390,8 @@
       "source_url": "https://learn.chatgpt.com/docs/permission-modes",
       "source_md_url": "https://learn.chatgpt.com/docs/permission-modes.md",
       "source_id": "llms:permission-modes",
-      "hash": "0f5165b5beb6c2c1f9fd883f5b2a6ac8e28f0ea772a68403affd872aab612ede",
-      "last_updated": "2026-10-07T22:42:28Z"
+      "hash": "99537005bb57f98d460e4b55d2d0b3c6d124298e8e3e4ad02c081bce3846bc67",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "permissions": {
       "slug": "permissions",
@@ -1520,8 +1520,8 @@
       "source_url": "https://learn.chatgpt.com/docs/sandboxing",
       "source_md_url": "https://learn.chatgpt.com/docs/sandboxing.md",
       "source_id": "llms:sandboxing",
-      "hash": "c7fe0d54d4b951362a55b0eb7cc4450fd0eee7b1ec40a1acd0a0512795c98196",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "cc861bb092aa28e9b6db085585486ea5047a6899e47efa7e5d78af852b0d2537",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "sandboxing/auto-review": {
       "slug": "sandboxing/auto-review",
@@ -1530,8 +1530,8 @@
       "source_url": "https://learn.chatgpt.com/docs/sandboxing/auto-review",
       "source_md_url": "https://learn.chatgpt.com/docs/sandboxing/auto-review.md",
       "source_id": "llms:sandboxing/auto-review",
-      "hash": "c607ffc6e0113a366573b8df1b6c3ab23b71598da4b3a77be10394941856e1d1",
-      "last_updated": "2026-11-11T03:15:44Z"
+      "hash": "a38a7bcb149ea57332a8d89ab3c7ba662fd1aa676dd82669e05b58287d6b357c",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "security": {
       "slug": "security",
@@ -2160,8 +2160,8 @@
       "source_url": "https://learn.chatgpt.com/docs/windows/windows-app",
       "source_md_url": "https://learn.chatgpt.com/docs/windows/windows-app.md",
       "source_id": "llms:windows/windows-app",
-      "hash": "5485bacae5967cc7fb5e505775d32c5aa174cacf98eae1b77d083aa67c5426ba",
-      "last_updated": "2026-09-11T00:28:16Z"
+      "hash": "3f08296ba6cf55cf6ddcc5cc483d934486fa21e869454c01e46d5ef50075de1a",
+      "last_updated": "2026-12-16T23:39:22Z"
     },
     "windows/windows-sandbox": {
       "slug": "windows/windows-sandbox",
@@ -2195,8 +2195,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-16T04:05:59Z",
-    "fetch_duration_seconds": 76.442,
+    "last_fetch_completed": "2026-12-16T23:39:22Z",
+    "fetch_duration_seconds": 77.015,
     "total_pages_discovered": 219,
     "pages_fetched_successfully": 219,
     "pages_failed": 0,
