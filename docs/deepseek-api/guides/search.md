@@ -77,7 +77,7 @@ Request fields:
 
 Field| Type| Required| Default| Description  
 ---|---|---|---|---  
-`query`| string| Yes| -| The search query must contain 1 to 128 Unicode characters, cannot be all whitespace, and supports the query operators listed below.  
+`query`| string| Yes| -| The search query must contain 1 to 10000 Unicode characters, cannot be all whitespace, and supports the query operators listed below.  
 `count`| integer| No| `10`| The number of results to return, between 1 and 50.  
 `ori_question`| string| No| -| The user's original question that triggered the search, between 1 and 128 characters, to improve query understanding, with `null` treated as not provided.  
 `localization`| string| No| `""`| An optional IP address used to localize search results.  

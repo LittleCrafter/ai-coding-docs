@@ -26,9 +26,9 @@ required
 
 **Minimum characters:** `1`
 
-**Maximum characters:** `128`
+**Maximum characters:** `10000`
 
-The search query. Supports operators such as `site:`, `-site:`, and quoted phrases. Must contain 1 to 128 Unicode characters and cannot be all whitespace.
+The search query. Supports operators such as `site:`, `-site:`, and quoted phrases. Must contain 1 to 10000 Unicode characters and cannot be all whitespace.
 
 **count** integer
 

@@ -13,17 +13,17 @@ Based on what’s visible in the app window, the model decides where to click, w
 
 ## Computer Use in DeepSeek Harness
 
-DeepSeek Harness (DSH) includes built-in support for Computer Use, which is disabled by default.
+DeepSeek Harness (DSH) includes built-in support for Computer Use.
 
-### Enable Computer Use
+### Set Up Computer Use
 
 **Windows**
 
-Open **Plugins** in the sidebar. Under **Built-in plugin settings** , turn on **Computer use**.
+Starting with DSH 0.3.0-rc.3, Computer Use is on by default. To turn it on or off, open **Plugins** in the sidebar and use the **Computer use** switch under **Built-in plugin settings**.
 
 **macOS**
 
-Open **Plugins** in the sidebar. Under **Built-in plugin settings** , turn on **Computer use**. On macOS, you also need to grant two additional system permissions: **Accessibility** and **Screen Recording**.
+Starting with DSH 0.3.0-rc.3, Computer Use is on by default. To turn it on or off, open **Plugins** in the sidebar and use the **Computer use** switch under **Built-in plugin settings**. On macOS, you also need to grant two additional system permissions: **Accessibility** and **Screen Recording**.
 
 Open the **Computer use** plugin page, click **Request permission** for both permissions, then allow the helper in System Settings (drag it into the list if it isn’t listed). Return to the page and check that both show **Allowed**.
 
@@ -75,7 +75,7 @@ If you already use DeepSeek Harness or other apps with built-in computer use, yo
 
 ### Grant System Permissions
 
-Follow Enable Computer Use in the DeepSeek Harness section above to grant system permissions. If you have already done so, you don’t need to repeat this step.
+Follow Set Up Computer Use in the DeepSeek Harness section above to grant system permissions. If you have already done so, you don’t need to repeat this step.
 
 ### Connect Your MCP Client
 

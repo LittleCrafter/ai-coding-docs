@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.7.1",
-  "last_updated": "2026-12-16T04:06:53Z",
+  "last_updated": "2026-12-16T16:25:03Z",
   "files": {
     "configuration/config-files": {
       "slug": "configuration/config-files",
@@ -10,8 +10,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/configuration/config-files.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/configuration/config-files.md",
       "source_id": "docs/en/configuration/config-files.md",
-      "hash": "47df85d7f96955593bf654decfb3c470a4fc3263754cf77189c86235be2eb7a5",
-      "last_updated": "2026-12-15T09:02:08Z"
+      "hash": "38d255284a3ca4f13bba064f2329012ec630a5c081fde975d610caebe0d9284f",
+      "last_updated": "2026-12-16T16:25:03Z"
     },
     "configuration/data-locations": {
       "slug": "configuration/data-locations",
@@ -30,8 +30,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/configuration/env-vars.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/configuration/env-vars.md",
       "source_id": "docs/en/configuration/env-vars.md",
-      "hash": "a866ae585d6081d7227b9a853eebca0833d28529a670f14ce38fa71013083035",
-      "last_updated": "2026-12-16T04:06:53Z"
+      "hash": "d48ef1e11801001ef026cb523716922aba69e658340e68f758f64c0538f791cb",
+      "last_updated": "2026-12-16T16:25:03Z"
     },
     "configuration/managed-policy": {
       "slug": "configuration/managed-policy",
@@ -50,8 +50,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/configuration/overrides.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/configuration/overrides.md",
       "source_id": "docs/en/configuration/overrides.md",
-      "hash": "38b1827ad4c88e53530b2d97f274dfacdebfc7a3c2b228c9ae17b185ad69f3f6",
-      "last_updated": "2026-12-01T05:18:22Z"
+      "hash": "f9ebb88453855d7b8bbb784815486f6c72349fb5772c2c3f9bacf367b7777436",
+      "last_updated": "2026-12-16T16:25:03Z"
     },
     "configuration/providers": {
       "slug": "configuration/providers",
@@ -170,8 +170,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/guides/interaction.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/guides/interaction.md",
       "source_id": "docs/en/guides/interaction.md",
-      "hash": "c86d321fc444efefcfc392b4aac3bec0f2e872d5e45880b69870f65259ea2fdf",
-      "last_updated": "2026-11-30T12:30:58Z"
+      "hash": "6a3cc5c47b14f0dc3b30dc20bdfba2ebf42b0abf3740a2786f4e764d43d4b70f",
+      "last_updated": "2026-12-16T16:25:03Z"
     },
     "guides/migration": {
       "slug": "guides/migration",
@@ -220,8 +220,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/guides/tower.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/guides/tower.md",
       "source_id": "docs/en/guides/tower.md",
-      "hash": "68fe6ee00752eade3ecf8b32b180d8de7cba011c020ab11ce9b289abc12f82ef",
-      "last_updated": "2026-11-30T12:30:58Z"
+      "hash": "b6fe8af546bdc5f18a1a01e5fde6d005b2e401ea530f5ee661f26d09663d9af6",
+      "last_updated": "2026-12-16T16:25:03Z"
     },
     "guides/use-cases": {
       "slug": "guides/use-cases",
@@ -280,8 +280,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/reference/kimi-acp.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/reference/kimi-acp.md",
       "source_id": "docs/en/reference/kimi-acp.md",
-      "hash": "fcc061c745fed1bd76318bd7992cc924ca01ad9286d35d03c2ad81f63c846f2d",
-      "last_updated": "2026-12-04T03:40:59Z"
+      "hash": "f46d9ec0af40eb9d1b9f18e29f5921592f8ca4d2ddf8fca6b3cee1942f7554b3",
+      "last_updated": "2026-12-16T16:25:03Z"
     },
     "reference/kimi-command": {
       "slug": "reference/kimi-command",
@@ -290,8 +290,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/reference/kimi-command.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/reference/kimi-command.md",
       "source_id": "docs/en/reference/kimi-command.md",
-      "hash": "026ee2f70bd7a45f27569109d49014b8c02e02a7ae85f95060613689a0597f35",
-      "last_updated": "2026-12-11T18:47:26Z"
+      "hash": "b9186eed38b4dcf29b262f464d4fd7a6c6e54f94f79c5e5f9ef58078ee6f6c83",
+      "last_updated": "2026-12-16T16:25:03Z"
     },
     "reference/slash-commands": {
       "slug": "reference/slash-commands",
@@ -300,8 +300,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/reference/slash-commands.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/reference/slash-commands.md",
       "source_id": "docs/en/reference/slash-commands.md",
-      "hash": "bf4f54a967d2e9cde2834c96c24c6092ca98c4410d071cf0d5d5d86ae760b718",
-      "last_updated": "2026-12-16T04:06:53Z"
+      "hash": "ca2efaa2370376e62319717ac0f1de496bad52dd89df339a300759e4dd501fe6",
+      "last_updated": "2026-12-16T16:25:03Z"
     },
     "reference/tools": {
       "slug": "reference/tools",
@@ -310,8 +310,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/reference/tools.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/reference/tools.md",
       "source_id": "docs/en/reference/tools.md",
-      "hash": "e963328ed9543b48b83429a65f3ff3e3ab88a88d8b05ec37686506e2a52941d0",
-      "last_updated": "2026-12-16T04:06:53Z"
+      "hash": "6f203ac2e52c82854692f835513e0366725405496e718808c246d2bc008d4396",
+      "last_updated": "2026-12-16T16:25:03Z"
     },
     "release-notes/changelog": {
       "slug": "release-notes/changelog",
@@ -325,8 +325,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-16T04:06:53Z",
-    "fetch_duration_seconds": 10.956,
+    "last_fetch_completed": "2026-12-16T16:25:03Z",
+    "fetch_duration_seconds": 11.037,
     "total_pages_discovered": 32,
     "pages_fetched_successfully": 32,
     "pages_failed": 0,

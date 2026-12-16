@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "—",
-  "last_updated": "2026-12-15T09:01:56Z",
+  "last_updated": "2026-12-16T16:24:50Z",
   "files": {
     "api/asr": {
       "slug": "api/asr",
@@ -140,8 +140,8 @@
       "source_url": "https://api-docs.deepseek.com/api/search",
       "source_md_url": "https://api-docs.deepseek.com/api/search",
       "source_id": "api/search",
-      "hash": "ca8da5c11f0ee79c12330d53d83473608050a6726f6ea9adfbdced010a355e36",
-      "last_updated": "2026-10-30T11:45:47Z"
+      "hash": "a5db00bc66707267e94b50bfadd7f86906c4315cdbe61cddc837f44da47fda00",
+      "last_updated": "2026-12-16T16:24:50Z"
     },
     "api/tts": {
       "slug": "api/tts",
@@ -200,8 +200,8 @@
       "source_url": "https://api-docs.deepseek.com/guides/computer_use",
       "source_md_url": "https://api-docs.deepseek.com/guides/computer_use",
       "source_id": "guides/computer_use",
-      "hash": "b85177a1ad46c9a4e21e8a2fad6f9ce071185a5fac999e6a81fa6afc014fc0cc",
-      "last_updated": "2026-12-15T09:01:56Z"
+      "hash": "400447271227e74f9e44e32075e7c5334682b604cd0430b86439032a2f694ed6",
+      "last_updated": "2026-12-16T16:24:50Z"
     },
     "guides/conversation_title": {
       "slug": "guides/conversation_title",
@@ -320,8 +320,8 @@
       "source_url": "https://api-docs.deepseek.com/guides/search",
       "source_md_url": "https://api-docs.deepseek.com/guides/search",
       "source_id": "guides/search",
-      "hash": "23aae8df9db397c2b5a4aec100a1d0ed673756d1e96f21966fc4dbe51fe2ff0a",
-      "last_updated": "2026-11-18T22:26:57Z"
+      "hash": "7ea0eac77d1ba451b6cf7926515e1ed1e9eb1efbebc8e1f07166f19246c4021f",
+      "last_updated": "2026-12-16T16:24:50Z"
     },
     "guides/thinking_mode": {
       "slug": "guides/thinking_mode",
@@ -725,8 +725,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-15T09:01:56Z",
-    "fetch_duration_seconds": 39.171,
+    "last_fetch_completed": "2026-12-16T16:24:50Z",
+    "fetch_duration_seconds": 48.073,
     "total_pages_discovered": 72,
     "pages_fetched_successfully": 72,
     "pages_failed": 0,
