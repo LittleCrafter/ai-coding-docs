@@ -42,9 +42,9 @@ The number of results to return, between 1 and 50. Defaults to 10.
 
 **Minimum characters:** `1`
 
-**Maximum characters:** `128`
+**Maximum characters:** `10000`
 
-The user's original question that triggered the search, between 1 and 128 characters. Providing it can improve query understanding. `null` is treated as not provided.
+The user's original question that triggered the search, between 1 and 10000 characters. Providing it can improve query understanding. `null` is treated as not provided.
 
 **localization** string
 

@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "—",
-  "last_updated": "2026-12-16T16:24:50Z",
+  "last_updated": "2026-12-17T12:01:18Z",
   "files": {
     "api/asr": {
       "slug": "api/asr",
@@ -140,8 +140,8 @@
       "source_url": "https://api-docs.deepseek.com/api/search",
       "source_md_url": "https://api-docs.deepseek.com/api/search",
       "source_id": "api/search",
-      "hash": "a5db00bc66707267e94b50bfadd7f86906c4315cdbe61cddc837f44da47fda00",
-      "last_updated": "2026-12-16T16:24:50Z"
+      "hash": "86a1cd44b5b8cdbe70317903c8a3f5f609e6b74062269a4b1ade107eaa6dd212",
+      "last_updated": "2026-12-17T12:01:18Z"
     },
     "api/tts": {
       "slug": "api/tts",
@@ -320,8 +320,8 @@
       "source_url": "https://api-docs.deepseek.com/guides/search",
       "source_md_url": "https://api-docs.deepseek.com/guides/search",
       "source_id": "guides/search",
-      "hash": "7ea0eac77d1ba451b6cf7926515e1ed1e9eb1efbebc8e1f07166f19246c4021f",
-      "last_updated": "2026-12-16T16:24:50Z"
+      "hash": "02249e6c32fff10b0caf3f6c97493c4eccd640812193224a8d157590d2524b79",
+      "last_updated": "2026-12-17T12:01:18Z"
     },
     "guides/thinking_mode": {
       "slug": "guides/thinking_mode",
@@ -725,8 +725,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-16T16:24:50Z",
-    "fetch_duration_seconds": 48.073,
+    "last_fetch_completed": "2026-12-17T12:01:18Z",
+    "fetch_duration_seconds": 25.489,
     "total_pages_discovered": 72,
     "pages_fetched_successfully": 72,
     "pages_failed": 0,
