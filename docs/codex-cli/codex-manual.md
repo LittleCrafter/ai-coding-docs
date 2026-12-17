@@ -62569,9 +62569,9 @@ model_provider = "amazon-bedrock-runtime"
 web_search = "disabled"
 ```
 
-Hosted web search isn't available on Bedrock Runtime. If you need it, use
-[Bedrock Mantle](#use-mantle-for-hosted-web-search). The `amazon-bedrock`
-provider selects Mantle; `amazon-bedrock-runtime` selects Runtime.
+For hosted web search in Codex, use [Bedrock
+Mantle](#use-mantle-for-hosted-web-search) (`amazon-bedrock`). The Codex
+Runtime provider (`amazon-bedrock-runtime`) doesn't support hosted web search.
 
 #### Configure AWS credentials
 
@@ -62788,8 +62788,7 @@ For approved Daybreak Red access to GPT-5.6 Cyber, replace the model ID with
 This configuration supports local ChatGPT and Codex workflows. Hosted
 ChatGPT on the web, Codex cloud, and features that depend on OpenAI-hosted
 cloud services or cloud-managed discovery aren't currently
-available. Hosted web search is unavailable on Runtime; use
-[Mantle](#use-mantle-for-hosted-web-search) if you need it.
+available. For hosted web search in Codex, [use Mantle](#use-mantle-for-hosted-web-search).
 
 Codex Security CLI uses its own provider configuration. Follow its
 [Amazon Bedrock setup](./security/cli/reference.md) rather than the native
@@ -62811,7 +62810,9 @@ inference only.
 
 #### Use Mantle for hosted web search
 
-For the Bedrock Mantle endpoint:
+The [Bedrock Runtime API](https://docs.aws.amazon.com/bedrock/latest/userguide/web-search.html) supports web search with US and Global cross-Region inference profiles in select AWS Regions. Codex uses Mantle for hosted web search.
+
+In `~/.codex/config.toml`, set:
 
 ```toml
 model_provider = "amazon-bedrock"
