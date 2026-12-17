@@ -290,6 +290,7 @@ Set `model` to one available to your signed-in account or workspace. See
 | `model_providers.<id>.requires_openai_auth` | `boolean` | The provider uses OpenAI authentication (defaults to false). |
 | `model_providers.<id>.gateway_oauth.device_authorization_url` | `string` | Optional device authorization endpoint for signing in to the gateway over SSH or from a terminal without a browser. |
 | `model_providers.<id>.gateway_oauth.credential_export` | `table` | Use a command as the gateway credential source. Set `command` to an executable that prints one access token. Optional fields are `args` and `timeout_ms` (default `30000`). Omit the OAuth client ID and endpoint settings when using this table. |
+| `model_providers.<id>.gateway_oauth.openai_delivery` | `table` | Send the provider's selected credential in a custom header, preserving the authorization scheme. Set `kind` to `"header"` and `name` to an unused header name. Use this option with `requires_openai_auth = true` and the gateway token in `Authorization`. |
 | `model_providers.<id>.wire_api` | `responses` | Protocol used by the provider. `responses` is the only supported value, and it is the default when omitted. |
 | `model_providers.<id>.query_params` | `map<string,string>` | Extra query parameters appended to provider requests. |
 | `model_providers.<id>.http_headers` | `map<string,string>` | Static HTTP headers added to provider requests. |

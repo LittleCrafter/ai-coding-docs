@@ -3,8 +3,8 @@
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
 - **Pages mirrored:** 229
-- **Version:** 2.1.351
-- **Last updated:** 2026-12-17T17:30:35Z
+- **Version:** 2.1.352
+- **Last updated:** 2026-12-17T21:34:08Z
 - **Official docs:** https://code.claude.com/docs/en/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 

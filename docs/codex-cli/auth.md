@@ -399,7 +399,7 @@ ssh -L 1455:localhost:1455 user@remote
 
 When you define a [custom model provider](./config-file/config-advanced.md#custom-model-providers) in your configuration file, you can choose one of these authentication methods:
 
-- **OpenAI authentication**: Set `requires_openai_auth = true` to use OpenAI authentication. You can then sign in with ChatGPT or an API key. This is useful when you access OpenAI models through an LLM proxy server. When `requires_openai_auth = true`, Codex ignores `env_key`.
+- **OpenAI authentication**: Set `requires_openai_auth = true` to use OpenAI authentication. You can then sign in with ChatGPT or an API key. This is useful when you access OpenAI models through an LLM proxy server. Credentials from `env_key` or `experimental_bearer_token` take precedence over ChatGPT sign-in.
 - **Environment variable authentication**: Set `env_key = "<ENV_VARIABLE_NAME>"` to use a provider-specific API key from the local environment variable named `<ENV_VARIABLE_NAME>`.
 - **Native gateway OAuth**: Configure `[model_providers.<id>.gateway_oauth]` for browser sign-in through your organization's identity provider. It works with or without ChatGPT sign-in. See [Native gateway OAuth](./enterprise/connect-to-a-gateway.md#use-native-gateway-oauth) for the gateway requirements and configuration.
 - **Command-backed authentication**: Configure `[model_providers.<id>.auth]` to obtain a token from an installed [credential helper](./config-file/config-advanced.md#custom-model-providers).
