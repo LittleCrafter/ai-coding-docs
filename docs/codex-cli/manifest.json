@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "0.178.0",
-  "last_updated": "2026-12-17T03:37:54Z",
+  "last_updated": "2026-12-17T17:31:52Z",
   "files": {
     "CLA": {
       "slug": "CLA",
@@ -250,8 +250,8 @@
       "source_url": "https://learn.chatgpt.com/docs/codex-manual",
       "source_md_url": "https://learn.chatgpt.com/docs/codex-manual.md",
       "source_id": "llms:codex-manual",
-      "hash": "3362e4ba9f736d7e4aeff5901ec6fdc9058133b670be67925108069633a72f74",
-      "last_updated": "2026-12-17T03:37:54Z"
+      "hash": "9af51bd463526b0055405b73503d4a29e4228d8eb78580f6d647cee23345274d",
+      "last_updated": "2026-12-17T17:31:52Z"
     },
     "codex-sdk": {
       "slug": "codex-sdk",
@@ -580,8 +580,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors.md",
       "source_id": "llms:enterprise/apps-and-connectors",
-      "hash": "bbbc2776cec47ae0b3c3db93063223715c7ba92aee970a2f40209839201c90fd",
-      "last_updated": "2026-12-11T02:06:57Z"
+      "hash": "f58c29ba95151ec34f2d675755a3a398580484cc2fbfc69a0dbe863cb8616410",
+      "last_updated": "2026-12-17T17:31:52Z"
     },
     "enterprise/chatgpt-slack-and-teams": {
       "slug": "enterprise/chatgpt-slack-and-teams",
@@ -2195,8 +2195,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-17T03:37:54Z",
-    "fetch_duration_seconds": 76.437,
+    "last_fetch_completed": "2026-12-17T17:31:52Z",
+    "fetch_duration_seconds": 76.43,
     "total_pages_discovered": 219,
     "pages_fetched_successfully": 219,
     "pages_failed": 0,
