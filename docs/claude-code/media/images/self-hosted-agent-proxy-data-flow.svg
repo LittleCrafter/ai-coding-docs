@@ -1,0 +1,106 @@
+<svg viewBox="0 0 760 864" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#757575"/></marker></defs>
+<rect x="0" y="0" width="760" height="864" fill="#F9F9F7" rx="6"/>
+<rect x="16" y="24" width="208" height="816" fill="#FAFAFA" stroke="#757575" stroke-width="1" rx="6"/>
+<text x="32" y="46" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#757575">Your network</text>
+<rect x="30" y="58" width="180" height="72" fill="#E8E8E4" rx="6"/>
+<text x="120" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1E1E1E">Runner</text>
+<rect x="44" y="86" width="152" height="34" fill="#D4E4D8" rx="4"/>
+<text x="120" y="107" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">Session</text>
+<rect x="30" y="172" width="180" height="652" fill="#E8E8E4" stroke="#D4A27F" stroke-width="1.5" rx="6"/>
+<text x="120" y="194" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">Agent Proxy</text>
+<text x="120" y="424" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">Holds</text>
+<text x="120" y="442" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">Agent Proxy key</text>
+<text x="120" y="460" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">Anthropic tokens</text>
+<text x="120" y="474" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">in memory</text>
+<rect x="38" y="204" width="164" height="188" fill="#FFFFFF" rx="4"/>
+<text x="120" y="221" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">Not sent to Anthropic</text>
+<text x="120" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">proxy's cloud identity</text>
+<text x="120" y="254" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">credentials</text>
+<text x="120" y="276" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">secrets file secrets and</text>
+<text x="120" y="290" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">Google Cloud ID tokens</text>
+<text x="120" y="304" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">the proxy creates,</text>
+<text x="120" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E1E1E">unless an entry allows</text>
+<text x="120" y="333" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E1E1E">an Anthropic host</text>
+<text x="120" y="355" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E1E1E">these can reach Anthropic</text>
+<text x="120" y="368" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E1E1E">if a response gives them</text>
+<text x="120" y="381" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E1E1E">to the session</text>
+<rect x="572" y="58" width="172" height="64" fill="#FFF8E1" rx="6"/>
+<text x="658" y="95" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">GitHub</text>
+<rect x="572" y="172" width="172" height="534" fill="#EDE8F4" rx="6"/>
+<text x="658" y="198" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">Anthropic</text>
+<text x="658" y="218" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#1E1E1E">api.anthropic.com</text>
+<text x="658" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">queue and transcript</text>
+<text x="658" y="262" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">request checks</text>
+<text x="658" y="280" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">GitHub relay</text>
+<text x="658" y="298" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">saved credentials</text>
+<rect x="572" y="730" width="172" height="64" fill="#FFF8E1" rx="6"/>
+<text x="658" y="752" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">Services and hosts</text>
+<text x="658" y="769" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">in your network</text>
+<text x="658" y="784" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">or outside it</text>
+<g stroke="#757575" stroke-width="1.5" fill="none">
+<line x1="120" y1="130" x2="120" y2="168" marker-end="url(#arrow)"/>
+<line x1="210" y1="198" x2="568" y2="198" marker-end="url(#arrow)"/>
+<line x1="572" y1="346" x2="214" y2="346" marker-end="url(#arrow)"/>
+<line x1="210" y1="398" x2="568" y2="398" marker-end="url(#arrow)"/>
+<line x1="210" y1="498" x2="568" y2="498" marker-end="url(#arrow)"/>
+<line x1="210" y1="566" x2="568" y2="566" marker-end="url(#arrow)"/>
+<line x1="210" y1="666" x2="568" y2="666" marker-end="url(#arrow)"/>
+<line x1="210" y1="762" x2="568" y2="762" marker-end="url(#arrow)"/>
+<line x1="649" y1="172" x2="649" y2="126" marker-end="url(#arrow)"/>
+<line x1="667" y1="122" x2="667" y2="168" marker-end="url(#arrow)"/>
+</g>
+<text x="128" y="154" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">A. Requests</text>
+<text x="640" y="151" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">G. Requests</text>
+<text x="676" y="151" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">responses</text>
+<text x="236" y="192" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">B. Checks</text>
+<circle cx="239" cy="210" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="214" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">details such as method, host, path</text>
+<circle cx="239" cy="226" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="230" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">by default, query string and header values,</text>
+<text x="247" y="246" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">cookies and API keys included</text>
+<circle cx="239" cy="258" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="262" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">not Authorization's value</text>
+<circle cx="239" cy="274" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="278" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">session's credential, or the Anthropic token</text>
+<text x="247" y="294" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">the proxy keeps for it</text>
+<circle cx="239" cy="306" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="310" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">no bodies today</text>
+<text x="236" y="340" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">C. Answers</text>
+<circle cx="239" cy="358" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="362" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">can carry saved secrets and tokens</text>
+<text x="236" y="392" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">D. API calls</text>
+<circle cx="239" cy="410" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="414" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">model calls, claude.ai connector calls, transcript</text>
+<circle cx="239" cy="426" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="430" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">decrypted, token redeemed on some API routes</text>
+<circle cx="239" cy="442" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="446" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">sessions whose tokens also work without the proxy:</text>
+<text x="247" y="462" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">can pass through undecrypted</text>
+<text x="236" y="492" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">E. Token redemption</text>
+<circle cx="239" cy="510" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="514" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">can carry unredacted path, without its query string</text>
+<circle cx="239" cy="526" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="530" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">at registration, the secret the runner starts with</text>
+<text x="236" y="560" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">F. The proxy's own calls</text>
+<circle cx="239" cy="578" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="582" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">tokens, with its key</text>
+<circle cx="239" cy="594" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="598" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">heartbeat</text>
+<circle cx="239" cy="610" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="614" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">CA certificate for the GitHub relay</text>
+<circle cx="239" cy="626" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="630" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">proxy download, by the proxy's Claude Code</text>
+<text x="236" y="660" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">G. Relayed GitHub traffic</text>
+<circle cx="239" cy="678" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="682" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">sent whole: headers, cookies, query string, body</text>
+<circle cx="239" cy="694" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="698" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">less the headers the proxy removes</text>
+<text x="236" y="756" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">H. Allowed requests</text>
+<circle cx="239" cy="774" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="778" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">today, bodies pass directly, except in relayed</text>
+<text x="247" y="794" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">GitHub traffic</text>
+<circle cx="239" cy="806" r="1.8" fill="#1E1E1E"/>
+<text x="247" y="810" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">to an Anthropic host: Anthropic or the provider</text>
+<text x="247" y="826" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">that serves the site gets the body</text>
+</svg>

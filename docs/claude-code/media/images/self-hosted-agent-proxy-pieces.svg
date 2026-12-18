@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#757575"/></marker></defs>
+<rect width="720" height="320" fill="#F9F9F7" rx="6"/>
+<rect x="24" y="24" width="420" height="272" fill="#FAFAFA" stroke="#757575" stroke-width="1" rx="6"/>
+<text x="40" y="46" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#757575">Your network</text>
+<rect x="44" y="60" width="170" height="48" fill="#E8E8E4" stroke="#757575" stroke-width="1" stroke-dasharray="4 4" rx="6"/>
+<text x="129" y="80" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1E1E1E">Orchestrator</text>
+<text x="129" y="97" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#757575">environment secret</text>
+<rect x="44" y="136" width="170" height="144" fill="#E8E8E4" rx="6"/>
+<text x="129" y="156" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1E1E1E">Runner</text>
+<rect x="58" y="170" width="142" height="48" fill="#D4E4D8" rx="4"/>
+<text x="129" y="190" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1E1E1E">Session</text>
+<text x="129" y="207" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E1E1E">Claude Code</text>
+<text x="129" y="248" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#757575">repository checkout</text>
+<rect x="274" y="136" width="150" height="82" fill="#E8E8E4" stroke="#D4A27F" stroke-width="1.5" rx="6"/>
+<text x="349" y="162" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1E1E1E">Agent Proxy</text>
+<text x="349" y="182" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#757575">Agent Proxy key</text>
+<text x="349" y="198" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#757575">secrets file</text>
+<rect x="496" y="32" width="200" height="140" fill="#EDE8F4" rx="6"/>
+<text x="596" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1E1E1E">Anthropic</text>
+<text x="596" y="74" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#1E1E1E">api.anthropic.com</text>
+<text x="596" y="98" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E1E1E">queue and transcript</text>
+<text x="596" y="116" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E1E1E">request checks</text>
+<text x="596" y="134" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E1E1E">GitHub relay</text>
+<text x="596" y="152" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E1E1E">saved credentials</text>
+<rect x="496" y="196" width="200" height="84" fill="#FFF8E1" rx="6"/>
+<text x="596" y="232" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1E1E1E">Services and hosts</text>
+<text x="596" y="250" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#1E1E1E">that sessions call</text>
+<g stroke="#757575" stroke-width="1.5" fill="none">
+<line x1="129" y1="108" x2="129" y2="132" marker-end="url(#arrow)"/>
+<line x1="214" y1="76" x2="492" y2="60" marker-end="url(#arrow)"/>
+<line x1="214" y1="156" x2="270" y2="156" marker-end="url(#arrow)"/>
+<line x1="200" y1="194" x2="270" y2="184" marker-end="url(#arrow)"/>
+<line x1="424" y1="160" x2="492" y2="140" marker-end="url(#arrow)"/>
+<line x1="424" y1="200" x2="492" y2="232" marker-end="url(#arrow)"/>
+</g>
+<text x="137" y="125" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#757575">starts</text>
+<text x="330" y="64" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#757575">polls</text>
+<text x="242" y="149" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#757575">polls</text>
+<text x="244" y="178" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#757575">requests</text>
+<text x="470" y="122" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#757575">checks,<tspan x="470" dy="13">API calls</tspan></text>
+<text x="470" y="204" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#757575">forwards</text>
+</svg>

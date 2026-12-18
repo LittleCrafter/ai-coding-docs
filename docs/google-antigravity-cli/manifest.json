@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.2.0",
-  "last_updated": "2026-12-18T02:49:03Z",
+  "last_updated": "2026-12-18T21:20:24Z",
   "files": {
     "cli/acp": {
       "slug": "cli/acp",
@@ -200,8 +200,8 @@
       "source_url": "https://antigravity.google/docs/cli/headless",
       "source_md_url": "https://antigravity.google/docs/cli/headless.md",
       "source_id": "cli/headless",
-      "hash": "ac8f9b84e1c36df6680fce9e1f491af9799668bc4f850bc77ceb418d9545e900",
-      "last_updated": "2026-12-16T04:03:06Z"
+      "hash": "5ed65c58690ca923a8fc9c85ea88eb932b36be5fbb4e788df7fd5ede157ab750",
+      "last_updated": "2026-12-18T21:20:24Z"
     },
     "cli/modes": {
       "slug": "cli/modes",
@@ -285,8 +285,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-18T02:49:03Z",
-    "fetch_duration_seconds": 9.516,
+    "last_fetch_completed": "2026-12-18T21:20:24Z",
+    "fetch_duration_seconds": 9.532,
     "total_pages_discovered": 28,
     "pages_fetched_successfully": 28,
     "pages_failed": 0,

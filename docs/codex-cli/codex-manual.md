@@ -261,7 +261,7 @@ Tools ChatGPT can use to understand, create, and take action.
 
 - [Computer use](./computer-use.md): Let ChatGPT interact with apps through the visual interface.
 
-- [Skydive](./features/skydive.md): Control your Mac by voice and steer ChatGPT as it works.
+- [Skydive](./features/skydive.md): Control your Mac or Windows PC by voice and steer ChatGPT as it works.
 
 - [ChatGPT Voice](./features/voice.md): Talk to ChatGPT or Codex in the desktop app.
 
@@ -972,6 +972,20 @@ Your dot can also email other people from its own address and read their replies
 To [set up email](./dots/channels.md#email-your-dot), open your dot’s profile and go to **Customize** > **Contact info**. Select **Set up** next to **Email**.
 
 Available on Pro and Business, and rolling out on Plus.
+
+#### Open your dot from the Mac menu bar
+
+[Message your dot from the menu bar](./dots/channels.md#use-your-dot-from-the-mac-menu-bar) without switching apps. For example, while you’re writing a proposal, ask your dot to check a deadline on your connected calendar. If you see the phone button, you can also start a call.
+
+On macOS 26 or later, open your primary dot’s profile in the ChatGPT desktop app and turn on **Show in menu bar** under **Customize** > **Menu bar**.
+
+#### Use your iPhone apps with your dot
+
+Ask your dot to look up a contact, turn off the lights, or set an alarm. You can also say, “Add ‘Call Jordan’ to Apple Reminders for tomorrow at 9 AM.”
+
+To [connect an app](./dots/computers-and-apps.md#connect-apps), open your dot’s profile in ChatGPT on your iPhone. Go to **Customize** > **Plugins** and search for **Contacts**, **Reminders**, **Apple Home**, or **Alarms**. Select **Install plugin** if prompted and review the permissions.
+
+Available on Plus and Pro. Alarms require iOS 26 or later.
 
 #### December 14, 2026
 
@@ -4018,6 +4032,8 @@ Your dot can work on several things in parallel, and you can keep talking to it 
 
 #### Sign in to a website
 
+You can [sign in with 1Password](./browser.md#web-sign-in-with-1password) in your dot’s cloud browser.
+
 When a website needs a login, your dot can send you a request with a private form. Enter your
 credentials there and complete any verification the website requires, such as
 a verification code. The form sends this information to the remote browser
@@ -4090,6 +4106,25 @@ to reconnect it before continuing.
 
 Adding a contact method doesn't grant access to your apps or computer. For
 example, messaging your dot in Slack doesn't connect your inbox.
+
+#### Use Contacts, Reminders, Apple Home, and Alarms on iPhone
+
+With ChatGPT Plus or Pro, you can ask your dot to look up a contact and remind you to call them tomorrow.
+
+1. On your iPhone, open your dot’s profile in ChatGPT and go to **Customize** > **Plugins**.
+2. Search the directory for the plugin you want. For Contacts and Reminders, choose Apple’s apps.
+3. Open the plugin and select **Install plugin** if prompted.
+
+Go back to your chat on the same iPhone and try a request below. If asked, choose what to allow.
+
+| Search for     | Try asking your dot                                          |
+| -------------- | ------------------------------------------------------------ |
+| **Contacts**   | “What’s Sam’s phone number?”                                 |
+| **Reminders**  | “Add ‘Call Jordan’ to Apple Reminders for tomorrow at 9 AM.” |
+| **Apple Home** | “Turn off the living room lights.”                           |
+| **Alarms**     | “Set an alarm for 7 AM tomorrow.”                            |
+
+Alarms require iOS 26 or later. You can manage them in the Alarms plugin settings. They won’t appear in the Clock app.
 
 ### Control your dot
 
@@ -4620,11 +4655,7 @@ and their signed-in browser sessions.
 
 #### Signing in to websites
 
-When a website needs a login, your dot can send you a sign-in request. Open the request to enter your credentials and any requested verification in a private form. Your credentials go to the browser outside the conversation. You can also select **Take over to sign in** to complete the steps on the website yourself, then select **Done** when you’ve finished.
-
-The cloud browser has its own sessions, separate from the browser on your computer. Once you sign in, your dot can use that session for later work until you sign out or the website requires another login. When available, **Save to Passwords** lets you optionally save the login. Using a saved login for a new sign-in requires your confirmation. See [website sign-in](./dots/computers-and-apps.md#sign-in-to-a-website).
-
-Some websites block cloud browsers or require extra verification. You can ask your dot to try a connected computer instead. This may create a separate task on that computer; it doesn’t transfer the cloud browser’s session.
+When your dot needs to sign in to a website, it sends you a request. You can [sign in with 1Password or enter your credentials securely](./browser.md#web-sign-in-to-a-website).
 
 #### Tasks and conversations
 
@@ -4762,6 +4793,10 @@ If email is available, forward a thread to your dot and ask, “Can you get roll
 2. Choose a handle or review the address your workspace assigns. Check the full address (`@dotmail.com` or a workspace subdomain such as `@acme.dotmail.com`) before you select **Connect email**. You can’t change it later.
 3. From the address you use for ChatGPT, send your dot a request or reply to its welcome email. Only you can give your dot tasks by email.
 
+On eligible ChatGPT Plus, Pro, and Business accounts, your dot can receive emails and replies from other people. This capability rolls out separately from address setup, so you may not have it yet. For example, ask your dot to get an updated quote from a vendor and summarize the reply. Your dot needs your permission to contact the vendor.
+
+On Enterprise, or before your dot can receive email from other people, only your messages reach it. Forward other people’s replies to your dot and tell it what to do.
+
 For a private reply, forward the thread to your dot alone. If you include a teammate in **To** or **Cc**, your dot may reply to both of you without asking first. Workspace settings can limit who your dot can email.
 
 #### Slack
@@ -4773,6 +4808,22 @@ By default, your dot responds to you in Slack. You can instruct it to engage wit
 Tell your dot where you want different updates. For example, keep routine progress in ChatGPT and ask it to bring decisions to you in Slack.
 
 For monitoring, specify which channels to check, what to watch for, and when to notify you. Ask your dot to confirm the recurring task. Adding it to a channel doesn't establish a monitoring schedule.
+
+#### Use your dot from the Mac menu bar
+
+On macOS 26 or later, you can message your primary dot without switching apps.
+
+1. In the ChatGPT desktop app, select your primary dot’s avatar, then choose **Customize** > **Menu bar**.
+2. Turn on **Show in menu bar**.
+3. In the menu bar, select the icon shaped like your dot and type a message. To call instead, select the phone button if it’s available.
+
+Closing the panel doesn’t end the call. Reopen it from the menu bar, then select **End call**.
+
+If the menu bar is full and you can’t see your dot’s icon, switch to another app and press Command+&nbsp;.&nbsp; to open the panel at the top center of your screen.
+
+If the shortcut doesn’t work, check **Open your dot** under **Settings** > **Keyboard shortcuts** > **Dots**. The shortcut for sharing a window with your dot is separate. Change it under **Settings** > **Appshots**.
+
+If your dot disappears from the menu bar after you open Mini, turn **Show in menu bar** back on in your dot’s settings.
 
 #### Reply and share on iOS
 
@@ -19232,7 +19283,7 @@ For example, ChatGPT can help you:
 
 You control which websites ChatGPT can access, and it is trained to ask for confirmation before consequential actions, such as completing a booking or payment. If ChatGPT is ever blocked for any reason, you can take over its computer and use it yourself on mobile and desktop.
 
-Website sign-in is available on web and mobile on Plus and Pro plans.
+Website sign-in is available on web and mobile on Plus, Pro, and Business plans.
 
 Availability depends on rollout. Website sign-in isn't available for Enterprise or Edu workspaces.
 
@@ -19245,6 +19296,16 @@ By default, ChatGPT asks before accessing a new website. You can choose to appro
 #### Sign in to a website
 
 When a website requires authentication, ChatGPT asks you to sign in. After you authenticate, it will continue working on the signed-in website. Your session will remain active for future tasks, so you do not need to sign in every time.
+
+#### Sign in with 1Password
+
+You can use 1Password to sign in to websites for ChatGPT or your dot without sharing your password with the model.
+
+1. In ChatGPT, go to **Settings** > **Passwords** and select **Connect** next to **1Password**. Follow the prompts to connect your account.
+2. When ChatGPT or your dot asks you to sign in, select **Fill with 1Password** or **Sign in with 1Password**.
+3. Check the website address in 1Password and approve the login. Complete any additional verification the website requires.
+
+1Password is available on ChatGPT Plus, Pro, and Business. You’ll need the latest 1Password app and a [supported individual or family account](https://support.1password.com/1password-dots/).
 
 #### Use the secure sign-in form
 
@@ -22285,7 +22346,7 @@ Source: [Skydive](./features/skydive.md)
 
 Skydive is a new interface for your computer that turns words into actions.
 Tell it what you want to do by speaking or typing, and watch it work across
-apps on your Mac in real time. Skydive can show text, add annotations, and
+apps in real time. Skydive can show text, add annotations, and
 draw directly on your screen.
 
 In voice mode, Skydive sees live video of your screen and hears audio from your
@@ -22294,8 +22355,8 @@ still talking.
 
 #### Access
 
-Skydive is available in the ChatGPT desktop app for Mac on macOS 26 or
-later.
+The ChatGPT desktop app supports Skydive on macOS 26 or later and on
+Windows 10 version 2004 (build 19041) or later, including Windows 11.
 
 - **ChatGPT Pro:** Default model speed is available on Pro 100, Pro 200, and
   Pro 500. Fastest is available only on Pro 500. At launch, Skydive is
@@ -22306,15 +22367,31 @@ later.
 
 #### Get started
 
-To try Skydive, update your [ChatGPT desktop app](./app.md) for Mac to the latest version.
+Update your [ChatGPT desktop app](./app.md) to the latest version. Select **Skydive** next to your profile in the sidebar.
 
-When macOS prompts you, allow ChatGPT to record your screen and
-control your Mac. The names of these permissions vary by macOS version.
+If the button is missing, quit and reopen the app. On Windows, you might
+not see the button until the rollout reaches your account.
 
-You can type a request without microphone access. The first time you use
-voice, allow ChatGPT to use your microphone.
+1. When macOS prompts you, allow ChatGPT to record your screen and control
+   your Mac. The names of these permissions vary by macOS version.
+2. Type a request or select the **microphone** to talk. Allow microphone
+   access the first time you use voice. You don’t need it to type.
+3. To stop listening, select the **waveform**.
 
-If the Skydive button is missing, quit and reopen the app.
+To reopen Skydive, use the keyboard shortcut shown in
+**Settings → Integrations → Skydive**.
+
+1. If prompted, select **Allow** for screen recording. If screen recording
+   is off, select **Open Windows Settings** to turn it on.
+2. Type a request or select the **microphone** to talk. Allow microphone
+   access the first time you use voice. You don’t need it to type.
+3. To stop listening, select **Stop**.
+
+To reopen Skydive, select its taskbar icon or use the shortcut shown during
+setup (by default, Ctrl+Shift+Space).
+
+Time spent listening in the background counts toward your usage, even when
+you’re silent.
 
 #### Interrupt and steer
 
@@ -22328,14 +22405,16 @@ Skydive text box again to continue typing instructions.
 
 **You’re always in control.** Move your mouse or start typing in another app
 to take over. Skydive can resume when you pause. **Stop** cancels the current
-action. Time spent listening in the background counts toward your usage, even
-when you’re silent. Select the **waveform** to stop listening. To stop
-Skydive, press **Esc** twice within one second.
+action. You can also stop Skydive by pressing Esc twice within one
+second. On Windows, do this outside the Skydive text box.
 
 #### Configuration
 
-Open **Settings → Integrations → Skydive** on your Mac.
+After setup, open **Settings → Integrations → Skydive** in the ChatGPT
+desktop app. On Windows, you can also right-click the Skydive icon on the
+taskbar and select **Settings**.
 
+- **Open Skydive.** Change the keyboard shortcut. The example below shows the Mac shortcut.
 - **Custom instructions.** Select **Edit** to add specific rules and preferences you want Skydive to respect.
 - **Mouse speed.** Choose a slower speed if you’d like more time to follow along and steer.
 
@@ -59056,13 +59135,13 @@ Dots build on the same cloud computer infrastructure as cloud tasks in ChatGPT a
 
 Dots can provide value even if you turn off access to the cloud browser, cloud computer desktop, and internet access for code and shell commands. Members can still use their dots to draft content, organize information, and work with connected apps that your workspace permits. You can enable the cloud capabilities that fit your organization’s needs. These settings also apply to Work Cloud, so changing them can affect both dots and Work tasks.
 
+In Agent Security, you can choose which websites a dot can visit in its cloud browser. [Review when website rules apply](#review-browser-network-and-device-access).
+
 **Understand proactive research**
 
 Proactive research is one way dots differ from a typical user-directed ChatGPT task. A dot can look for useful information in permitted connected apps without waiting for a new request from its user. For example, it might review connected information for an update relevant to ongoing work.
 
 During proactive research, a dot can read permitted information and save private notes. Its research tools can’t directly send messages to other people, change content through connected apps, or control a browser or computer. Personal dots will not perform write actions proactively without the user’s instructions. Other dot activities, such as tasks a user explicitly schedules, follow their applicable permissions and action rules.
-
-We’re developing additional rules in Agent Security so admins can choose which sites a dot’s cloud browser can visit.
 
 #### How dots protect workspace data
 
@@ -59123,17 +59202,17 @@ A dot can [delegate tasks in parallel](./dots/tasks-and-memory.md#assigned-work)
 
 Start with where the dot takes an action and which account it uses. For example, a rule that limits file changes on an employee’s laptop applies there. The dot’s own cloud files follow separate controls. If an action must be blocked everywhere, check every enabled way the dot could take it. Some actions also require owner approval.
 
-| **Environment**                                                                                                                                                                                                                                                                                                                          | **Which controls apply**                                                                                                                                                                                                                                                                                           | **Admin settings and member actions**                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Main dot conversation**                                                                                                                                                                                                                                                                                                                | Workspace roles determine who can use dots and set custom rules. The owner directs the dot in this conversation. Enterprise model controls and defaults do not apply to the main dot conversation.                                                                                                                 | **Admin.** In [Admin Console → Permissions](./enterprise/dots-admin-guide.md#set-up-dots-for-work), set Use dots and Use custom rules for dots in the workspace default or a custom role. For managed approvals and web search, use [Agent Security → Global](./enterprise/agent-security.md). Check app permissions in Plugin controls.                                                                                                                                                                    |
+| **Environment**                                                                                                                                                                                                                                                                                                                          | **Which controls apply**                                                                                                                                                                                                                                                                                           | **Admin settings and member actions**                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Main dot conversation**                                                                                                                                                                                                                                                                                                                | Workspace roles determine who can use dots and set custom rules. The owner directs the dot in this conversation. Enterprise model controls and defaults do not apply to the main dot conversation.                                                                                                                 | **Admin.** In [Admin Console → Permissions](./enterprise/dots-admin-guide.md#set-up-dots-for-work), set Use dots and Use custom rules for dots in the workspace default or a custom role. For managed approvals and web search, use [Agent Security → Global](./enterprise/agent-security.md). Check app permissions in Plugin controls.                                                                                                                                                            |
 | **Member.** Tell the dot what you want it to do. If your workspace enables custom rules, you can set a standing instruction such as “Ask me before changing a shared file.”                                                                                                                                                              |
-| **Plugins (connected apps)**                                                                                                                                                                                                                                                                                                             | A personal dot uses its owner’s authorized app connection. What it can read or change through that connection depends on the owner’s access in the app, the permissions granted to the plugin, and the actions the workspace allows.                                                                               | **Admin.** In [Plugin controls](./enterprise/dots-admin-guide.md#2-configure-app-access), set available apps and allowed actions. In the source service, check the connected account’s permissions and authorized scope.                                                                                                                                                                                                                                                                                      |
+| **Plugins (connected apps)**                                                                                                                                                                                                                                                                                                             | A personal dot uses its owner’s authorized app connection. What it can read or change through that connection depends on the owner’s access in the app, the permissions granted to the plugin, and the actions the workspace allows.                                                                               | **Admin.** In [Plugin controls](./enterprise/dots-admin-guide.md#2-configure-app-access), set available apps and allowed actions. In the source service, check the connected account’s permissions and authorized scope.                                                                                                                                                                                                                                                                              |
 | **Member.** Connect a plugin your workspace admin allows.                                                                                                                                                                                                                                                                                |
-| **Dot’s cloud computer**                                                                                                                                                                                                                                                                                                                 | Cloud computer settings govern browsing, network access for code and shell commands, and computer use. The dot can create, edit, or delete its own cloud files. Websites use the account signed in to the cloud browser. The employee’s laptop sign-ins, VPN, and device policies do not automatically carry over. | **Admin.** In Admin Console → Permissions, select the workspace default or role. Under Workspace capabilities → [Let agents use cloud computers](./enterprise/dots-admin-guide.md#set-up-dots-for-work), set Use a browser, Allow network access (code and shell), and Allow computer use. Set Use password manager separately under Workspace capabilities. Agent Security site rules would let admins allow or block domains in the dot’s cloud browser and choose which sites permit uploads or downloads. |
+| **Dot’s cloud computer**                                                                                                                                                                                                                                                                                                                 | Cloud computer settings govern browsing, network access for code and shell commands, and computer use. The dot can create, edit, or delete its own cloud files. Websites use the account signed in to the cloud browser. The employee’s laptop sign-ins, VPN, and device policies do not automatically carry over. | **Admin.** In Admin Console → Permissions, select the workspace default or role. Under Workspace capabilities → [Let agents use cloud computers](./enterprise/dots-admin-guide.md#set-up-dots-for-work), set Use a browser, Allow network access (code and shell), and Allow computer use. Set Use password manager separately under Workspace capabilities. In Agent Security, review the website allow and block lists for the dot’s cloud browser. These lists don’t apply during manual takeover. |
 | **Member.** Open the cloud computer from your dot’s profile to see what it’s doing. Select Take over to do a step yourself, then Return control when you want the dot to continue. If a site asks you to sign in, use the [private form](./dots/computers-and-apps.md#sign-in-to-a-website) or take over the cloud browser to sign in. |
-| **Delegated ChatGPT or Codex task**                                                                                                                                                                                                                                                                                                      | When a dot starts a separate ChatGPT or Codex thread, that product’s model controls govern which models the task can use. The task follows the Agent Security requirements and other controls that apply where it runs.                                                                                            | **Admin.** Check access to Work or Codex in Admin Console → Permissions and review the model controls for that product. For a connected computer, check Agent Security → Global and any Local overrides. For Work Cloud, review cloud-computer capabilities. For Codex Cloud, check [Agent Security → Codex Cloud](./enterprise/agent-security.md) and [Settings → Codex Cloud → Environments](./environments/cloud-environments.md).                                                                       |
+| **Delegated ChatGPT or Codex task**                                                                                                                                                                                                                                                                                                      | When a dot starts a separate ChatGPT or Codex thread, that product’s model controls govern which models the task can use. The task follows the Agent Security requirements and other controls that apply where it runs.                                                                                            | **Admin.** Check access to Work or Codex in Admin Console → Permissions and review the model controls for that product. For a connected computer, check Agent Security → Global and any Local overrides. For Work Cloud, review cloud-computer capabilities. For Codex Cloud, check [Agent Security → Codex Cloud](./enterprise/agent-security.md) and [Settings → Codex Cloud → Environments](./environments/cloud-environments.md).                                                               |
 | **Member.** Open the delegated thread in Activity View. Check where it runs, review its sources and results, and add missing context there.                                                                                                                                                                                              |
-| **Connected employee computer**                                                                                                                                                                                                                                                                                                          | The workspace must allow local computer access for dots, and the employee must connect the computer. Commands on it follow applicable Agent Security and device policies. The dot can use permitted local files, tools, and apps while the cloud continues to coordinate the task and can process its context.     | **Admin.** In Admin Console → Permissions → Use dots, enable [Allow local computer access](./enterprise/cloud-local-access.md#enable-local-computer-access). Connected computers inherit applicable Agent Security → Global settings. Within the same policy, use Local to override supported settings when the computer needs different filesystem or network restrictions. Device permissions also apply to desktop apps and screen access.                                                                 |
+| **Connected employee computer**                                                                                                                                                                                                                                                                                                          | The workspace must allow local computer access for dots, and the employee must connect the computer. Commands on it follow applicable Agent Security and device policies. The dot can use permitted local files, tools, and apps while the cloud continues to coordinate the task and can process its context.     | **Admin.** In Admin Console → Permissions → Use dots, enable [Allow local computer access](./enterprise/cloud-local-access.md#enable-local-computer-access). Connected computers inherit applicable Agent Security → Global settings. Within the same policy, use Local to override supported settings when the computer needs different filesystem or network restrictions. Device permissions also apply to desktop apps and screen access.                                                         |
 | **Member.** On that computer, open the dot’s profile in the ChatGPT app. Under [Computers → Your computer](./dots/computers-and-apps.md#connect-your-computer), select Allow access and confirm. Keep the computer online with ChatGPT open.                                                                                           |
 
 #### How managed policies apply
@@ -59195,13 +59274,19 @@ _Example cloud computer settings; toggle positions illustrate one workspace conf
 
 #### Dot’s cloud computer
 
-- **Cloud capabilities:** Use a browser controls access to the dot’s cloud browser. Allow network access (code and shell) controls internet access for commands. Allow computer use controls interaction with desktop apps. Site rules in Agent Security would let admins allow or block domains in the dot’s cloud browser and set upload and download permissions by site. Within an allowed site, the dot’s access also depends on the account signed in there.
+- **Browsing by the dot:** Website allow and block lists in Agent Security apply when the dot controls the cloud browser. You can also choose which sites allow the dot to upload or download files. The signed-in account limits what the dot can do on each site.
+
+- **Manual takeover:** When a person selects **Take over**, the website lists don’t apply while that person controls the browser. OpenAI plans to add a separate control for admins to disable manual takeover.
+
+- **Code and shell commands:** Website lists don’t apply to network requests from code or shell commands. Turning off **Allow network access** also blocks the cloud browser from reaching public sites, even ones on the allow list.
+
+- **Desktop apps:** **Allow computer use** controls whether the dot can interact with desktop apps on its cloud computer.
 
 - **Password manager:** Review password-manager access separately. Cloud browser, network, and computer-use controls can apply to dots even when Work permissions are disabled. See [Manage dots in ChatGPT workspaces](https://help.openai.com/en/articles/20001554-manage-dots-in-chatgpt-workspaces) for capability settings.
 
 - **Local protections:** A dot’s cloud browser has its own session. Signing in to an internal site on a laptop or connecting the laptop to a VPN does not give the cloud browser that session or network route.
 
-- **Network rules:** For example, blocking a hostname for terminal commands on a laptop restricts that command path. Test the cloud browser, plugins, and web search separately if they could reach the same destination. See [Connect computers and apps to your dot](./dots/computers-and-apps.md). Disabling code and shell internet access does not, by itself, disable the cloud browser or connected apps.
+- **Network rules:** For example, blocking a hostname for terminal commands on a laptop restricts that command path. Test the cloud browser, plugins, and web search separately if they could reach the same destination. See [Connect computers and apps to your dot](./dots/computers-and-apps.md).
 
 #### How sign-in works in the cloud browser
 

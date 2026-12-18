@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "0.179.0",
-  "last_updated": "2026-12-18T02:51:51Z",
+  "last_updated": "2026-12-18T21:23:17Z",
   "files": {
     "CLA": {
       "slug": "CLA",
@@ -170,8 +170,8 @@
       "source_url": "https://learn.chatgpt.com/docs/browser",
       "source_md_url": "https://learn.chatgpt.com/docs/browser.md",
       "source_id": "llms:browser",
-      "hash": "c44318c9c60de4c77e27637b3f4066af94413950e47f2cc24b6c48480fa8b0bb",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "d4e10e3b72477fdcf19a4d26080d388b778f26d0d8de4ca8c074f05505b14947",
+      "last_updated": "2026-12-18T21:23:17Z"
     },
     "build-plugins": {
       "slug": "build-plugins",
@@ -250,8 +250,8 @@
       "source_url": "https://learn.chatgpt.com/docs/codex-manual",
       "source_md_url": "https://learn.chatgpt.com/docs/codex-manual.md",
       "source_id": "llms:codex-manual",
-      "hash": "682f68384bba24955f19502fcaaf5f2c5163ba1d41995b5e21943e4f14c224d3",
-      "last_updated": "2026-12-18T02:51:51Z"
+      "hash": "01731a10174b4f07a704f32a8ae2aadb68d6977625061518f2b2d150739ece10",
+      "last_updated": "2026-12-18T21:23:17Z"
     },
     "codex-sdk": {
       "slug": "codex-sdk",
@@ -470,8 +470,8 @@
       "source_url": "https://learn.chatgpt.com/docs/dots",
       "source_md_url": "https://learn.chatgpt.com/docs/dots.md",
       "source_id": "llms:dots",
-      "hash": "6d4e1c198a1899fb6135cdcda964f5aa2d4624549d081452fc49bfce20885085",
-      "last_updated": "2026-12-16T23:39:22Z"
+      "hash": "0ea9592bc77ae843163d67922d0ea106b8500a61d6e6430370b009f0461c8c96",
+      "last_updated": "2026-12-18T21:23:17Z"
     },
     "dots/channels": {
       "slug": "dots/channels",
@@ -480,8 +480,8 @@
       "source_url": "https://learn.chatgpt.com/docs/dots/channels",
       "source_md_url": "https://learn.chatgpt.com/docs/dots/channels.md",
       "source_id": "llms:dots/channels",
-      "hash": "0d2696b7bb16d0384bae0992f9e86ea301594a0458c436a3a23ca4ec4858e684",
-      "last_updated": "2026-12-18T02:51:51Z"
+      "hash": "6b229abee983ffa4388bee65e24140e06b3a3ec38c75765f31222cfc91fba3e0",
+      "last_updated": "2026-12-18T21:23:17Z"
     },
     "dots/computers-and-apps": {
       "slug": "dots/computers-and-apps",
@@ -490,8 +490,8 @@
       "source_url": "https://learn.chatgpt.com/docs/dots/computers-and-apps",
       "source_md_url": "https://learn.chatgpt.com/docs/dots/computers-and-apps.md",
       "source_id": "llms:dots/computers-and-apps",
-      "hash": "8d38b9e8b30ec74d96c3b844ac64779d2dabc98202a9fe98a06cdc69d377afb0",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "3633ba57a9e4bbdb7e292f937d5cc5424600585a3096f59bd97334ae12a07867",
+      "last_updated": "2026-12-18T21:23:17Z"
     },
     "dots/controls": {
       "slug": "dots/controls",
@@ -720,8 +720,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/dots-security",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/dots-security.md",
       "source_id": "llms:enterprise/dots-security",
-      "hash": "b309ea2b4ec19526c6ad027914a5ab5fa3d05ba395e86e1218bbc91bd9652b33",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "c1af3a58ae9b2eca8423ef1dc56400369350e60c38688bbd3ee46667aa293959",
+      "last_updated": "2026-12-18T21:23:17Z"
     },
     "enterprise/dynamic-groups": {
       "slug": "enterprise/dynamic-groups",
@@ -1120,8 +1120,8 @@
       "source_url": "https://learn.chatgpt.com/docs/features",
       "source_md_url": "https://learn.chatgpt.com/docs/features.md",
       "source_id": "llms:features",
-      "hash": "c572b528e80961c260ccb4d4fa4d2e112714532b7437be24b7974ddf62f6846e",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "5538e47751c1ba72adfd178b634bb4687a6dac5b9fd18eea1da846a8b8b0dcdf",
+      "last_updated": "2026-12-18T21:23:17Z"
     },
     "features/codex-micro": {
       "slug": "features/codex-micro",
@@ -1150,8 +1150,8 @@
       "source_url": "https://learn.chatgpt.com/docs/features/skydive",
       "source_md_url": "https://learn.chatgpt.com/docs/features/skydive.md",
       "source_id": "llms:features/skydive",
-      "hash": "f1a0e09b1963b91bad416ee68067a78468b00bbdd1d49ec4df5f6fee81ed2e60",
-      "last_updated": "2026-12-16T04:05:59Z"
+      "hash": "e9127f742ec5fbdda6c7586da2ccaebed3e471a326963953e07123e74620c439",
+      "last_updated": "2026-12-18T21:23:17Z"
     },
     "features/voice": {
       "slug": "features/voice",
@@ -2060,8 +2060,8 @@
       "source_url": "https://learn.chatgpt.com/docs/whats-new",
       "source_md_url": "https://learn.chatgpt.com/docs/whats-new.md",
       "source_id": "llms:whats-new",
-      "hash": "7b9acdc9539638cf3642f4f00dd50c906e33d9837612a249e1e8dc11dbf6217d",
-      "last_updated": "2026-12-18T02:51:51Z"
+      "hash": "7adfa694576adc73a51730220715962c73ea12207773ca59eaea81949af8ea58",
+      "last_updated": "2026-12-18T21:23:17Z"
     },
     "whats-new/chat-and-work": {
       "slug": "whats-new/chat-and-work",
@@ -2205,8 +2205,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-18T02:51:51Z",
-    "fetch_duration_seconds": 76.798,
+    "last_fetch_completed": "2026-12-18T21:23:17Z",
+    "fetch_duration_seconds": 76.777,
     "total_pages_discovered": 220,
     "pages_fetched_successfully": 220,
     "pages_failed": 0,

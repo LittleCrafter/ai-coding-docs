@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 228
-- **Version:** 2.1.352
-- **Last updated:** 2026-12-18T15:28:23Z
+- **Pages mirrored:** 236
+- **Version:** 2.1.353
+- **Last updated:** 2026-12-18T21:21:59Z
 - **Official docs:** https://code.claude.com/docs/en/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -144,6 +144,14 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Run prompts on a schedule | [scheduled-tasks.md](./scheduled-tasks.md) | [source](<https://code.claude.com/docs/en/scheduled-tasks>) |
 | Security | [security.md](./security.md) | [source](<https://code.claude.com/docs/en/security>) |
 | Catch security issues as Claude writes code | [security-guidance.md](./security-guidance.md) | [source](<https://code.claude.com/docs/en/security-guidance>) |
+| Self-hosted Agent Proxy | [self-hosted-agent-proxy.md](./self-hosted-agent-proxy.md) | [source](<https://code.claude.com/docs/en/self-hosted-agent-proxy>) |
+| Credentials for the self-hosted Agent Proxy | [self-hosted-agent-proxy-credentials.md](./self-hosted-agent-proxy-credentials.md) | [source](<https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials>) |
+| What the self-hosted Agent Proxy sends to Anthropic | [self-hosted-agent-proxy-data.md](./self-hosted-agent-proxy-data.md) | [source](<https://code.claude.com/docs/en/self-hosted-agent-proxy-data>) |
+| Deploy the self-hosted Agent Proxy to production | [self-hosted-agent-proxy-deploy.md](./self-hosted-agent-proxy-deploy.md) | [source](<https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy>) |
+| Request hooks and redaction for the self-hosted Agent Proxy | [self-hosted-agent-proxy-hooks.md](./self-hosted-agent-proxy-hooks.md) | [source](<https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks>) |
+| Self-hosted Agent Proxy reference | [self-hosted-agent-proxy-reference.md](./self-hosted-agent-proxy-reference.md) | [source](<https://code.claude.com/docs/en/self-hosted-agent-proxy-reference>) |
+| Set up the self-hosted Agent Proxy | [self-hosted-agent-proxy-setup.md](./self-hosted-agent-proxy-setup.md) | [source](<https://code.claude.com/docs/en/self-hosted-agent-proxy-setup>) |
+| Update and troubleshoot the self-hosted Agent Proxy | [self-hosted-agent-proxy-troubleshooting.md](./self-hosted-agent-proxy-troubleshooting.md) | [source](<https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting>) |
 | Self-hosted environments | [self-hosted-environments.md](./self-hosted-environments.md) | [source](<https://code.claude.com/docs/en/self-hosted-environments>) |
 | Customize sessions in self-hosted environments | [self-hosted-environments-configuration.md](./self-hosted-environments-configuration.md) | [source](<https://code.claude.com/docs/en/self-hosted-environments-configuration>) |
 | Deploy self-hosted environments to production | [self-hosted-environments-deploy.md](./self-hosted-environments-deploy.md) | [source](<https://code.claude.com/docs/en/self-hosted-environments-deploy>) |
