@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.352",
-  "last_updated": "2026-12-18T02:50:33Z",
+  "last_updated": "2026-12-18T08:56:49Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -920,8 +920,8 @@
       "source_url": "https://code.claude.com/docs/en/desktop-ios-simulator",
       "source_md_url": "https://code.claude.com/docs/en/desktop-ios-simulator.md",
       "source_id": "desktop-ios-simulator",
-      "hash": "7305dc829219b6aee353efdc8c5614f260757be9badc62e14dd6434a98a715b7",
-      "last_updated": "2026-12-17T17:30:35Z"
+      "hash": "4f0988dc43169c75dadbfa99b2031a6f8cedcdae5a6281ad43bac06d50351d7b",
+      "last_updated": "2026-12-18T08:56:49Z"
     },
     "desktop-linux": {
       "slug": "desktop-linux",
@@ -1000,8 +1000,8 @@
       "source_url": "https://code.claude.com/docs/en/devcontainer",
       "source_md_url": "https://code.claude.com/docs/en/devcontainer.md",
       "source_id": "devcontainer",
-      "hash": "8c1a22594310edd15bbfc4ada0acc88e369cc4ba0f15b69186362c247aacb394",
-      "last_updated": "2026-12-11T02:05:40Z"
+      "hash": "0b351792076530236948d578e5cccf77feb6ca596de67a10f631ca7eb3adab94",
+      "last_updated": "2026-12-18T08:56:49Z"
     },
     "env-vars": {
       "slug": "env-vars",
@@ -1310,8 +1310,8 @@
       "source_url": "https://code.claude.com/docs/en/managed-settings",
       "source_md_url": "https://code.claude.com/docs/en/managed-settings.md",
       "source_id": "managed-settings",
-      "hash": "9a8771800f4da55b2d009954a1c8f7c5c1fccf459c83279d1758c710d7d43f89",
-      "last_updated": "2026-12-16T23:38:03Z"
+      "hash": "9716c242ef4dd3f05c39f312d458df483014cd6534c64c317050feb4aae28bf7",
+      "last_updated": "2026-12-18T08:56:49Z"
     },
     "mcp": {
       "slug": "mcp",
@@ -1430,8 +1430,8 @@
       "source_url": "https://code.claude.com/docs/en/permissions",
       "source_md_url": "https://code.claude.com/docs/en/permissions.md",
       "source_id": "permissions",
-      "hash": "aeefb6415ad70e7ca60d7c7fc34eb74f0474f0533e60ec274a1f3015ac0edbe1",
-      "last_updated": "2026-12-17T03:36:36Z"
+      "hash": "30d8ea2d8eabc588115d5bae00b967632f338b18e83a031b145ecdf838888a55",
+      "last_updated": "2026-12-18T08:56:49Z"
     },
     "platforms": {
       "slug": "platforms",
@@ -2020,8 +2020,8 @@
       "source_url": "https://code.claude.com/docs/en/server-managed-settings",
       "source_md_url": "https://code.claude.com/docs/en/server-managed-settings.md",
       "source_id": "server-managed-settings",
-      "hash": "2473dc372bcd519a9f4231993bf287733b7c0c5f4b2a96474523325402a2a2c0",
-      "last_updated": "2026-12-16T16:22:43Z"
+      "hash": "653a9177ad5387e8d5fc18efcbc40ba755f51872b3197581e326ec8010184f58",
+      "last_updated": "2026-12-18T08:56:49Z"
     },
     "sessions": {
       "slug": "sessions",
@@ -2285,8 +2285,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-18T02:50:33Z",
-    "fetch_duration_seconds": 79.531,
+    "last_fetch_completed": "2026-12-18T08:56:49Z",
+    "fetch_duration_seconds": 79.513,
     "total_pages_discovered": 228,
     "pages_fetched_successfully": 228,
     "pages_failed": 0,
