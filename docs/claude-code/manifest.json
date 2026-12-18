@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.352",
-  "last_updated": "2026-12-18T08:56:49Z",
+  "last_updated": "2026-12-18T15:28:23Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -1320,8 +1320,8 @@
       "source_url": "https://code.claude.com/docs/en/mcp",
       "source_md_url": "https://code.claude.com/docs/en/mcp.md",
       "source_id": "mcp",
-      "hash": "b6d0c3a1f541d7aeb473b3507a6a7a427e72d80804d8640feaa5ce0c9c7cc0a7",
-      "last_updated": "2026-12-17T11:59:34Z"
+      "hash": "ed2a43d27102d126c6b6ee14027612e2b85f93d53b9a8aacd1bfbea59f9a82f4",
+      "last_updated": "2026-12-18T15:28:23Z"
     },
     "mcp-quickstart": {
       "slug": "mcp-quickstart",
@@ -2060,8 +2060,8 @@
       "source_url": "https://code.claude.com/docs/en/settings-reference",
       "source_md_url": "https://code.claude.com/docs/en/settings-reference.md",
       "source_id": "settings-reference",
-      "hash": "947aabb5e855844c76011d90b692fcdbb7c37a4942ef6725624118f95cf570f1",
-      "last_updated": "2026-12-18T02:50:33Z"
+      "hash": "56986b019a0a4b8866fa7a733606b4da264629c62d8a34253ef565f6b4ab076c",
+      "last_updated": "2026-12-18T15:28:23Z"
     },
     "setup": {
       "slug": "setup",
@@ -2110,8 +2110,8 @@
       "source_url": "https://code.claude.com/docs/en/skills",
       "source_md_url": "https://code.claude.com/docs/en/skills.md",
       "source_id": "skills",
-      "hash": "8ca034d7d3dcebb506643433eb4eaaafaa716bceb0d577a9da32ba22eedde942",
-      "last_updated": "2026-12-16T23:38:03Z"
+      "hash": "7af61d2cbe42bc42b314426ddf04cb15d352b84cf4274bcb536673d3173e642c",
+      "last_updated": "2026-12-18T15:28:23Z"
     },
     "statusline": {
       "slug": "statusline",
@@ -2285,8 +2285,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-18T08:56:49Z",
-    "fetch_duration_seconds": 79.513,
+    "last_fetch_completed": "2026-12-18T15:28:23Z",
+    "fetch_duration_seconds": 79.602,
     "total_pages_discovered": 228,
     "pages_fetched_successfully": 228,
     "pages_failed": 0,
