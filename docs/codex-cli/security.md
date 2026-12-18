@@ -15,6 +15,7 @@ The **Overview** in Daybreak Defense Factory shows proposed fixes and tracks [op
 | Use                      | When you want to                                                                              | Start here                                          |
 | ------------------------ | --------------------------------------------------------------------------------------------- | --------------------------------------------------- |
 | Daybreak Defense Factory | Scan a GitHub repository, review findings from other tools, and propose fixes with your team. | [Set up Daybreak](./security/setup.md)            |
+| Daybreak Red Team        | Use Codex to test a running service for security issues.                                      | [Scan a host](./security/daybreak-red-team.md)    |
 | Codex Security plugin    | Scan a local repository in Codex and work through findings interactively.                     | [Run your first local scan](./security/plugin.md) |
 | Codex Security CLI       | Run repeatable terminal scans or add checks to CI.                                            | [CLI quickstart](./security/cli.md)               |
 | Codex Security SDK       | Run scans and handle results in an application or developer tool.                             | [SDK guide](./security/sdk.md)                    |

@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 219
-- **Version:** 0.178.0
-- **Last updated:** 2026-12-17T21:35:25Z
+- **Pages mirrored:** 220
+- **Version:** 0.179.0
+- **Last updated:** 2026-12-18T02:51:51Z
 - **Official docs:** https://github.com/openai/codex
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -261,6 +261,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Run Codex Security in GitLab CI/CD | [security/cli/ci/gitlab.md](./security/cli/ci/gitlab.md) | [source](<https://learn.chatgpt.com/docs/security/cli/ci/gitlab>) |
 | Codex Security CLI FAQ | [security/cli/faq.md](./security/cli/faq.md) | [source](<https://learn.chatgpt.com/docs/security/cli/faq>) |
 | Codex Security CLI reference | [security/cli/reference.md](./security/cli/reference.md) | [source](<https://learn.chatgpt.com/docs/security/cli/reference>) |
+| Get started with Daybreak Red Team | [security/daybreak-red-team.md](./security/daybreak-red-team.md) | [source](<https://learn.chatgpt.com/docs/security/daybreak-red-team>) |
 | Daybreak Defense Factory FAQ | [security/faq.md](./security/faq.md) | [source](<https://learn.chatgpt.com/docs/security/faq>) |
 | Review findings and fixes in Daybreak | [security/findings-and-fixes.md](./security/findings-and-fixes.md) | [source](<https://learn.chatgpt.com/docs/security/findings-and-fixes>) |
 | Daybreak notifications | [security/notifications.md](./security/notifications.md) | [source](<https://learn.chatgpt.com/docs/security/notifications>) |

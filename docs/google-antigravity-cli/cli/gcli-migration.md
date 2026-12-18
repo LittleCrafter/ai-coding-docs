@@ -2,9 +2,9 @@
 
 Convert your legacy configurations, import Gemini CLI extensions as native plugins, adapt custom skills paths, and reformat Model Context Protocol configurations.
 
-## Overview
+## How Antigravity CLI builds on Gemini CLI
 
-Antigravity CLI preserves backward compatibility with the core developer-experience constructs popularized by Gemini CLI. To ensure a seamless upgrade, the CLI offers automatic onboarding conversion alongside explicit CLI migration command sequences.
+Antigravity CLI preserves backward compatibility with the core developer-experience constructs popularized by Gemini CLI. It provides automatic onboarding conversion alongside explicit CLI migration commands, and you can also import Gemini CLI setups inside the Antigravity App with `/migrate-agent-settings`.
 
 ## First-launch onboarding
 
@@ -54,14 +54,14 @@ Both CLI platforms use identical workspace context rules. No modifications are n
 
 While global shared skills remain in your user home directory, the target folder path for local workspace-specific skills has been updated.
 
-| Configuration | Gemini CLI | Antigravity CLI |
+| Configuration | Gemini CLI | Antigravity |
 | --- | --- | --- |
-| **Global shared path** | `~/.gemini/skills/` | `~/.gemini/skills/` or `~/.gemini/antigravity-cli/skills/` |
-| **Workspace project path** | `.gemini/skills/` | `.agents/skills/` |
+| **Global shared path** | `~/.gemini/skills/` or `~/.agents/skills/` | `~/.gemini/config/skills/` (shared across App, CLI, and IDE); `~/.gemini/skills/` and `~/.gemini/antigravity-cli/skills/` work in CLI only |
+| **Workspace project path** | `.gemini/skills/` or `.agents/skills/` | `.agents/skills/` |
 
 Note
 
-**Action required**: If your project contains custom workspace skills defined in `.gemini/skills/`, you must manually rename or relocate the folder to `.agents/skills/` for the Antigravity agent to recognize them as active slash commands.
+**Action required**: Workspace skills already placed in `.agents/skills/` work in Antigravity with no changes. If your project stores custom workspace skills in `.gemini/skills/`, relocate the folder to `.agents/skills/` so the Antigravity agent recognizes them as active slash commands.
 
 ## MCP config formatting changes
 
@@ -78,23 +78,54 @@ The following paths compare the legacy and current MCP configuration files:
 
 ### Required schema updates
 
-When manually migrating remote WebSocket or SSE server definitions, update the URI key parameter to match the current standard:
+When manually migrating remote HTTP MCP servers, use Streamable HTTP with `serverUrl` (or `url`):
 
-*   **Legacy schema keys**: `url` or `httpUrl`
-*   **Modern schema key**: `serverUrl`
+*   **Legacy Gemini CLI keys**: `httpUrl` and `sseUrl` (legacy HTTP+SSE transport is not supported)
+*   **Antigravity key**: `serverUrl` (or `url`) pointing to a Streamable HTTP endpoint
 
 ```json
 {
-    "mcpServers": {
-        "remote-indexer": {
-            "serverUrl": "https://mcp.internal.enterprise.com/sse",
-            "env": {
-                "AUTH_TOKEN": "secure_alpha_token"
-            }
-        }
+  "mcpServers": {
+    "remote-indexer": {
+      "serverUrl": "https://mcp.example.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_API_TOKEN"
+      }
     }
+  }
 }
 ```
+
+If an upstream server only exposes a legacy `/sse` endpoint, wrap it as a stdio server with `npx -y mcp-remote <url>` instead of pointing `serverUrl` directly at `/sse`. See [MCP](https://antigravity.google/docs/mcp) for full transport and authentication options.
+
+## Antigravity workflows for Gemini CLI users
+
+Map your regular Gemini CLI commands and configuration files to their Antigravity equivalents:
+
+| Gemini CLI workflow | Antigravity equivalent | Notes |
+| --- | --- | --- |
+| `gemini extensions install` | `agy plugin install` and `agy plugin import gemini` | Extensions convert to native [Antigravity plugins](https://antigravity.google/docs/plugins) |
+| `GEMINI.md` context files | Native `GEMINI.md` and `AGENTS.md` | Loaded automatically at workspace and global (`~/.gemini/GEMINI.md`) scopes ([Rules](https://antigravity.google/docs/rules)) |
+| `settings.json` hooks (`BeforeTool`, `AfterTool`) | `hooks.json` (`PreToolUse`, `PostToolUse`, `SessionStart`, `Stop`) | Standalone `hooks.json` with regex tool matchers and command handlers ([Lifecycle hooks](https://antigravity.google/docs/hooks)) |
+| `/compress` | `/compact` | Summarizes conversation history into a compaction checkpoint to free context ([`/compact`](https://antigravity.google/docs/commands/compact)) |
+| Checkpoints and `/rewind` | `/rewind` (alias `/undo`) and `/fork` | Roll back history and file edits with `/rewind` ([CLI conversations](./conversations.md)), or branch with [`/fork`](https://antigravity.google/docs/fork) |
+| Non-interactive `-p` mode | `agy -p` / `--print` | Supports `--output-format text|json|stream-json` and `--json-schema` ([Headless mode](./headless.md)) |
+
+### Why did my legacy SSE MCP server stop working after migrating?
+
+Antigravity requires Streamable HTTP for remote MCP servers and does not support legacy HTTP+SSE endpoints (`httpUrl`, `sseUrl`, or `/sse` URLs). Switch the server to its Streamable HTTP URL, or configure it as a stdio server bridged through `npx -y mcp-remote <url>`.
+
+### Where should I put global skills so both Antigravity App and Antigravity CLI find them?
+
+Put shared global skills in `~/.gemini/config/skills/<skill-name>/SKILL.md`. Antigravity CLI still reads `~/.gemini/skills/` and `~/.gemini/antigravity-cli/skills/` (with highest priority in CLI), but the Antigravity App does not scan those CLI-only directories.
+
+### How do Gemini CLI hooks in `settings.json` translate to Antigravity?
+
+Move hook definitions out of `~/.gemini/settings.json` into `hooks.json` and update the event names: `BeforeTool` becomes `PreToolUse` and `AfterTool` becomes `PostToolUse`. Antigravity also supports `SessionStart`, `PreInvocation`, `PostInvocation`, and `Stop` events. See [Lifecycle hooks](https://antigravity.google/docs/hooks) for the exact schema and matcher syntax.
+
+### What Antigravity workflows go beyond Gemini CLI?
+
+Once migrated, you can use [`/plan`](https://antigravity.google/docs/plan) to review an implementation plan before edits, [`/goal`](https://antigravity.google/docs/commands/goal) for uninterrupted autonomous runs, [`/swarm`](https://antigravity.google/docs/swarm) for parallel multi-agent tasks, [`/schedule`](https://antigravity.google/docs/commands/schedule) for timed or cron wakeups, and [`/browser`](https://antigravity.google/docs/commands/browser) for automated UI testing.
 
 ## Next steps
 

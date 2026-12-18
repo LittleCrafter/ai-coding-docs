@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 229
+- **Pages mirrored:** 228
 - **Version:** 2.1.352
-- **Last updated:** 2026-12-17T21:34:08Z
+- **Last updated:** 2026-12-18T02:50:33Z
 - **Official docs:** https://code.claude.com/docs/en/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -32,7 +32,6 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Auto mode classifier request charges | [auto-mode-classifier-billing.md](./auto-mode-classifier-billing.md) | [source](<https://code.claude.com/docs/en/auto-mode-classifier-billing>) |
 | Configure auto mode | [auto-mode-config.md](./auto-mode-config.md) | [source](<https://code.claude.com/docs/en/auto-mode-config>) |
 | Best practices for Claude Code | [best-practices.md](./best-practices.md) | [source](<https://code.claude.com/docs/en/best-practices>) |
-| Champion kit | [champion-kit.md](./champion-kit.md) | [source](<https://code.claude.com/docs/en/champion-kit>) |
 | Claude Code changelog | [changelog.md](./changelog.md) | [source](<https://code.claude.com/docs/en/changelog>) |
 | Push events into a running session with channels | [channels.md](./channels.md) | [source](<https://code.claude.com/docs/en/channels>) |
 | Channels reference | [channels-reference.md](./channels-reference.md) | [source](<https://code.claude.com/docs/en/channels-reference>) |
