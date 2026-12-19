@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.353",
-  "last_updated": "2026-12-19T02:47:25Z",
+  "last_updated": "2026-12-19T08:44:47Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -710,8 +710,8 @@
       "source_url": "https://code.claude.com/docs/en/cli-reference",
       "source_md_url": "https://code.claude.com/docs/en/cli-reference.md",
       "source_id": "cli-reference",
-      "hash": "02399cf9bb651a92ef8cf7b99b0f685e803ea8c2705bb7d824186ad2d002c2cd",
-      "last_updated": "2026-12-18T21:21:59Z"
+      "hash": "99ce7db3b9fc1c558ef26e47111f059dcf16274a5b8163014e9e642783a638e9",
+      "last_updated": "2026-12-19T08:44:47Z"
     },
     "cloud-environments": {
       "slug": "cloud-environments",
@@ -1950,8 +1950,8 @@
       "source_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy",
       "source_md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy.md",
       "source_id": "self-hosted-agent-proxy",
-      "hash": "537237ceee15bae08a7b4988576486bc5a9e6d5307c3a59c1f0ba5e9dd3e539b",
-      "last_updated": "2026-12-18T21:21:59Z"
+      "hash": "2ea380392de022e36897bc204756d0f6b5e58bdb4701eef4fd1fae08c03c2546",
+      "last_updated": "2026-12-19T08:44:47Z"
     },
     "self-hosted-agent-proxy-credentials": {
       "slug": "self-hosted-agent-proxy-credentials",
@@ -1960,8 +1960,8 @@
       "source_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials",
       "source_md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials.md",
       "source_id": "self-hosted-agent-proxy-credentials",
-      "hash": "a85a33ec410f9be3109c2a7eef3b91ab4ad26b40e10393623aec4b4438bb5dd6",
-      "last_updated": "2026-12-18T21:21:59Z"
+      "hash": "e113ced3d12c292ea7000b1e9e4ff53294993cd468f041a309794ab2258b1849",
+      "last_updated": "2026-12-19T08:44:47Z"
     },
     "self-hosted-agent-proxy-data": {
       "slug": "self-hosted-agent-proxy-data",
@@ -1980,8 +1980,8 @@
       "source_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy",
       "source_md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy.md",
       "source_id": "self-hosted-agent-proxy-deploy",
-      "hash": "0a8ae8b02490d37b9c782d82187ea6f01af1a7901ae3f9177cff82c9587fd1c6",
-      "last_updated": "2026-12-18T21:21:59Z"
+      "hash": "3705f5aae9a28d077a46358afd3c7fbb734aa038b3bce39058105ffc728ac7ca",
+      "last_updated": "2026-12-19T08:44:47Z"
     },
     "self-hosted-agent-proxy-hooks": {
       "slug": "self-hosted-agent-proxy-hooks",
@@ -2010,8 +2010,8 @@
       "source_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-setup",
       "source_md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-setup.md",
       "source_id": "self-hosted-agent-proxy-setup",
-      "hash": "7133a6ba7b568d8f69be7b9666be11f72f0c6c1275b64c99af1611f0c565a7b2",
-      "last_updated": "2026-12-18T21:21:59Z"
+      "hash": "15f9d18e89e8060c17d2f4642e022aee693996a716b57cd63ad8a8a134ad6df3",
+      "last_updated": "2026-12-19T08:44:47Z"
     },
     "self-hosted-agent-proxy-troubleshooting": {
       "slug": "self-hosted-agent-proxy-troubleshooting",
@@ -2020,8 +2020,8 @@
       "source_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting",
       "source_md_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting.md",
       "source_id": "self-hosted-agent-proxy-troubleshooting",
-      "hash": "3cc9aa9f024e13798de115fb091f388df90eca3baae29ed321b5e305b67fb661",
-      "last_updated": "2026-12-18T21:21:59Z"
+      "hash": "c76c8258172078bcc0e7b642b9a130d3a582a0070809da9d4707524b4b9f4561",
+      "last_updated": "2026-12-19T08:44:47Z"
     },
     "self-hosted-environments": {
       "slug": "self-hosted-environments",
@@ -2050,8 +2050,8 @@
       "source_url": "https://code.claude.com/docs/en/self-hosted-environments-deploy",
       "source_md_url": "https://code.claude.com/docs/en/self-hosted-environments-deploy.md",
       "source_id": "self-hosted-environments-deploy",
-      "hash": "a44383df7d42b473a82f5ff2a1bd14c70639a5c5beefb31be70359b6c5071613",
-      "last_updated": "2026-12-19T02:47:25Z"
+      "hash": "0df33d1093a71ab37f7b4d9337e50c0d198d73838f3fb44e29d0cff4448d3015",
+      "last_updated": "2026-12-19T08:44:47Z"
     },
     "self-hosted-environments-identity": {
       "slug": "self-hosted-environments-identity",
@@ -2365,8 +2365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-19T02:47:25Z",
-    "fetch_duration_seconds": 82.339,
+    "last_fetch_completed": "2026-12-19T08:44:47Z",
+    "fetch_duration_seconds": 82.351,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 236,
     "pages_failed": 0,
