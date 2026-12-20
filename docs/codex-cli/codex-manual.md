@@ -41315,13 +41315,13 @@ display modes.
 
 #### Tool results
 
-Tool results can contain the following [fields](https://modelcontextprotocol.io/specification/2025-06-18/server/tools#tool-result). Notably:
+The server returns these fields in an MCP [`CallToolResult`](https://modelcontextprotocol.io/specification/2025-06-18/schema#calltoolresult).
 
-| Key                 | Type                  | Required | Notes                                                                                           |
-| ------------------- | --------------------- | -------- | ----------------------------------------------------------------------------------------------- |
-| `structuredContent` | object                | Optional | Surfaced to the model and the component. Must match the declared `outputSchema`, when provided. |
-| `content`           | string or `Content[]` | Optional | Surfaced to the model and the component.                                                        |
-| `_meta`             | object                | Optional | Delivered only to the component. Hidden from the model.                                         |
+| Key                 | Type             | Required | Notes                                                                                           |
+| ------------------- | ---------------- | -------- | ----------------------------------------------------------------------------------------------- |
+| `structuredContent` | object           | Optional | Surfaced to the model and the component. Must match the declared `outputSchema`, when provided. |
+| `content`           | `ContentBlock[]` | Required | The model and the component receive these blocks. Use `[]` when there are none.                 |
+| `_meta`             | object           | Optional | Delivered only to the component. Hidden from the model.                                         |
 
 Only `structuredContent` and `content` appear in the conversation transcript. The host forwards `_meta` to the component so you can hydrate UI without exposing the data to the model.
 

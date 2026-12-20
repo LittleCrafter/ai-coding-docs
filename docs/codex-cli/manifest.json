@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "0.179.0",
-  "last_updated": "2026-12-18T21:23:17Z",
+  "last_updated": "2026-12-20T18:59:18Z",
   "files": {
     "CLA": {
       "slug": "CLA",
@@ -250,8 +250,8 @@
       "source_url": "https://learn.chatgpt.com/docs/codex-manual",
       "source_md_url": "https://learn.chatgpt.com/docs/codex-manual.md",
       "source_id": "llms:codex-manual",
-      "hash": "01731a10174b4f07a704f32a8ae2aadb68d6977625061518f2b2d150739ece10",
-      "last_updated": "2026-12-18T21:23:17Z"
+      "hash": "b00912101937f5c2bed514ef0705076fd566eaacce3d6b4d3c40fd6f581b38ef",
+      "last_updated": "2026-12-20T18:59:18Z"
     },
     "codex-sdk": {
       "slug": "codex-sdk",
@@ -2205,8 +2205,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-18T21:23:17Z",
-    "fetch_duration_seconds": 76.777,
+    "last_fetch_completed": "2026-12-20T18:59:18Z",
+    "fetch_duration_seconds": 76.782,
     "total_pages_discovered": 220,
     "pages_fetched_successfully": 220,
     "pages_failed": 0,
