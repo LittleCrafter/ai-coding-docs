@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.353",
-  "last_updated": "2026-12-20T18:58:01Z",
+  "last_updated": "2026-12-21T13:38:23Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -580,8 +580,8 @@
       "source_url": "https://code.claude.com/docs/en/claude-apps-gateway",
       "source_md_url": "https://code.claude.com/docs/en/claude-apps-gateway.md",
       "source_id": "claude-apps-gateway",
-      "hash": "834235924dc44b4dbc03174ff2c9083a04b1a74f811cc903575ff11771714876",
-      "last_updated": "2026-12-19T02:47:25Z"
+      "hash": "7dbc20a92b097d4336228314da275a5452075fce66369fe4070dbff0277c8036",
+      "last_updated": "2026-12-21T13:38:23Z"
     },
     "claude-apps-gateway-config": {
       "slug": "claude-apps-gateway-config",
@@ -590,8 +590,8 @@
       "source_url": "https://code.claude.com/docs/en/claude-apps-gateway-config",
       "source_md_url": "https://code.claude.com/docs/en/claude-apps-gateway-config.md",
       "source_id": "claude-apps-gateway-config",
-      "hash": "cea4c73eba7647ccba2dad2b2f9191602249ff5380f043bda8f4e60be64ac4f9",
-      "last_updated": "2026-12-17T21:34:08Z"
+      "hash": "4d9e3233581bff9ffea6efa400e8d7d697b63e86b73cddd668c572b4da0f9a54",
+      "last_updated": "2026-12-21T13:38:23Z"
     },
     "claude-apps-gateway-deploy": {
       "slug": "claude-apps-gateway-deploy",
@@ -600,8 +600,8 @@
       "source_url": "https://code.claude.com/docs/en/claude-apps-gateway-deploy",
       "source_md_url": "https://code.claude.com/docs/en/claude-apps-gateway-deploy.md",
       "source_id": "claude-apps-gateway-deploy",
-      "hash": "4654f1eb57232ebb30a5f388ec94d185ff1b147e3797f3764909d32a2229bcae",
-      "last_updated": "2026-12-17T21:34:08Z"
+      "hash": "4552e046b74a29a3d5571a1d312c93f14f1a05466d1e547c60e1425472f2856e",
+      "last_updated": "2026-12-21T13:38:23Z"
     },
     "claude-apps-gateway-on-aws": {
       "slug": "claude-apps-gateway-on-aws",
@@ -630,8 +630,8 @@
       "source_url": "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits",
       "source_md_url": "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits.md",
       "source_id": "claude-apps-gateway-spend-limits",
-      "hash": "2ecae0eef65a8850ce06f5b137d9f9236db9c76a56161686a949f8c002e94743",
-      "last_updated": "2026-12-17T21:34:08Z"
+      "hash": "b14d2adf8a6ac31333c61d7b0553aa25bd75c83e0930e665bebd13af1285ce63",
+      "last_updated": "2026-12-21T13:38:23Z"
     },
     "claude-code-on-the-web": {
       "slug": "claude-code-on-the-web",
@@ -1260,8 +1260,8 @@
       "source_url": "https://code.claude.com/docs/en/llm-gateway",
       "source_md_url": "https://code.claude.com/docs/en/llm-gateway.md",
       "source_id": "llm-gateway",
-      "hash": "cbea32bd8ca8c35357546e09665eca9f40b4f77bd88d46a9e90c17020e8f3100",
-      "last_updated": "2026-12-15T08:59:59Z"
+      "hash": "484612cd63b2ee021f07c6488f926bab9609cce4f62a95901942158bae4c01b2",
+      "last_updated": "2026-12-21T13:38:23Z"
     },
     "llm-gateway-connect": {
       "slug": "llm-gateway-connect",
@@ -1280,8 +1280,8 @@
       "source_url": "https://code.claude.com/docs/en/llm-gateway-protocol",
       "source_md_url": "https://code.claude.com/docs/en/llm-gateway-protocol.md",
       "source_id": "llm-gateway-protocol",
-      "hash": "d944b6c28915badd75f6b8a5409037944166d99b1a99d2170c9a7d1f941206f8",
-      "last_updated": "2026-12-18T21:21:59Z"
+      "hash": "e87e3545f686536caa1379728e3a417b33a061e656529050158321d37c09bd67",
+      "last_updated": "2026-12-21T13:38:23Z"
     },
     "llm-gateway-rollout": {
       "slug": "llm-gateway-rollout",
@@ -2230,8 +2230,8 @@
       "source_url": "https://code.claude.com/docs/en/third-party-integrations",
       "source_md_url": "https://code.claude.com/docs/en/third-party-integrations.md",
       "source_id": "third-party-integrations",
-      "hash": "a5bb630b1b1efb2e831a5cc0cb90ac7ac18a9da064f70bcadc805bc2e63ae4bf",
-      "last_updated": "2026-12-11T02:05:40Z"
+      "hash": "ad57e97fc3c22e469b40ce248c6cc2bfc41d2ae44fc22fc319caa2c7b7d07182",
+      "last_updated": "2026-12-21T13:38:23Z"
     },
     "tools-reference": {
       "slug": "tools-reference",
@@ -2365,8 +2365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-20T18:58:01Z",
-    "fetch_duration_seconds": 82.343,
+    "last_fetch_completed": "2026-12-21T13:38:23Z",
+    "fetch_duration_seconds": 82.347,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 236,
     "pages_failed": 0,

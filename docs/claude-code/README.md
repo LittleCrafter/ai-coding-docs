@@ -4,7 +4,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 
 - **Pages mirrored:** 236
 - **Version:** 2.1.353
-- **Last updated:** 2026-12-20T18:58:01Z
+- **Last updated:** 2026-12-21T13:38:23Z
 - **Official docs:** https://code.claude.com/docs/en/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
