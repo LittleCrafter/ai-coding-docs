@@ -49820,6 +49820,15 @@ and belongs to a user with the required local Codex permission.
 
 Source: [Admin rollout guide](./enterprise/admin-setup.md)
 
+**Unified Chat and Work (Beta)**
+
+Before you [enable the preview](#manage-the-unified-chat-and-work-preview),
+[check each role's permissions](./enterprise/roles-and-workspace-permissions.md#review-work-local-and-work-cloud-permissions).
+For members with both Work Local and Work Cloud, new desktop tasks run in the
+cloud. If those tasks need local files, review the
+[local computer access requirements](./enterprise/cloud-local-access.md#enable-local-computer-access).
+Members with only Work Local continue to run tasks locally.
+
 Use this guide to plan a ChatGPT Enterprise rollout across these administration
 boundaries:
 
@@ -49933,6 +49942,42 @@ for their role. Work Local alone doesn't grant cloud tasks access to local files
 
 Test sign-in and feature access with a member who has the intended permissions. Workspace access doesn't grant repository, file, or action access
 in a connected service.
+
+#### Manage the Unified Chat and Work preview
+
+If your Enterprise workspace offers the preview, a workspace owner can
+enable it for selected roles or the whole workspace. Existing Work
+permissions and approval requirements still apply.
+
+**Run a pilot with one group**
+
+1. In **Admin Console**, select your workspace and open **Permissions**.
+1. Under **Workspace default > Chat**, leave **Unified Chat and Work preview**
+   off. Check that no other roles grant preview access to members outside
+   the pilot group.
+1. Open **Permissions by roles** and select a role assigned only to the pilot
+   group.
+1. Under **Chat**, turn on **Unified Chat and Work preview** and select
+   **Save changes**.
+
+Allow up to 5 minutes for the change to take effect. Ask a pilot member to
+start a new chat and check that one model picker replaces the separate Chat
+and Work tabs.
+
+**To include everyone**, turn on the preview under
+**Workspace default > Chat** and select **Save changes**.
+
+**To switch the Admin Console view**, select
+**Try new admin experience for unified Chat and Work** below the saved
+setting, if available. Select **Exit preview** to return to the previous
+view. Neither action changes member access.
+
+**To end the pilot**, turn off **Unified Chat and Work preview** for the
+pilot role and select **Save changes**. Allow up to 5 minutes, then ask a
+pilot member to open a new chat and check for separate Chat and Work tabs.
+If the preview is still on, check the workspace default and all roles
+assigned directly or through groups. Once the full rollout reaches your
+workspace, the switch can no longer restore separate tabs.
 
 #### Set up Local computer access with Work Cloud
 
@@ -50693,6 +50738,12 @@ resources, and connected systems; use approved tools; and create review-ready
 outputs. Access, context, actions, network behavior, and credit use vary by
 plan, workspace settings, source permissions, and surface.
 
+Unified Chat and Work (Beta)
+
+Switching the Admin Console view leaves member access unchanged. Review the
+[preview and permission controls](#core-administrative-controls)
+separately.
+
 {"For general usage and availability, see "}
 [{"usage and availability for ChatGPT and Codex"}](https://help.openai.com/articles/20001275)
 {" in the Help Center."}
@@ -50813,6 +50864,13 @@ Administrators govern ChatGPT through these control layers:
   Codex access in desktop, CLI, and IDE clients. Cloud browser and network
   settings further restrict Work Cloud. Custom role-based access control (RBAC)
   and available permissions depend on the plan and workspace.
+- **Unified Chat and Work preview:** Changing the admin view does not enable
+  the preview for members or grant additional access.
+  [Manage preview participation](./enterprise/admin-setup.md#manage-the-unified-chat-and-work-preview)
+  and feature permissions separately. Use **Agent security** to manage applicable
+  policies and **Plugins** to manage plugin availability. See
+  [Roles and workspace permissions](./enterprise/roles-and-workspace-permissions.md#review-work-local-and-work-cloud-permissions)
+  for the permission labels in each view.
 - **Group membership:** On plans that support SCIM, synchronize groups through
   an identity provider so access updates as employees join the organization,
   change roles, or leave. See
@@ -55853,15 +55911,22 @@ Before rollout, review the policies and compatibility requirements above. Review
 
 #### Work
 
-1. As a workspace owner, open **Admin Console** > **Permissions**.
+In the Unified Chat and Work preview, members with both Work Cloud and Work Local
+start new desktop tasks in the cloud. Work Local alone doesn't give those tasks
+access to files on a connected computer.
 
-1. Enable **Work Cloud** for the intended users. **Use Codex locally on the ChatGPT desktop app** is not a prerequisite for this feature.
+1. As a workspace owner, open **Admin Console** > **Permissions**. Select the workspace default or the role you want to update.
 
-1. Under **Work Cloud**, turn on **Allow local computer access**. Review the confirmation modal, then open **Agent Security** to review or set policies, or confirm to turn on access.
+1. Check that **Work Cloud** is on for the intended users. You don't need to enable **Use Codex locally on the ChatGPT desktop app**.
+
+1. Turn on **Allow local computer access** under **Work Cloud**, or under **Cloud** in the combined **Chat** section. See [permission labels in each view](./enterprise/roles-and-workspace-permissions.md#review-work-local-and-work-cloud-permissions). Review the confirmation dialog, then open **Agent Security** to review or set policies, or confirm to turn on access.
 
 1. Have users update to ChatGPT desktop app version 26.929 or higher. The update is required for local computer access with **Work Cloud** to take effect.
 
 1. Have a member with the intended permissions start a new chat in the desktop app and choose an approved folder. Continue the task on another supported device and verify that ChatGPT can use a file in that folder while the computer is connected.
+
+Local computer access doesn't enable SSH. To work on a remote project,
+[connect to an SSH host with Codex](./remote-connections.md#connect-to-an-ssh-host).
 
 #### Dots
 
@@ -58356,6 +58421,12 @@ For broader workspace setup and policy management, see the
 
 Source: [Roles and workspace permissions](./enterprise/roles-and-workspace-permissions.md)
 
+**Unified Chat and Work (Beta)**
+
+If your workspace offers the preview, you may see Chat and Work permissions
+together under **Chat**. [Compare the permission labels in both views](#review-work-local-and-work-cloud-permissions)
+before you change access for a role.
+
 Different settings cover different parts of your organization's ChatGPT
 experience. Giving someone access in one area doesn't automatically give them
 access in another. Use this page to see how the six control boundaries work
@@ -58437,6 +58508,41 @@ workspace default and each applicable custom role. Work is available only to
 eligible workspaces, and available controls can differ by plan, workspace
 configuration, and rollout. A role can't expand the access allowed by a
 member's seat.
+
+In **Admin Console > Permissions**, select the workspace default or the role
+you want to check. The permission labels depend on your Admin Console view.
+
+- **Separate Chat and Work sections.** Under **Chat**, check **Enable Chat**
+  if available. Under **Work**, check **Use Work**.
+- **Combined Chat section.** Under **Chat**, check **Use instant chat** if
+  available. Open **Use Agentic reasoning and tools** to review local and
+  cloud access. Under **Cloud**, check **Allow local computer access** if
+  members need files on a connected computer.
+
+In either view, check **Locally on the ChatGPT desktop app** and
+**In the cloud on ChatGPT web, mobile, and desktop** separately.
+
+In the Enterprise preview, a member's permissions determine where new
+desktop tasks run.
+
+- **Work Local and Work Cloud.** New tasks run in the cloud. Members can't
+  choose to run them locally. Work Local alone doesn't give cloud tasks access
+  to files on a connected computer. If a team needs those files, review the
+  [local computer access requirements](./enterprise/cloud-local-access.md#enable-local-computer-access)
+  before you turn on the setting for their role.
+- **Work Local only.** Tasks continue to run on the member's computer.
+  Members can use **Instant** on the web. For deeper reasoning, they need
+  the latest version of the ChatGPT desktop app.
+
+During the Enterprise beta, the default model for Sol reasoning levels
+depends on the member's access:
+
+- **Work Cloud, with or without Work Local.** The slider uses **GPT-6.2 Sol**
+  by default. To use **Fast** or **Ultrafast**, members with access to those
+  speeds must open the model picker and choose **Older models** →
+  **GPT-6.2 Sol Work**.
+- **Work Local only.** The desktop slider already uses **GPT-6.2 Sol Work**.
+  Members with access to **Fast** or **Ultrafast** don't need to switch models.
 
 **Work Cloud** governs supported ChatGPT tasks in the cloud. When the
 controls are independent, **Work Local** without **Work Cloud** allows local

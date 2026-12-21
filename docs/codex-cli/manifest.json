@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "0.179.0",
-  "last_updated": "2026-12-20T18:59:18Z",
+  "last_updated": "2026-12-21T00:01:33Z",
   "files": {
     "CLA": {
       "slug": "CLA",
@@ -250,8 +250,8 @@
       "source_url": "https://learn.chatgpt.com/docs/codex-manual",
       "source_md_url": "https://learn.chatgpt.com/docs/codex-manual.md",
       "source_id": "llms:codex-manual",
-      "hash": "b00912101937f5c2bed514ef0705076fd566eaacce3d6b4d3c40fd6f581b38ef",
-      "last_updated": "2026-12-20T18:59:18Z"
+      "hash": "d1580fdeb48c0c84a5a31b2f2875a9b58d0263a6430a29376656d82af077049a",
+      "last_updated": "2026-12-21T00:01:33Z"
     },
     "codex-sdk": {
       "slug": "codex-sdk",
@@ -550,8 +550,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/admin-setup",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/admin-setup.md",
       "source_id": "llms:enterprise/admin-setup",
-      "hash": "9650be88c5cec6513f3e686538bc1e1cfb8257c23487a9929b1c07b69b87d161",
-      "last_updated": "2026-12-16T04:05:59Z"
+      "hash": "81cf7c94dbb1c12de819f1053298939ffb5887491ad6bb851092f957f07bf869",
+      "last_updated": "2026-12-21T00:01:33Z"
     },
     "enterprise/agent-security": {
       "slug": "enterprise/agent-security",
@@ -650,8 +650,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/cloud-local-access",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/cloud-local-access.md",
       "source_id": "llms:enterprise/cloud-local-access",
-      "hash": "cd02c9251fc0741e93807a6b2952ed01d343bff6cc340d561b31919f43adbb17",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "d8355505a7f2c0b8bd39094041d6bb3c9e892c33259f169919dadc8c25c66c26",
+      "last_updated": "2026-12-21T00:01:33Z"
     },
     "enterprise/compliance-api": {
       "slug": "enterprise/compliance-api",
@@ -840,8 +840,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions.md",
       "source_id": "llms:enterprise/roles-and-workspace-permissions",
-      "hash": "e8ec9eb0cdc64452c4d606099439c96baac1bc71ee3bbf81e6c9a891642156d3",
-      "last_updated": "2026-12-15T09:01:16Z"
+      "hash": "92c055ee03b15f26547d35a2a120f544f037e3fb459e638a731f7a26d1295b21",
+      "last_updated": "2026-12-21T00:01:33Z"
     },
     "enterprise/roll-out-a-gateway": {
       "slug": "enterprise/roll-out-a-gateway",
@@ -970,8 +970,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/work-admin-faq",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/work-admin-faq.md",
       "source_id": "llms:enterprise/work-admin-faq",
-      "hash": "d4da9cb737b1adde96c7d6d0aa04f8f0e0751ddd840100b54a2d48783b885bba",
-      "last_updated": "2026-12-16T23:39:22Z"
+      "hash": "63add385032067a2b58d0b0e3f6c1c9f5e580ab96c3eccd746d7698c7f6dbfc8",
+      "last_updated": "2026-12-21T00:01:33Z"
     },
     "enterprise/workspace-analytics": {
       "slug": "enterprise/workspace-analytics",
@@ -2205,8 +2205,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-20T18:59:18Z",
-    "fetch_duration_seconds": 76.782,
+    "last_fetch_completed": "2026-12-21T00:01:33Z",
+    "fetch_duration_seconds": 76.73,
     "total_pages_discovered": 220,
     "pages_fetched_successfully": 220,
     "pages_failed": 0,
