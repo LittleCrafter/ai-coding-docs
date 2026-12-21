@@ -983,7 +983,7 @@ On macOS 26 or later, open your primary dot’s profile in the ChatGPT desktop a
 
 Ask your dot to look up a contact, turn off the lights, or set an alarm. You can also say, “Add ‘Call Jordan’ to Apple Reminders for tomorrow at 9 AM.”
 
-To [connect an app](./dots/computers-and-apps.md#connect-apps), open your dot’s profile in ChatGPT on your iPhone. Go to **Customize** > **Plugins** and search for **Contacts**, **Reminders**, **Apple Home**, or **Alarms**. Select **Install plugin** if prompted and review the permissions.
+To [connect an app](./dots/computers-and-apps.md#use-contacts-reminders-apple-home-and-alarms-on-iphone), open your dot’s profile in ChatGPT on your iPhone. Go to **Customize** > **Plugins** and search for **Apple Contacts**, **Apple Reminders**, **Apple Home**, or **Alarms**. Select **Install plugin** if prompted and review the permissions.
 
 Available on Plus and Pro. Alarms require iOS 26 or later.
 
@@ -4112,19 +4112,19 @@ example, messaging your dot in Slack doesn't connect your inbox.
 With ChatGPT Plus or Pro, you can ask your dot to look up a contact and remind you to call them tomorrow.
 
 1. On your iPhone, open your dot’s profile in ChatGPT and go to **Customize** > **Plugins**.
-2. Search the directory for the plugin you want. For Contacts and Reminders, choose Apple’s apps.
+2. On the main **Plugins** screen, search for a name below, such as **Apple Contacts**.
 3. Open the plugin and select **Install plugin** if prompted.
 
 Go back to your chat on the same iPhone and try a request below. If asked, choose what to allow.
 
-| Search for     | Try asking your dot                                          |
-| -------------- | ------------------------------------------------------------ |
-| **Contacts**   | “What’s Sam’s phone number?”                                 |
-| **Reminders**  | “Add ‘Call Jordan’ to Apple Reminders for tomorrow at 9 AM.” |
-| **Apple Home** | “Turn off the living room lights.”                           |
-| **Alarms**     | “Set an alarm for 7 AM tomorrow.”                            |
+| Search for          | Try asking your dot                                          |
+| ------------------- | ------------------------------------------------------------ |
+| **Apple Contacts**  | “What’s Sam’s phone number?”                                 |
+| **Apple Reminders** | “Add ‘Call Jordan’ to Apple Reminders for tomorrow at 9 AM.” |
+| **Apple Home**      | “Turn off the living room lights.”                           |
+| **Alarms**          | “Set an alarm for 7 AM tomorrow.”                            |
 
-Alarms require iOS 26 or later. You can manage them in the Alarms plugin settings. They won’t appear in the Clock app.
+Alarms require iOS 26 or later. You can manage them in the Alarms plugin settings. They won’t appear in the Clock app, and your dot can’t see or change alarms you set there.
 
 ### Control your dot
 

@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "0.179.0",
-  "last_updated": "2026-12-21T00:01:33Z",
+  "last_updated": "2026-12-21T22:19:01Z",
   "files": {
     "CLA": {
       "slug": "CLA",
@@ -250,8 +250,8 @@
       "source_url": "https://learn.chatgpt.com/docs/codex-manual",
       "source_md_url": "https://learn.chatgpt.com/docs/codex-manual.md",
       "source_id": "llms:codex-manual",
-      "hash": "d1580fdeb48c0c84a5a31b2f2875a9b58d0263a6430a29376656d82af077049a",
-      "last_updated": "2026-12-21T00:01:33Z"
+      "hash": "ea0bf67e5b31d5a0cf4d0bbc69e956675782d2ad92466536c755f81c41866287",
+      "last_updated": "2026-12-21T22:19:01Z"
     },
     "codex-sdk": {
       "slug": "codex-sdk",
@@ -490,8 +490,8 @@
       "source_url": "https://learn.chatgpt.com/docs/dots/computers-and-apps",
       "source_md_url": "https://learn.chatgpt.com/docs/dots/computers-and-apps.md",
       "source_id": "llms:dots/computers-and-apps",
-      "hash": "3633ba57a9e4bbdb7e292f937d5cc5424600585a3096f59bd97334ae12a07867",
-      "last_updated": "2026-12-18T21:23:17Z"
+      "hash": "f8deea21a7c4e7e06836b6b940bad9188c29837e12299fb4c0926f995943d04f",
+      "last_updated": "2026-12-21T22:19:01Z"
     },
     "dots/controls": {
       "slug": "dots/controls",
@@ -2060,8 +2060,8 @@
       "source_url": "https://learn.chatgpt.com/docs/whats-new",
       "source_md_url": "https://learn.chatgpt.com/docs/whats-new.md",
       "source_id": "llms:whats-new",
-      "hash": "7adfa694576adc73a51730220715962c73ea12207773ca59eaea81949af8ea58",
-      "last_updated": "2026-12-18T21:23:17Z"
+      "hash": "9c95f7698eb1fca675caeff7aa7525e4ceb0498a7f5dd3b25a41ac30db95f164",
+      "last_updated": "2026-12-21T22:19:01Z"
     },
     "whats-new/chat-and-work": {
       "slug": "whats-new/chat-and-work",
@@ -2205,8 +2205,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-21T00:01:33Z",
-    "fetch_duration_seconds": 76.73,
+    "last_fetch_completed": "2026-12-21T22:19:01Z",
+    "fetch_duration_seconds": 76.711,
     "total_pages_discovered": 220,
     "pages_fetched_successfully": 220,
     "pages_failed": 0,
