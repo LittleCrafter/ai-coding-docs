@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
-  "version": "2.1.354",
-  "last_updated": "2026-12-22T04:28:04Z",
+  "version": "2.1.355",
+  "last_updated": "2026-12-22T13:01:54Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -530,8 +530,8 @@
       "source_url": "https://code.claude.com/docs/en/changelog",
       "source_md_url": "https://code.claude.com/docs/en/changelog.md",
       "source_id": "changelog",
-      "hash": "ab37668f358aadbf12fba366749cfce219596523f3ab299d7880949c94d4397e",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "2d66a5f47a08a6ee0f2d844848ec75537eb52dd4f45faedaf5ac0ded0eecd7eb",
+      "last_updated": "2026-12-22T13:01:54Z"
     },
     "channels": {
       "slug": "channels",
@@ -2365,8 +2365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-22T04:28:04Z",
-    "fetch_duration_seconds": 82.339,
+    "last_fetch_completed": "2026-12-22T13:01:54Z",
+    "fetch_duration_seconds": 82.342,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 236,
     "pages_failed": 0,

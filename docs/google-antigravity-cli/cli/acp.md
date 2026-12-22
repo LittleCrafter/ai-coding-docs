@@ -43,7 +43,7 @@ This video demo shows how to configure ACP in the Zed editor:
 4.  Start a new thread with **Antigravity** in your editor’s agent panel.
     
 
-For setup steps for each editor, permissions, authentication methods, flags, and troubleshooting, refer to the full guide:
+For setup steps for each editor, sessions, MCP servers, permissions, authentication methods, flags, and troubleshooting, refer to the full guide:
 
 [Agent Client Protocol (ACP)](https://antigravity.google/docs/ide/extensions/acp)Connect JetBrains IDEs, Android Studio, Zed, and other ACP clients to Antigravity CLI.
 
