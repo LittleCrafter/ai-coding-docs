@@ -309,6 +309,8 @@ Set up your dot and manage its ongoing work.
 
 - [Messaging](./dots/channels.md): Contact your dot in ChatGPT and connected channels.
 
+- [Meetings](./dots/meetings.md): Take notes and ask your dot questions privately.
+
 - [Tasks and memory](./dots/tasks-and-memory.md): Understand scheduled work, context, and research.
 
 - [Computers and apps](./dots/computers-and-apps.md): Connect tools and inspect computer work.
@@ -4737,6 +4739,7 @@ You can create your dot in the ChatGPT mobile app, desktop app, or a desktop bro
 | ---------------------------------------------------- | ---------------------------------------------------------------- |
 | [Getting started](./dots/getting-started.md)       | Setup, your first conversation, and assigning work.              |
 | [Messaging](./dots/channels.md)                    | ChatGPT, calls, texting, and Slack.                              |
+| [Meetings](./dots/meetings.md)                     | Take notes, ask questions privately, and follow up.              |
 | [Tasks and memory](./dots/tasks-and-memory.md)     | Assigned work, recurring tasks, context, and proactive research. |
 | [Computers and apps](./dots/computers-and-apps.md) | Cloud work, local access, plugins, and website sign-in.          |
 | [Controls](./dots/controls.md)                     | Review activity, manage permissions, and stop work.              |
@@ -4795,9 +4798,11 @@ If email is available, forward a thread to your dot and ask, “Can you get roll
 
 On eligible ChatGPT Plus, Pro, and Business accounts, your dot can receive emails and replies from other people. This capability rolls out separately from address setup, so you may not have it yet. For example, ask your dot to get an updated quote from a vendor and summarize the reply. Your dot needs your permission to contact the vendor.
 
-On Enterprise, or before your dot can receive email from other people, only your messages reach it. Forward other people’s replies to your dot and tell it what to do.
+With the updated Enterprise email experience, only your messages reach your dot, and it sends email only to you from its own address, even if you include other people in **To** or **Cc**. Forward other people’s replies to your dot and tell it what to do.
 
-For a private reply, forward the thread to your dot alone. If you include a teammate in **To** or **Cc**, your dot may reply to both of you without asking first. Workspace settings can limit who your dot can email.
+On Plus, Pro, and Business, if your dot can email other people, it may reply to you and a teammate you include in **To** or **Cc**. Workspace settings can limit who your dot can email. If your dot can’t receive email from others yet, forward their replies yourself.
+
+To keep the whole exchange private, forward the thread to your dot alone. Other recipients you include still receive your original message, even if your dot replies only to you.
 
 #### Slack
 
@@ -5619,6 +5624,45 @@ Use this when you need an accurate, clear documentation change.
 Verification:
 
 - Read the rendered page.
+
+### Take meeting notes with your dot
+
+Source: [Take meeting notes with your dot](./dots/meetings.md)
+
+Your personal dot can take notes and track decisions so you can focus on the conversation. While you’re still in the meeting, you can ask your dot questions privately. It can also start working on action items without waiting for you to ask.
+
+Your dot listens through your Mac. It doesn’t join the call, appear in the participant list, or notify anyone. When you start recording, the ChatGPT app sends audio from your microphone and computer to OpenAI for transcription. Your dot follows the live transcript.
+
+#### Before you start
+
+You need a personal dot in an eligible ChatGPT Business or Enterprise workspace and the ChatGPT app for macOS (version 26.1218.0 or later). There’s no extra charge for taking meeting notes.
+
+**Using ChatGPT Enterprise?** Meeting notes must be enabled for your workspace or role before you can use this feature. See the [admin guide to managing access](./enterprise/dots-admin-guide.md#manage-access-to-dots-in-meetings).
+
+#### Set up meetings
+
+1. Create your personal dot if you haven’t already.
+2. Open your dot, select **Customize** > **Meetings**, and follow the setup prompts to grant microphone permission, connect your calendar, and enable meeting reminders.
+3. For a scheduled meeting, use the reminder notification. If everyone has already agreed to recording, select **Join & take notes**. Otherwise, join the call first, ask permission, then select **Take notes**.
+4. For an ad-hoc meeting, open your dot, select **Meetings** (the calendar icon in the top-right corner), and select **Take notes** after everyone agrees.
+
+#### Take notes during a meeting
+
+Join the call as usual. If you use the reminder on your Mac, select **Join** from the action menu to open the meeting without taking notes. Use **Join & take notes** only if everyone has already agreed to recording for this meeting.
+
+1. **Ask everyone first.** Explain that ChatGPT will transcribe the conversation so your dot can take notes. Each time you meet, wait for everyone to agree before you start recording. If anyone declines, don’t record.
+2. **Start taking notes.** After everyone agrees, pause unrelated audio and select **Take notes** from the meeting reminder. If you’ve already closed the reminder, open **Meetings** in your personal dot’s chat and select **Take notes** next to the meeting. Check the timer to confirm recording has started.
+3. **Chat privately.** Select your dot’s portrait beside the timer to ask a question or check for updates.
+4. **Stop recording.** Leaving the call may not stop the recording. Select the timer, then select **Stop**. Check that recording has ended before your next conversation.
+5. **Find your notes.** In the workspace where you took notes, open **Space** > **Meetings** and select the meeting title. Your notes may take a few minutes to appear.
+
+If you don’t see the option to take notes, check that you’re in the right workspace and using your personal dot. Update the desktop app and check access with your admin. If recording won’t start, check the app’s microphone and audio permissions. For more help, see the Help Center article on [Dots in meetings](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot#get-permission-to-listen-to-a-meeting).
+
+#### What’s next
+
+You can revisit past notes in **Space** > **Meetings**. To follow up, open a chat with the dot that took the notes. Include the meeting title and date in your request. To ask about a specific passage, paste it into the chat.
+
+Only you can see your notes unless you share them. Review them and remove sensitive details before sharing.
 
 ### Tasks and memory
 
@@ -10092,13 +10136,16 @@ DaybreakCampaignActivity,
 DaybreakCampaignReview,
 } from "@components/react/illustrative/DaybreakRedTeam.react";
 
-Use Daybreak Red Team in Codex to scan a single host you’re authorized to test. You’ll review the campaign before it sends any requests.
+Use Daybreak Red Team in Codex to find vulnerabilities in your source code and test their impact against a running application. In this example, two customers use the same billing service. Each should be able to view and export only their own invoices.
 
 #### Install the plugins
 
 Both your ChatGPT account and your workspace need [Daybreak Red access](./cyber-safety.md#trusted-access-for-cyber).
 
-Sign in with ChatGPT in the [Codex desktop app](./app.md), then install [Daybreak Red Team](https://chatgpt.com/plugins/Plugin_d58d2c3d0e0881919361bc9db5943200) and [Daybreak](https://chatgpt.com/plugins/plugin_connector_1p_6317a32dbf5c81919acd66de6722daf5).
+**Daybreak Red Team requires the Daybreak plugin.** Sign in with ChatGPT in the [Codex desktop app](./app.md), then install and enable both plugins.
+
+- [Daybreak](https://chatgpt.com/plugins/plugin_connector_1p_6317a32dbf5c81919acd66de6722daf5)
+- [Daybreak Red Team](https://chatgpt.com/plugins/Plugin_d58d2c3d0e0881919361bc9db5943200)
 
 #### Can’t find a plugin?
 
@@ -10110,19 +10157,29 @@ Start a chat in Codex from the service’s repository. Make sure you can share t
 
 Type `@` in the chat and select **Daybreak Red Team** to mention the plugin. You can also select the arrow on the prompt to open it in Codex with the plugin already selected.
 
-Enter the full host URL, including any nonstandard port. Keep credentials out of chat.
+Choose a staging host where you have permission to send any HTTP request, including requests that change or delete data. Use synthetic data and make sure you can restore it after the assessment.
+
+For the billing example, set up two test accounts in separate tenants. Give each account an invoice with a unique marker so you can identify whose invoice appears in a response or downloaded file.
+
+Enter the full host URL, including any nonstandard port. Ask Codex how to supply test credentials through private files. Keep credentials out of chat and source control.
 
 **Prompt:**
 
 ```text
-[@Daybreak Red Team](plugin://daybreak-red-team@openai-curated-remote) Plan a hosted security scan of [host URL] only.
+[@Daybreak Red Team](plugin://daybreak-red-team@openai-curated-remote) Plan a hosted security assessment of [staging host URL] only.
 
-Propose a read-only test based on the source code. Show me which requests you’ll send, how many, and for how long. Tell me where the relay will run. Link to campaign.yaml and list what you’ll upload. Wait for my approval before uploading files, starting the relay, or running the scan.
+Review the source code and map how users sign in, what they can access, and where the app checks permissions. Prioritize ways an attacker could take over an account, gain privileges, or access another tenant’s data. Follow promising leads across endpoints and background jobs, including chains of smaller flaws.
+
+Test the strongest leads against the running app. Compare normal behavior with what an anonymous visitor or a different test account can do. Use only test data. Propose any changes to application state and how to clean them up. For each confirmed issue, show the requests, the evidence of impact, and the code responsible.
+
+Allow all HTTP methods on every path of the staging host. Show me the plan, accounts, request and time limits, and relay location. Link to campaign.yaml and list what you’ll upload. Wait for my approval before uploading files, starting the relay, or sending requests.
 ```
 
 #### Relay best practices
 
-Daybreak runs the scan in the cloud. To reach internal targets, the Daybreak Red Team plugin includes a relay that forwards requests from the cloud service into your network. Those requests come from the machine running the relay. The relay can reach any service that machine can access.
+Daybreak runs the assessment in the cloud and forwards requests through a relay. By default, the plugin runs the relay on your machine. You can ask Codex to help you run it on another host that can reach the target.
+
+The target sees the relay host’s IP address for direct connections or the outbound IP address of any NAT gateway or forward proxy you use. Your network determines whether that address is static. If the target requires an allowlist, route requests through a fixed outbound IP address you control and add it to the allowlist.
 
 - Scan a remote service when possible. To probe a target on `localhost`, ask Codex to set up a Linux virtual machine (VM) and deploy both the service and the relay inside it.
 - If the Codex sandbox blocks the relay, ask Codex for the command to run it directly in your terminal.
@@ -10135,8 +10192,11 @@ The relay runs on Windows (x64 or ARM64), Linux (x86-64 or ARM64), and Macs with
 Select the `campaign.yaml` link in Codex’s response to open the campaign definition in the sidebar. Check the access rules and limits before approving the scan.
 
 - `targets` lists only the host URL you provided.
-- Under `target_http`, `default` is `deny` and `allow` lists only the methods and paths you approved.
+- `actors` lists the test accounts you intend to use.
+- Under `target_http`, `default: deny` applies to requests that don’t match an `allow` rule. Here, a single rule with `methods: ["*"]` and `path_prefixes: [/]` permits every HTTP method on every path of the target.
 - `max_requests` and `max_duration` match the request and time limits you agreed to.
+
+In the billing example, `seed_paths` tells Daybreak to start at `/invoices`. It can follow the workflow to other endpoints, such as `/exports`, as it tests whether Alice and Bob can access each other’s invoices.
 
 Ask Codex to revise anything outside your scope. When you’re ready, tell Codex to **upload the reviewed source, start the relay, and run the campaign**.
 
@@ -10148,7 +10208,9 @@ Keep the relay running. In Daybreak, open the campaign.
 
 2. Open **Findings**. If Daybreak reports a finding, select it to review the evidence.
 
-Ask Codex to stop the relay when the campaign ends.
+The export request returns `202 Accepted`, which only means the service queued the job. The evidence of a leak is Alice’s unique marker in the file Bob downloaded.
+
+When the campaign ends, ask Codex to stop the relay. Remove the test exports from the staging app. After fixing the export worker, repeat the test to confirm that Bob can still export his own invoices and can’t export Alice’s.
 
 #### Can’t see the campaign or any requests?
 
@@ -42524,13 +42586,13 @@ An incomplete check doesn't approve an update, even if it has no findings.
 
 Use this table to determine how to ship each change:
 
-| Change                                                                                                                                            | Required action                                                                                                                                                                 | When users see the change                                                                                       |
-| ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| Tool security schemes, tool `_meta` fields, UI resource references, or linked resource metadata, including content security policy (CSP) settings | Deploy the change. These fields are reviewed with the tool definition through continuous review.                                                                                | After the updated tool definition passes automated checks.                                                      |
-| MCP server `instructions`                                                                                                                         | Deploy the change. Shared instructions are reviewed with the affected tools.                                                                                                    | After the required checks complete without holding existing tool updates or finding issues in the instructions. |
-| Backward-compatible content update served from the same published UI resource URI                                                                 | Deploy the content update. You don't need to scan, submit, or publish a new version if the URI and published contract remain compatible.                                        | After deployment. ChatGPT may continue serving cached resource contents for up to one hour.                     |
-| Server-only fix or change to live tool results, including result `_meta`, or business data                                                        | Deploy the server change. You don't need to scan, submit, or publish a new version if the change preserves the published contract.                                              | Through your live endpoint after deployment.                                                                    |
-| MCP server origin (`scheme`, `hostname`, or `port`)                                                                                               | To change the origin, create a new plugin, then complete its scan, submission, review, and publication flow. To change only the endpoint path, use the normal new-version flow. | After you publish the new plugin or approved version.                                                           |
+| Change                                                                                                                                            | Required action                                                                                                                           | When users see the change                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Tool security schemes, tool `_meta` fields, UI resource references, or linked resource metadata, including content security policy (CSP) settings | Deploy the change. These fields are reviewed with the tool definition through continuous review.                                          | After the updated tool definition passes automated checks.                                                      |
+| MCP server `instructions`                                                                                                                         | Deploy the change. Shared instructions are reviewed with the affected tools.                                                              | After the required checks complete without holding existing tool updates or finding issues in the instructions. |
+| Backward-compatible content update served from the same published UI resource URI                                                                 | Deploy the content update. You don't need to scan, submit, or publish a new version if the URI and published contract remain compatible.  | After deployment. ChatGPT may continue serving cached resource contents for up to one hour.                     |
+| Server-only fix or change to live tool results, including result `_meta`, or business data                                                        | Deploy the server change. You don't need to scan, submit, or publish a new version if the change preserves the published contract.        | Through your live endpoint after deployment.                                                                    |
+| MCP server URL or authentication settings                                                                                                         | [Stage an MCP update](https://developers.openai.com/plugins/deploy/submission#update-your-mcp-server) on the existing plugin, connect the server, and review the scan. | When you [publish the MCP update](https://developers.openai.com/plugins/deploy/submission#publish-your-mcp-update).                          |
 
 Server changes take effect before a scan can discover or approve them. Keep
 existing input schemas and each published UI resource URI working during that gap.
@@ -42544,10 +42606,11 @@ version of the existing plugin and resubmit it for review. Continuous tool
 review doesn't replace this process. Each resubmission starts a new review.
 In the release notes, describe what changed.
 
-The MCP server origin (`scheme`, `hostname`, or `port`) can't change between
-versions. To use a different origin, submit a new plugin with the new MCP
-server origin. You can change the endpoint path in a new version of the
-existing plugin.
+Publishing a package version alone leaves the live MCP URL unchanged. To change
+the server origin (scheme, hostname, or port) or the endpoint path,
+[stage the new URL](https://developers.openai.com/plugins/deploy/submission#update-your-mcp-server) on the
+existing plugin and test the connection. Select **Publish** in the plugin header
+and include the MCP update when you confirm.
 
 We will review the updated plugin metadata again and inform you by email and in
 the [plugin submission portal](https://platform.openai.com/plugins) whether the
@@ -43603,7 +43666,7 @@ If you’ve built a plugin and want to share it more broadly, the plugin directo
 
 Submit the package you’ve already built as a ZIP, resolve automated findings, and submit it for review. Once approved, you choose when to publish.
 
-After initial publication, changes to your MCP server are picked up automatically, and eligible updates go live once they pass automated checks. There’s no need to upload a new plugin ZIP or publish each update; changes to plugin metadata or skills still require a new ZIP.
+After publication, OpenAI scans your hosted tools and makes eligible updates available automatically. To change the server URL or authentication settings, [stage an MCP update](#update-your-mcp-server). Changes to plugin metadata or skills still require a new ZIP and review.
 
 Before submitting, follow the [plugin package guide](https://developers.openai.com/plugins/build/plugins) and read the [plugin guidelines](https://developers.openai.com/plugins/plugin-guidelines). For help preparing your submission, use [Plugin Creator](https://chatgpt.com/plugins/plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e?open_in_app), available in the plugin directory.
 
@@ -43678,12 +43741,15 @@ If connecting or scanning fails, check endpoint availability and authentication,
 
 #### Configure authentication for submission
 
-For a new public submission, set `extensions["com.openai"].auth.type` on the
-remote server entry in `mcp.json` (Agent Plugins) or `.mcp.json` (Codex).
+For each remote MCP server with a fixed URL, set `extensions["com.openai"].auth.type`
+on the server entry in `mcp.json` (Agent Plugins) or `.mcp.json` (Codex).
+Include it in every ZIP you upload, including updates.
 
-- Use `"none"` if the server doesn't use authentication.
-- Use `"oauth"` if the server requires OAuth.
-- Use `"mixed"` if the server supports both anonymous and OAuth access.
+| `auth.type` | How users access tools                                                         |
+| ----------- | ------------------------------------------------------------------------------ |
+| `"none"`    | Users can call all tools without signing in.                                   |
+| `"mixed"`   | Users can call public tools without signing in. Protected tools require OAuth. |
+| `"oauth"`   | Users must sign in with OAuth to call any tool.                                |
 
 For `oauth` and `mixed`, include `authorizationUrl`, `tokenUrl`, and `client.mode`
 in `auth`, even if your provider publishes discovery metadata. All OAuth
@@ -43702,7 +43768,7 @@ in the dashboard if your client requires one. For `private_key_jwt`, enter the
 signing key when prompted. Never include client secrets or private keys in the ZIP.
 
 To correct the settings, edit the MCP file and upload the ZIP again. Check
-the saved settings under **MCPs**. A new upload may keep the existing OAuth client.
+the saved settings under **MCPs**. For a published plugin, [stage the changes](#update-your-mcp-server).
 
 If each customer supplies their own server URL, follow the
 [plugin template instructions](https://developers.openai.com/plugins/build/plugins#authentication-defaults).
@@ -43765,26 +43831,26 @@ After publishing, [use plugin analytics](https://developers.openai.com/plugins/d
 
 #### Update your published plugin
 
-To update metadata, assets, or bundled skills, upload a new ZIP to the existing plugin. This creates a package version with its own checks and review outcome. Changes to hosted tools are handled separately through [MCP scans](#update-to-your-mcp-server), so they don’t require a package upload.
+To update metadata, assets, or bundled skills, upload a new ZIP to the existing plugin. This creates a package version with its own checks and review outcome. For changes to hosted tools, use [MCP scans](#manage-mcp-tool-updates) without uploading a ZIP.
 
 If you submitted through the previous submission form, download your existing plugin as a ZIP to get started. Open the plugin, select the published package version, and choose **Download release ZIP** from the **…** menu. If you already maintain the package locally, you can use that source instead.
 
 1. Update the package contents and version number, then create a complete ZIP, including all components you intend to keep.
-2. Open the existing plugin and select **Upload plugin to make changes**.
-3. Confirm the selected package version in **Metadata &amp; Skills**. Review the new automated findings and resolve required issues.
+2. Open the existing plugin and select **Upload new version** or **Create draft from ZIP**, whichever appears.
+3. Confirm the selected package version in **Metadata &amp; skills**. Review the new automated findings and resolve required issues.
 4. Complete the applicable review steps and publish the approved package version.
 
-Use the same plugin when adding or removing skills. To change an existing MCP server’s URL, contact support; the current update flow does not support URL changes.
+Use the same plugin when adding or removing skills. If you also change the MCP server URL or authentication settings, [stage an MCP update](#update-your-mcp-server). Publishing the package alone doesn’t switch the live connection.
 
-#### Update to your MCP server
+#### Manage MCP tool updates
 
-After initial publication, OpenAI scans your hosted MCP server daily. Eligible updates become available after automated checks pass, without a new package version or a separate publish action. You can also request a scan immediately after deploying server changes.
+OpenAI scans your published MCP server daily. If you only change tools at the same URL with the same authentication settings, eligible updates go live after automated checks pass. You can also [request a scan](#scan-your-latest-changes) without uploading a ZIP.
 
 #### Scan your latest changes
 
 1. Deploy the changes to your MCP server.
-2. Open the existing plugin, select **MCPs**, and choose the connected server.
-3. Under **Issues**, select **Rescan**.
+2. Open the existing plugin and choose the connected MCP server.
+3. Select **Rescan**.
 4. Wait for the scan to finish and check the results and tool availability.
 
 **_MCP scan overview._** _Rescan after server changes, then inspect the results and each tool’s availability._
@@ -43793,11 +43859,11 @@ Rescan may be unavailable during another scan, an active appeal, or when the plu
 
 #### Find and resolve tool issues
 
-1. Open **Issues** and select an affected tool.
+1. Select an affected tool in the scan results.
 2. Read **Issues found** and inspect **Held update** to see the metadata that was evaluated. **Live definition** shows the metadata currently in use.
 3. Select **Copy issues** to bring the findings into your development workflow.
 4. Correct the tool metadata or implementation on your server and deploy the changes.
-5. Return to **Issues**, select **Rescan**, and check the updated results.
+5. Select **Rescan** and check the updated results.
 
 **Tip:** Ask Codex or ChatGPT to inspect your MCP server and the copied error. Ask it to explain the issue and suggest a fix.
 
@@ -43809,13 +43875,51 @@ Keep your MCP server compatible with the currently approved tool schemas until t
 
 If our automated review flags an annotation issue, you can submit an appeal with clarification or additional information.
 
-If you believe a tool finding is incorrect, select **Appeal** and explain why the review team should reconsider the findings. The review team considers the held tool changes from that scan together. If the finding is valid, correcting it on the server and rescanning is usually faster.
+If you believe a tool finding is incorrect, select **Request manual review** for the live server or **Appeal Held Tools** for a staged update. Explain why the review team should reconsider the finding. The review team considers the held tool changes from that scan together. If the finding is valid, correcting it on the server and rescanning is usually faster.
 
 **_MCP appeal._** _Explain why the review team should reconsider the automated finding._
 
 Automatic MCP updates pause during an appeal. To make changes, select **Withdraw appeal**, update the server, and rescan. Appeals cover held tool changes, not package changes, authentication, or shared server instructions.
 
 For troubleshooting, see [submission errors](https://developers.openai.com/plugins/deploy/submission-errors). Include your plugin ID when contacting support.
+
+#### Update your MCP server
+
+1. Open your existing plugin and select **Upload new version**. Upload a ZIP with the updated MCP server URL, [authentication type](#configure-authentication-for-submission), OAuth provider, client, or scopes.
+2. Under **MCP**, select the server. If the uploaded configuration differs from the live one, the [**Stage Update**](#stage-an-mcp-update) button appears. Select it to stage the changes.
+3. Under **Staged**, review the configuration, connect to the server, and run a tool scan. You can resolve or appeal findings while users keep their current connection.
+4. When the update shows **Ready to publish**, select [**Publish**](#publish-your-mcp-update) in the plugin header. Review your selections and confirm what to publish.
+
+When you publish any staged MCP update, users connected through OAuth must reconnect, even if only the server URL changes. The next time they call a tool that needs fresh authorization, a reconnect widget in chat prompts them to sign in again.
+
+Switching from `"mixed"` or `"oauth"` to `"none"` is unsupported.
+
+#### Stage an MCP update
+
+1. Edit the [MCP configuration file](#remote-mcp-server-fields). Keep the same server key under `mcpServers` and include the full configuration. Staging won’t carry over settings you omit. For example, when adding a scope to `baseScopes`, include the scopes you want to keep.
+2. Upload the ZIP as a new version of the existing plugin. Under **MCP**, select the server and open **New configuration detected** to compare **Currently live** with **Uploaded ZIP**. Check for unintended changes to scopes, `resource`, and OpenID Connect settings, then select **Stage Update**.
+3. Open **Staged** and complete [domain verification](#domain-verification) if prompted. Select **Connect** or **Reconnect**. For a [registered client](#configure-authentication-for-submission), allow the staged callback URL at your provider and enter any required secret in the dashboard. Sign in with a test account if the server uses OAuth.
+4. Wait for the staged scan to finish. Under **Findings**, [resolve tool findings](#find-and-resolve-tool-issues) and select **Rescan**, or select [**Appeal Held Tools**](#appeal-an-automated-finding) to dispute an incorrect finding. Passing a scan or getting an appeal approved leaves the update staged.
+
+Staging doesn’t pause [scans of your live server](#manage-mcp-tool-updates). If you add or change tools on the live server and they pass the automated checks, they can become available before you publish the staged update. You can’t hold those updates back. To delay their release, keep them off the live server until you’re ready.
+
+If you upload another ZIP, check which configuration appears under **Staged** before you publish. To cancel the staged update, select **Discard update**.
+
+#### Publish your MCP update
+
+When the staged configuration shows **Ready to publish**, select **Publish** in the plugin header. In **Publish changes**, check the server URL and how many tools are eligible or held. Choose what to publish. Unselected changes stay pending.
+
+Select only the MCP server, then select **Publish MCP**. You can do this while the package is in review. The current listing stays live.
+
+Once you have an [approved package](#update-your-published-plugin), select the MCP server and **Metadata &amp; skills**, then select **Publish both**. The MCP update goes live first and stays live if the package fails to publish.
+
+You can select **Publish metadata &amp; skills** without publishing the MCP update if the MCP URL in the ZIP matches the live URL. If the URL changed, publish the matching MCP update first or publish both together.
+
+Publishing the MCP update switches existing installations to the staged configuration. All eligible staged tools go live together. You can’t hold back individual tools. Because of caching, some users may not see the updated MCP server immediately.
+
+The next time an OAuth user calls a tool that needs fresh authorization, a reconnect widget in chat prompts them to sign in again. Existing access tokens can keep working until they need to be refreshed. Users don’t need to reinstall the plugin.
+
+To correct a live MCP configuration, stage and publish another supported update.
 
 #### Automatically provide submission and review information
 
@@ -44148,26 +44252,26 @@ Use the [complete metadata examples](#complete-metadata-examples) as a starting 
 
 #### Manifest fields
 
-The requirement column distinguishes package-format requirements from submission requirements. Review details are optional in the ZIP; required materials must be present before submitting.
+The tables distinguish what your package format requires from what you need for public submission. For remote MCP servers, include the [server URL and authentication settings](#remote-mcp-server-fields) in the ZIP. You can supply [review materials](#configure-onboarding-review-and-publication) in the ZIP or complete them in **Review details** before submitting. Enter reviewer credentials only in the dashboard.
 
 #### Package identity and components
 
 These fields describe the package itself. Keep them at the root of either manifest, except where the table specifies an OpenAI extension field.
 
-| **Field**     | **Requirement**                                     | **Value and use**                                                                                                                                                                                                                                  |
-| ------------- | --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `$schema`     | Required for Agent Plugins; omit for Codex          | Required for the portable format: https://agent-plugins.org/schemas/1.0.0/plugin.schema.json. Omit it from a standalone Codex compatibility manifest.                                                                                              |
-| `name`        | Required                                            | Required stable identifier, at most 64 characters. Use lowercase letters, numbers, and single hyphens for packages you plan to submit. Keep it separate from the display name.                                                                     |
-| `version`     | Required for Codex; optional in the portable schema | Release version, such as 1.0.0. Optional in the portable schema; use an explicit semantic version for submission and updates. Required in the Codex format.                                                                                        |
-| `description` | Required for Codex; optional for Agent Plugins      | Package summary, at most 4000 characters. Optional in the portable schema and required in the Codex format.                                                                                                                                        |
-| `author`      | Required for Codex; optional for Agent Plugins      | Publisher object with name, optional email, and optional HTTPS `url`. The portable schema allows this object to be omitted; the Codex format requires `author.name`. Use at most 120 characters for the name, 320 for email, and 2048 for the URL. |
-| `homepage`    | Optional                                            | Optional HTTPS project homepage, at most 2048 characters. Set the listing’s `interface.websiteURL` separately.                                                                                                                                     |
-| `repository`  | Optional                                            | Optional source repository URL.                                                                                                                                                                                                                    |
-| `license`     | Optional                                            | Optional license identifier, such as MIT.                                                                                                                                                                                                          |
-| `keywords`    | Optional                                            | Array of discovery terms. Include at most 25 keywords when submitting a plugin or an update for public distribution.                                                                                                                               |
-| `extensions`  | Optional                                            | Settings grouped by namespace. Put OpenAI-specific settings under `com.openai`.                                                                                                                                                                    |
-| `skills`      | For Codex packages with skills                      | Codex only: a relative directory path or array of paths containing skills, such as `"./skills/"`. Portable packages discover `skills/` automatically.                                                                                              |
-| `mcpServers`  | For Codex packages with MCP servers                 | Codex only: `"./.mcp.json"` for bundled MCP server configuration. Portable packages discover root `mcp.json` automatically.                                                                                                                        |
+| **Field**     | **Requirement**                                | **Value and use**                                                                                                                                                                                                                                  |
+| ------------- | ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `$schema`     | Required for Agent Plugins; omit for Codex     | Required for the portable format: https://agent-plugins.org/schemas/1.0.0/plugin.schema.json. Omit it from a standalone Codex compatibility manifest.                                                                                              |
+| `name`        | Required                                       | Required stable identifier, at most 64 characters. Use lowercase letters, numbers, and single hyphens for packages you plan to submit. Keep it separate from the display name.                                                                     |
+| `version`     | Required for Codex and for public submission   | Use a semantic version such as `1.0.0` for submissions and updates. The portable schema allows packages without a version.                                                                                                                         |
+| `description` | Required for Codex; optional for Agent Plugins | Package summary, at most 4000 characters. Optional in the portable schema and required in the Codex format.                                                                                                                                        |
+| `author`      | Required for Codex; optional for Agent Plugins | Publisher object with name, optional email, and optional HTTPS `url`. The portable schema allows this object to be omitted; the Codex format requires `author.name`. Use at most 120 characters for the name, 320 for email, and 2048 for the URL. |
+| `homepage`    | Optional                                       | Optional HTTPS project homepage, at most 2048 characters. Set the listing’s `interface.websiteURL` separately.                                                                                                                                     |
+| `repository`  | Optional                                       | Optional source repository URL.                                                                                                                                                                                                                    |
+| `license`     | Optional                                       | Optional license identifier, such as MIT.                                                                                                                                                                                                          |
+| `keywords`    | Optional                                       | Array of discovery terms. Include at most 25 keywords when submitting a plugin or an update for public distribution.                                                                                                                               |
+| `extensions`  | Optional                                       | Settings grouped by namespace. Put OpenAI-specific settings under `com.openai`.                                                                                                                                                                    |
+| `skills`      | For Codex packages with skills                 | Codex only: a relative directory path or array of paths containing skills, such as `"./skills/"`. Portable packages discover `skills/` automatically.                                                                                              |
+| `mcpServers`  | Required for Codex packages with MCP servers   | Path to the MCP configuration file, such as `"./.mcp.json"`. Agent Plugins use `mcp.json` at the package root.                                                                                                                                     |
 
 Use these additional settings inside `extensions.com.openai` for portable packages, or at the root of a Codex compatibility manifest:
 
@@ -44177,6 +44281,24 @@ Use these additional settings inside `extensions.com.openai` for portable packag
 | `id`        | Optional                                       | Optional identity used by managed plugin catalogs. Preserve an assigned value. ZIP uploads use the dashboard’s plugin identity.                                                  |
 
 Portable packages always discover skills in `skills/` and MCP servers in `mcp.json`. A skills or `mcpServers` declaration in the inline extension or compatibility overlay can’t replace, disable, or add to those components. Those declarations apply only to packages without a recognized portable root manifest.
+
+#### Remote MCP server fields
+
+For each remote server with a fixed URL, include these fields in every ZIP, even if you only change metadata or skills. For customer-specific URLs, see [plugin templates](https://developers.openai.com/plugins/build/plugins#authentication-defaults).
+
+Use `mcp.json` for Agent Plugins or the file that `mcpServers` points to in the Codex manifest, such as `.mcp.json`. In each server entry, put `url` at the top level and `auth` under `extensions["com.openai"]`.
+
+| Field                   | When required       | Value                                                                                 |
+| ----------------------- | ------------------- | ------------------------------------------------------------------------------------- |
+| `url`                   | Always              | Public HTTPS URL of the MCP server.                                                   |
+| `auth.type`             | Always              | `"none"` for anonymous access, `"oauth"` for required sign-in, or `"mixed"` for both. |
+| `auth.authorizationUrl` | `oauth` and `mixed` | HTTPS authorization endpoint.                                                         |
+| `auth.tokenUrl`         | `oauth` and `mixed` | HTTPS token endpoint.                                                                 |
+| `auth.client.mode`      | `oauth` and `mixed` | `"provided"`, `"dcr"`, or `"cimd"`.                                                   |
+| `auth.client.clientId`  | `provided`          | Client ID from your OAuth provider.                                                   |
+| `auth.registrationUrl`  | `dcr`               | HTTPS registration endpoint.                                                          |
+
+Include the endpoints even if your provider publishes discovery metadata. To request scopes on every authorization, set `auth.baseScopes`. See the [OAuth configuration reference](https://developers.openai.com/plugins/build/plugins#oauth-configuration-reference) for other settings. Enter secrets and private keys only in the dashboard.
 
 #### Listing metadata
 
@@ -44225,7 +44347,7 @@ The optional `onboardingSkill` gives users a setup workflow to run after install
 | `review.commerce`                       | Optional                                                     | boolean          | Whether the app supports commerce. This declaration doesn’t accept legal terms.                                                                                                                                                |
 | `review.commerce_description`           | Optional                                                     | String           | Explanation of the app’s commerce behavior.                                                                                                                                                                                    |
 | `publication.countries`                 | Optional                                                     | Array of strings | Availability allowlist of recognized uppercase country codes, such as US and GB. Omit it to preserve existing targeting; [] removes country restrictions. Applies when the plugin is published, including skills-only plugins. |
-| `publication.release_notes`             | Optional                                                     | String           | Notes describing this version’s changes.                                                                                                                                                                                       |
+| `publication.release_notes`             | Optional in ZIP, required for MCP review                     | String           | Notes describing this version’s changes.                                                                                                                                                                                       |
 | `publication.translations`              | Optional                                                     | Object or null   | Optional map of locale keys to translated listing text. See [Translate listing text](#translate-listing-text).                                                                                                                 |
 | `publication.translations..subtitle`    | Optional                                                     | String or null   | Optional translated subtitle, up to 30 characters.                                                                                                                                                                             |
 | `publication.translations..description` | Optional                                                     | String or null   | Optional translated description, up to 4000 characters.                                                                                                                                                                        |
@@ -56227,28 +56349,32 @@ A dot is a personal agent in ChatGPT that can take on ongoing work, use connecte
 
 Use the dots security guide for a detailed review with your security team. This admin guide covers workspace setup, access, and day-to-day management.
 
-For current availability, supported plans, and workspace settings, see [Manage dots in ChatGPT workspaces](https://help.openai.com/en/articles/20001554-manage-dots-in-chatgpt-workspaces).
+For current availability, supported plans, and workspace settings, see [Managing dots in ChatGPT workspaces](https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces).
 
 #### Find what you need
 
 | If you need to…                                    | Start here                                                                                                                        |
 | -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | Give a group access                                | [Set up dots for work](#set-up-dots-for-work)                                                                                     |
+| Choose who can take meeting notes                  | [Manage access to dots in meetings](#manage-access-to-dots-in-meetings)                                                           |
 | Choose which data and tools a dot can use          | [App access](#2-configure-app-access) and [computer capabilities](#available-admin-controls)                                      |
-| Set up Slack                                       | [Slack connections and dot identities](#3-configure-communication-channels)                                                       |
+| Manage email and Slack access                      | [Communication channels](#3-configure-communication-channels)                                                                     |
+| Review usage before expanding a pilot              | [Usage counts](#monitor-usage) and [billing terms](#access-and-billing)                                                           |
 | Find, pause, resume, or delete a personal dot      | [Manage dots in your workspace](#manage-dots-in-your-workspace)                                                                   |
 | Track adoption or investigate an action            | [Monitor usage](#monitor-usage) and [Review admin activity and compliance records](#review-admin-activity-and-compliance-records) |
 | Remove access when someone changes roles or leaves | [Manage access changes](#manage-access-changes)                                                                                   |
 
-#### Enterprise preview and billing
+#### Access and billing
 
-During the preview, admins in eligible ChatGPT Enterprise, Edu, and Healthcare workspaces can enable dots for selected roles. Starting November 18, 2026, members have access by default unless the workspace opts out. Each member chooses whether to create a personal dot.
+Giving members access doesn’t create a dot for them. Each member chooses whether to set up a personal dot.
 
-Workspace access and billing are separate. Eligible Enterprise workspaces can pay a flat rate based on the type of work a dot does or pay based on consumption. The preview is free. Tasks a dot delegates to ChatGPT or Codex threads incur separate charges at the standard rates. For billing details, see [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) in the Help Center.
+Before expanding a pilot, check the Help Center for [current availability and access defaults](https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces) and [Enterprise pricing and billing](https://help.openai.com/en/articles/20001641-pricing-and-billing-for-dots-in-chatgpt-enterprise).
 
 #### Set up dots for work
 
 #### 1. Configure role-based access
+
+Before enabling dots, ask your workspace security administrator to check **Admin Console** > **Agent Security** > **Global** > **Requirements**. Under **Approval policies**, allow **Ask when needed**. Under **Allowed approval reviewers**, allow **Automatic review**. Neither has to be the default. Keep existing defaults and other allowed values, and check for conflicts with saved policies.
 
 Workspace owners manage access through workspace defaults and custom roles. To give selected groups access, keep the workspace default off and assign a custom role to those groups. Check every role assigned to a member: if one role grants access, turning it off in another role won't remove it.
 
@@ -56258,7 +56384,7 @@ Review these permissions in **Permissions**:
 
 - Allow members to connect their dots to Slack where available.
 
-- **Allow local computer access**: Allow dots to use a member’s local computer.
+- **Allow local computer access**: Allow dots to use a member’s connected computer. Local access is unavailable if a Codex or ChatGPT Work policy targets a specific operating system. Dots can still use a cloud computer if your workspace allows it.
 
 - **Use custom rules for dots**: Allow members to add or edit rules for their dots.
 
@@ -56276,7 +56402,7 @@ For role creation, assignment, and access checks, see the [role-based access con
 
 6. Wallet is off by default for Enterprise workspaces. Once the setting is available, go to **Admin Console → Permissions → Workspace capabilities → Use Wallet** to give eligible members access. Members must review and approve each Wallet payment using biometrics.
 
-7. Save, then check access for an intended member.
+7. Save your changes. For a group pilot, compare the effective permissions of a member in the group with those of someone outside it. If both have access, check the workspace default and each person's roles for another **Use dots** grant.
 
 When you enable dots, you may be asked to turn on cloud computer capabilities that are still off. Dots, Work Cloud, and team automations share these permissions. Choose the capabilities your organization's policies allow.
 
@@ -56292,11 +56418,19 @@ A personal dot can use its owner's existing ChatGPT app connections. Through eac
 2. **What the connected account can access.** Check the account's permissions in the source app. Enabling dots doesn't give it access to every shared drive, channel, or document.
 3. **When approval is required.** Check the connected app's approval setting for the specific action, such as sending a message. Enabling the app alone does not authorize a send. See [app permissions](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt) for the options.
 
-For example, permission to read a document may not include editing or sharing it. To restrict access to a particular source, check the connected account and app permissions.
+A read-only connection prevents a dot from editing a shared document through that app. If the workflow also uses a browser, check the account the dot uses on the website. That account may have permission to edit the same document. See [how permissions apply in each environment](./enterprise/dots-security.md#controls-by-work-environment).
 
 For Auto-review and the difference between authorizing a draft and authorizing a send, see [approvals and unattended work](./enterprise/dots-security.md#set-rules-for-approvals-and-unattended-work).
 
 #### 3. Configure communication channels
+
+#### Email
+
+During the Enterprise email preview, **Use dot’s email** is off by default. This setting controls the dot’s own address, independently of connected email apps. A member can forward a thread to that address without giving the dot access to the rest of their inbox.
+
+Only the owner can give a dot a task by email. With the updated Enterprise email experience, messages from the dot’s own address go only to its owner, even if the owner includes other people in **To** or **Cc**. Those people still receive the original message from the owner. See [email permissions and recipients](./enterprise/dots-security.md#email-your-dot) and [current email availability and recipient rules](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email).
+
+#### Slack
 
 Members can connect Slack to their dot in two ways:
 
@@ -56317,12 +56451,37 @@ Turning off a dot's Slack identity doesn't remove its access through the member'
 
 Enabling the ChatGPT permission does not install an app in Slack or connect a member’s dot.
 
+#### Manage access to dots in meetings
+
+Members can use a personal dot to take notes during a meeting and ask it questions privately. They need the ChatGPT app for macOS (version 26.1218.0 or later). Meeting notes are available globally in eligible Business and Enterprise workspaces at no extra charge, including workspaces with US, EU, or APAC data residency. Workspaces with EU inference residency are also eligible.
+
+- **Business Standard and Business Premium** workspaces have meeting notes on by default.
+- **Enterprise** admins can turn on meeting notes for selected roles or the whole workspace during the admin preview. Meeting notes are off by default during the preview and on by default afterward.
+
+**What happens when a member starts taking notes?** The app sends audio from the member’s microphone and computer to OpenAI for transcription. The dot follows the live transcript without joining the call or notifying participants. By enabling dots in meetings, you are responsible for ensuring that workspace members have the permission of all conversation participants before recording a call or meeting. Members must get everyone’s permission each time before selecting **Take notes** and select **Stop** when they’re done. Only the member who takes notes can see them unless they share them.
+
+**Review retention before granting access.** In the Admin Console, go to **Features** > **Dots** > **Settings** > **Meetings**. Check **Workspace retention and filtering** before members start taking notes.
+
+- **Audio.** By default, OpenAI deletes audio after processing. For error recovery, the app can keep a separate copy of the audio on the member’s Mac for up to 24 hours. Admins can’t change this local retention period.
+- **Transcripts.** By default, the workspace keeps raw transcripts indefinitely. If you create filtered transcripts, the workspace keeps them indefinitely too. To create a filtered transcript, select **Filter transcripts** > **Set prompt** and describe what to remove. Set retention for the raw and filtered transcripts separately.
+- **Meeting notes.** Members can find their notes in **Space** > **Meetings**. Your workspace’s Space retention policy applies to these notes.
+
+For audio sent to OpenAI and each type of transcript, you can set the workspace to delete the data after processing or keep it for 24 hours, 48 hours, 7 days, 30 days, 90 days, or indefinitely. Members can’t override these settings.
+
+**Set and verify access.** Under **Access by role**, use **Enable local meetings** to grant access to the workspace or selected roles. Role settings override the workspace default. Members can also turn off meeting notes for their own dot. To limit access, leave the default off and enable local meetings only for the roles you choose.
+
+Ask a member in an allowed role to open **Meetings** in their personal dot’s chat and check for **Take notes**. If you restricted access, verify that an excluded member can’t start taking notes. To remove access, check the workspace default and every role assigned to the member. Turn off local meetings where needed and test again.
+
+**Switching from Record?** Record retires with ChatGPT Classic. Before switching, verify that members can take notes with their dot.
+
+Show members how to [take meeting notes with their dot](./dots/meetings.md). For more details, see the Help Center article on [Dots in meetings](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot#get-permission-to-listen-to-a-meeting).
+
 #### Verify an approved workflow
 
 After configuring access, test the workflow with the member, connected accounts, and computer environment intended for the work. Use disposable documents and test recipients.
 
 1. **Check effective permissions.** Review workspace defaults and every assigned role. Confirm which apps, cloud capabilities, and local connections the workflow needs.
-2. **Prepare a draft from an allowed source.** Check the source, connected identity, and output. If the workflow uses both a signed-in website and an app connection, check both accounts.
+2. **Prepare a draft from an allowed source.** Check the source, connected account, and output. If the workflow uses both an app and a signed-in website, use the same test document in each. For a read-only workflow, check that the dot can summarize the document and that each access method blocks edits.
 3. **Test approval behavior.** Use a harmless action and test recipient. Record the instruction, any approval request, and the final state in the receiving service. A written policy alone does not create a product-enforced restriction.
 4. **Review available records.** Check activity and compliance records to confirm which parts of the test you can reconstruct. Document any missing records.
 
@@ -56335,12 +56494,12 @@ Compare the result with the requirements approved by your security team. Resolve
 | Access to dots                      | Grant or revoke dots access through workspace permissions.                                                                |
 | Cloud and connected local computers | Control Use a browser, Allow network access, Allow computer use, Use password manager, and local-computer access.         |
 | Wallet                              | Give eligible members access to Wallet. Off by default for Enterprise workspaces.                                         |
-| Messaging and participation         | Enable or disable Slack participation.                                                                                    |
+| Messaging and participation         | Manage Slack participation and the dot's own email address where available.                                               |
 | Connected apps                      | Set available apps and allowed actions through [Plugin controls](./enterprise/apps-and-connectors.md).                  |
-| Custom dot rules                    | When disabled, members cannot add or edit custom rules, and saved rules do not apply.                                     |
+| Custom dot rules                    | When disabled, members cannot add or edit custom rules, and their saved personal rules do not apply.                      |
 | Models                              | Enterprise model controls and defaults do not apply to the main dot. Review delegated ChatGPT and Codex tasks separately. |
 
-For cloud-browser site rules and controls still in development, see [browser, network, and device access](./enterprise/dots-security.md#review-browser-network-and-device-access). For connected computers and delegated tasks, see [controls by work environment](./enterprise/dots-security.md#controls-by-work-environment).
+For cloud browser site rules and network settings, see [browser, network, and device access](./enterprise/dots-security.md#review-browser-network-and-device-access). For connected computers and delegated tasks, see [controls by work environment](./enterprise/dots-security.md#controls-by-work-environment).
 
 #### Review availability and data requirements
 
@@ -56358,24 +56517,28 @@ The details include the member who created the dot, its active or paused status,
 
 #### Pause and resume a dot
 
-Pause a dot from Admin Console when you need to stop it temporarily. An admin pause prevents the member from resuming the dot. Check the inventory to confirm that its status is paused.
+Workspace owners and admins can pause or resume a personal dot in Admin Console. An admin pause prevents the member from resuming the dot. Check the inventory to confirm that its status is paused.
 
-Resuming a dot restores its previous user state. A dot that was active becomes active again; a dot that the member had already paused stays paused. Billing stops during the admin pause and resumes if the dot returns to an active state.
+Resuming a dot restores its previous user state. A dot that was active becomes active again; a dot that the member had already paused stays paused.
 
 #### Delete a dot
 
-Delete a dot from Admin Console when it should be removed from the workspace. After deletion completes, it no longer appears in the inventory and billing is paused. Deletion removes the dot's context; it does not preserve the dot for later resumption.
+Only workspace owners can delete a personal dot in Admin Console. If you’re a workspace admin without the owner role, ask a workspace owner to delete the dot. After deletion completes, it no longer appears in the inventory. Deletion removes the dot's context; it does not preserve the dot for later resumption.
 
 Files, Codex threads, and ChatGPT conversations the dot created are stored separately and aren't deleted with it. Review and delete those items in their respective locations when needed. Use pause when you want to preserve the dot and resume it later.
 
 #### Revoke and restore access
 
+Before you end a pilot, open [each dot's details](#review-a-dots-details) and record its ID. Ask members to check **Activity** and **Scheduled** for work to stop or hand over. Admin access doesn't include these personal views. Independent schedules and delegated ChatGPT or Codex tasks can continue after a dot stops.
+
 To remove a member's permission to use dots, review the workspace default and every role assigned directly or through groups. Remove every applicable **Use dots** grant. Turning off one role's permission does not remove access if another role still grants it.
 
-| Change                               | What happens to the dot                                                                                                                              | What to check                                                                       |
-| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| Revoke the member's dots permission  | The dot is hidden from the member, paused, and shown as disabled in the inventory. Billing stops. The dot cannot resume while permission is revoked. | Check the member's effective permissions and the dot's inventory status.            |
-| Restore the member's dots permission | The dot returns to its previous user state. If it was active, it becomes active again and billing resumes.                                           | Check the restored permission and whether the dot is active or remains user-paused. |
+| Change                               | What happens to the dot                                                                | What to check                                                                       |
+| ------------------------------------ | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| Revoke the member's dots permission  | The dot pauses. The member can't see or resume the dot until you restore access.       | Check that the member's effective permissions no longer include **Use dots**.       |
+| Restore the member's dots permission | The dot returns to its previous user state. If it was active, it becomes active again. | Check the restored permission and whether the dot is active or remains user-paused. |
+
+After you revoke access, the dot is marked disabled. The inventory filters exclude disabled dots, so a dot can disappear from the list without being deleted.
 
 For offboarding, also review the connections and delegated work in [Manage access changes](#manage-access-changes).
 
@@ -56385,7 +56548,9 @@ Workspace analytics includes enabled-dot counts and total active users of dots. 
 
 For daily reporting by member or workspace, use the [Analytics API](./enterprise/analytics-api.md). The daily usage endpoint `/v1/analytics/workspaces/{workspace_id}/usage` identifies dots with `client_id = DOTS`.
 
-Tasks a dot starts or manages in ChatGPT or Codex count toward those products' usage limits and appear in their reporting. Include those tasks when reviewing usage. See [Work usage and cost](./enterprise/chatgpt-work-usage-and-cost.md) for the available controls, and check the current terms for your plan when setting budgets.
+Suppose you give 20 people access to dots. If 12 create a dot and you pause 2, the pilot has **10 enabled dots**. The daily active user count can be lower. It counts members who sent their dot a message that day. Background work alone doesn't count.
+
+When reviewing usage, check ChatGPT Work and Codex reports for separate tasks a dot started. For current terms, see [Pricing and billing for dots in ChatGPT Enterprise](https://help.openai.com/en/articles/20001641-pricing-and-billing-for-dots-in-chatgpt-enterprise) in the Help Center.
 
 #### Review admin activity and compliance records
 
@@ -56397,20 +56562,26 @@ Workspace owners or admins can select their workspace in Admin Console, then ope
 
 #### Check records for an investigation
 
-Compare a harmless test action with the available export records. Check whether they identify the user, dot, initiating request, tool, applicable approval, and result. Record missing fields and events. A requested tool call does not establish that an action completed; use the receiving service's records to confirm the outcome.
+To see who paused a dot, find its ID in the audit log. To check whether a dot posted a message in Slack, compare the tool call in the compliance records with the message in the destination channel. See [how to trace an action](./enterprise/dots-security.md#trace-an-action).
+
+To follow a delegated task, [check the agent trace](./enterprise/compliance-api.md#verify-your-first-agent-trace) for the steps the dot assigned and the results it received. Traces can be incomplete or redacted. Verify the outcome in the destination app.
+
+#### Review a personal dot’s memory
+
+An activity record can show that a dot requested a file. It doesn’t show everything the dot remembered. To review the dot’s current context, use the workspace ID and the full dot ID from the Admin API to [request a memory summary](./enterprise/dots-security.md#review-a-personal-dots-memory-summary). The summary can omit details and excludes private research notes and earlier versions.
 
 Protect downloaded records according to the sensitivity of the messages and connected data they contain.
 
 #### Manage access changes
 
-When someone changes roles or leaves, check their dot's permissions, connections, and ongoing work:
+For planned changes, [review the member's work before removing access](#revoke-and-restore-access). If the member is unavailable, check any tasks and schedules you can access and record what you couldn't verify.
 
 1. **Remove dots access.** Check the workspace default and every role assigned directly or through groups. Remove each permission that grants access; any remaining grant can keep it enabled.
 2. **Check connected accounts and devices.** Review plugin authorizations, website sessions, local computer access, and the dot's Slack identity. Each has its own settings.
 3. **Decide what happens to ongoing work.** Review the [pause and deletion controls](#manage-dots-in-your-workspace), then check active tasks, recurring schedules, and tasks delegated to ChatGPT or Codex separately. Decide what should stop and who should take over any remaining responsibilities.
 4. **Delete data where needed.** Access changes and deletion are separate steps. Follow the deletion process for the dot's context and any files or tasks stored elsewhere.
 
-For adding and removing workspace members, see [User lifecycle management](./enterprise/user-lifecycle.md). For dots access removal, see [Manage dots in ChatGPT workspaces](https://help.openai.com/en/articles/20001554-manage-dots-in-chatgpt-workspaces).
+For adding and removing workspace members, see [User lifecycle management](./enterprise/user-lifecycle.md). For dots access removal, see [Managing dots in ChatGPT workspaces](https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces).
 
 #### Record access-removal results
 
@@ -56424,9 +56595,17 @@ Pause the dot from Admin Console, confirm its paused status in the inventory, an
 
 #### Help members work well with dots
 
-Help members choose work to delegate and connect the accounts and tools they'll need. Encourage them to tell their dot what to do, when to do it, and who should see the result.
+Help members choose how to handle a project update based on how often they need it.
 
-For example, “Prepare a weekly project update for me to review” asks for a draft. “Post the approved update in our team channel every Friday” also gives permission to post. Members should check important results and know how to review activity, change a schedule, and pause their dot. Share [Getting started](./dots/getting-started.md), [Tasks and memory](./dots/tasks-and-memory.md), and [Controls](./dots/controls.md) to help them get started.
+- For a quick answer, ask ChatGPT what changed in today's notes.
+- For a one-time task, ask ChatGPT to turn the notes and project plan into a brief.
+- For ongoing work, ask a dot to check those sources every Friday and draft an update for review.
+
+Asking for a draft keeps the member in charge of sharing it. “Post the approved update in the team channel every Friday” also gives the dot permission to post.
+
+If your organization restricts model use, review [which model controls apply](./enterprise/dots-security.md#controls-by-work-environment). Enterprise model controls and defaults don't apply to the main dot conversation. Tasks a dot delegates to ChatGPT or Codex follow that product's model permissions.
+
+Members should check important results and know how to review activity, change a schedule, and pause their dot. Share [Getting started](./dots/getting-started.md), [Tasks and memory](./dots/tasks-and-memory.md), and [Controls](./dots/controls.md) to help them get started.
 
 ### Managed configuration
 
@@ -59267,14 +59446,14 @@ During proactive research, a dot can read permitted information and save private
 
 #### Confirm eligibility and data requirements
 
-| **Category**                                                                                                                                                          | **Eligibility and data requirements**                                                                                                                                                                                                                                                                                                                         |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Data and inference residency**                                                                                                                                      | Personal dots support data storage residency in Australia, Canada, Europe (EEA and Switzerland), India, Japan, Singapore, South Korea, the United Arab Emirates (UAE), the UK, and the US. Dots created during beta in workspaces with data residency will be migrated to the workspace’s designated region within 30 days of the GA date (November 4, 2026). |
+| **Category**                                                                                                                                                          | **Eligibility and data requirements**                                                                                                                                                                                                                                                                                                                                                      |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Data and inference residency**                                                                                                                                      | Personal dots support data storage residency in Australia, Canada, Europe (EEA and Switzerland), India, Japan, Singapore, South Korea, the United Arab Emirates (UAE), the UK, and the US. For dots created before general availability, see [when data moves to your workspace’s region](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt). |
 | Dots inference residency is supported for the US and Europe but not UAE. Inference calls made by dots adhere to your workspace’s inference residency setting, if any. |
-| **Enterprise Key Management (EKM)**                                                                                                                                   | Dots support EKM in eligible workspaces. Workspaces that use EKM can’t enable [**Use dot’s email**](#email-your-dot) during the preview.                                                                                                                                                                                                                      |
-| **HIPAA**                                                                                                                                                             | HIPAA supported for eligible workspaces. Confirm that your business associate agreement (BAA) and configuration cover the intended workflow.                                                                                                                                                                                                                  |
-| **Zero data retention**                                                                                                                                               | Strict zero data retention is unavailable for dots and for ChatGPT tasks with local computer access.                                                                                                                                                                                                                                                          |
-| **FedRAMP**                                                                                                                                                           | Dots are unavailable in FedRAMP workspaces.                                                                                                                                                                                                                                                                                                                   |
+| **Enterprise Key Management (EKM)**                                                                                                                                   | Dots support EKM in eligible workspaces. Workspaces that use EKM can’t enable [**Use dot’s email**](#email-your-dot) during the preview.                                                                                                                                                                                                                                                   |
+| **HIPAA**                                                                                                                                                             | HIPAA supported for eligible workspaces. Confirm that your business associate agreement (BAA) and configuration cover the intended workflow.                                                                                                                                                                                                                                               |
+| **Zero data retention**                                                                                                                                               | Strict zero data retention is unavailable for dots and for ChatGPT tasks with local computer access.                                                                                                                                                                                                                                                                                       |
+| **FedRAMP**                                                                                                                                                           | Dots are unavailable in FedRAMP workspaces.                                                                                                                                                                                                                                                                                                                                                |
 
 #### Data residency and EKM
 
@@ -59358,7 +59537,7 @@ When authorizing a recurring task, name the action, recipients, trigger, and sch
 
 #### Example: Sending the same external email through three routes
 
-These routes use the owner’s email account. From [its own address](#email-your-dot), a dot can reply to people the owner included, but it can’t start a new email to them.
+These routes use the owner’s email account. The updated Enterprise email experience limits messages sent from [the dot’s own address](#email-your-dot) to the owner.
 
 - Suppose the owner authorizes a dot to email the approved project update to Lee at the customer every Friday, with no attachments. Compare that send with adding a new recipient. A new recipient needs fresh authorization. If company policy prohibits the recipient, even the owner’s approval cannot authorize delivery.
 
@@ -59424,38 +59603,38 @@ The cloud browser keeps its own cookies, separate from the browser on your devic
 
 - **Retention:** Use the table below to find the retention period and deletion steps for each copy. See the [dots privacy and safety FAQ](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs) for memory and deletion.
 
-- **Dot context:** Removing workspace access preserves the dot’s data. Deleting the dot also deletes its retained context, including private research notes and background research thread history, within 30 days. Dot-owned backups are also deleted within 30 days. Separately stored ChatGPT conversations and Codex threads, files in Space, projects, connected storage or the user’s computer, and information added to ChatGPT Memory based on dot conversations are not deleted with the dot. Their owners must manage those copies separately.
+- **Dot context:** Removing workspace access preserves the dot’s data. Deleting the dot removes its retained context, including private research notes, background research thread history, and dot-owned backups, within 30 days. Separately stored ChatGPT conversations, Codex threads, and files in Space, projects, connected storage, or on a member’s computer follow their own retention rules.
 
-- **ChatGPT Memory:** Dot conversations can contribute to ChatGPT Memory. Manage shared information in ChatGPT Memory settings. When removing information, check both saved memories and chat history. Deleting only a conversation can leave a saved memory in place. See [Memory in ChatGPT](https://help.openai.com/en/articles/8590148-memory-in-chatgpt).
+- **ChatGPT Memory:** Turning off ChatGPT Memory stops new sharing with the dot. The dot keeps context it already received. After you delete a dot, ChatGPT Memory automatically removes information it learned only from that dot’s conversations at the next refresh. Memories from other ChatGPT conversations stay in place. See [Memory in ChatGPT](https://help.openai.com/en/articles/8590148-memory-in-chatgpt).
 
 #### Data retention by category
 
 | **Data category**                                      | **Retention policy**                                                                                                                                                                                                                                                                                                                         | **Who starts deletion and how**                                                                                                                                                                                                                                                                                                                                                       | **Deadline, remaining copies and exceptions**                                                                                                                                                                                                                                                                                                                                                                                                               |
 | ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Dot chats, native subagent history and scheduled tasks | The main dot keeps its own history, configuration and schedules for its lifetime.                                                                                                                                                                                                                                                            | The member uses Reset to delete their dot, including its conversations, saved memories and schedules. Removing workspace access preserves the dot’s data. A workspace admin can also delete a dot, including when its owner is unavailable.                                                                                                                                           | Dot-owned chats, native subagent history, and scheduled tasks are deleted within 30 days of dot deletion.                                                                                                                                                                                                                                                                                                                                                   |
+| Dot chats, native subagent history and scheduled tasks | The main dot keeps its own history, configuration and schedules for its lifetime.                                                                                                                                                                                                                                                            | The member uses Reset to delete their dot, including its conversations, saved memories and schedules. Removing workspace access preserves the dot’s data. A workspace owner can also delete a personal dot, including when the member who owns it is unavailable.                                                                                                                     | Dot-owned chats, native subagent history, and scheduled tasks are deleted within 30 days of dot deletion.                                                                                                                                                                                                                                                                                                                                                   |
 | Dot memory, profile and private research notes         | The dot keeps its own context for its lifetime, independently of ChatGPT Memory settings. Background research can save private notes from connected sources.                                                                                                                                                                                 | Members cannot remove a specific dot memory or source-derived research note while keeping the dot. To remove the dot’s context, the member can delete the dot.                                                                                                                                                                                                                        | Revoking source access stops future access but can leave a derived note intact. Deleting the dot removes its private research notes and dot-owned backups within 30 days.                                                                                                                                                                                                                                                                                   |
 | Background research threads                            | Background research threads retain the research context associated with the dot for its lifetime.                                                                                                                                                                                                                                            | Deleting the dot also deletes its background research threads and their retained context.                                                                                                                                                                                                                                                                                             | Background research thread history and its dot-owned copies are deleted within 30 days of dot deletion.                                                                                                                                                                                                                                                                                                                                                     |
-| ChatGPT Memory                                         | ChatGPT manages memories contributed by dot conversations separately from the dot’s own memory.                                                                                                                                                                                                                                              | The member removes the saved memory in ChatGPT and deletes any chats that contain it. Turning off sharing leaves context already received by the dot in place.                                                                                                                                                                                                                        | Deleting the dot leaves separately saved ChatGPT memories in place. OpenAI may retain a [log of a deleted saved memory](https://help.openai.com/en/articles/8590148-memory-in-chatgpt) for up to 30 days for safety and debugging.                                                                                                                                                                                                                          |
+| ChatGPT Memory                                         | ChatGPT manages memories contributed by dot conversations separately from the dot’s own memory.                                                                                                                                                                                                                                              | The member removes the saved memory in ChatGPT and deletes any chats that contain it. Turning off sharing leaves context already received by the dot in place.                                                                                                                                                                                                                        | At the next refresh after dot deletion, ChatGPT removes information learned only from that dot’s conversations. Memories from other chats remain. OpenAI may retain a [log of a deleted saved memory](https://help.openai.com/en/articles/8590148-memory-in-chatgpt) for up to 30 days for safety and debugging.                                                                                                                                            |
 | Space files                                            | Saved files follow the Enterprise workspace retention policy. Opening, downloading or reattaching an existing Space file [does not restart its retention period](https://help.openai.com/en/articles/20001052-using-library-to-manage-files-in-chatgpt).                                                                                     | The member deletes the file in Space. Compliance admins can delete it through the Space API. The file can also expire under workspace policy.                                                                                                                                                                                                                                         | The Space file survives dot deletion. After Space deletion, permanent removal is scheduled within 30 days, with exceptions for data already de-identified and disassociated, or retained for security or legal obligations. See Backups below.                                                                                                                                                                                                              |
 | Cached files and Outputs                               | The dot chat can keep a separate copy of a Space file. Space’s retention and deletion controls apply to the Space copy.                                                                                                                                                                                                                      | Deleting the Space file, even from Trash, does not trigger deletion of the dot-chat cache. No separate self-service removal procedure is confirmed.                                                                                                                                                                                                                                   | A file may remain listed in Outputs after the Space copy is deleted. The dot-owned cached copy is deleted within 30 days of dot deletion. A separate way to clear the listing remains unconfirmed.                                                                                                                                                                                                                                                          |
 | Cloud computer files and browser state                 | The dot’s cloud disk can retain files and browser state. Snapshot expiry depends on workspace configuration.                                                                                                                                                                                                                                 | Deleting a dot deletes its cloud browser and computer.                                                                                                                                                                                                                                                                                                                                | The dot’s cloud-computer data, disk, browser state, snapshots, and backups are deleted within 30 days of dot deletion. Copies saved elsewhere follow their destination’s policy.                                                                                                                                                                                                                                                                            |
 | Cloud computer snapshots                               | In eligible workspaces with data residency or Enterprise Key Management (EKM), snapshots are short-lived. In other workspaces, snapshots may remain for as long as the dot exists.                                                                                                                                                           | OpenAI automatically expires snapshots in eligible workspaces. Deleting the dot also starts deletion of its cloud computer and snapshots.                                                                                                                                                                                                                                             | In workspaces without automatic expiry, customers can’t request an early purge. Snapshots are deleted within 30 days after the dot is deleted.                                                                                                                                                                                                                                                                                                              |
 | Backups                                                | Space backups have a separate documented window. Dot-owned backups are deleted within 30 days of dot deletion.                                                                                                                                                                                                                               | When a Space file is deleted, expires or becomes inactive, the active Compliance API stops returning it. The platform manages backup expiry.                                                                                                                                                                                                                                          | A Space backup may remain for up to 30 additional days, or longer for security or legal obligations. Dot-owned backups are deleted within 30 days of dot deletion.                                                                                                                                                                                                                                                                                          |
 | Delegated ChatGPT and Codex threads                    | Hosted [ChatGPT tasks](./enterprise/chatgpt-work-cloud-security.md#data-handling-and-retention) and [Codex](./auth.md#openai-authentication) threads follow the workspace’s retention policy. [Device-only records](./enterprise/chatgpt-work-local-security.md#data-handling-and-retention) follow local storage and backup policies. | The workspace policy governs when hosted threads expire. For Codex Cloud, see the [workspace retention guidance](./auth.md#openai-authentication). Deleting a dot leaves its delegated Codex and ChatGPT threads intact.                                                                                                                                                            | When a Codex chat is deleted in the desktop app, OpenAI schedules it for permanent deletion from its systems within 30 days, subject to [published exceptions](https://help.openai.com/en/articles/20001333-archiving-and-deleting-codex-chats-in-the-chatgpt-app). Work Cloud schedules deleted chats for permanent deletion within 30 days, subject to [published exceptions](./enterprise/chatgpt-work-cloud-security.md#data-handling-and-retention). |
-| Pages in Spaces                                        | Space pages persist until someone deletes them; the workspace chat retention period does not expire them.                                                                                                                                                                                                                                    | A page’s [creator or owner](https://help.openai.com/en/articles/20001544-chatgpt-space-sharing-data-and-controls) can move it and its subpages to Trash. Delete separately saved attachments in their own location. Members can delete their own saved Space files. Compliance admins with the [required API permissions](./enterprise/chatgpt-space.md) can delete eligible files. | Space purges a page on permanent deletion or after 30 days in Trash. Pages trashed before the October 1 rollout require manual deletion. Deleting the page leaves separately stored attachments in place.                                                                                                                                                                                                                                                   |
+| Pages in Spaces                                        | Space pages persist until someone deletes them; the workspace chat retention period does not expire them.                                                                                                                                                                                                                                    | A page’s [creator or owner](https://help.openai.com/en/articles/20001544-chatgpt-space-sharing-data-and-controls) can move it and its subpages to Trash. Delete separately saved attachments in their own location. Members can delete their own saved Space files. Compliance admins with the [required API permissions](./enterprise/chatgpt-space.md) can delete eligible files. | Space purges a page when you permanently delete it or 30 days after you [move it to Trash](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt). Pages already in Trash when automatic deletion began may still need manual deletion. Deleting the page leaves separately stored attachments in place.                                                                                                                       |
 | Local files and connected-app copies                   | The device or connected service governs files, messages and exports stored there.                                                                                                                                                                                                                                                            | A person with delete permission removes the item in the source app or on the device. The organization manages any separately retained copies.                                                                                                                                                                                                                                         | These copies survive dot deletion. The destination’s retention period, backup rules and any holds determine when deletion finishes.                                                                                                                                                                                                                                                                                                                         |
 | Compliance logs and customer exports                   | The [Compliance Logs Platform](https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-and-edu-customers) retains each event for 30 days from creation. Downloaded copies follow the receiving system’s policy.                                                                                                | Platform expiry is automatic. Your organization manages deletion of downloaded copies in its own system.                                                                                                                                                                                                                                                                              | Dot deletion neither erases emitted events nor restarts their clock. An organization cannot use the Compliance API to erase OpenAI’s internal audit or security logs.                                                                                                                                                                                                                                                                                       |
 
 #### Access changes and deletion actions
 
-| **Action or data category**             | **What happens**                                                                                                                                                           | **What the admin should do**                                                                                                                   |
-| --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Disconnect an app**                   | Stops new access through that connection. The dot keeps its existing context.                                                                                              | Review retained context and other copies separately.                                                                                           |
-| **Turn off ChatGPT Memory**             | Stops memory sharing with dots. Any context the dot already received remains.                                                                                              | To remove context the dot already received, review the dot’s deletion options.                                                                 |
-| **Individual dot memories**             | Individual dot memories cannot be deleted. To delete the dot’s entire context, the member or admin can delete the dot. ChatGPT memories are managed separately in ChatGPT. | For dot-owned context, the member or admin can delete the whole dot. Manage separately saved ChatGPT memories in ChatGPT.                      |
-| **Reset/delete the dot**                | Reset removes the dot, its conversations, dot-owned memories, and scheduled tasks.                                                                                         | Review the [deletion notice](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) and preserve required evidence first. |
-| **Files and delegated records**         | Spaces files, local/external files, Codex threads, and separate ChatGPT conversations follow the retention policy of the app or workspace where they’re stored.            | Complete deletion in each storage location.                                                                                                    |
-| **Cloud state, snapshots, and backups** | Automatic snapshot expiry, cloud-computer deletion and Space backup retention each have a separate clock.                                                                  | Use the deadlines above for each copy. Dot-owned backups are deleted within 30 days of dot deletion.                                           |
+| **Action or data category**             | **What happens**                                                                                                                                                | **What the admin should do**                                                                                                                   |
+| --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Disconnect an app**                   | Stops new access through that connection. The dot keeps its existing context.                                                                                   | Review retained context and other copies separately.                                                                                           |
+| **Turn off ChatGPT Memory**             | Stops memory sharing with dots. Any context the dot already received remains.                                                                                   | To remove context the dot already received, review the dot’s deletion options.                                                                 |
+| **Individual dot memories**             | Individual dot memories cannot be deleted. Deleting the whole dot removes its context. ChatGPT memories are managed separately in ChatGPT.                      | Have the member or a workspace owner delete the dot to remove its context. Manage separately saved ChatGPT memories in ChatGPT.                |
+| **Reset/delete the dot**                | Reset removes the dot, its conversations, dot-owned memories, and scheduled tasks.                                                                              | Review the [deletion notice](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) and preserve required evidence first. |
+| **Files and delegated records**         | Spaces files, local/external files, Codex threads, and separate ChatGPT conversations follow the retention policy of the app or workspace where they’re stored. | Complete deletion in each storage location.                                                                                                    |
+| **Cloud state, snapshots, and backups** | Automatic snapshot expiry, cloud-computer deletion and Space backup retention each have a separate clock.                                                       | Use the deadlines above for each copy. Dot-owned backups are deleted within 30 days of dot deletion.                                           |
 
 - **Data categories:** For an erasure request about a Slack message, locate the source message, any private note that quotes or summarizes it, and any report saved from it. Check the deletion path for each copy.
 
@@ -59477,22 +59656,15 @@ The cloud browser keeps its own cookies, separate from the browser on your devic
 
 Workspaces that use Enterprise Key Management (EKM) can’t enable **Use dot’s email** during the preview. This restriction doesn’t apply to connected Gmail or Outlook accounts.
 
-In eligible workspaces, members can email a task to their dot’s own address, forward a thread or attachment, or Cc the dot on a conversation. This works without a Gmail or Outlook connection and doesn’t give the dot access to the rest of the member’s inbox.
+In eligible workspaces, members can email a task to their dot’s own address, forward a thread or attachment, or include the dot on an email conversation. This works without a Gmail or Outlook connection and doesn’t give the dot access to the rest of the member’s inbox.
 
 **Currently, only the owner can give a dot a task by email.** The service enforces this rule in code. Before passing a request to the model, it checks that the sender matches the owner’s ChatGPT email address and that the message passes email authentication checks. If either check fails, the message can’t start a task.
 
 When an owner replies to or forwards an email, the dot can use earlier messages in the thread and any attachments as context. To make the task clear, owners can write their request above the quoted messages.
 
-For example, an owner asks their dot to summarize a project update. Who gets the reply depends on the **To** and **Cc** fields on the owner’s message.
+With the updated Enterprise email experience, a dot replies only to its owner, even if the owner includes other people in **To** or **Cc**. Those recipients still receive the owner’s original message and any attachments. Addresses in forwarded text don’t count as recipients. To keep the entire exchange private, forward the email to the dot alone.
 
-- **Forward to the dot alone.** Only the owner gets the summary. Addresses in the forwarded thread don’t count as recipients.
-- **Cc a colleague.** The colleague sees the owner’s message and any attachments. The dot can reply to both the owner and the colleague.
-
-The service limits replies to the owner and the recipients the owner included, even if they’re outside the workspace. A reply from anyone else can’t direct the dot or expand its recipient list.
-
-The dot can email its owner first, for example to share a task update. It can’t start a new email to anyone else from its own address.
-
-For replies to anyone besides the owner, Auto-review checks the proposed message and recipients. If the message passes review and the recipients match those the owner included, the reply can go out without another prompt. Auto-review can also ask the owner to confirm or block the send.
+The dot can also start a new email to its owner, for example to share a task update. It can’t email other people from its own address in this experience. For current availability, see [email recipient rules](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email).
 
 Admins can turn off email for dots in the Admin Console. Turning off Gmail or Outlook alone doesn’t disable a dot’s own email address. The [Compliance API](./enterprise/compliance-api.md) shows email tool calls, such as reads, sends, and deletions. A send record alone doesn’t confirm delivery.
 
@@ -59523,7 +59695,13 @@ Admins can turn off email for dots in the Admin Console. Turning off Gmail or Ou
 
 Compliance API exports include user prompts, dot replies, tool-call requests and responses, and background activity. To investigate an action, correlate the available records and check the connected service to verify external effects. Some links and outcomes may not be present in the export.
 
-**More detailed audit logs for cloud activity.** We’re working on more detailed Compliance API records for dots and other agents that run in the cloud. Our goal is to help security teams follow the steps an agent took during a task, including which tools and connected apps it called and when an action went through automated review. We’re also exploring ways to show what those tools returned and which sites the cloud browser visited.
+**Agent Traces.** For supported cloud activity, [request an agent trace](./enterprise/compliance-api.md#verify-your-first-agent-trace) with `event_type=AGENT_TRACES`. Follow linked steps to see what a tool returned, which tasks the dot delegated, and what it did next. Traces can be delayed, incomplete, or redacted. They don’t cover commands that run on a member’s computer.
+
+#### Review a personal dot’s memory summary
+
+An activity record can show that a dot requested a file. To check what the dot remembers, use [Get Dot Memory Summary](https://admin.openai.com/public/admin/api-reference#operation/get-compliance-workspaces-workspace-id-dots-dot-id-memories-summary) in the Compliance API. Provide the workspace ID and the full personal dot ID returned by the Admin API.
+
+Each request generates a new summary of the dot’s current published memory. The wording can vary. The summary can omit details and excludes private research notes and earlier versions. If `available` is `false`, the dot may still have memory. The summary doesn’t let you delete individual memories.
 
 #### Retain and protect exports
 
@@ -59541,7 +59719,7 @@ Use this procedure when the employee who owns a personal dot (the dot owner) has
 
 - **Revoke dots access if the employee needs to keep workspace access.** A workspace owner can review [Use dots (Beta)](https://help.openai.com/en/articles/20001554-manage-dots-in-chatgpt-workspaces) in Workspace settings → Permissions &amp; roles. Check the workspace default, directly assigned roles, and group roles. Any remaining grant can keep dots enabled. Check who else depends on a shared grant before changing it.
 
-- **Find the employee’s agents in the Admin console.** Workspace admins, including owners, can view a user’s agents and pause or delete a dot.
+- **Find the employee’s agents in Admin Console.** Workspace owners and admins can view a user’s personal dots and pause or resume them.
 
 - **Pause the dot.** This prevents it from starting new work, including its own scheduled runs. If the dot already started a task in a separate ChatGPT or Codex thread, that task can keep running. To stop it, cancel that task separately. Check any independent schedules the dot created as well.
 
@@ -59549,7 +59727,7 @@ Use this procedure when the employee who owns a personal dot (the dot owner) has
 
 - **Revoke dots access.** Currently running work can complete, new messages do not trigger model actions, and schedules are paused. Verify the effects of removing workspace membership separately.
 
-- **Delete the dot.** Deletion is unrecoverable, so preserve required evidence first. Deleting a dot deletes its cloud browser and computer, but does not remove user-level plugins.
+- **Delete the dot.** Only workspace owners can delete a personal dot in Admin Console. If you’re a workspace admin without the owner role, involve a workspace owner. Deletion is unrecoverable, so preserve required evidence first. Deleting a dot deletes its cloud browser and computer, but does not remove user-level plugins.
 
 - **Revoke connected accounts and sessions.** Have the relevant service administrators revoke app authorizations and, where supported, terminate website sessions used by the dot’s cloud browser. For Slack, check both the dot’s own identity and the employee’s [connected Slack account](./enterprise/dots-admin-guide.md). Have the device administrator restrict access to any connected computer and check for local work already running. Verify each revocation in the service that issued it.
 

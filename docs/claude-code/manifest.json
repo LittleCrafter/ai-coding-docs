@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
-  "version": "2.1.355",
-  "last_updated": "2026-12-22T13:01:54Z",
+  "version": "2.1.356",
+  "last_updated": "2026-12-22T20:37:40Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -750,8 +750,8 @@
       "source_url": "https://code.claude.com/docs/en/code-review-costs",
       "source_md_url": "https://code.claude.com/docs/en/code-review-costs.md",
       "source_id": "code-review-costs",
-      "hash": "55f7657cb9943dfe3b9c51263a2fa00df6a99b022ade7df9fec21e5a2b136c72",
-      "last_updated": "2026-12-21T22:17:44Z"
+      "hash": "764a7864e1f7d005224e603ce6eff840614e57a04610d23ba719aaac96450d67",
+      "last_updated": "2026-12-22T20:37:40Z"
     },
     "code-review-customize": {
       "slug": "code-review-customize",
@@ -780,8 +780,8 @@
       "source_url": "https://code.claude.com/docs/en/code-review-pull-requests",
       "source_md_url": "https://code.claude.com/docs/en/code-review-pull-requests.md",
       "source_id": "code-review-pull-requests",
-      "hash": "a739f3fce3d52266d53c7b0822a69d8fd7fddf76dc3e91f89cf933c0188a2acc",
-      "last_updated": "2026-12-18T21:21:59Z"
+      "hash": "e5f89c79d6fc3f642c026e42a1615f1582460d882d457a0e585b59216b99e52d",
+      "last_updated": "2026-12-22T20:37:40Z"
     },
     "code-review-setup": {
       "slug": "code-review-setup",
@@ -800,8 +800,8 @@
       "source_url": "https://code.claude.com/docs/en/code-review-troubleshooting",
       "source_md_url": "https://code.claude.com/docs/en/code-review-troubleshooting.md",
       "source_id": "code-review-troubleshooting",
-      "hash": "bd269c451fc393a5782922791175d43b375ace97ae4d3cbfe03872c876bfc093",
-      "last_updated": "2026-12-18T21:21:59Z"
+      "hash": "e3191eddedf0293b5b3c0ec5e5404c4673ee5ac3a736232ad00b1fd5384ec50e",
+      "last_updated": "2026-12-22T20:37:40Z"
     },
     "commands": {
       "slug": "commands",
@@ -1420,8 +1420,8 @@
       "source_url": "https://code.claude.com/docs/en/permission-modes",
       "source_md_url": "https://code.claude.com/docs/en/permission-modes.md",
       "source_id": "permission-modes",
-      "hash": "bea96c29c7b64e2f86e8776e7d7ada5567bf0cf2e03cf48e45f4af8c3d31fa53",
-      "last_updated": "2026-12-21T22:17:44Z"
+      "hash": "79ca1d9e78fffb798e2a4d26d00d296707aaeecb6e7c4fd6547a4ba43d7a074f",
+      "last_updated": "2026-12-22T20:37:40Z"
     },
     "permissions": {
       "slug": "permissions",
@@ -1770,8 +1770,8 @@
       "source_url": "https://code.claude.com/docs/en/pr-steward-pull-requests",
       "source_md_url": "https://code.claude.com/docs/en/pr-steward-pull-requests.md",
       "source_id": "pr-steward-pull-requests",
-      "hash": "189a678c1a07e57b35604967078d996ff47d9d4c7ed03d06c48f9c922922ab58",
-      "last_updated": "2026-12-18T21:21:59Z"
+      "hash": "0c866ad299cc040ae9b1876bb8dc18010d2dc2afd70257a368fb63f4eeb3eb20",
+      "last_updated": "2026-12-22T20:37:40Z"
     },
     "pr-steward-security": {
       "slug": "pr-steward-security",
@@ -1790,8 +1790,8 @@
       "source_url": "https://code.claude.com/docs/en/pr-steward-setup",
       "source_md_url": "https://code.claude.com/docs/en/pr-steward-setup.md",
       "source_id": "pr-steward-setup",
-      "hash": "7fa50a1ad62b212861f76b7874ef87604b4d17a5faf8cf5dcb51a705502c4e40",
-      "last_updated": "2026-12-19T18:57:50Z"
+      "hash": "53cb9207ee7fb09f97487be70aee85d467a69925fdd1e68cd03fb7b35f1836a8",
+      "last_updated": "2026-12-22T20:37:40Z"
     },
     "pr-steward-troubleshooting": {
       "slug": "pr-steward-troubleshooting",
@@ -2365,8 +2365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-22T13:01:54Z",
-    "fetch_duration_seconds": 82.342,
+    "last_fetch_completed": "2026-12-22T20:37:40Z",
+    "fetch_duration_seconds": 82.339,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 236,
     "pages_failed": 0,

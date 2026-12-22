@@ -58,6 +58,7 @@ Set up your dot and manage its ongoing work.
 - [Overview](./dots.md) — Understand your dot and its connections.
 - [Getting started](./dots/getting-started.md) — Create your dot and give it a responsibility.
 - [Messaging](./dots/channels.md) — Contact your dot in ChatGPT and connected channels.
+- [Meetings](./dots/meetings.md) — Take notes and ask your dot questions privately.
 - [Tasks and memory](./dots/tasks-and-memory.md) — Understand scheduled work, context, and research.
 - [Computers and apps](./dots/computers-and-apps.md) — Connect tools and inspect computer work.
 - [Controls](./dots/controls.md) — Review activity, manage rules, and stop work.

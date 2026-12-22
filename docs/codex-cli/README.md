@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 220
+- **Pages mirrored:** 221
 - **Version:** 0.179.0
-- **Last updated:** 2026-12-21T22:19:01Z
+- **Last updated:** 2026-12-22T20:38:58Z
 - **Official docs:** https://github.com/openai/codex
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -148,6 +148,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Connect computers and apps to your dot | [dots/computers-and-apps.md](./dots/computers-and-apps.md) | [source](<https://learn.chatgpt.com/docs/dots/computers-and-apps>) |
 | Control your dot | [dots/controls.md](./dots/controls.md) | [source](<https://learn.chatgpt.com/docs/dots/controls>) |
 | Get started with your dot | [dots/getting-started.md](./dots/getting-started.md) | [source](<https://learn.chatgpt.com/docs/dots/getting-started>) |
+| Take meeting notes with your dot | [dots/meetings.md](./dots/meetings.md) | [source](<https://learn.chatgpt.com/docs/dots/meetings>) |
 | Tasks and memory | [dots/tasks-and-memory.md](./dots/tasks-and-memory.md) | [source](<https://learn.chatgpt.com/docs/dots/tasks-and-memory>) |
 
 ## enterprise
