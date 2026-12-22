@@ -160,6 +160,7 @@ The CLI resolves the session in the following sequence:
 
 Explore the following guides to learn more about managing sessions and settings:
 
+*   **[Agent View](../agent-view.md)**: Monitor parallel sessions side by side, approve requests inline, and run full-text search across past conversations (`v1.6.0+`).
 *   **[Managing conversations](../conversations.md)**: Learn about workspace scoping, branching with `/fork`, and listing, cleaning, or compacting saved conversations with `agy conversations`.
 *   **[CLI reference](../reference.md)**: View all available slash commands and default keybindings.
 *   **[Settings, rendering, and keybindings](https://antigravity.google/docs/settings?tab=cli)**: Configure rendering modes and customize keyboard shortcuts.

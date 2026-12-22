@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.2.0",
-  "last_updated": "2026-12-19T02:45:51Z",
+  "last_updated": "2026-12-22T04:26:26Z",
   "files": {
     "cli/acp": {
       "slug": "cli/acp",
@@ -12,6 +12,16 @@
       "source_id": "cli/acp",
       "hash": "f93b7858161e8469bcf26ae5a6762113de0f4724dd372de5e64151f3cf46e45e",
       "last_updated": "2026-12-12T10:46:49Z"
+    },
+    "cli/agent-view": {
+      "slug": "cli/agent-view",
+      "title": "Agent View",
+      "group": "cli",
+      "source_url": "https://antigravity.google/docs/cli/agent-view",
+      "source_md_url": "https://antigravity.google/docs/cli/agent-view.md",
+      "source_id": "cli/agent-view",
+      "hash": "06463db1d114147e512babce1b57e08151efe83c022f4ea3380611bbca041779",
+      "last_updated": "2026-12-22T04:26:26Z"
     },
     "cli/artifacts": {
       "slug": "cli/artifacts",
@@ -120,8 +130,8 @@
       "source_url": "https://antigravity.google/docs/cli/commands/resume",
       "source_md_url": "https://antigravity.google/docs/cli/commands/resume.md",
       "source_id": "cli/commands/resume",
-      "hash": "abea8f5346f820af7412a726f1a75aeb5b4d81d9f51e052e167d9e63154067c9",
-      "last_updated": "2026-12-14T09:12:52Z"
+      "hash": "27dd921cf6ab748d6fcad74d01f3b37ef0c65553af0b01f90c490b6b61efafd6",
+      "last_updated": "2026-12-22T04:26:26Z"
     },
     "cli/commands/statusline": {
       "slug": "cli/commands/statusline",
@@ -150,8 +160,8 @@
       "source_url": "https://antigravity.google/docs/cli/commands/usage",
       "source_md_url": "https://antigravity.google/docs/cli/commands/usage.md",
       "source_id": "cli/commands/usage",
-      "hash": "c9613a26bed333221552a3c5617ed3e8aea2f28b6cc96883061370e82bfea6bf",
-      "last_updated": "2026-12-14T09:12:52Z"
+      "hash": "64968347543e4ea9b993b850c05d0e9bb42afd51f14e1f8f24cc0fb2960c6792",
+      "last_updated": "2026-12-22T04:26:26Z"
     },
     "cli/commands/voice": {
       "slug": "cli/commands/voice",
@@ -160,8 +170,8 @@
       "source_url": "https://antigravity.google/docs/cli/commands/voice",
       "source_md_url": "https://antigravity.google/docs/cli/commands/voice.md",
       "source_id": "cli/commands/voice",
-      "hash": "ae27d581167bb38c07011a535108a65f7583c619b2b73145f9f8e4fa11478e36",
-      "last_updated": "2026-12-16T04:03:06Z"
+      "hash": "8acbb16d974dfdb8063b3f52fcc7e14de7f8ec82c6b5fc11a1cfd5190170a794",
+      "last_updated": "2026-12-22T04:26:26Z"
     },
     "cli/conversations": {
       "slug": "cli/conversations",
@@ -170,8 +180,8 @@
       "source_url": "https://antigravity.google/docs/cli/conversations",
       "source_md_url": "https://antigravity.google/docs/cli/conversations.md",
       "source_id": "cli/conversations",
-      "hash": "9939197a03d4962536e8cb037b235d42f8d94ef38ca9c1f0d7e3ccc84b9959e6",
-      "last_updated": "2026-12-14T09:12:52Z"
+      "hash": "12ac5c9bbe681fed1199beda5c14c06ee42cf1b7d4901fc77908c874512306b4",
+      "last_updated": "2026-12-22T04:26:26Z"
     },
     "cli/credits": {
       "slug": "cli/credits",
@@ -230,8 +240,8 @@
       "source_url": "https://antigravity.google/docs/cli/reference",
       "source_md_url": "https://antigravity.google/docs/cli/reference.md",
       "source_id": "cli/reference",
-      "hash": "f7b842d2c4cd2852e17006e3a398a754b79879d6029a73639fc4b4400e8f8392",
-      "last_updated": "2026-12-19T02:45:51Z"
+      "hash": "1b12bbbe5d54be4aaf28f7093c7efb1a5e5edca444201cb5fd7599a65373b7a0",
+      "last_updated": "2026-12-22T04:26:26Z"
     },
     "cli/statusline": {
       "slug": "cli/statusline",
@@ -270,8 +280,8 @@
       "source_url": "https://antigravity.google/docs/cli/using",
       "source_md_url": "https://antigravity.google/docs/cli/using.md",
       "source_id": "cli/using",
-      "hash": "1175fd431cbbdec1c9f1e1ed72d0f47da51bd9ec0ee5f610ae4f4e828ca2a2c5",
-      "last_updated": "2026-12-07T17:37:36Z"
+      "hash": "d96bc2e945e1a72a0cb7c62df3514d3e05b3cb203084338d56737646cc726092",
+      "last_updated": "2026-12-22T04:26:26Z"
     },
     "cli/vim-editor-mode": {
       "slug": "cli/vim-editor-mode",
@@ -285,10 +295,10 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-19T02:45:51Z",
-    "fetch_duration_seconds": 9.521,
-    "total_pages_discovered": 28,
-    "pages_fetched_successfully": 28,
+    "last_fetch_completed": "2026-12-22T04:26:26Z",
+    "fetch_duration_seconds": 9.877,
+    "total_pages_discovered": 29,
+    "pages_fetched_successfully": 29,
     "pages_failed": 0,
     "failed_pages": []
   }

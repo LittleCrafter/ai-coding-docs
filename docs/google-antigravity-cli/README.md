@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 28
+- **Pages mirrored:** 29
 - **Version:** 1.2.0
-- **Last updated:** 2026-12-19T02:45:51Z
+- **Last updated:** 2026-12-22T04:26:26Z
 - **Official docs:** https://antigravity.google/docs/cli/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -13,6 +13,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Page | Local | Source |
 | --- | --- | --- |
 | ACP server (agy acp) | [cli/acp.md](./cli/acp.md) | [source](<https://antigravity.google/docs/cli/acp>) |
+| Agent View | [cli/agent-view.md](./cli/agent-view.md) | [source](<https://antigravity.google/docs/cli/agent-view>) |
 | Reviewing artifacts | [cli/artifacts.md](./cli/artifacts.md) | [source](<https://antigravity.google/docs/cli/artifacts>) |
 | CLI best practices | [cli/best-practices.md](./cli/best-practices.md) | [source](<https://antigravity.google/docs/cli/best-practices>) |
 | Managing conversations | [cli/conversations.md](./cli/conversations.md) | [source](<https://antigravity.google/docs/cli/conversations>) |

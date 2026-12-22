@@ -28,6 +28,8 @@ The following table summarizes common shortcuts and commands:
 | **Fork conversation** | Use `/fork` to branch the conversation at the current point while keeping the existing workspace |
 | **Clear conversation** | Use `/clear` to clear the prompt and start a new conversation session |
 | **Resume conversation** | Use `/resume` to list and resume previous conversation logs |
+| **Monitor parallel sessions** | Run `agy agentview` to open [Agent View](./agent-view.md) and triage, search, and approve conversations side by side (`v1.6.0+`) |
+| **Detach from shared server** | Run `/detach` when attached to the [shared local CLI server](./agent-view.md#shared-local-cli-server) to leave active turns running in the background (`v1.6.0+`) |
 | **Auto-save resume** | When you close the CLI, it automatically prints the exact command needed to resume that specific session |
 
 ### Keybindings
@@ -58,6 +60,7 @@ These keybindings apply to Antigravity CLI only. They don’t work in the Antigr
 | **Toggle tool details** | Ctrl + O | Expand or collapse detailed tool reasoning outputs |
 | **Jump to waiting subagent** | Alt + J | Switch to the next subagent awaiting confirmation |
 | **Approve subagent action** | Ctrl + K | Approve the pending subagent action in the status alert |
+| **Open or step Agent View** | Alt + \[ / Alt + \] | Open [Agent View](./agent-view.md) or step between list-only, split, and single-conversation layouts (`agent_view.focus_left`, `agent_view.focus_right`) |
 | **Voice dictation** | F5 | Start or stop [voice dictation](./commands/voice.md) |
 | **Rename conversation** | F2 | Rename the highlighted conversation in the conversation picker (`item.rename`) |
 | **Delete conversation** | F4 | Delete the highlighted conversation in the conversation picker (`item.delete`) |

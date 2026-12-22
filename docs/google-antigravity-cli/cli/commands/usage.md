@@ -25,7 +25,7 @@ To open the **Models & Quota** panel, follow these steps:
 
 The panel displays the following details:
 
-*   **Model quotas**: Your remaining quota for each model group, such as Gemini models (Gemini Flash and Gemini Pro) and Claude and GPT models. The models in a group share a weekly limit and a five-hour limit.
+*   **Model quotas**: Your remaining quota for each model group, such as Gemini models (Gemini Flash and Gemini Pro) and Claude and GPT models. The models in a group share a weekly limit and a five-hour limit. On **Gemini Team** plans, the panel displays your per-user 5-hour and weekly Gemini quota alongside a pay-as-you-go card for third-party models.
 *   **Active refresh**: The CLI automatically triggers a fresh check of your quotas on disk and from the backend service when you open this panel.
 
 ### Navigation controls

@@ -55,7 +55,7 @@ The F5 key is remappable. Use [`/keybindings`](../reference.md#default-keybindin
 Voice dictation is subject to the following operating constraints:
 
 *   Dictation requires an interactive TUI session and is disabled in non-interactive print mode (`--print`).
-*   Dictation isn’t currently supported for business or enterprise accounts.
+*   Dictation is supported on personal accounts and [Gemini Enterprise plans managed in the Gemini Admin Console](https://antigravity.google/docs/business/gemini-admin-console#voice-dictation) (CLI `v1.6.0+`). It isn’t currently supported for Gemini Team plans, Google Workspace pay-as-you-go, or Google Cloud console–managed Gemini Enterprise accounts.
 
 ## Voice over SSH
 
@@ -137,7 +137,7 @@ If `/tmp/mic.raw` accumulates data at approximately 32 kB/s, audio streaming acr
 
 If you encounter issues with voice dictation, review the following solutions:
 
-*   **Transcription fails with a permissions message**: Your stored credentials predate voice dictation support. Execute `/logout`, sign in again to refresh permissions, and retry. Note that voice dictation isn’t available for business or enterprise accounts.
+*   **Transcription fails with a permissions message**: Your stored credentials predate voice dictation support. Execute `/logout`, sign in again to refresh permissions, and retry. Note that voice dictation isn’t currently available for Gemini Team plans, Google Workspace pay-as-you-go, or Google Cloud console–managed Gemini Enterprise accounts.
 *   **Nothing is transcribed and the recording is silent**: The active terminal process lacks operating system microphone permissions (the terminal running the CLI for local sessions, or the terminal running `agy mic-serve` for SSH sessions):
     *   **macOS**: Approve the system permission dialog, or grant access under **System Settings** > **Privacy & Security** > **Microphone**. Restart your terminal using Cmd + Q to apply the updated permission.
     *   **Windows**: Enable microphone access under **Settings** > **Privacy & Security** > **Microphone**, and ensure **Let desktop apps access your microphone** is enabled.

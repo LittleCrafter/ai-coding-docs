@@ -16,7 +16,7 @@ You can return to a prior conversation at any time to continue an implementation
 
 Antigravity CLI supports an interactive **Session Picker** TUI overlay (`/resume`, or aliases `/switch` and `/conversation`), direct resume by ID (`/resume <conversation-id>` using a full ID or unique prefix), and command-line flags (`agy -c` / `agy --continue`) to resume threads based on your active workspace. In the picker, press Ctrl + F to toggle between a flat list and workspace-grouped view (or set `pickerGrouping` in `/config`).
 
-For a complete walkthrough of the interactive picker, workspace grouping, keyboard shortcuts, and how the directory-scoped session cache works, refer to the dedicated **[Resume command guide](./commands/resume.md)**.
+For a complete walkthrough of the interactive picker, workspace grouping, keyboard shortcuts, and how the directory-scoped session cache works, refer to the dedicated **[Resume command guide](./commands/resume.md)**. To monitor multiple parallel sessions side by side, search full conversation text, and keep work running after you close a terminal, use **[Agent View](./agent-view.md)** (`v1.6.0+`).
 
 ## Branching with `/fork`
 
@@ -241,6 +241,7 @@ Run `agy conversations clean ... --dry-run` or `agy conversations compact --dry-
 
 Explore how the agent handles complex, asynchronous operations and parallel tasks:
 
+*   **[Agent View](./agent-view.md)**: Monitor, search, and triage parallel conversations backed by the shared local CLI server.
 *   **[Background tasks and subagents](https://antigravity.google/docs/subagents?tab=cli)**: Monitor subagents and handle fast-path approvals.
 *   **[Settings, rendering, and keybindings](https://antigravity.google/docs/settings?tab=cli)**: Configure rendering buffers and override JSON preferences.
 *   **[Permissions and sandbox](https://antigravity.google/docs/sandbox?tab=cli)**: Manage security profiles and system command lists.

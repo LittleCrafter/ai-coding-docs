@@ -27,6 +27,7 @@ Type `/` inside the prompt box to open the typeahead command selection menu.
 | **`/copy [n|btw]`** | Utilities | — | Copy the last agent response, the n-th most recent response, or the latest [`/btw`](https://antigravity.google/docs/commands/btw) answer. |
 | **`/credentials [list|delete <credential-id>]`** | Account | `/creds` | Manage cloud credentials and secrets in [Remote Agents](https://antigravity.google/docs/remote-agents?tab=cli) sessions. Run without arguments to add or rotate secrets with masked input. |
 | **[`/credits`](./commands/credits.md)** | Account | — | View remaining AI credits and purchase links. |
+| **[`/detach`](./agent-view.md#detach-and-reattach)** | Core | — | Detach from the [shared local CLI server](./agent-view.md#shared-local-cli-server), leaving active sessions running in the background (`v1.6.0+`). |
 | **[`/diff`](./commands/diff.md)** | Utilities | — | Open the [interactive diff viewer](./commands/diff.md) to view changes, turns, and commits. |
 | **[`/effort`](./commands/effort.md) `[level]`** | Configurations | — | Set or inspect the active model’s [reasoning effort level](./commands/effort.md) (`low` through `max`, depending on the model). |
 | **`/exit`** | Core | `/quit` | Close the TUI session and restore your host shell. |
@@ -79,6 +80,8 @@ These hotkeys are always active regardless of which panel, overlay, or prompt is
 | Ctrl + C | `cli.escape` | Interrupts the agent’s current turn. When nothing is running, press it twice to exit the CLI. |
 | Ctrl + D | `cli.exit` | Exits the CLI session (only when the prompt box is empty). |
 | Ctrl + L | `cli.clear_screen` | Refreshes and clears the visual terminal buffer. |
+| Alt + \[ | `agent_view.focus_left` | Opens [Agent View](./agent-view.md) or steps one layout left toward the list-only view (`v1.6.0+`). See [Agent View keyboard shortcuts](./agent-view.md#keyboard-shortcuts) for list actions. |
+| Alt + \] | `agent_view.focus_right` | Steps one [Agent View](./agent-view.md) layout right toward the single-conversation view (`v1.6.0+`). |
 
 ### Prompt focus keys
 
@@ -153,6 +156,8 @@ Pass startup flags when launching `agy` to configure the session or run non-inte
 | **`--settings`** | `""` | Override `settings.json` keys for this session only (never saved to disk). Pass an inline JSON object starting with `{` or a path to a JSON file. |
 | **`--dangerously-skip-permissions`** | `false` | Auto-approve all tool permission requests without prompting. |
 | **`--remote-control`** | `false` | Create a [Remote Control](https://antigravity.google/docs/remote-control?tab=cli) connection for the CLI session on startup. |
+| **`--server`** | `false` | Attach to a running [shared local CLI server](./agent-view.md#shared-local-cli-server), and fail if none is running (`v1.6.0+`). Cannot be combined with `--no-server`. |
+| **`--no-server`** | `false` | Run with an embedded local server instead of attaching to or starting a [shared local CLI server](./agent-view.md#shared-local-cli-server) (`v1.6.0+`). Pass before a subcommand, such as `agy --no-server agentview`. |
 | **`--remote-agent`** | `false` | Run the session’s conversations on [Remote Agents](https://antigravity.google/docs/remote-agents?tab=cli). With `--project`, they open in the remote project with that name or ID; otherwise, they open in this machine’s default remote project. |
 | **`--project`** | — | Project ID or project name for the current CLI session. |
 | **`--new-project`** | `false` | Create a new project for this session. |
@@ -160,12 +165,13 @@ Pass startup flags when launching `agy` to configure the session or run non-inte
 
 ## Command-line subcommands
 
-Run standalone `agy <subcommand>` commands directly from your shell without starting the interactive TUI:
+Run `agy <subcommand>` commands directly from your shell:
 
 | Subcommand | Description |
 | --- | --- |
 | **`agy acp`** | Start the [Agent Client Protocol (ACP)](./acp.md) stdio server. |
 | **`agy agents`** (`agent`) | List available custom agents. |
+| **`agy agentview`** | Open the interactive CLI in [Agent View](./agent-view.md) (`v1.6.0+`). Supports `--needs-you`, `--remote-agent`, and an optional `[search]` query. |
 | **`agy changelog`** | Show [changelog and release notes](./commands/changelog.md). |
 | **`agy conversations`** | [List, clean, and compact saved conversations](./conversations.md#listing-cleaning-and-compacting-saved-conversations) (`list`, `clean`, `compact`). |
 | **`agy help`** | Show help for subcommands. |
@@ -177,6 +183,7 @@ Run standalone `agy <subcommand>` commands directly from your shell without star
 | **`agy models`** | List available [models](https://antigravity.google/docs/models). |
 | **`agy plugin`** (`plugins`) | Manage [plugins](https://antigravity.google/docs/plugins?tab=cli) (`install`, `uninstall`, `list`, `enable`, `disable`). |
 | **`agy remote-control`** | Manage the [Remote Control](https://antigravity.google/docs/remote-control?tab=cli) background daemon (`start`, `status`, `stop`). |
+| **`agy server`** | Manage the [shared local CLI server](./agent-view.md#shared-local-cli-server) (`start`, `status`, `stop`, `restart`, `run`) (`v1.6.0+`). |
 | **`agy update`** | Update Antigravity CLI to the latest version. |
 | **`agy usage`** | Show your [model quota](./commands/usage.md) without starting the TUI (`v1.5.22+`). Add `--json` or `--output-format` (`text`, `json`, `stream-json`) for scripts. |
 
@@ -202,6 +209,8 @@ To get autocomplete and validation in editors such as VS Code, add `"$schema": "
 | Option Key Name | Value Type | System Default | Parameter Characteristics & Options |
 | --- | --- | --- | --- |
 | **`agentMode`** | string | `"auto"` where available (`v1.5.7+`), otherwise `""` (default mode) | Default startup [execution mode](./modes.md): `""` (standard `default` mode), `"accept-edits"` (auto-approve workspace file edits), `"auto"` (`v1.3.5+` on macOS and Linux, `v1.4.4+` on Windows; requires the terminal sandbox; auto-approves workspace edits, allows reading files outside the workspace without prompting in `v1.5.14+`, automatically approves safe edits in other VCS repositories and non-replacing additions on safe non-hidden, non-system paths while other outside-workspace writes still prompt, runs commands in the terminal sandbox by default, and automatically checks any command that needs to run outside the sandbox so safe, reversible commands run without prompting while irreversible actions still prompt; not available for business or enterprise accounts; if it isn’t available, the CLI runs in `default` mode and `auto` is hidden from Shift + Tab and `/config`), or `"plan"` (research and outline steps before writing code). Can be overridden per session with `--mode`. |
+| **`agentViewOnStart`** | boolean | `false` | Opens bare interactive sessions directly in [Agent View](./agent-view.md) on the next launch (`v1.6.0+`). Local sessions attach to or start the shared local CLI server unless `--no-server` is passed. Launches with `-c`, `-r`, `--conversation`, `--resume`, `-i`, or `--remote-control` stay in single-conversation view. |
+| **`sharedServer`** | string | `"off"` | Controls default attachment to the [shared local CLI server](./agent-view.md#shared-local-cli-server) for local interactive sessions (`v1.6.0+`): `"off"` (stay standalone unless `--server`, `agy agentview`, or `agentViewOnStart` is used), `"attach"` (attach when a server is already running; otherwise stay standalone), or `"auto-start"` (attach to a running server, or start one in the background when inactive). Takes effect on the next launch. |
 | **`colorScheme`** | string | `"terminal"` | Color theme: `"light"`, `"solarized light"`, `"colorblind-friendly light"`, `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, `"terminal"` (inherits native shell colors), `"adaptive"` (`v1.5.23+`; switches between `lightColorScheme` and `darkColorScheme` when your terminal’s background changes between light and dark), or the name of a [custom color theme](https://antigravity.google/docs/themes?tab=cli) in `~/.gemini/antigravity-cli/themes/` (`v1.6.1+`). |
 | **`lightColorScheme`** | string | `"light"` | The scheme `"adaptive"` uses on a light terminal background (`v1.5.23+`): `"light"`, `"solarized light"`, `"colorblind-friendly light"`, `"terminal"`, or a custom light theme (`v1.6.1+`). Ignored by other color schemes. |
 | **`darkColorScheme`** | string | `"dark"` | The scheme `"adaptive"` uses on a dark terminal background (`v1.5.23+`): `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, `"terminal"`, or a custom dark theme (`v1.6.1+`). Ignored by other color schemes. |
