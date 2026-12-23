@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.356",
-  "last_updated": "2026-12-22T20:37:40Z",
+  "last_updated": "2026-12-23T00:51:36Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -530,8 +530,8 @@
       "source_url": "https://code.claude.com/docs/en/changelog",
       "source_md_url": "https://code.claude.com/docs/en/changelog.md",
       "source_id": "changelog",
-      "hash": "2d66a5f47a08a6ee0f2d844848ec75537eb52dd4f45faedaf5ac0ded0eecd7eb",
-      "last_updated": "2026-12-22T13:01:54Z"
+      "hash": "03c29fc5dd48c5ed83d630bcfd4849eaa62c0b733366c7951d2c8335d5c1759a",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "channels": {
       "slug": "channels",
@@ -1010,8 +1010,8 @@
       "source_url": "https://code.claude.com/docs/en/env-vars",
       "source_md_url": "https://code.claude.com/docs/en/env-vars.md",
       "source_id": "env-vars",
-      "hash": "5adb2a91722b594196fad9d8f4d6fe7b0feb9020b0cc697a7a4a43b94ad3f2b5",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "3778dc8526d646f5e3ba59b396eb6903956de056421bda73dc4878e738097753",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "errors": {
       "slug": "errors",
@@ -1020,8 +1020,8 @@
       "source_url": "https://code.claude.com/docs/en/errors",
       "source_md_url": "https://code.claude.com/docs/en/errors.md",
       "source_id": "errors",
-      "hash": "776a644b3f6f00da5ef44c7a4a69737feb04b9437e1de03f6101b73597097d7a",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "d387719f4413e114f5cb1bd76ce8af821b86c3468e12169c00dabcd229cd4f98",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "eval-builder": {
       "slug": "eval-builder",
@@ -1180,8 +1180,8 @@
       "source_url": "https://code.claude.com/docs/en/hooks",
       "source_md_url": "https://code.claude.com/docs/en/hooks.md",
       "source_id": "hooks",
-      "hash": "2af235d8f66fa3710a4bf94e7192e606d3ab001e0da349d9047b8486fca891e2",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "8f15f2a4c487f825b5f26be8304188c5ded7f1b2184c8d57022b5df726a0d523",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "hooks-guide": {
       "slug": "hooks-guide",
@@ -1310,8 +1310,8 @@
       "source_url": "https://code.claude.com/docs/en/managed-settings",
       "source_md_url": "https://code.claude.com/docs/en/managed-settings.md",
       "source_id": "managed-settings",
-      "hash": "f9a9f49e9052960dd712f25ca42a4e71058daf3a2a4cc796b51115455547975c",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "9e05052f8b061dbe585220b8671fde4ae6d3b315e9e32059683f024fabba3e78",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "mcp": {
       "slug": "mcp",
@@ -1360,8 +1360,8 @@
       "source_url": "https://code.claude.com/docs/en/mobile",
       "source_md_url": "https://code.claude.com/docs/en/mobile.md",
       "source_id": "mobile",
-      "hash": "69cb0ea0d17ebd3f5ce9cad9c27470607fed6a72d4d31953a27c0f7bf3119f8e",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "38216eb8f2b5794d66f2fcff192032b7e149537e767bf2249f16712b63008761",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "model-config": {
       "slug": "model-config",
@@ -1410,8 +1410,8 @@
       "source_url": "https://code.claude.com/docs/en/overview",
       "source_md_url": "https://code.claude.com/docs/en/overview.md",
       "source_id": "overview",
-      "hash": "5afee52561057afaef050667808115a9b962622f2f9027a691d9ff90a2a83d13",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "dc2068ffd6050d8306c7d257538b57245014027f2141d88b7b282a077bbea808",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "permission-modes": {
       "slug": "permission-modes",
@@ -1430,8 +1430,8 @@
       "source_url": "https://code.claude.com/docs/en/permissions",
       "source_md_url": "https://code.claude.com/docs/en/permissions.md",
       "source_id": "permissions",
-      "hash": "88bc68e75c1b4cc5ad1568493ae30ec7f2d0422fe49e48869b12e634b7ca7976",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "ec430b6a63dd131411dce193c46fe09cabfe7a00817bce52381ded3e61e8875a",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "platforms": {
       "slug": "platforms",
@@ -1480,8 +1480,8 @@
       "source_url": "https://code.claude.com/docs/en/plugins/cli-reference",
       "source_md_url": "https://code.claude.com/docs/en/plugins/cli-reference.md",
       "source_id": "plugins/cli-reference",
-      "hash": "4e493ea110e2028a4b70ba3a1eea7749e78c40c80c92f9bcbcdc3ca310ae0d06",
-      "last_updated": "2026-12-21T22:17:44Z"
+      "hash": "142eafaff8514a39c938f81b214092c089cf3a034626287ea3f5a12fccca7d5e",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "plugins/code-intelligence": {
       "slug": "plugins/code-intelligence",
@@ -1750,8 +1750,8 @@
       "source_url": "https://code.claude.com/docs/en/plugins/troubleshooting",
       "source_md_url": "https://code.claude.com/docs/en/plugins/troubleshooting.md",
       "source_id": "plugins/troubleshooting",
-      "hash": "02a47cc8b4778c4351ad2c584a7fd8ba6a4d17304e1d4cf6afe4e40295c8edb0",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "2e4b7afe29e106c4ffa7ada78b5cea57fcf1d8c19ea59986e96c71d6b33254b9",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "pr-steward": {
       "slug": "pr-steward",
@@ -1810,8 +1810,8 @@
       "source_url": "https://code.claude.com/docs/en/prompt-caching",
       "source_md_url": "https://code.claude.com/docs/en/prompt-caching.md",
       "source_id": "prompt-caching",
-      "hash": "e404528751ead78641ed758087417458ef5a4a388140d454a59eb856e019c6b2",
-      "last_updated": "2026-12-21T22:17:44Z"
+      "hash": "ab3b5c134757c72943e0ea1581bb5a82dd123e48dafe8b7b97f9230d72188c98",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "prompt-library": {
       "slug": "prompt-library",
@@ -1840,8 +1840,8 @@
       "source_url": "https://code.claude.com/docs/en/remote-control",
       "source_md_url": "https://code.claude.com/docs/en/remote-control.md",
       "source_id": "remote-control",
-      "hash": "7540b44c635a6caf036b9a9853d97df8ffa1b9a8b1f9a792463ec6c32346ebfc",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "eff03c3976ee2b8a69d28cb5974d0200a8bc8e5c2dbf7d82a302bce6a97cbd13",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "routines": {
       "slug": "routines",
@@ -1890,8 +1890,8 @@
       "source_url": "https://code.claude.com/docs/en/sandbox-setup",
       "source_md_url": "https://code.claude.com/docs/en/sandbox-setup.md",
       "source_id": "sandbox-setup",
-      "hash": "f7886955081e252b4a7b180b148d1dce4ee768a5ec7bdfc46b75a8321d726cae",
-      "last_updated": "2026-12-16T23:38:03Z"
+      "hash": "a6183372bd534cdd77eb6ded10bc6b3b638cf670fad7f628f5fb00e86fcaaa9f",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "sandbox-troubleshooting": {
       "slug": "sandbox-troubleshooting",
@@ -2110,8 +2110,8 @@
       "source_url": "https://code.claude.com/docs/en/sessions",
       "source_md_url": "https://code.claude.com/docs/en/sessions.md",
       "source_id": "sessions",
-      "hash": "a186c8e0b763bf472bf73c812e6146d20d5d1692494076eb38c913aa61dfb9de",
-      "last_updated": "2026-12-21T22:17:44Z"
+      "hash": "1ec35747015850f94a7361f2efb6bb5f5ce6a098359fe9e5b40c1dab5ad82181",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "settings": {
       "slug": "settings",
@@ -2120,8 +2120,8 @@
       "source_url": "https://code.claude.com/docs/en/settings",
       "source_md_url": "https://code.claude.com/docs/en/settings.md",
       "source_id": "settings",
-      "hash": "2bcfa3922abd19838dec8831c74c210ea5de6efcb87bfa62c9a132efd97da9ce",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "0f94eb4bb232af7a56e53e1cdc85a41a3bb6ab0d2178c7e2c778029b9ade8720",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "settings-example": {
       "slug": "settings-example",
@@ -2140,8 +2140,8 @@
       "source_url": "https://code.claude.com/docs/en/settings-reference",
       "source_md_url": "https://code.claude.com/docs/en/settings-reference.md",
       "source_id": "settings-reference",
-      "hash": "4f566b6ea6aadef65e8801afcfb2e6127142118e22a155267bac472fe6607f17",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "d514f0e6c59acbd585257dea7c2b809d0426f0922948b0db282b0356137bd0dd",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "setup": {
       "slug": "setup",
@@ -2150,8 +2150,8 @@
       "source_url": "https://code.claude.com/docs/en/setup",
       "source_md_url": "https://code.claude.com/docs/en/setup.md",
       "source_id": "setup",
-      "hash": "b8793a96eb71b25b149e461301422e73b92b2fbc125d01ca299f07be486ba03a",
-      "last_updated": "2026-12-16T23:38:03Z"
+      "hash": "27912328f396f40670d0c76b7f5a618986fd7777a4adef797c40c2166282e5c4",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "share-sessions": {
       "slug": "share-sessions",
@@ -2240,8 +2240,8 @@
       "source_url": "https://code.claude.com/docs/en/tools-reference",
       "source_md_url": "https://code.claude.com/docs/en/tools-reference.md",
       "source_id": "tools-reference",
-      "hash": "8f810eccb0b9a0e0f762aeb75c9fe8b1fb2f748cf6f0ab9838082212927e58c9",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "de1a6433e061ed1cd7fb0e5ae48c2083b087713e3082aa753c5a3d8d498f8d08",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "troubleshoot-install": {
       "slug": "troubleshoot-install",
@@ -2250,8 +2250,8 @@
       "source_url": "https://code.claude.com/docs/en/troubleshoot-install",
       "source_md_url": "https://code.claude.com/docs/en/troubleshoot-install.md",
       "source_id": "troubleshoot-install",
-      "hash": "11c272d4a9e40be1c1839ea07ab8f0c48692162d24fd3d9f4703412da8416b10",
-      "last_updated": "2026-12-21T22:17:44Z"
+      "hash": "4d5eab70637d7cf7a58815c4ef0ef812d4b7399909b6b405f1346b1da84fee0f",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "troubleshooting": {
       "slug": "troubleshooting",
@@ -2260,8 +2260,8 @@
       "source_url": "https://code.claude.com/docs/en/troubleshooting",
       "source_md_url": "https://code.claude.com/docs/en/troubleshooting.md",
       "source_id": "troubleshooting",
-      "hash": "e1db08514d3e5901674d455e059b2f688d32dfd81ad9b21ac851a21a49a4b163",
-      "last_updated": "2026-12-17T17:30:35Z"
+      "hash": "32104d13e973ebfb4716571630f690d832e46d310b2d19d466904c6805344fc9",
+      "last_updated": "2026-12-23T00:51:36Z"
     },
     "ultrareview": {
       "slug": "ultrareview",
@@ -2365,8 +2365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-22T20:37:40Z",
-    "fetch_duration_seconds": 82.339,
+    "last_fetch_completed": "2026-12-23T00:51:36Z",
+    "fetch_duration_seconds": 82.341,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 236,
     "pages_failed": 0,
