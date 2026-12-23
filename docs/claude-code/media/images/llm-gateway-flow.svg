@@ -2,7 +2,7 @@
   <title id="lgw-title">Claude Code through a gateway</title>
   <desc id="lgw-desc">Claude Code clients on developer machines send API traffic to a gateway run by your organization, which forwards requests to the model provider you configure using your organization's credential.</desc>
 
-  <rect width="780" height="322" rx="6" fill="#F9F9F7"/>
+  <rect width="780" height="322" rx="6" fill="#FFFFFF"/>
 
   <text x="390" y="30" font-size="14" font-weight="600" fill="#1E1E1E" text-anchor="middle">Claude Code through a gateway</text>
 

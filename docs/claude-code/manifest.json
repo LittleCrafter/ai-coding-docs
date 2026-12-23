@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.357",
-  "last_updated": "2026-12-23T09:16:30Z",
+  "last_updated": "2026-12-23T18:17:39Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -510,8 +510,8 @@
       "source_url": "https://code.claude.com/docs/en/auto-mode-config",
       "source_md_url": "https://code.claude.com/docs/en/auto-mode-config.md",
       "source_id": "auto-mode-config",
-      "hash": "4f0a31c3ae4bcc50d030eb706ba29cca47398848418ff4bd90808ef9ca02c90b",
-      "last_updated": "2026-12-21T22:17:44Z"
+      "hash": "50b72b3191eec658e396da54019e47ee9bf75bbe0f604694a34152ba93cf3d12",
+      "last_updated": "2026-12-23T18:17:39Z"
     },
     "best-practices": {
       "slug": "best-practices",
@@ -680,8 +680,8 @@
       "source_url": "https://code.claude.com/docs/en/claude-projects",
       "source_md_url": "https://code.claude.com/docs/en/claude-projects.md",
       "source_id": "claude-projects",
-      "hash": "bbb70a941836a3817f04876284ea761ec40e9787521dcd2855dcb656d9d1e98a",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "199692b322340e8f92c621d550d51f9ddbafa47f03b3cf21ee09114c625cbb9f",
+      "last_updated": "2026-12-23T18:17:39Z"
     },
     "claude-security": {
       "slug": "claude-security",
@@ -710,8 +710,8 @@
       "source_url": "https://code.claude.com/docs/en/cli-reference",
       "source_md_url": "https://code.claude.com/docs/en/cli-reference.md",
       "source_id": "cli-reference",
-      "hash": "6a30acb386d87d3374980af58f16ba177aea352676f43d2c89b90cc148e68fb4",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "1cd8995f16ff952780c47050d20a242683023ea50a1714f8a871d2901f31ab16",
+      "last_updated": "2026-12-23T18:17:39Z"
     },
     "cloud-environments": {
       "slug": "cloud-environments",
@@ -1090,8 +1090,8 @@
       "source_url": "https://code.claude.com/docs/en/github-actions",
       "source_md_url": "https://code.claude.com/docs/en/github-actions.md",
       "source_id": "github-actions",
-      "hash": "7e3efeac6be278ed901687834cb5e60ff35b41559b50088f2edd11817c83b430",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "e11e5c8d867c77ac07da56472db1c3e106f45e2d9ca9d9af3751444f8b6d2bcc",
+      "last_updated": "2026-12-23T18:17:39Z"
     },
     "github-actions-cloud-providers": {
       "slug": "github-actions-cloud-providers",
@@ -1160,8 +1160,8 @@
       "source_url": "https://code.claude.com/docs/en/headless",
       "source_md_url": "https://code.claude.com/docs/en/headless.md",
       "source_id": "headless",
-      "hash": "7a358ae4e65b92caf4f6e3874e6f737c09409cdf8d67b604825727b4d9d35fe8",
-      "last_updated": "2026-12-20T18:58:01Z"
+      "hash": "fadf6e0572181f2c83f3c1242245b78614bf98dd1c9caefacc16a3b0e3d8a09f",
+      "last_updated": "2026-12-23T18:17:39Z"
     },
     "hipaa-setup": {
       "slug": "hipaa-setup",
@@ -1300,8 +1300,8 @@
       "source_url": "https://code.claude.com/docs/en/managed-mcp",
       "source_md_url": "https://code.claude.com/docs/en/managed-mcp.md",
       "source_id": "managed-mcp",
-      "hash": "ff927ad51ca35bfe01056280f0864f18f1d546ad7035ab77c8b66962e8c42c4a",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "3eee72342c72a53186a73622ba43e1949c7ba0e9fbdd7ced614445e1455100ba",
+      "last_updated": "2026-12-23T18:17:39Z"
     },
     "managed-settings": {
       "slug": "managed-settings",
@@ -1650,8 +1650,8 @@
       "source_url": "https://code.claude.com/docs/en/plugins/mods/interface",
       "source_md_url": "https://code.claude.com/docs/en/plugins/mods/interface.md",
       "source_id": "plugins/mods/interface",
-      "hash": "cd3e18f7d66590f4cb98f4130b7dd9402e4a1c55a9498f20af9ab514d1dbd0a9",
-      "last_updated": "2026-12-18T21:21:59Z"
+      "hash": "c136d532a0e2ad4aef7e26e40c9ad1d93d4f4ae763fe9f7ca4f2df467ddf166a",
+      "last_updated": "2026-12-23T18:17:39Z"
     },
     "plugins/mods/overview": {
       "slug": "plugins/mods/overview",
@@ -1840,8 +1840,8 @@
       "source_url": "https://code.claude.com/docs/en/remote-control",
       "source_md_url": "https://code.claude.com/docs/en/remote-control.md",
       "source_id": "remote-control",
-      "hash": "eff03c3976ee2b8a69d28cb5974d0200a8bc8e5c2dbf7d82a302bce6a97cbd13",
-      "last_updated": "2026-12-23T00:51:36Z"
+      "hash": "644da9a8bdc86123489ee121fb406e952f2c596355455f9e4fb7dc6f2c1a56f3",
+      "last_updated": "2026-12-23T18:17:39Z"
     },
     "routines": {
       "slug": "routines",
@@ -1850,8 +1850,8 @@
       "source_url": "https://code.claude.com/docs/en/routines",
       "source_md_url": "https://code.claude.com/docs/en/routines.md",
       "source_id": "routines",
-      "hash": "7810b61ac1145942a63f11b3745ab258a6289c511d152201faaf4b85854f8256",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "b8f980c5aae7e30c6e120b9b15023c271b5e55dc7596076d7868b51ff3d6465b",
+      "last_updated": "2026-12-23T18:17:39Z"
     },
     "sandbox-admin-config": {
       "slug": "sandbox-admin-config",
@@ -2365,8 +2365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-23T09:16:30Z",
-    "fetch_duration_seconds": 82.32,
+    "last_fetch_completed": "2026-12-23T18:17:39Z",
+    "fetch_duration_seconds": 82.354,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 236,
     "pages_failed": 0,

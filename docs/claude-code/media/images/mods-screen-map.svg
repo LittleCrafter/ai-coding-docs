@@ -4,7 +4,7 @@
       <path d="M0,0 L8,4 L0,8 z" fill="#757575"/>
     </marker>
   </defs>
-  <rect width="600" height="336" rx="6" fill="#F9F9F7"/>
+  <rect width="600" height="336" rx="6" fill="#FFFFFF"/>
   <rect x="12" y="12" width="576" height="282" rx="8" fill="#FFFFFF" stroke="#D9D9D4" stroke-width="1"/>
   <text x="26" y="34" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="500" fill="#757575">Transcript</text>
   <rect x="24" y="42" width="230" height="22" rx="5" fill="#E8E8E4" stroke="#D4A27F" stroke-width="1.5" stroke-dasharray="4 3"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#757575"/></marker></defs>
-  <rect width="680" height="340" rx="6" fill="#F9F9F7"/>
+  <rect width="680" height="340" rx="6" fill="#FFFFFF"/>
   <text x="182" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1E1E1E">Your directories</text>
   <text x="542" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1E1E1E">Claude's context</text>
 

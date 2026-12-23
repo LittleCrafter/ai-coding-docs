@@ -4,7 +4,7 @@
       <path d="M0,0 L10,5 L0,10 Z" fill="#757575"/>
     </marker>
   </defs>
-  <rect width="680" height="320" fill="#F9F9F7" rx="6"/>
+  <rect width="680" height="320" fill="#FFFFFF" rx="6"/>
 
   
   <rect x="24" y="24" width="360" height="272" fill="#FAFAFA" stroke="#757575" stroke-width="1" rx="6"/>

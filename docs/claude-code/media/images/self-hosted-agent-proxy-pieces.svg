@@ -1,6 +1,6 @@
 <svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#757575"/></marker></defs>
-<rect width="720" height="320" fill="#F9F9F7" rx="6"/>
+<rect width="720" height="320" fill="#FFFFFF" rx="6"/>
 <rect x="24" y="24" width="420" height="272" fill="#FAFAFA" stroke="#757575" stroke-width="1" rx="6"/>
 <text x="40" y="46" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#757575">Your network</text>
 <rect x="44" y="60" width="170" height="48" fill="#E8E8E4" stroke="#757575" stroke-width="1" stroke-dasharray="4 4" rx="6"/>
