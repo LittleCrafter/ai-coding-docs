@@ -151,7 +151,7 @@ Because `--hub` runs without the native desktop shell, a few desktop-only capabi
 *   **Built-in side-panel browser**: Links open in your regular browser instead of an embedded side-panel tab. [`/browser`](https://antigravity.google/docs/commands/browser) requires Node.js (`npx` on `PATH`) and attaches to local Google Chrome (`v144+` with `chrome://inspect/#remote-debugging` enabled) on the same host where `agy --hub` runs—it cannot attach across `ssh -L` to Chrome on your local machine.
 *   **Sidecars**: All [sidecars](https://antigravity.google/docs/sidecars)—both custom plugin UI sidecar panels and background/scheduled automation sidecars—require the desktop Antigravity App and are not started in `--hub` mode.
 *   **Workspace Trust (Restricted Mode)**: Restricted Mode prompts are specific to the desktop Antigravity App; `agy --hub` treats opened workspaces as trusted.
-*   **Connect over SSH**: Managed remote SSH windows and automatic remote server provisioning require the desktop Antigravity App (`v2.33.0+`).
+*   **Connect over SSH**: Managed remote SSH windows and automatic remote server provisioning require the desktop Antigravity App.
 *   **Updates**: Update the binary from your shell with `agy update` rather than an in-app auto-updater.
 
 ## Troubleshooting

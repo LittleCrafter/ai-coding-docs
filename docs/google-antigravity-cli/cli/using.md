@@ -19,7 +19,7 @@ The following table summarizes common shortcuts and commands:
 | Action/Feature | Tip/Command |
 | --- | --- |
 | **Auto-complete to file paths** | `@` triggers path suggestions |
-| **Clear prompt or open transcript** | Press Esc twice to clear your prompt box (when no streaming is active). On an empty prompt while the agent is idle, this opens [transcript mode](./conversations.md#browsing-and-rewinding-with-transcript-mode) in full-screen mode, or the chat-only rewind picker in inline mode (`v1.5.19+`) |
+| **Clear prompt or open transcript** | Press Esc twice to clear your prompt box (when no streaming is active). On an empty prompt while the agent is idle, this opens [transcript mode](./conversations.md#browsing-and-rewinding-with-transcript-mode) in full-screen mode, or the chat-only rewind picker in inline mode |
 | **Terminal commands** | Use `!` at the start of your prompt to run terminal commands directly |
 | **Help** | Type `?` to get help and list all slash commands |
 | **Reduce noise from tool calls** | Set verbosity to **low** in `/config` to minimize outputs from numerous tool calls |

@@ -18,7 +18,7 @@ Each execution mode makes a different tradeoff between conversational autonomy a
 | Mode | Behavior | Best for |
 | --- | --- | --- |
 | `default` | Pauses for interactive diff review before modifying or creating files, and asks before running terminal commands. | Standard development, reviewing sensitive code changes, and careful refactoring. |
-| `auto` _(default where available)_ | Automatically approves workspace file edits, reads files outside the workspace without prompting (`v1.5.14+`), automatically approves safe outside-workspace edits inside other version-controlled repositories and non-replacing additions on safe, non-hidden, non-system paths (while other outside-workspace writes still prompt), runs terminal commands in the sandbox by default, and automatically evaluates commands outside the sandbox so safe, reversible commands run without prompting. Available in `v1.3.5+` on macOS and Linux and `v1.4.4+` on Windows; requires the terminal sandbox and a personal account. | Autonomous workflows where safe edits and commands proceed without interruption while irreversible actions still prompt for confirmation. |
+| `auto` _(default where available)_ | Automatically approves workspace file edits, reads files outside the workspace without prompting, automatically approves safe outside-workspace edits inside other version-controlled repositories and non-replacing additions on safe, non-hidden, non-system paths (while other outside-workspace writes still prompt), runs terminal commands in the sandbox by default, and automatically evaluates commands outside the sandbox so safe, reversible commands run without prompting. Requires the terminal sandbox and a personal account. | Autonomous workflows where safe edits and commands proceed without interruption while irreversible actions still prompt for confirmation. |
 | `accept-edits` | Automatically approves file creations and edits inside your workspace, but still asks before running terminal commands. | Iterating on trusted code when you still want to approve every shell command manually. |
 | `plan` | Prepends the `/plan` instruction prefix to analyze and outline steps before writing code. | Exploring unfamiliar architecture or designing complex multi-step features. |
 
@@ -39,7 +39,7 @@ When Antigravity CLI pauses for a pending file edit confirmation in `default` mo
 
 ## Review modifications in default mode
 
-In `default` mode (`request-review`), Antigravity CLI pauses before applying any file writes to disk and renders an inline, syntax-highlighted diff preview. Since `v1.5.7`, `agy` starts in `auto` mode where `auto` mode is available for your account and platform, and in `default` mode otherwise. To switch to `default` mode during a session, press Shift + Tab until the mode indicator in the status bar clears, or set **Agent Mode** to `default` in `/config`.
+In `default` mode (`request-review`), Antigravity CLI pauses before applying any file writes to disk and renders an inline, syntax-highlighted diff preview. By default, `agy` starts in `auto` mode where `auto` mode is available for your account and platform, and in `default` mode otherwise. To switch to `default` mode during a session, press Shift + Tab until the mode indicator in the status bar clears, or set **Agent Mode** to `default` in `/config`.
 
 The following example shows a pending file edit, with the diff and the prompt to accept or reject it:
 
@@ -93,7 +93,7 @@ When `accept-edits` mode is active, the bottom-right status bar shows `accept-ed
 
 Note
 
-`auto` mode is available in Antigravity CLI `v1.3.5+` on macOS and Linux and `v1.4.4+` on Windows when the terminal sandbox is available. It isn’t currently available for business or enterprise accounts, including [Antigravity in Gemini Enterprise](https://antigravity.google/docs/enterprise). If `auto` mode isn’t available for your account or platform, `auto` doesn’t appear in Shift + Tab cycling or `/config`, and setting `"agentMode": "auto"` or passing `--mode=auto` runs the CLI in `default` mode.
+`auto` mode is available on macOS, Linux, and Windows when the terminal sandbox is available. It isn’t currently available for business or enterprise accounts, including [Antigravity in Gemini Enterprise](https://antigravity.google/docs/enterprise). If `auto` mode isn’t available for your account or platform, `auto` doesn’t appear in Shift + Tab cycling or `/config`, and setting `"agentMode": "auto"` or passing `--mode=auto` runs the CLI in `default` mode.
 
 ```bash
 # Launch directly in auto mode
@@ -103,7 +103,7 @@ agy --mode=auto
 When `auto` mode is active:
 
 *   **Workspace file edits**: File creations and modifications inside your active workspace are approved automatically, including pending writes from background subagents.
-*   **Outside-workspace file access (`v1.5.14+`)**: Reading files outside your workspace is allowed without prompting. For outside-workspace writes, `auto` mode also automatically approves safe edits inside other version-controlled repositories and non-replacing additions on safe, non-hidden, non-system paths, while other outside-workspace writes still ask for approval (unless `allowNonWorkspaceAccess` is enabled or a `write_file` allow rule matches). Your `ask` and `deny` permission rules, protected configuration files such as `mcp_config.json`, other projects’ conversations, and organization policies requiring outside-workspace file review still apply.
+*   **Outside-workspace file access**: Reading files outside your workspace is allowed without prompting. For outside-workspace writes, `auto` mode also automatically approves safe edits inside other version-controlled repositories and non-replacing additions on safe, non-hidden, non-system paths, while other outside-workspace writes still ask for approval (unless `allowNonWorkspaceAccess` is enabled or a `write_file` allow rule matches). Your `ask` and `deny` permission rules, protected configuration files such as `mcp_config.json`, other projects’ conversations, and organization policies requiring outside-workspace file review still apply.
 *   **Sandboxed execution by default**: Terminal commands run inside the native OS terminal sandbox (`sandbox-exec` on macOS, kernel namespaces on Linux, process security environments on Windows) by default.
 *   **Automatic safety evaluation for commands outside the sandbox**: Any command that needs to run outside the terminal sandbox is automatically evaluated before execution. Safe, reversible commands (such as workspace build, test, lint, and format commands) run automatically without asking for approval, while irreversible or high-risk actions still pause and prompt for your confirmation.
 
@@ -116,7 +116,7 @@ The bottom-right status bar shows `auto`, and the prompt input box shows `Auto m
 `auto` mode requires the [terminal sandbox](https://antigravity.google/docs/sandbox):
 
 *   On Windows, the sandbox requires Windows 11 24H2 or later with the August 2026 update or later.
-*   Starting in `v1.4.4`, if the sandbox isn’t available on your machine—for example, on Windows 10, earlier Windows 11 builds, or Linux hosts and some containers that block unprivileged user namespaces—`auto` mode isn’t offered.
+*   If the sandbox isn’t available on your machine—for example, on Windows 10, earlier Windows 11 builds, or Linux hosts and some containers that block unprivileged user namespaces—`auto` mode isn’t offered.
 
 In [headless mode](./headless.md), if `auto` mode isn’t available, `--mode=auto` prints a warning and continues in `default` mode.
 
@@ -187,7 +187,7 @@ agy --mode=plan
 | Mistake | Why it fails | Fix |
 | --- | --- | --- |
 | Expecting `sandbox` in Shift + Tab cycling | `sandbox` is an OS containment permission setting, not an execution mode (`auto` mode enables the terminal sandbox automatically) | Use `--mode=auto`, pass `--sandbox`, or enable **Sandbox Mode** in `/config` |
-| Using legacy `/planning` or `/fast` commands | These vestigial commands were removed in `1.1.0` | Press Shift + Tab to cycle modes or type `/plan` before your prompt |
+| Using legacy `/planning` or `/fast` commands | These legacy commands were removed | Press Shift + Tab to cycle modes or type `/plan` before your prompt |
 | Passing `--permission-mode` | `agy` uses `--mode` (`--mode=accept-edits`, `--mode=auto`, or `--mode=plan`) for execution overrides | Run `agy --mode=accept-edits`, `agy --mode=auto`, or check `agy --help` |
 
 ## Next steps

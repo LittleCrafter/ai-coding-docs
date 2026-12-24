@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.2.0",
-  "last_updated": "2026-12-24T09:32:12Z",
+  "last_updated": "2026-12-24T17:57:44Z",
   "files": {
     "cli/acp": {
       "slug": "cli/acp",
@@ -160,8 +160,8 @@
       "source_url": "https://antigravity.google/docs/cli/commands/usage",
       "source_md_url": "https://antigravity.google/docs/cli/commands/usage.md",
       "source_id": "cli/commands/usage",
-      "hash": "7093bf6c0e1a3540226bd4a9da9d869f2c168b03bbbb813895fa3e74de7bef84",
-      "last_updated": "2026-12-22T13:00:21Z"
+      "hash": "609b930c5cfe82b8247f68f89f9d1e3c69541cf0c74c762690ab87b3dc54714c",
+      "last_updated": "2026-12-24T17:57:44Z"
     },
     "cli/commands/voice": {
       "slug": "cli/commands/voice",
@@ -180,8 +180,8 @@
       "source_url": "https://antigravity.google/docs/cli/conversations",
       "source_md_url": "https://antigravity.google/docs/cli/conversations.md",
       "source_id": "cli/conversations",
-      "hash": "12ac5c9bbe681fed1199beda5c14c06ee42cf1b7d4901fc77908c874512306b4",
-      "last_updated": "2026-12-22T04:26:26Z"
+      "hash": "198564e5f03b58329359ee70bac3503f1d04e92aafc87b8e4184f73a1a2f2b12",
+      "last_updated": "2026-12-24T17:57:44Z"
     },
     "cli/credits": {
       "slug": "cli/credits",
@@ -210,8 +210,8 @@
       "source_url": "https://antigravity.google/docs/cli/headless",
       "source_md_url": "https://antigravity.google/docs/cli/headless.md",
       "source_id": "cli/headless",
-      "hash": "fad82b3091afbd28152fd34e7f24c97f5392772d3ebd1b30c508a93c81c1e005",
-      "last_updated": "2026-12-24T09:32:12Z"
+      "hash": "21c72ac3b667c519de9b4adcef954760e381bc0fa246fba047d1471b09c9a51a",
+      "last_updated": "2026-12-24T17:57:44Z"
     },
     "cli/hub": {
       "slug": "cli/hub",
@@ -220,8 +220,8 @@
       "source_url": "https://antigravity.google/docs/cli/hub",
       "source_md_url": "https://antigravity.google/docs/cli/hub.md",
       "source_id": "cli/hub",
-      "hash": "f5103bdff7296af1f985787dcfbf0e1820073f9cb6051a405d90fb9b55e570b0",
-      "last_updated": "2026-12-24T09:32:12Z"
+      "hash": "c48b3dce2377676d4260f12e4df5ed415d92534237808d8483309b5f2c51cb66",
+      "last_updated": "2026-12-24T17:57:44Z"
     },
     "cli/modes": {
       "slug": "cli/modes",
@@ -230,8 +230,8 @@
       "source_url": "https://antigravity.google/docs/cli/modes",
       "source_md_url": "https://antigravity.google/docs/cli/modes.md",
       "source_id": "cli/modes",
-      "hash": "9256679c6f15ce06f8940acdbcf1711b873de8a9bc7989c3a79c22b849d3d9e5",
-      "last_updated": "2026-12-14T09:12:52Z"
+      "hash": "fe7abb93319bc38a4664b46b893287da31b06a920508595d569c1ab6bbd6594c",
+      "last_updated": "2026-12-24T17:57:44Z"
     },
     "cli/prompting": {
       "slug": "cli/prompting",
@@ -250,8 +250,8 @@
       "source_url": "https://antigravity.google/docs/cli/reference",
       "source_md_url": "https://antigravity.google/docs/cli/reference.md",
       "source_id": "cli/reference",
-      "hash": "174ba269c06d65b34cf6fe2bbd1a52956e5c2c597e297298a0a7423aac840c0e",
-      "last_updated": "2026-12-24T09:32:12Z"
+      "hash": "179027a80b74ac52f80af7ec561e4b7ed6287592413a22472baef43d1631fe5f",
+      "last_updated": "2026-12-24T17:57:44Z"
     },
     "cli/statusline": {
       "slug": "cli/statusline",
@@ -290,8 +290,8 @@
       "source_url": "https://antigravity.google/docs/cli/using",
       "source_md_url": "https://antigravity.google/docs/cli/using.md",
       "source_id": "cli/using",
-      "hash": "d96bc2e945e1a72a0cb7c62df3514d3e05b3cb203084338d56737646cc726092",
-      "last_updated": "2026-12-22T04:26:26Z"
+      "hash": "7374060c130b57d98374223e76f5431ef32752370b9665c9c6238cf89b233bb1",
+      "last_updated": "2026-12-24T17:57:44Z"
     },
     "cli/vim-editor-mode": {
       "slug": "cli/vim-editor-mode",
@@ -305,8 +305,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-24T09:32:12Z",
-    "fetch_duration_seconds": 10.194,
+    "last_fetch_completed": "2026-12-24T17:57:44Z",
+    "fetch_duration_seconds": 10.222,
     "total_pages_discovered": 30,
     "pages_fetched_successfully": 30,
     "pages_failed": 0,

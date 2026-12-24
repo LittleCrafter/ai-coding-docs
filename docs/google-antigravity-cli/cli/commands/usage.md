@@ -42,7 +42,7 @@ Use the following keyboard shortcuts to navigate the panel:
 
 ## Checking usage from your shell
 
-In Antigravity CLI `v1.5.22` and later, run `agy usage` to check your quota without starting an interactive session. It prints one row per quota limit, showing the model group, the limit, how much is left (a percentage or a count), and when it resets:
+Run `agy usage` to check your quota without starting an interactive session. It prints one row per quota limit, showing the model group, the limit, how much is left (a percentage or a count), and when it resets:
 
 ```bash
 agy usage

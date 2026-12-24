@@ -66,7 +66,7 @@ Note
 
 ## Browsing and rewinding with transcript mode
 
-In Antigravity CLI `v1.5.19` and later, press Esc twice on an empty prompt while the agent is idle to look back through the conversation, or to rewind it without touching your files. The first Esc shows a hint below the prompt, and the second one opens the view:
+Press Esc twice on an empty prompt while the agent is idle to look back through the conversation, or to rewind it without touching your files. The first Esc shows a hint below the prompt, and the second one opens the view:
 
 *   **Full-screen (alt-screen) mode**: Opens transcript mode, where you can scroll, search, and rewind the conversation.
 *   **Inline mode**: Opens the chat-only rewind picker. It works like `/rewind` but leaves your files as they are, and only opens when the conversation has prompts to rewind to.
