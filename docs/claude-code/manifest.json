@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.358",
-  "last_updated": "2026-12-24T09:33:43Z",
+  "last_updated": "2026-12-24T22:25:01Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -1840,8 +1840,8 @@
       "source_url": "https://code.claude.com/docs/en/remote-control",
       "source_md_url": "https://code.claude.com/docs/en/remote-control.md",
       "source_id": "remote-control",
-      "hash": "644da9a8bdc86123489ee121fb406e952f2c596355455f9e4fb7dc6f2c1a56f3",
-      "last_updated": "2026-12-23T18:17:39Z"
+      "hash": "94c130bf641aefdb86e8bbce341f754c5ceefb293a675406bd931678749ffc4e",
+      "last_updated": "2026-12-24T22:25:01Z"
     },
     "routines": {
       "slug": "routines",
@@ -2365,8 +2365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-24T09:33:43Z",
-    "fetch_duration_seconds": 82.341,
+    "last_fetch_completed": "2026-12-24T22:25:01Z",
+    "fetch_duration_seconds": 82.324,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 236,
     "pages_failed": 0,
