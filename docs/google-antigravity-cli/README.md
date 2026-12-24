@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 29
+- **Pages mirrored:** 30
 - **Version:** 1.2.0
-- **Last updated:** 2026-12-22T13:00:21Z
+- **Last updated:** 2026-12-24T09:32:12Z
 - **Official docs:** https://antigravity.google/docs/cli/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -20,6 +20,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | CLI AI credits | [cli/credits.md](./cli/credits.md) | [source](<https://antigravity.google/docs/cli/credits>) |
 | Migrating from Gemini CLI | [cli/gcli-migration.md](./cli/gcli-migration.md) | [source](<https://antigravity.google/docs/cli/gcli-migration>) |
 | Headless mode | [cli/headless.md](./cli/headless.md) | [source](<https://antigravity.google/docs/cli/headless>) |
+| Web UI (--hub) | [cli/hub.md](./cli/hub.md) | [source](<https://antigravity.google/docs/cli/hub>) |
 | Choose an execution mode | [cli/modes.md](./cli/modes.md) | [source](<https://antigravity.google/docs/cli/modes>) |
 | Prompting and interaction | [cli/prompting.md](./cli/prompting.md) | [source](<https://antigravity.google/docs/cli/prompting>) |
 | CLI commands | [cli/reference.md](./cli/reference.md) | [source](<https://antigravity.google/docs/cli/reference>) |

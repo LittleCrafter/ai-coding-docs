@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
-  "version": "2.1.357",
-  "last_updated": "2026-12-23T18:17:39Z",
+  "version": "2.1.358",
+  "last_updated": "2026-12-24T09:33:43Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -530,8 +530,8 @@
       "source_url": "https://code.claude.com/docs/en/changelog",
       "source_md_url": "https://code.claude.com/docs/en/changelog.md",
       "source_id": "changelog",
-      "hash": "3b74fcc23f95e0eec4e4601345366dd34cd1f35570ec4163223060bb43ef0a33",
-      "last_updated": "2026-12-23T09:16:30Z"
+      "hash": "c924e7dbcf209f76afb65c0f2cc897cf94aa529990abea13cdd6ca878aaf2a54",
+      "last_updated": "2026-12-24T09:33:43Z"
     },
     "channels": {
       "slug": "channels",
@@ -920,8 +920,8 @@
       "source_url": "https://code.claude.com/docs/en/desktop-ios-simulator",
       "source_md_url": "https://code.claude.com/docs/en/desktop-ios-simulator.md",
       "source_id": "desktop-ios-simulator",
-      "hash": "7f935b279051e91613a7028be6293f0749f3642f901ab24c0a863dc6f935f84a",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "0bdcb1e6e9dcacd612d22667d80d519c6a38fba30d0e052506b555e490f77627",
+      "last_updated": "2026-12-24T09:33:43Z"
     },
     "desktop-linux": {
       "slug": "desktop-linux",
@@ -2365,8 +2365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-23T18:17:39Z",
-    "fetch_duration_seconds": 82.354,
+    "last_fetch_completed": "2026-12-24T09:33:43Z",
+    "fetch_duration_seconds": 82.341,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 236,
     "pages_failed": 0,

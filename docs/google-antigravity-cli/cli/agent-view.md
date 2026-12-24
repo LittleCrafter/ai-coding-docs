@@ -437,6 +437,7 @@ Keep these rules in mind when customizing Agent View keys:
 Explore related Antigravity CLI guides:
 
 *   **[Managing conversations](./conversations.md)**: Fork, rewind, compact, and clean up saved CLI conversations.
+*   **[Web UI (`--hub`)](./hub.md)**: Open Antigravity’s visual workspace in a browser on `localhost` or over `ssh -L` instead of the terminal UI.
 *   **[CLI commands](./reference.md)**: Review every slash command, flag, subcommand, default keybinding, and `settings.json` key.
 *   **[CLI settings](https://antigravity.google/docs/settings?tab=cli)**: Configure rendering modes, notifications, permissions, and JSON Schema validation.
 *   **[Remote Control](https://antigravity.google/docs/remote-control?tab=cli)**: Keep an always-on daemon reachable from any browser alongside your local CLI sessions.

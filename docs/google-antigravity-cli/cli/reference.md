@@ -155,6 +155,8 @@ Pass startup flags when launching `agy` to configure the session or run non-inte
 | **`--sandbox`** | `false` | Run in a terminal sandbox with OS containment restrictions enabled (in `v1.4.4+`, no effect if the sandbox isn’t available on your machine). |
 | **`--settings`** | `""` | Override `settings.json` keys for this session only (never saved to disk). Pass an inline JSON object starting with `{` or a path to a JSON file. |
 | **`--dangerously-skip-permissions`** | `false` | Auto-approve all tool permission requests without prompting. |
+| **`--hub`** | `false` | Serve the [Antigravity Web UI](./hub.md) on a local HTTP port instead of launching the terminal UI (`v1.6.0+`). |
+| **`--hub-port`** | `0` | Port for the local [Web UI](./hub.md) server in `--hub` mode; `0` uses `4400` (`v1.6.0+`). |
 | **`--remote-control`** | `false` | Create a [Remote Control](https://antigravity.google/docs/remote-control?tab=cli) connection for the CLI session on startup. |
 | **`--server`** | `false` | Attach to a running [shared local CLI server](./agent-view.md#shared-local-cli-server), and fail if none is running (`v1.6.0+`). Cannot be combined with `--no-server`. |
 | **`--no-server`** | `false` | Run with an embedded local server instead of attaching to or starting a [shared local CLI server](./agent-view.md#shared-local-cli-server) (`v1.6.0+`). Pass before a subcommand, such as `agy --no-server agentview`. |

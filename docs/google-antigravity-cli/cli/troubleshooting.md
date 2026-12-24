@@ -193,6 +193,7 @@ Try any of the following steps to resolve the updater lock:
 Access the quick reference sheets or configure advanced permissions:
 
 *   **[CLI reference](./reference.md)**: Reference tables listing all slash commands and visual settings keys.
+*   **[Web UI (`--hub`)](./hub.md)**: Launch the visual browser workspace with `agy --hub`, including `ssh -L` port-forwarding and `Origin` troubleshooting.
 *   **[Permissions](https://antigravity.google/docs/permissions?tab=cli)**: Configure fine-grained allowed and denied action policies.
 *   **[Sandbox](https://antigravity.google/docs/sandbox?tab=cli)**: Enforce OS-level container isolation boundaries.
 *   **[Plugins and skills](https://antigravity.google/docs/plugins?tab=cli)**: Create your own custom skills.

@@ -572,6 +572,7 @@ echo "$result" | jq -r '.response' > result.txt
 Explore the following guides to learn more about CLI capabilities:
 
 *   **[Prompting and interaction](./prompting.md)**: Write effective prompts for the agent.
+*   **[Web UI (`--hub`)](./hub.md)**: Open the visual workspace in a browser over `localhost` or SSH.
 *   **[Permissions](https://antigravity.google/docs/permissions?tab=cli)**: Configure allow, deny, and ask rules.
 *   **[Background tasks and subagents](https://antigravity.google/docs/subagents?tab=cli)**: Delegate work to specialized agents.
 *   **[Reference](./reference.md)**: Full command and flag reference.
