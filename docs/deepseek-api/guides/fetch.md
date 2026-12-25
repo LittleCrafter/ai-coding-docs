@@ -1,6 +1,6 @@
 # Web Fetch
 
-The Fetch API retrieves a single web page and returns its title and content as extracted text.
+The Fetch API retrieves a single web page and returns its title and content as Markdown.
 
 The Fetch API is a raw JSON API and uses the same bearer authentication as the DeepSeek API.
 
@@ -66,12 +66,12 @@ print(page["content"])
 Field| Type| Description  
 ---|---|---  
 `title`| string| The title of the page, empty when the title is unavailable.  
-`content`| string| The fetched page content as text. Text and paragraphs are preserved; the original page structure, such as headings, tables and links, is not restored.  
+`content`| string| The fetched page content as Markdown text.  
 
 ```json
 {
   "title": "Example article",
-  "content": "Example article\n\nArticle content."
+  "content": "# Example article\n\nArticle content."
 }
 ```
 
@@ -102,7 +102,7 @@ Errors follow the OpenAI-compatible error format. The `param` field is always `n
 401| The API key is missing or invalid.  
 402| The account has insufficient balance.  
 403| The Fetch request was rejected by the security policy.  
-404| Fetch could not retrieve usable page content, for example due to an unavailable URL, a URL blocked by site policy, an error from the target site, an unsupported content type, or a page with no extractable content.  
+404| Fetch could not retrieve usable page content, for example due to an unavailable URL, a URL blocked by site policy, an error from the target site, an unsupported content type, or a page with no extractable Markdown content.  
 408| Reading the request body timed out.  
 413| The request body is too large.  
 429| The Fetch QPS limit was exceeded.  

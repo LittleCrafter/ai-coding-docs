@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 26
+- **Pages mirrored:** 25
 - **Version:** 1.2.0
-- **Last updated:** 2026-12-25T03:28:47Z
+- **Last updated:** 2026-12-25T20:17:23Z
 - **Official docs:** https://antigravity.google/docs/cli/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -15,7 +15,6 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Agent View | [cli/agent-view.md](./cli/agent-view.md) | [source](<https://antigravity.google/docs/cli/agent-view>) |
 | CLI best practices | [cli/best-practices.md](./cli/best-practices.md) | [source](<https://antigravity.google/docs/cli/best-practices>) |
 | Managing conversations | [cli/conversations.md](./cli/conversations.md) | [source](<https://antigravity.google/docs/cli/conversations>) |
-| CLI AI credits | [cli/credits.md](./cli/credits.md) | [source](<https://antigravity.google/docs/cli/credits>) |
 | Migrating from Gemini CLI | [cli/gcli-migration.md](./cli/gcli-migration.md) | [source](<https://antigravity.google/docs/cli/gcli-migration>) |
 | Headless mode | [cli/headless.md](./cli/headless.md) | [source](<https://antigravity.google/docs/cli/headless>) |
 | Web UI (--hub) | [cli/hub.md](./cli/hub.md) | [source](<https://antigravity.google/docs/cli/hub>) |

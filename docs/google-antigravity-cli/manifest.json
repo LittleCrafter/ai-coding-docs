@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.2.0",
-  "last_updated": "2026-12-25T03:28:47Z",
+  "last_updated": "2026-12-25T20:17:23Z",
   "files": {
     "cli/agent-view": {
       "slug": "cli/agent-view",
@@ -60,8 +60,8 @@
       "source_url": "https://antigravity.google/docs/cli/commands/credits",
       "source_md_url": "https://antigravity.google/docs/cli/commands/credits.md",
       "source_id": "cli/commands/credits",
-      "hash": "1d7cdc8c459f3a12aac0a1958a3d44a75d3a441119c46a2e072c4b3b5f97a773",
-      "last_updated": "2026-11-11T21:37:00Z"
+      "hash": "c04aa8ac4d636a199c0f0d60131e02faca79260d0ee9f9973dac27281f4f4c90",
+      "last_updated": "2026-12-25T20:17:23Z"
     },
     "cli/commands/diff": {
       "slug": "cli/commands/diff",
@@ -152,16 +152,6 @@
       "source_id": "cli/conversations",
       "hash": "198564e5f03b58329359ee70bac3503f1d04e92aafc87b8e4184f73a1a2f2b12",
       "last_updated": "2026-12-24T17:57:44Z"
-    },
-    "cli/credits": {
-      "slug": "cli/credits",
-      "title": "CLI AI credits",
-      "group": "cli",
-      "source_url": "https://antigravity.google/docs/cli/credits",
-      "source_md_url": "https://antigravity.google/docs/cli/credits.md",
-      "source_id": "cli/credits",
-      "hash": "65a21565a298d1a38fdca624b42d9b93a1b44416ac0d3ceea177564dca2896a0",
-      "last_updated": "2026-11-04T00:56:54Z"
     },
     "cli/gcli-migration": {
       "slug": "cli/gcli-migration",
@@ -265,10 +255,10 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-25T03:28:47Z",
-    "fetch_duration_seconds": 8.8,
-    "total_pages_discovered": 26,
-    "pages_fetched_successfully": 26,
+    "last_fetch_completed": "2026-12-25T20:17:23Z",
+    "fetch_duration_seconds": 8.451,
+    "total_pages_discovered": 25,
+    "pages_fetched_successfully": 25,
     "pages_failed": 0,
     "failed_pages": []
   }

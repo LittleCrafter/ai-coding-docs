@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "—",
-  "last_updated": "2026-12-25T12:46:04Z",
+  "last_updated": "2026-12-25T20:20:47Z",
   "files": {
     "api/asr": {
       "slug": "api/asr",
@@ -80,8 +80,8 @@
       "source_url": "https://api-docs.deepseek.com/api/fetch",
       "source_md_url": "https://api-docs.deepseek.com/api/fetch",
       "source_id": "api/fetch",
-      "hash": "bcb15b9be3b95623cfbaa522fc2a6b02c06cbde63f2534b5be79bd9d80c0fbaa",
-      "last_updated": "2026-12-25T12:46:04Z"
+      "hash": "c6b677a74cb9b6f52b5d1deb9f6f84e21cadca17a03b3c3dca2396e787df4de2",
+      "last_updated": "2026-12-25T20:20:47Z"
     },
     "api/get-user-balance": {
       "slug": "api/get-user-balance",
@@ -230,8 +230,8 @@
       "source_url": "https://api-docs.deepseek.com/guides/fetch",
       "source_md_url": "https://api-docs.deepseek.com/guides/fetch",
       "source_id": "guides/fetch",
-      "hash": "ed67ba257eb84df0843833a2db81eccf671b3ed62d1cd9aff6f74740a8255337",
-      "last_updated": "2026-12-25T12:46:04Z"
+      "hash": "93721c4d613e70eb2d207e27b8a04df3dd2bccf4855a15f05a659f4af3a30fc0",
+      "last_updated": "2026-12-25T20:20:47Z"
     },
     "guides/files_api": {
       "slug": "guides/files_api",
@@ -730,13 +730,13 @@
       "source_url": "https://api-docs.deepseek.com/updates",
       "source_md_url": "https://api-docs.deepseek.com/updates",
       "source_id": "updates",
-      "hash": "071792c545d44aa2f5c1983f3690da2f5eb04387702c69855cb311debcbaf904",
-      "last_updated": "2026-12-15T09:01:56Z"
+      "hash": "b006e27d68c2a56f14b967de7688623b030677ef772cdf1301f88db643250886",
+      "last_updated": "2026-12-25T20:20:47Z"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-25T12:46:04Z",
-    "fetch_duration_seconds": 90.77,
+    "last_fetch_completed": "2026-12-25T20:20:47Z",
+    "fetch_duration_seconds": 33.208,
     "total_pages_discovered": 73,
     "pages_fetched_successfully": 73,
     "pages_failed": 0,
