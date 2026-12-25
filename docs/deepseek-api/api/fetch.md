@@ -1,4 +1,4 @@
-# Fetch
+# Web Fetch
 
 Copy MarkdownCopy Markdown
 
@@ -8,7 +8,7 @@ Copy MarkdownCopy Markdown
 POST /v1/tools/fetch
 ```
 
-Fetch a web page and return its title and content as Markdown. See the [Search & Fetch guide](<../guides/search.md>) for error handling and billing.
+Fetch a web page and return its title and content as extracted text. See the [Web Fetch guide](<../guides/fetch.md>) for error handling and billing.
 
 The response example shows an excerpt of the page content.
 
@@ -54,14 +54,14 @@ The title of the page. Empty when the title is unavailable.
 
 **content** stringrequired
 
-The fetched page content as Markdown text.
+The fetched page content as extracted text.
 
 **Example**
 
 ```json
 {
   "title": "Your First API Call | DeepSeek API Docs",
-  "content": "# Your First API Call\n\nThe DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to access the DeepSeek API."
+  "content": "Your First API Call\n\nThe DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to access the DeepSeek API."
 }
 ```
 

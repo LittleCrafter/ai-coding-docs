@@ -41,6 +41,16 @@ Total time| 180 seconds from the start of the upload, covering the upload, recog
 
 While the file is being recognized, the service sends newline characters to keep the connection alive, then sends the result as one JSON object. The newlines are leading whitespace, so the whole response body can be parsed as JSON.
 
+Field| Description  
+---|---  
+`id`| The recognition ID  
+`purpose`| The `purpose` of the request  
+`page_count`| The number of pages, equal to the length of `pages`  
+`pages[].index`| The page number, starting from 0  
+`pages[].text`| The raw model output for the page, without any cleanup  
+`pages[].finish_reason`| `stop`, or `length` when the output reached the limit and the page text is incomplete  
+`usage`| The input and output tokens of all pages, for reference only; not used for billing  
+
 ```json
 {
   "id": "ocr-9b2f4c1e-...",
@@ -56,16 +66,8 @@ While the file is being recognized, the service sends newline characters to keep
 }
 ```
 
- Field| Description  
----|---  
-`id`| The recognition ID  
-`purpose`| The `purpose` of the request  
-`page_count`| The number of pages, equal to the length of `pages`  
-`pages[].index`| The page number, starting from 0  
-`pages[].text`| The raw model output for the page, without any cleanup  
-`pages[].finish_reason`| `stop`, or `length` when the output reached the limit and the page text is incomplete  
-`usage`| The input and output tokens of all pages, for reference only; not used for billing  
-  
+ 
+
 Text recognized page by page keeps special tokens such as `<｜ref｜>` and `<｜box｜>` together with coordinates, for example `<｜ref｜>Title<｜/ref｜><｜box｜>[[52, 40, 948, 96]]<｜/box｜>`, so you can locate text and crop figures yourself. Documents whose text is extracted directly have no such tokens.
 
 The coordinates are `[[x1, y1, x2, y2]]`: the top-left and bottom-right corners of the region. The origin is the top-left corner of the page, and values are normalized to 0–1000 by the page width and height: the pixel position is `x × page width ÷ 1000` and `y × page height ÷ 1000`.

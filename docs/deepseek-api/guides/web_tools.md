@@ -2,7 +2,7 @@
 
 DeepSeek provides two server tools that bring the web search, deep thinking search and URL reading of DeepSeek Chat to your conversations. The model decides whether to go online, and searching and fetching run on the service. Your client does not execute any tool.
 
-These tools are designed for conversations, to [build a chatbot](<./build_a_chatbot.md>). To search and fetch web pages in an agent or in your own code, use the [Search & Fetch](<./search.md>) APIs instead.
+These tools are designed for conversations, to [build a chatbot](<./build_a_chatbot.md>). To search and fetch web pages in an agent or in your own code, use the [Search](<./search.md>) and [Fetch](<./fetch.md>) APIs instead.
 
 Capability| How to enable it| What it does  
 ---|---|---  
@@ -179,6 +179,8 @@ An image search has the same call and result structure as a web search, with thr
   * Each result has an extra `image_url` field, the address of the image on its original site, for display only. It may be absent, and it is not guaranteed to be reachable.
 
 For billing, see Usage and Billing.
+
+To search by image outside a conversation, use the [Search API](<./search.md#image-search>).
 
 * * *
 

@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "—",
-  "last_updated": "2026-12-17T12:01:18Z",
+  "last_updated": "2026-12-25T12:46:04Z",
   "files": {
     "api/asr": {
       "slug": "api/asr",
@@ -75,13 +75,13 @@
     },
     "api/fetch": {
       "slug": "api/fetch",
-      "title": "Fetch",
+      "title": "Web Fetch",
       "group": "api",
       "source_url": "https://api-docs.deepseek.com/api/fetch",
       "source_md_url": "https://api-docs.deepseek.com/api/fetch",
       "source_id": "api/fetch",
-      "hash": "ee838a2f9a0f3e9326a3839dbad6b18738ea0d77e50cef47d0f2243532cdaf32",
-      "last_updated": "2026-10-30T11:45:47Z"
+      "hash": "bcb15b9be3b95623cfbaa522fc2a6b02c06cbde63f2534b5be79bd9d80c0fbaa",
+      "last_updated": "2026-12-25T12:46:04Z"
     },
     "api/get-user-balance": {
       "slug": "api/get-user-balance",
@@ -135,13 +135,13 @@
     },
     "api/search": {
       "slug": "api/search",
-      "title": "Search",
+      "title": "Web Search",
       "group": "api",
       "source_url": "https://api-docs.deepseek.com/api/search",
       "source_md_url": "https://api-docs.deepseek.com/api/search",
       "source_id": "api/search",
-      "hash": "86a1cd44b5b8cdbe70317903c8a3f5f609e6b74062269a4b1ade107eaa6dd212",
-      "last_updated": "2026-12-17T12:01:18Z"
+      "hash": "2744f049c562eb5803f7042ee038b3b29a5041fab2b055c6c3901dd4183ae300",
+      "last_updated": "2026-12-25T12:46:04Z"
     },
     "api/tts": {
       "slug": "api/tts",
@@ -170,8 +170,8 @@
       "source_url": "https://api-docs.deepseek.com/guides/asr",
       "source_md_url": "https://api-docs.deepseek.com/guides/asr",
       "source_id": "guides/asr",
-      "hash": "177ade6aec14ff232a3dd84b904b201d1ccd14105f822e2cf1951fb511e6584d",
-      "last_updated": "2026-11-13T21:05:01Z"
+      "hash": "354066a18cc6e14d9251cc21a258cb51b217e542590c68b2d7f0094b8bc615df",
+      "last_updated": "2026-12-25T12:46:04Z"
     },
     "guides/build_a_chatbot": {
       "slug": "guides/build_a_chatbot",
@@ -222,6 +222,16 @@
       "source_id": "guides/document_parsing",
       "hash": "9c992d70ac8f412779eb9dc1f4d7cbf506f2f80d963bea1b8f4308e2d8eb0301",
       "last_updated": "2026-11-13T21:05:01Z"
+    },
+    "guides/fetch": {
+      "slug": "guides/fetch",
+      "title": "Web Fetch",
+      "group": "guides",
+      "source_url": "https://api-docs.deepseek.com/guides/fetch",
+      "source_md_url": "https://api-docs.deepseek.com/guides/fetch",
+      "source_id": "guides/fetch",
+      "hash": "ed67ba257eb84df0843833a2db81eccf671b3ed62d1cd9aff6f74740a8255337",
+      "last_updated": "2026-12-25T12:46:04Z"
     },
     "guides/files_api": {
       "slug": "guides/files_api",
@@ -290,8 +300,8 @@
       "source_url": "https://api-docs.deepseek.com/guides/ocr",
       "source_md_url": "https://api-docs.deepseek.com/guides/ocr",
       "source_id": "guides/ocr",
-      "hash": "4d3d02fad90c05b3a4e6adf789664834da47a9ea0224f2de0691a9f7fe23299c",
-      "last_updated": "2026-11-13T21:05:01Z"
+      "hash": "95bb0d8e01b581f37c76a73d4f03583afd477806045b9d8982cc60e65c9980f1",
+      "last_updated": "2026-12-25T12:46:04Z"
     },
     "guides/responses_api": {
       "slug": "guides/responses_api",
@@ -315,13 +325,13 @@
     },
     "guides/search": {
       "slug": "guides/search",
-      "title": "Search & Fetch",
+      "title": "Web Search",
       "group": "guides",
       "source_url": "https://api-docs.deepseek.com/guides/search",
       "source_md_url": "https://api-docs.deepseek.com/guides/search",
       "source_id": "guides/search",
-      "hash": "02249e6c32fff10b0caf3f6c97493c4eccd640812193224a8d157590d2524b79",
-      "last_updated": "2026-12-17T12:01:18Z"
+      "hash": "a18788349062ab803653f49e8f0e35ea4df6d18a727c9f9cba6648d6c97d1024",
+      "last_updated": "2026-12-25T12:46:04Z"
     },
     "guides/thinking_mode": {
       "slug": "guides/thinking_mode",
@@ -370,8 +380,8 @@
       "source_url": "https://api-docs.deepseek.com/guides/web_tools",
       "source_md_url": "https://api-docs.deepseek.com/guides/web_tools",
       "source_id": "guides/web_tools",
-      "hash": "54ed0a43e0e723bc1c193cfa49f554b157d5b0c84d80e0c715388a6840800b9d",
-      "last_updated": "2026-11-18T14:41:04Z"
+      "hash": "1d050ab748548bd7416d08ea273db73c9c58ccbf9a3c87ad06caa0c9082e312e",
+      "last_updated": "2026-12-25T12:46:04Z"
     },
     "index": {
       "slug": "index",
@@ -610,8 +620,8 @@
       "source_url": "https://api-docs.deepseek.com/quick_start/agent_integrations/codex",
       "source_md_url": "https://api-docs.deepseek.com/quick_start/agent_integrations/codex",
       "source_id": "quick_start/agent_integrations/codex",
-      "hash": "27d975288e6533a0aae00c86d11ce39f0c68b852be3e6ccfec984da31142857b",
-      "last_updated": "2026-12-15T09:01:56Z"
+      "hash": "6bf288409b3110747fe103b78853d8694dcd32d1b6002dcd1d32e35fab5ab07a",
+      "last_updated": "2026-12-25T12:46:04Z"
     },
     "quick_start/agent_integrations/hermes": {
       "slug": "quick_start/agent_integrations/hermes",
@@ -690,8 +700,8 @@
       "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
       "source_md_url": "https://api-docs.deepseek.com/quick_start/pricing",
       "source_id": "quick_start/pricing",
-      "hash": "753e668e9588df64932705bfacadc15e833dc55d0ef9d45e3805581e26f58b8c",
-      "last_updated": "2026-12-15T09:01:56Z"
+      "hash": "1c4f55db3d918ca8f95b75807fb1d94c534781c3df105dc28cd26b509c56d31b",
+      "last_updated": "2026-12-25T12:46:04Z"
     },
     "quick_start/rate_limit": {
       "slug": "quick_start/rate_limit",
@@ -725,10 +735,10 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-17T12:01:18Z",
-    "fetch_duration_seconds": 25.489,
-    "total_pages_discovered": 72,
-    "pages_fetched_successfully": 72,
+    "last_fetch_completed": "2026-12-25T12:46:04Z",
+    "fetch_duration_seconds": 90.77,
+    "total_pages_discovered": 73,
+    "pages_fetched_successfully": 73,
     "pages_failed": 0,
     "failed_pages": []
   }

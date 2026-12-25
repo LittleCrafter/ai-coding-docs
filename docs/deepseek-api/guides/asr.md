@@ -37,6 +37,12 @@ curl https://api.deepseek.com/v1/tools/asr \
 
 ## Response
 
+Field| Description  
+---|---  
+`request_id`| The request ID  
+`text`| The transcript  
+`duration_ms`| The duration of the audio, in milliseconds  
+
 ```json
 {
   "request_id": "...",
@@ -45,12 +51,8 @@ curl https://api.deepseek.com/v1/tools/asr \
 }
 ```
 
- Field| Description  
----|---  
-`request_id`| The request ID  
-`text`| The transcript  
-`duration_ms`| The duration of the audio, in milliseconds  
-  
+ 
+
 * * *
 
 ## Errors

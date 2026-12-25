@@ -2,8 +2,8 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 72
-- **Last updated:** 2026-12-17T12:01:18Z
+- **Pages mirrored:** 73
+- **Last updated:** 2026-12-25T12:46:04Z
 - **Official docs:** https://api-docs.deepseek.com
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -25,13 +25,13 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Messages API | [api/create-message.md](./api/create-message.md) | [source](<https://api-docs.deepseek.com/api/create-message>) |
 | Responses API | [api/create-response.md](./api/create-response.md) | [source](<https://api-docs.deepseek.com/api/create-response>) |
 | Delete File | [api/delete-file.md](./api/delete-file.md) | [source](<https://api-docs.deepseek.com/api/delete-file>) |
-| Fetch | [api/fetch.md](./api/fetch.md) | [source](<https://api-docs.deepseek.com/api/fetch>) |
+| Web Fetch | [api/fetch.md](./api/fetch.md) | [source](<https://api-docs.deepseek.com/api/fetch>) |
 | Get User Balance | [api/get-user-balance.md](./api/get-user-balance.md) | [source](<https://api-docs.deepseek.com/api/get-user-balance>) |
 | List Files | [api/list-files.md](./api/list-files.md) | [source](<https://api-docs.deepseek.com/api/list-files>) |
 | Lists Models | [api/list-models.md](./api/list-models.md) | [source](<https://api-docs.deepseek.com/api/list-models>) |
 | OCR | [api/ocr.md](./api/ocr.md) | [source](<https://api-docs.deepseek.com/api/ocr>) |
 | Retrieve File | [api/retrieve-file.md](./api/retrieve-file.md) | [source](<https://api-docs.deepseek.com/api/retrieve-file>) |
-| Search | [api/search.md](./api/search.md) | [source](<https://api-docs.deepseek.com/api/search>) |
+| Web Search | [api/search.md](./api/search.md) | [source](<https://api-docs.deepseek.com/api/search>) |
 | Text to Speech | [api/tts.md](./api/tts.md) | [source](<https://api-docs.deepseek.com/api/tts>) |
 
 ## guides
@@ -45,6 +45,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Computer Use | [guides/computer_use.md](./guides/computer_use.md) | [source](<https://api-docs.deepseek.com/guides/computer_use>) |
 | Conversation Title | [guides/conversation_title.md](./guides/conversation_title.md) | [source](<https://api-docs.deepseek.com/guides/conversation_title>) |
 | File Parsing | [guides/document_parsing.md](./guides/document_parsing.md) | [source](<https://api-docs.deepseek.com/guides/document_parsing>) |
+| Web Fetch | [guides/fetch.md](./guides/fetch.md) | [source](<https://api-docs.deepseek.com/guides/fetch>) |
 | Files API | [guides/files_api.md](./guides/files_api.md) | [source](<https://api-docs.deepseek.com/guides/files_api>) |
 | FIM Completion (Beta) | [guides/fim_completion.md](./guides/fim_completion.md) | [source](<https://api-docs.deepseek.com/guides/fim_completion>) |
 | JSON Output | [guides/json_mode.md](./guides/json_mode.md) | [source](<https://api-docs.deepseek.com/guides/json_mode>) |
@@ -54,7 +55,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | OCR | [guides/ocr.md](./guides/ocr.md) | [source](<https://api-docs.deepseek.com/guides/ocr>) |
 | Using the Responses API | [guides/responses_api.md](./guides/responses_api.md) | [source](<https://api-docs.deepseek.com/guides/responses_api>) |
 | Model Content Safety | [guides/safety.md](./guides/safety.md) | [source](<https://api-docs.deepseek.com/guides/safety>) |
-| Search &amp; Fetch | [guides/search.md](./guides/search.md) | [source](<https://api-docs.deepseek.com/guides/search>) |
+| Web Search | [guides/search.md](./guides/search.md) | [source](<https://api-docs.deepseek.com/guides/search>) |
 | Thinking Mode | [guides/thinking_mode.md](./guides/thinking_mode.md) | [source](<https://api-docs.deepseek.com/guides/thinking_mode>) |
 | Tool Calls | [guides/tool_calls.md](./guides/tool_calls.md) | [source](<https://api-docs.deepseek.com/guides/tool_calls>) |
 | Text to Speech | [guides/tts.md](./guides/tts.md) | [source](<https://api-docs.deepseek.com/guides/tts>) |
