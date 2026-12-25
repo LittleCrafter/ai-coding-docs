@@ -69,6 +69,6 @@ After mastering interaction patterns, explore prompting fundamentals and verific
 *   **[Prompting and instructions](https://antigravity.google/docs/learn/prompting)**: Turn broad requests into clear specifications with goals, constraints, and checks.
 *   **[Context windows and tokens](https://antigravity.google/docs/learn/context-and-tokens)**: Keep active context lean with `@`\-mentions and `/compact`.
 *   **[Verification and guardrails](https://antigravity.google/docs/learn/verification-and-guardrails)**: Pair fast tests, browser checks, and sandbox rules before accepting diffs.
-*   **[Reviewing artifacts](./artifacts.md)**: Learn to inspect and manage file edits, plans, and test executions.
+*   **[Reviewing artifacts](https://antigravity.google/docs/artifacts?tab=cli)**: Learn to inspect and manage file edits, plans, and test executions.
 *   **[Managing conversations](./conversations.md)**: Resume prior threads and fork active sessions.
 *   **[Background tasks and subagents](https://antigravity.google/docs/subagents?tab=cli)**: Monitor asynchronous background agents.

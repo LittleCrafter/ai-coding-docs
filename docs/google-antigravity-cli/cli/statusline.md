@@ -32,7 +32,7 @@ In `/config`, select **Usage Indicators**, toggle checkboxes with Space to previ
 
 `quota` and `reset` render in the built-in status line and are omitted when a custom `statusLine` command replaces it, unless you set `"stack_with_default": true`.
 
-![Antigravity CLI showing opt-in usage indicators with ctx 25.4k/1M on the bottom prompt divider and a 78% quota bar with a 6h reset countdown in the status line](../assets/image/docs/cli/usage-indicators-statusline.png)
+![Antigravity CLI showing opt-in usage indicators with ctx 3% on the bottom prompt divider and a 96% quota bar with a 5h reset countdown next to Gemini Helium in the status line](../assets/image/docs/cli/usage-indicators-statusline.png)
 
 ![The Usage Indicators multi-select menu in Antigravity CLI Settings showing Context window, Model quota, and Quota reset time checked](../assets/image/docs/cli/usage-indicators-settings.png)
 
@@ -115,8 +115,8 @@ Here is a sanitized, typical JSON payload piped to your status line script:
     "transcript_path": "/home/user/.gemini/antigravity/brain/12345678-abcd-ef01-2345-6789abcdef01/.system_generated/logs/transcript.jsonl",
     "conversation_title": "Explain the factorial function",
     "model": {
-        "id": "Gemini 4 Argon (Medium)",
-        "display_name": "Gemini 4 Argon (Medium)",
+        "id": "gemini-4-neon-medium",
+        "display_name": "Gemini Neon (Medium)",
         "effort": "medium"
     },
     "workspace": {
@@ -179,7 +179,7 @@ chmod +x ~/.gemini/antigravity-cli/statusline.sh
 
 With the script configured, your status line replaces the built-in one below the prompt box:
 
-![A custom status line below the prompt box showing READY, Gemini 4 Argon (Medium), a context usage bar at 1.0%, artifact, subagent, and task counts, and the sandbox state](../assets/image/docs/cli/statusline-custom-script.png)
+![A custom status line below the prompt box showing READY, Gemini Helium (Medium), a context usage bar at 3.5%, artifact, subagent, and task counts, and the sandbox state](../assets/image/docs/cli/statusline-custom-script.png)
 
 ## Terminal progress bar (OSC 9;4)
 
@@ -221,7 +221,7 @@ By default, Ghostty and iTerm2 auto-hide an unchanged progress bar after about 1
 Explore the following guides to customize other CLI elements:
 
 *   **[Status line command](./commands/statusline.md)**: Toggle status line elements interactively.
-*   **[Terminal title customization](./title.md)**: Configure dynamic window titles.
+*   **[Window title command (`/title`)](./commands/title.md#custom-title-scripting)**: Configure dynamic window titles and custom title scripts.
 *   **[Settings, rendering, and keybindings](https://antigravity.google/docs/settings?tab=cli)**: Customize keyboard hotkeys and buffers, and see every `statusLine` property.
 *   **[CLI reference](./reference.md)**: Quick reference for slash commands, keybindings, and configuration keys.
 *   **[Permissions and sandbox](https://antigravity.google/docs/sandbox?tab=cli)**: Manage secure directory permissions.

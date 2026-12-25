@@ -131,7 +131,7 @@ Once migrated, you can use [`/plan`](https://antigravity.google/docs/plan) to re
 
 Begin configuring your new visual parameters and troubleshooting any setup anomalies, or explore other migration guides:
 
-*   **[Migrate from Claude Code](https://antigravity.google/docs/migration/claude-code)**, **[Codex](https://antigravity.google/docs/migration/codex)**, or **[Cursor](https://antigravity.google/docs/migration/cursor)**: Use the built-in `/migrate-agent-settings` skill in the Antigravity App to bring over MCP servers, skills, rules, and instructions into one reversible plugin.
+*   **[Migrate from Claude Code](https://antigravity.google/docs/migration/claude-code)**, **[Codex](https://antigravity.google/docs/migration/codex)**, **[Cursor](https://antigravity.google/docs/migration/cursor)**, or **[Jules](https://antigravity.google/docs/migration/jules)**: Bring over MCP servers, skills, rules, setup scripts, and instructions into Antigravity.
 *   **[Settings, rendering, and keybindings](https://antigravity.google/docs/settings?tab=cli)**: Customize keyboard hotkeys, themes, and screen buffers.
 *   **[Troubleshooting](./troubleshooting.md)**: Learn how to resolve authentication lockouts or path issues.
 *   **[CLI reference](./reference.md)**: Access standard parameter lists and slash command mappings.

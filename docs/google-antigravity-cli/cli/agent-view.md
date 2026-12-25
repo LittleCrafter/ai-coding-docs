@@ -156,7 +156,7 @@ Conversations open in a **separate standalone** terminal (for example, a bare `a
 **Alerts when collapsed:** Even when you return to a single conversation, the CLI keeps you aware of blocked sessions:
 
 *   **Status line:** Displays a live count (such as `⚑ 2 need you`) and the shortcut hint to open Agent View whenever at least one conversation waits on you.
-*   **Terminal window title:** Prepends the waiting count to your window title (including custom [`title`](./title.md) scripts) and restores your original title on exit, unless you turned title updates off.
+*   **Terminal window title:** Prepends the waiting count to your window title (including custom [`title`](./commands/title.md#custom-title-scripting) scripts) and restores your original title on exit, unless you turned title updates off.
 *   **Notifications:** When **Notifications** (`notifications`) is enabled in `/settings`, the CLI rings the terminal bell and sends a desktop notification once per new waiting request while your terminal is unfocused.
 
 ## Preview and approve inline

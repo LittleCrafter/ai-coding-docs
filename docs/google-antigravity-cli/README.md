@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 30
+- **Pages mirrored:** 26
 - **Version:** 1.2.0
-- **Last updated:** 2026-12-24T17:57:44Z
+- **Last updated:** 2026-12-25T03:28:47Z
 - **Official docs:** https://antigravity.google/docs/cli/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -12,9 +12,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 
 | Page | Local | Source |
 | --- | --- | --- |
-| ACP server (agy acp) | [cli/acp.md](./cli/acp.md) | [source](<https://antigravity.google/docs/cli/acp>) |
 | Agent View | [cli/agent-view.md](./cli/agent-view.md) | [source](<https://antigravity.google/docs/cli/agent-view>) |
-| Reviewing artifacts | [cli/artifacts.md](./cli/artifacts.md) | [source](<https://antigravity.google/docs/cli/artifacts>) |
 | CLI best practices | [cli/best-practices.md](./cli/best-practices.md) | [source](<https://antigravity.google/docs/cli/best-practices>) |
 | Managing conversations | [cli/conversations.md](./cli/conversations.md) | [source](<https://antigravity.google/docs/cli/conversations>) |
 | CLI AI credits | [cli/credits.md](./cli/credits.md) | [source](<https://antigravity.google/docs/cli/credits>) |
@@ -25,9 +23,8 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Prompting and interaction | [cli/prompting.md](./cli/prompting.md) | [source](<https://antigravity.google/docs/cli/prompting>) |
 | CLI commands | [cli/reference.md](./cli/reference.md) | [source](<https://antigravity.google/docs/cli/reference>) |
 | Status line customization | [cli/statusline.md](./cli/statusline.md) | [source](<https://antigravity.google/docs/cli/statusline>) |
-| Terminal title customization | [cli/title.md](./cli/title.md) | [source](<https://antigravity.google/docs/cli/title>) |
 | CLI troubleshooting | [cli/troubleshooting.md](./cli/troubleshooting.md) | [source](<https://antigravity.google/docs/cli/troubleshooting>) |
-| CLI settings and tips | [cli/using.md](./cli/using.md) | [source](<https://antigravity.google/docs/cli/using>) |
+| CLI setup and quick tips | [cli/using.md](./cli/using.md) | [source](<https://antigravity.google/docs/cli/using>) |
 | Vim editor mode | [cli/vim-editor-mode.md](./cli/vim-editor-mode.md) | [source](<https://antigravity.google/docs/cli/vim-editor-mode>) |
 
 ## cli/commands
@@ -36,7 +33,6 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | --- | --- | --- |
 | Agents command (/agents) | [cli/commands/agents.md](./cli/commands/agents.md) | [source](<https://antigravity.google/docs/cli/commands/agents>) |
 | Changelog command (/changelog) | [cli/commands/changelog.md](./cli/commands/changelog.md) | [source](<https://antigravity.google/docs/cli/commands/changelog>) |
-| Code search command (/codesearch) | [cli/commands/codesearch.md](./cli/commands/codesearch.md) | [source](<https://antigravity.google/docs/cli/commands/codesearch>) |
 | Context command (/context) | [cli/commands/context.md](./cli/commands/context.md) | [source](<https://antigravity.google/docs/cli/commands/context>) |
 | AI credits command (/credits) | [cli/commands/credits.md](./cli/commands/credits.md) | [source](<https://antigravity.google/docs/cli/commands/credits>) |
 | Diff command (/diff) | [cli/commands/diff.md](./cli/commands/diff.md) | [source](<https://antigravity.google/docs/cli/commands/diff>) |

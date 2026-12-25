@@ -1,88 +1,46 @@
-# CLI settings and tips
+# CLI setup and quick tips
 
-### Settings
+Configure Antigravity CLI preferences and use everyday TUI shortcuts without leaving your terminal.
 
-Antigravity CLI provides a flexible configuration system to customize workspace behavior, safety restrictions, editor preferences, visual style, and performance:
+## Settings
 
-*   **Configuration file**: Stored in a plain JSON file at `~/.gemini/antigravity-cli/settings.json`.
-*   **Settings panel**: Type `/config` or `/settings` to open a full-screen overlay menu listing all available options:
-    *   Select a setting to open its list of options or a text input field.
-    *   Immediately save your selection to the disk and return to the main list.
-*   **Overrides**: Certain settings can be overridden at launch using CLI flags (such as `--sandbox` or `--dangerously-skip-permissions`):
-    *   The settings menu displays an indicator showing where the override came from (for example, _Sandbox Mode on overridden by `--sandbox`_).
-    *   You can still edit the persistent setting on disk, but the current session enforces the command-line override until restarted.
+Antigravity CLI stores preferences in a JSON configuration file and exposes an interactive settings menu inside the TUI:
 
-### Quick tips
+*   **Configuration file**: Edit `~/.gemini/antigravity-cli/settings.json` directly (full key reference in **[CLI settings](https://antigravity.google/docs/settings?tab=cli)** and **[CLI reference](./reference.md#configuration-keys-settingsjson)**).
+*   **Settings panel**: Type `/config` or `/settings` in the prompt box to open the full-screen overlay menu, change an option, and save it immediately to disk.
+*   **Command-line overrides**: Flags such as `--sandbox`, `--mode`, or `--dangerously-skip-permissions` override saved settings for the current session without modifying `settings.json`. The settings panel highlights active flag overrides.
 
-The following table summarizes common shortcuts and commands:
+## Quick tips
 
-| Action/Feature | Tip/Command |
+The following table summarizes common everyday commands and shortcuts:
+
+| Action or feature | Tip or command |
 | --- | --- |
-| **Auto-complete to file paths** | `@` triggers path suggestions |
+| **Auto-complete file paths** | `@` triggers path suggestions |
 | **Clear prompt or open transcript** | Press Esc twice to clear your prompt box (when no streaming is active). On an empty prompt while the agent is idle, this opens [transcript mode](./conversations.md#browsing-and-rewinding-with-transcript-mode) in full-screen mode, or the chat-only rewind picker in inline mode |
 | **Terminal commands** | Use `!` at the start of your prompt to run terminal commands directly |
-| **Help** | Type `?` to get help and list all slash commands |
-| **Reduce noise from tool calls** | Set verbosity to **low** in `/config` to minimize outputs from numerous tool calls |
-| **Manage permissions** | Control permissions using `/config` or `/permissions` |
-| **Go back in conversation** | Use `/rewind` or `/undo` to rewind the conversation history and your files, or press Esc twice on an empty prompt and pick a prompt to rewind only the conversation |
-| **Fork conversation** | Use `/fork` to branch the conversation at the current point while keeping the existing workspace |
+| **Help** | Type `?` in an empty prompt box to list active keyboard shortcuts and slash commands |
+| **Reduce noise from tool calls** | Set `verbosity` to **low** in `/config` to minimize outputs from tool calls |
+| **Manage permissions** | Control permissions using `/config` or [`/permissions`](./commands/permissions.md) |
+| **Go back in conversation** | Use `/rewind` or `/undo` to rewind conversation history and files, or press Esc twice on an empty prompt to rewind only the conversation |
+| **Fork conversation** | Use [`/fork`](https://antigravity.google/docs/fork?tab=cli) to branch the conversation at the current point while keeping the existing workspace |
 | **Clear conversation** | Use `/clear` to clear the prompt and start a new conversation session |
-| **Resume conversation** | Use `/resume` to list and resume previous conversation logs |
+| **Resume conversation** | Use [`/resume`](./commands/resume.md) to list and resume previous conversation logs |
 | **Monitor parallel sessions** | Run `agy agentview` to open [Agent View](./agent-view.md) and triage, search, and approve conversations side by side (`v1.6.0+`) |
+| **Open the browser workspace** | Run `agy --hub` to launch the [Browser web UI (`--hub`)](./hub.md) on `localhost:4400` (`v1.6.0+`) |
 | **Detach from shared server** | Run `/detach` when attached to the [shared local CLI server](./agent-view.md#shared-local-cli-server) to leave active turns running in the background (`v1.6.0+`) |
-| **Auto-save resume** | When you close the CLI, it automatically prints the exact command needed to resume that specific session |
+| **Auto-save resume** | When you close the CLI, it prints the exact command needed to resume that session |
 
-### Keybindings
+## Keybindings
 
-Antigravity CLI supports custom keybindings. You can edit them by typing `/keybindings` or modifying the JSON file directly:
+Antigravity CLI supports custom keybindings through `/keybindings` or `~/.gemini/antigravity-cli/keybindings.json`. To reset to defaults, delete `keybindings.json` (note that `cli.exit`, `cli.escape`, and `cli.enter` can’t be disabled).
 
-*   **File location**: `~/.gemini/antigravity-cli/keybindings.json`.
-*   **Reset**: To reset to default, delete the `keybindings.json` file.
+*   **[CLI reference (default keybindings)](./reference.md#default-keybindings)**: Complete table of default TUI shortcuts, action IDs, flags, and `settings.json` keys.
+*   **[Command cheat sheet](https://antigravity.google/docs/cheatsheet?tab=cli)**: Printable one-page CLI shortcut and launch-command card.
+*   **[Keybindings configuration](https://antigravity.google/docs/settings?tab=cli#keybindings-configuration)**: JSON schema and remapping examples for `~/.gemini/antigravity-cli/keybindings.json`.
 
-**Default keybindings**
+## Next steps
 
-These keybindings apply to Antigravity CLI only. They don’t work in the Antigravity App.
-
-| Action/Command | Keys | Purpose |
-| --- | --- | --- |
-| **Clear TUI screen** | Ctrl + L | Clear terminal output |
-| **Enter / submit** | Enter | Submit prompts or choices |
-| **Submit (alternate)** | Alt + M | Send one message the opposite way from your **Queued Messages** setting: after the current step instead of queued until the turn ends, or queued instead of mid-turn (`prompt.submit_alternate`) |
-| **Escape / cancel** | Esc / Ctrl + C | Esc stops the stream, closes menus, or clears the prompt. Ctrl + C interrupts a running turn, or exits when you press it twice. |
-| **Exit CLI** | Ctrl + D | Terminate CLI TUI session |
-| **Suspend CLI** | Ctrl + Z | Push CLI session to terminal background |
-| **Cycle mode** | Shift + Tab | Cycle between execution modes (`cli.cycle_mode`) |
-| **Edit command** | Ctrl + G | When the agent asks to run a command, expand the command into a full-screen editor inside the CLI so you can change it before you approve it. This key is fixed and doesn’t open your external editor. |
-| **Confirm no** | n | Decline terminal command execution |
-| **Confirm yes** | y | Approve terminal command execution |
-| **Open editor** | Ctrl + G | Open your prompt in your external editor (for example, `vim` or `nano`), which you choose with the [`editor` setting](https://antigravity.google/docs/settings?tab=cli) or `$EDITOR`. CLI only: Ctrl + G doesn’t open an editor in the Antigravity App. |
-| **Review artifacts** | Ctrl + R | Open the Artifact Review panel |
-| **Toggle tool details** | Ctrl + O | Expand or collapse detailed tool reasoning outputs |
-| **Jump to waiting subagent** | Alt + J | Switch to the next subagent awaiting confirmation |
-| **Approve subagent action** | Ctrl + K | Approve the pending subagent action in the status alert |
-| **Open or step Agent View** | Alt + \[ / Alt + \] | Open [Agent View](./agent-view.md) or step between list-only, split, and single-conversation layouts (`agent_view.focus_left`, `agent_view.focus_right`) |
-| **Voice dictation** | F5 | Start or stop [voice dictation](./commands/voice.md) |
-| **Rename conversation** | F2 | Rename the highlighted conversation in the conversation picker (`item.rename`) |
-| **Delete conversation** | F4 | Delete the highlighted conversation in the conversation picker (`item.delete`) |
-| **Paste text** | Ctrl + V / Alt + V | Paste text or media from your clipboard |
-| **Redo text edit** | Ctrl + Shift + Z | Redo last undone text change |
-| **Undo text edit** | Ctrl + \_ / Ctrl + Shift + \- | Undo last text change |
-| **Yank (paste)** | Ctrl + Y | Paste from the kill ring |
-| **Navigate down** | ↓ | Scroll down in menu lists |
-| **Go to bottom** | Ctrl + End | Jump TUI view directly to the bottom |
-| **Go to top** | Ctrl + Home | Jump TUI view directly to the top |
-| **Navigate left** | ← | Move prompt cursor left |
-| **Page down** | PgDn | Scroll TUI one page down |
-| **Half page down** | Shift + ↓ | Scroll TUI half a page down |
-| **Page up** | PgUp | Scroll TUI one page up |
-| **Half page up** | Shift + ↑ | Scroll TUI half a page up |
-| **Navigate right** | → | Move prompt cursor right |
-| **Tab / focus** | Tab | Auto-complete choices or switch component focus |
-| **Navigate up** | ↑ | Scroll up in menu lists |
-| **Insert newline** | Alt + Enter / Ctrl + J / Shift + Enter | Add newline to prompt without submitting |
-
-You can map a single action to many keybindings in the JSON file. To disable keybindings, set the list to empty (for example, `[]`). If the file is malformed, the CLI uses the valid parts and falls back to defaults for the broken actions.
-
-Note
-
-**Important**: Keybindings `cli.exit`, `cli.escape`, and `cli.enter` can’t be disabled.
+*   **[CLI settings](https://antigravity.google/docs/settings?tab=cli)**: Configure rendering modes, safety presets, status lines, and `settings.json` objects.
+*   **[CLI reference](./reference.md)**: Look up every CLI slash command, flag, subcommand, and environment variable.
+*   **[CLI troubleshooting](./troubleshooting.md)**: Resolve PATH, keyring, SSH clipboard, and updater issues.

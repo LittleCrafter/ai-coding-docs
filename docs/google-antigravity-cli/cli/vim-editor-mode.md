@@ -10,7 +10,7 @@ Vim editor mode replaces the editing model in every multi-line input surface of 
 | --- | --- |
 | The prompt box | Your message to the agent, including multi-line prompts and slash commands. |
 | The comment editor in [`/diff`](./commands/diff.md) | Review comments you leave on a changed file. |
-| The comment editor in the artifact review panel | Feedback on a generated [artifact](./artifacts.md) before you accept it. |
+| The comment editor in the artifact review panel | Feedback on a generated [artifact](https://antigravity.google/docs/artifacts?tab=cli) before you accept it. |
 
 It also adds a `vim` tab to the help overlay and a mode badge to the [status line](./statusline.md).
 
