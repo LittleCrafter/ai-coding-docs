@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.358",
-  "last_updated": "2026-12-25T20:18:55Z",
+  "last_updated": "2026-12-26T09:11:33Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -910,8 +910,8 @@
       "source_url": "https://code.claude.com/docs/en/desktop",
       "source_md_url": "https://code.claude.com/docs/en/desktop.md",
       "source_id": "desktop",
-      "hash": "e54843fdbd49f98800ed9db0e3abd462f0bfc91bbedd0f6df27c988f9d9fd4a6",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "466fe217c6cb4a50f09673fe4e09cc296d9d3cc4996b00138ec3b3a49416bc92",
+      "last_updated": "2026-12-26T09:11:33Z"
     },
     "desktop-ios-simulator": {
       "slug": "desktop-ios-simulator",
@@ -1300,8 +1300,8 @@
       "source_url": "https://code.claude.com/docs/en/managed-mcp",
       "source_md_url": "https://code.claude.com/docs/en/managed-mcp.md",
       "source_id": "managed-mcp",
-      "hash": "3eee72342c72a53186a73622ba43e1949c7ba0e9fbdd7ced614445e1455100ba",
-      "last_updated": "2026-12-23T18:17:39Z"
+      "hash": "12bab2256bbc713e223d36f5c12f16b114c9dbfee8ad567fc2ea84411ffd1cf5",
+      "last_updated": "2026-12-26T09:11:33Z"
     },
     "managed-settings": {
       "slug": "managed-settings",
@@ -1310,8 +1310,8 @@
       "source_url": "https://code.claude.com/docs/en/managed-settings",
       "source_md_url": "https://code.claude.com/docs/en/managed-settings.md",
       "source_id": "managed-settings",
-      "hash": "9e05052f8b061dbe585220b8671fde4ae6d3b315e9e32059683f024fabba3e78",
-      "last_updated": "2026-12-23T00:51:36Z"
+      "hash": "dd2c9413954c460a855af95130aad948b9b7ac19a7853a7def73b2cb186e812f",
+      "last_updated": "2026-12-26T09:11:33Z"
     },
     "mcp": {
       "slug": "mcp",
@@ -1320,8 +1320,8 @@
       "source_url": "https://code.claude.com/docs/en/mcp",
       "source_md_url": "https://code.claude.com/docs/en/mcp.md",
       "source_id": "mcp",
-      "hash": "b751131fc9e1525de33a9a43650be09287921fac8bdfd8e2822cc798e30fc758",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "e869d13dce63974445ddff3eefee2d209be0fddb4ee67c5751669cd93d633af9",
+      "last_updated": "2026-12-26T09:11:33Z"
     },
     "mcp-quickstart": {
       "slug": "mcp-quickstart",
@@ -1430,8 +1430,8 @@
       "source_url": "https://code.claude.com/docs/en/permissions",
       "source_md_url": "https://code.claude.com/docs/en/permissions.md",
       "source_id": "permissions",
-      "hash": "ec430b6a63dd131411dce193c46fe09cabfe7a00817bce52381ded3e61e8875a",
-      "last_updated": "2026-12-23T00:51:36Z"
+      "hash": "7dbe072258fc1eb58fe5b0e070899b519ee5373826f08a921f65bc741fcc2cfe",
+      "last_updated": "2026-12-26T09:11:33Z"
     },
     "platforms": {
       "slug": "platforms",
@@ -1560,8 +1560,8 @@
       "source_url": "https://code.claude.com/docs/en/plugins/loading",
       "source_md_url": "https://code.claude.com/docs/en/plugins/loading.md",
       "source_id": "plugins/loading",
-      "hash": "fd26613050d2061aea0e946169e2c718e39173e48589a41803dd104fc6f54095",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "cb768bc08710a36d717b9a207f484661e00c21b07a74523f8e82b39ceddda8d1",
+      "last_updated": "2026-12-26T09:11:33Z"
     },
     "plugins/manifest-reference": {
       "slug": "plugins/manifest-reference",
@@ -2100,8 +2100,8 @@
       "source_url": "https://code.claude.com/docs/en/server-managed-settings",
       "source_md_url": "https://code.claude.com/docs/en/server-managed-settings.md",
       "source_id": "server-managed-settings",
-      "hash": "179cc586df8e085af4ae87e80bf71f5c1b942d70edace78b3ef2a9fc6213e254",
-      "last_updated": "2026-12-22T04:28:04Z"
+      "hash": "f72d748d9453f8321c33418c9e3bacb53fe4a2929e96139e0fa09ac3cacaf52d",
+      "last_updated": "2026-12-26T09:11:33Z"
     },
     "sessions": {
       "slug": "sessions",
@@ -2350,8 +2350,8 @@
       "source_url": "https://code.claude.com/docs/en/worktrees",
       "source_md_url": "https://code.claude.com/docs/en/worktrees.md",
       "source_id": "worktrees",
-      "hash": "3bef217d7ea8afea89b620e9a1596145e6e65c1dc355fe113db0b6e5b653e1d3",
-      "last_updated": "2026-12-21T22:17:44Z"
+      "hash": "0282e01c119ea80e78dcf582d0bff8f3be387e587dc0e72d1b577588986d43bc",
+      "last_updated": "2026-12-26T09:11:33Z"
     },
     "zero-data-retention": {
       "slug": "zero-data-retention",
@@ -2365,8 +2365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-25T20:18:55Z",
-    "fetch_duration_seconds": 82.341,
+    "last_fetch_completed": "2026-12-26T09:11:33Z",
+    "fetch_duration_seconds": 82.322,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 236,
     "pages_failed": 0,
