@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.2.0",
-  "last_updated": "2026-12-25T20:17:23Z",
+  "last_updated": "2026-12-26T16:59:53Z",
   "files": {
     "cli/agent-view": {
       "slug": "cli/agent-view",
@@ -170,8 +170,8 @@
       "source_url": "https://antigravity.google/docs/cli/headless",
       "source_md_url": "https://antigravity.google/docs/cli/headless.md",
       "source_id": "cli/headless",
-      "hash": "cfbca61c292c2db6441d09d4886de47e17ff1cb546accef860678e3714d41c84",
-      "last_updated": "2026-12-25T03:28:47Z"
+      "hash": "28c0e8f76076881a25fa2b89ac6c404b57effbc11842df06075867196afcdd19",
+      "last_updated": "2026-12-26T16:59:53Z"
     },
     "cli/hub": {
       "slug": "cli/hub",
@@ -250,13 +250,13 @@
       "source_url": "https://antigravity.google/docs/cli/vim-editor-mode",
       "source_md_url": "https://antigravity.google/docs/cli/vim-editor-mode.md",
       "source_id": "cli/vim-editor-mode",
-      "hash": "697ea3a4e1c0048ecbfe0c0476d5614f673d9c0b685d13434da80e626efef22a",
-      "last_updated": "2026-12-25T03:28:47Z"
+      "hash": "cb63585dc3ad75b71ef18afee3ce0cc10354796e1817e6434ed3d3c9edc1b6bc",
+      "last_updated": "2026-12-26T16:59:53Z"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-25T20:17:23Z",
-    "fetch_duration_seconds": 8.451,
+    "last_fetch_completed": "2026-12-26T16:59:53Z",
+    "fetch_duration_seconds": 8.473,
     "total_pages_discovered": 25,
     "pages_fetched_successfully": 25,
     "pages_failed": 0,

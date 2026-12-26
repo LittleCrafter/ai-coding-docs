@@ -41,7 +41,9 @@ Set `editorMode` in your configuration profile:
 
 The CLI loads this file from `~/.gemini/antigravity-cli/settings.json` at startup. `editorMode` accepts `"default"` and `"vim"`. `vimInsertFirst` controls which mode each new prompt starts in and applies only when `editorMode` is `"vim"`; refer to [Start in insert mode](#start-in-insert-mode).
 
-> **Note:** `editorMode` is unrelated to the [`editor` setting](https://antigravity.google/docs/settings?tab=cli). `editor` picks the external program that Ctrl + G launches, so setting `editor` to `"vim"` opens Vim in a separate window and does nothing to the prompt. `editorMode` is the one that controls modal editing inside the CLI prompt itself.
+Note
+
+`editorMode` is unrelated to the [`editor` setting](https://antigravity.google/docs/settings?tab=cli). `editor` picks the external program that Ctrl + G launches, so setting `editor` to `"vim"` opens Vim in a separate window and does nothing to the prompt. `editorMode` is the one that controls modal editing inside the CLI prompt itself.
 
 ## Switch between modes
 
@@ -70,7 +72,9 @@ The status line reports the current mode:
 
 An empty badge area means you’re in NORMAL mode. If you run a [custom status line](#show-the-mode-in-a-custom-status-line), it replaces this badge unless you stack it with the default.
 
-> **Tip:** Press ? in NORMAL mode to open the shortcuts overlay, or run `/help` and select the `vim` tab for a full cheat sheet.
+Tip
+
+Press ? in NORMAL mode to open the shortcuts overlay, or run `/help` and select the `vim` tab for a full cheat sheet.
 
 ## Submit your prompt
 
@@ -207,7 +211,9 @@ Press `v` or `V` to select, move with any motion, then apply a command. Press `v
 | `~` | Toggle case |
 | `u` `U` | Lowercase, uppercase |
 
-> **Note:** `~`, `u`, and `U` change case in VISUAL mode only. In NORMAL mode, `u` and `U` are undo and redo.
+Note
+
+`~`, `u`, and `U` change case in VISUAL mode only. In NORMAL mode, `u` and `U` are undo and redo.
 
 ## Run slash and shell commands
 
@@ -256,7 +262,9 @@ Move `enter` out of `vim.insert.insert_newline` and into `vim.insert.submit`. Sh
 
 Setting `vimInsertFirst` to `true` achieves the same submit behavior without editing keybindings, but it also changes which mode each new prompt starts in.
 
-> **Warning:** Enter always submits in NORMAL mode. Remapping `vim.normal.submit` adds keys; it never removes Enter.
+Caution
+
+Enter always submits in NORMAL mode. Remapping `vim.normal.submit` adds keys; it never removes Enter.
 
 ## Show the mode in a custom status line
 
@@ -294,7 +302,9 @@ mode=$(echo "$input" | jq -r '.vim.mode // empty')
 echo "$input" | jq -r '.model.display_name'
 ```
 
-> **Note:** `vim.mode` reports `NORMAL`, unlike the built-in badge, which renders nothing in that mode. A script that prints every mode shows a `-- NORMAL --` badge the built-in line never displays.
+Note
+
+`vim.mode` reports `NORMAL`, unlike the built-in badge, which renders nothing in that mode. A script that prints every mode shows a `-- NORMAL --` badge the built-in line never displays.
 
 ## Quick reference
 

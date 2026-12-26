@@ -4,7 +4,9 @@ Available on: Antigravity CLI
 
 Run Antigravity CLI non-interactively to script agent tasks, integrate with CI pipelines, and capture machine-readable output.
 
-Headless mode (also called print mode) sends a single prompt to the agent, streams or returns the response, and exits. Use it whenever you need the agent’s output in a program instead of a terminal UI.
+Headless mode (also called print mode) sends a single prompt to the agent, streams or returns the response, and exits. Use it whenever you need the agent’s output in a script or pipeline instead of an interactive terminal UI.
+
+Looking for scripting or CI details? Jump to [Output formats](#output-formats), [Permissions in headless mode](#permissions-in-headless-mode), [Exit codes and errors](#handle-exit-codes-and-errors), [Flag reference](#flag-reference), or the [CI script example](#example-run-the-agent-in-ci).
 
 ## Run a single prompt
 
@@ -27,7 +29,9 @@ answer=$(agy -p "Name three popular version control systems, comma-separated.")
 
 The examples on this page use bash syntax. In PowerShell, capture the response with `$answer = agy -p "..."`, and end each continued line with a backtick instead of a backslash.
 
-> **Note:** Headless mode uses your cached credentials. Authenticate once with an interactive `agy` session first. In a non-interactive environment with no terminal (for example, CI), a run that isn’t already authenticated exits with an `authentication required` error instead of hanging.
+Note
+
+Headless mode uses your cached credentials. Authenticate once with an interactive `agy` session first. In a non-interactive environment with no terminal (for example, CI), a run that isn’t already authenticated exits with an `authentication required` error instead of waiting indefinitely.
 
 ## Output formats
 
@@ -234,7 +238,9 @@ agy -p "In one sentence, what is a git rebase?" --output-format stream-json \
   | jq 'select(.event=="result") | .result.usage'
 ```
 
-> **Tip:** Use `jq -j` (join output) when concatenating `text_delta` fragments so `jq` doesn’t insert newlines between them.
+Tip
+
+Use `jq -j` (join output) when concatenating `text_delta` fragments so `jq` doesn’t insert newlines between them.
 
 ## Continue a conversation
 
@@ -256,7 +262,9 @@ Use `--input-format stream-json` to maintain a single, continuous conversation p
 
 This approach is ideal for applications that dynamically determine the next prompt based on the previous answer. Because the process only starts once, subsequent turns skip startup overhead and reuse the warmed-up conversation. This makes it significantly faster than running repeated commands with `--continue`.
 
-> **Note:** `--input-format stream-json` requires `--output-format stream-json`. In a streaming session, the CLI emits one `result` event per turn.
+Note
+
+`--input-format stream-json` requires `--output-format stream-json`. In a streaming session, the CLI emits one `result` event per turn.
 
 ### Send a prompt
 
@@ -336,7 +344,9 @@ printf '%s\n' \
 
 Instead of passing all prompts up front, you can hold the `stdin` pipe open in a script. This allows your application to evaluate the model’s answer before submitting the next prompt.
 
-> **Tip:** You can read `stdout` line by line and dispatch logic based on the `event` field. Wait until you receive the `result` event for the current prompt before writing the next one.
+Tip
+
+You can read `stdout` line by line and dispatch logic based on the `event` field. Wait until you receive the `result` event for the current prompt before writing the next one.
 
 For example:
 
@@ -491,7 +501,9 @@ To auto-approve every tool for a run, pass `--dangerously-skip-permissions`:
 agy -p "Run the test suite and report failures" --dangerously-skip-permissions
 ```
 
-> **Warning:** `--dangerously-skip-permissions` approves all tool calls, including file writes and command execution. Prefer scoped `permissions.allow` rules unless you fully trust the prompt and environment. Refer to [Permissions](https://antigravity.google/docs/permissions?tab=cli) for the full rule syntax.
+Caution
+
+`--dangerously-skip-permissions` approves all tool calls, including file writes and command execution. Prefer scoped `permissions.allow` rules unless you fully trust the prompt and environment. Refer to [Permissions](https://antigravity.google/docs/permissions?tab=cli) for the full rule syntax.
 
 ## Handle exit codes and errors
 
