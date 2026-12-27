@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.2.0",
-  "last_updated": "2026-12-26T16:59:53Z",
+  "last_updated": "2026-12-27T02:56:10Z",
   "files": {
     "cli/agent-view": {
       "slug": "cli/agent-view",
@@ -10,8 +10,8 @@
       "source_url": "https://antigravity.google/docs/cli/agent-view",
       "source_md_url": "https://antigravity.google/docs/cli/agent-view.md",
       "source_id": "cli/agent-view",
-      "hash": "20173a08d59861e585f6f2165e18f8ca747e9ec6ecbf0372b9a24d3b4528dfc6",
-      "last_updated": "2026-12-25T03:28:47Z"
+      "hash": "d5e53c8f650f380f1d3c7a224bbf79cfa2e6a70214e80aaff76ed084f1ffb8f8",
+      "last_updated": "2026-12-27T02:56:10Z"
     },
     "cli/best-practices": {
       "slug": "cli/best-practices",
@@ -255,8 +255,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-26T16:59:53Z",
-    "fetch_duration_seconds": 8.473,
+    "last_fetch_completed": "2026-12-27T02:56:10Z",
+    "fetch_duration_seconds": 8.442,
     "total_pages_discovered": 25,
     "pages_fetched_successfully": 25,
     "pages_failed": 0,

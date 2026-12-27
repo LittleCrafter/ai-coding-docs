@@ -4,7 +4,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 
 - **Pages mirrored:** 25
 - **Version:** 1.2.0
-- **Last updated:** 2026-12-26T16:59:53Z
+- **Last updated:** 2026-12-27T02:56:10Z
 - **Official docs:** https://antigravity.google/docs/cli/overview
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 

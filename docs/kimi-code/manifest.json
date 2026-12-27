@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.8.0",
-  "last_updated": "2026-12-26T21:10:32Z",
+  "last_updated": "2026-12-27T03:01:45Z",
   "files": {
     "configuration/config-files": {
       "slug": "configuration/config-files",
@@ -300,8 +300,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/reference/slash-commands.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/reference/slash-commands.md",
       "source_id": "docs/en/reference/slash-commands.md",
-      "hash": "f106d561eddbd836718df69674d8f585c1432bc360c42c29a43932c7febc34a3",
-      "last_updated": "2026-12-24T09:35:50Z"
+      "hash": "a4fd795307167a7d94d72bd11c2861b353ad0d705010ae957a70a9caf7f9fec8",
+      "last_updated": "2026-12-27T03:01:45Z"
     },
     "reference/tools": {
       "slug": "reference/tools",
@@ -325,8 +325,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-26T21:10:32Z",
-    "fetch_duration_seconds": 10.962,
+    "last_fetch_completed": "2026-12-27T03:01:45Z",
+    "fetch_duration_seconds": 10.936,
     "total_pages_discovered": 32,
     "pages_fetched_successfully": 32,
     "pages_failed": 0,

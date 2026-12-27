@@ -88,12 +88,12 @@ list only ⇄ split (list) ⇄ split (chat) ⇄ conversation only
 
 Use these shortcuts from anywhere in the CLI to move along the track:
 
-| Action | macOS | Windows and Linux |
-| --- | --- | --- |
-| Step one layout left (or open Agent View) | Option + \[ | Alt + \[ |
-| Step one layout right (toward single chat) | Option + \] | Alt + \] |
-| Step left when no text cursor moves | Option + ← | Alt + ← |
-| Step right when no text cursor moves | Option + → | Alt + → |
+| Action | Shortcut |
+| --- | --- |
+| Step one layout left (or open Agent View) | Option + [ (macOS) / Alt + [ (Windows and Linux) |
+| Step one layout right (toward single chat) | Option + ] (macOS) / Alt + ] (Windows and Linux) |
+| Step left when no text cursor moves | Option + ← (macOS) / Alt + ← (Windows and Linux) |
+| Step right when no text cursor moves | Option + → (macOS) / Alt + → (Windows and Linux) |
 
 The bracket shortcuts always step between layouts. From **conversation only**, stepping left jumps straight to **split (list focused)** so you can browse right away. From **list only**, stepping right moves one stop at a time back through **split (list focused)**, **split (chat focused)**, and **conversation only**. Pressing Esc while the list is focused (with no active search) closes Agent View directly back to **conversation only**.
 
