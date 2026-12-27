@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.8.1",
-  "last_updated": "2026-12-27T09:41:10Z",
+  "last_updated": "2026-12-27T17:35:49Z",
   "files": {
     "configuration/config-files": {
       "slug": "configuration/config-files",
@@ -10,8 +10,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/configuration/config-files.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/configuration/config-files.md",
       "source_id": "docs/en/configuration/config-files.md",
-      "hash": "6923a16c0c57ff1fe60f1dcc7dc6b9fcb54716fd5fcd114ecf024b914e1bfcb9",
-      "last_updated": "2026-12-25T12:46:16Z"
+      "hash": "993442f8aae5d10d70b79b5826cbb006ae11dfadf6e159513d5a7432426d3b97",
+      "last_updated": "2026-12-27T17:35:49Z"
     },
     "configuration/data-locations": {
       "slug": "configuration/data-locations",
@@ -20,8 +20,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/configuration/data-locations.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/configuration/data-locations.md",
       "source_id": "docs/en/configuration/data-locations.md",
-      "hash": "57604af3794d5afe32b2196ca2dee77c1668280864ae098d1f2e1257a5dcd660",
-      "last_updated": "2026-12-26T00:45:27Z"
+      "hash": "b72928adc9faa2ab08fdf169a65aaab8353a747e1b44da0cd7a71525935d5fca",
+      "last_updated": "2026-12-27T17:35:49Z"
     },
     "configuration/env-vars": {
       "slug": "configuration/env-vars",
@@ -60,8 +60,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/configuration/providers.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/configuration/providers.md",
       "source_id": "docs/en/configuration/providers.md",
-      "hash": "048c068943e1770f20ec2cfda8b8ceef1bf51e3f99aed980bdd3bc63b4e5aaa0",
-      "last_updated": "2026-12-17T12:01:30Z"
+      "hash": "1017ee1652e2027bfab6afaed727e2d1b90c390aa42d2105fd63b49e2c1186ce",
+      "last_updated": "2026-12-27T17:35:49Z"
     },
     "customization/agents": {
       "slug": "customization/agents",
@@ -160,8 +160,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/guides/getting-started.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/guides/getting-started.md",
       "source_id": "docs/en/guides/getting-started.md",
-      "hash": "5b49492bf5aa56e65c14bc0621add488c1c518160c5cb50a83ce738db0d07b7c",
-      "last_updated": "2026-12-27T09:41:10Z"
+      "hash": "b425383ab678f72fba91e8953aafb8af40ada34ecef431cd663358f64a6b4880",
+      "last_updated": "2026-12-27T17:35:49Z"
     },
     "guides/interaction": {
       "slug": "guides/interaction",
@@ -180,8 +180,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/guides/migration.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/guides/migration.md",
       "source_id": "docs/en/guides/migration.md",
-      "hash": "f46e556bfae90924268b3ef06db6a6ea81aca97011c5f06a0965517d288ea8bd",
-      "last_updated": "2026-12-27T09:41:10Z"
+      "hash": "365e124bd2fb77ff4e2690bc21d54f3d855179b32b58076f3364af1f4efab46e",
+      "last_updated": "2026-12-27T17:35:49Z"
     },
     "guides/remote-control": {
       "slug": "guides/remote-control",
@@ -290,8 +290,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/reference/kimi-command.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/reference/kimi-command.md",
       "source_id": "docs/en/reference/kimi-command.md",
-      "hash": "435b1400ddcda4168f934bfbc96fd99fe0c889ab42760fcc3b24aeccc87d295e",
-      "last_updated": "2026-12-24T09:35:50Z"
+      "hash": "664b2e26d796bc603bac342b066f8d726b92f0ac506965b5ce8694d119cd7f9d",
+      "last_updated": "2026-12-27T17:35:49Z"
     },
     "reference/slash-commands": {
       "slug": "reference/slash-commands",
@@ -325,13 +325,11 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-27T09:41:10Z",
-    "fetch_duration_seconds": 10.999,
+    "last_fetch_completed": "2026-12-27T17:35:49Z",
+    "fetch_duration_seconds": 10.925,
     "total_pages_discovered": 32,
-    "pages_fetched_successfully": 31,
-    "pages_failed": 1,
-    "failed_pages": [
-      "configuration/data-locations"
-    ]
+    "pages_fetched_successfully": 32,
+    "pages_failed": 0,
+    "failed_pages": []
   }
 }
