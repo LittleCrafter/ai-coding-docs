@@ -5,8 +5,8 @@ Auto-generated mirror of documentation for several AI coding tools/CLIs.
 
 | Source | Version | Pages | Last updated | Whats-new |
 | --- | :---: | ---: | --- | :---: |
-| [Google Antigravity CLI](./google-antigravity-cli/) | 1.2.0 | 25 | 2026-12-27T02:56:10Z | yes |
-| [Claude Code](./claude-code/) | 2.1.358 | 236 | 2026-12-26T09:11:33Z | no |
+| [Google Antigravity CLI](./google-antigravity-cli/) | 1.2.0 | 25 | 2026-12-27T21:36:43Z | yes |
+| [Claude Code](./claude-code/) | 2.1.358 | 236 | 2026-12-27T21:38:15Z | no |
 | [Codex CLI](./codex-cli/) | 0.180.0 | 221 | 2026-12-23T09:17:48Z | no |
 | [DeepSeek API](./deepseek-api/) | — | 73 | 2026-12-25T20:20:47Z | no |
 | [Kimi Code](./kimi-code/) | 1.8.1 | 32 | 2026-12-27T17:35:49Z | no |
