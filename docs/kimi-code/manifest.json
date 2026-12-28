@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "1.8.1",
-  "last_updated": "2026-12-27T17:35:49Z",
+  "last_updated": "2026-12-28T14:59:56Z",
   "files": {
     "configuration/config-files": {
       "slug": "configuration/config-files",
@@ -10,8 +10,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/configuration/config-files.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/configuration/config-files.md",
       "source_id": "docs/en/configuration/config-files.md",
-      "hash": "993442f8aae5d10d70b79b5826cbb006ae11dfadf6e159513d5a7432426d3b97",
-      "last_updated": "2026-12-27T17:35:49Z"
+      "hash": "6e91674d726eba7fde557622a1cce2258a2ab942b2c206664b4b68c6292739a8",
+      "last_updated": "2026-12-28T14:59:56Z"
     },
     "configuration/data-locations": {
       "slug": "configuration/data-locations",
@@ -210,8 +210,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/guides/sessions.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/guides/sessions.md",
       "source_id": "docs/en/guides/sessions.md",
-      "hash": "9b50a34397b055c4f8d5a247958e526f120437c685c8c11e44575af8e27031a0",
-      "last_updated": "2026-12-16T04:06:53Z"
+      "hash": "f720be3bd8de601eaaddd19558e9707f1d4304109fb301e15e33e4acbefbe3e7",
+      "last_updated": "2026-12-28T14:59:56Z"
     },
     "guides/tower": {
       "slug": "guides/tower",
@@ -240,8 +240,8 @@
       "source_url": "https://moonshotai.github.io/kimi-code/en/guides/web.html",
       "source_md_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/guides/web.md",
       "source_id": "docs/en/guides/web.md",
-      "hash": "97a37ec09a4ca64f79f74aef8da48d1e3e30e34a024b257171c56c906569757a",
-      "last_updated": "2026-12-04T14:10:08Z"
+      "hash": "fb76bb7444ff345affdffac02db91e7747fbaa7df39aa8ac14ba86e39bbc29c3",
+      "last_updated": "2026-12-28T14:59:56Z"
     },
     "guides/worktrees": {
       "slug": "guides/worktrees",
@@ -325,8 +325,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-27T17:35:49Z",
-    "fetch_duration_seconds": 10.925,
+    "last_fetch_completed": "2026-12-28T14:59:56Z",
+    "fetch_duration_seconds": 10.932,
     "total_pages_discovered": 32,
     "pages_fetched_successfully": 32,
     "pages_failed": 0,
