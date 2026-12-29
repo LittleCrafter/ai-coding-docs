@@ -115,7 +115,7 @@ Paths starting with `~` or `~/` and absolute paths point to a single directory; 
 
 Users can invoke a Skill manually with a slash command:
 
-```
+```text
 /skill:code-style
 /skill:git-commits fix concurrency issue in login endpoint
 ```
