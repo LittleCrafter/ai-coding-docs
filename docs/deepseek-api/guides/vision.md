@@ -194,7 +194,7 @@ For storage and upload quotas of files uploaded via the Files API, see [Files AP
 
   * Images are supported in `user`, `system` and `tool` messages. Images in `assistant` messages return a `400` error.
 
-With [model content safety](<./safety.md>) enabled, images sent to the model are reviewed. If an image does not pass, the response ends with a refusal that names the blocked images; see [Handling Refusals](<./safety.md#handling-refusals>).
+If an image does not pass the review, the request may return `400`, or the response may end with a refusal; see [Handling Refusals](<./safety.md#handling-refusals>).
 
 * * *
 

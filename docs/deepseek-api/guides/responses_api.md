@@ -149,7 +149,7 @@ Parameter| Support Status
 `truncation`| Not supported. Requests exceeding the context window return a `400` error  
 `service_tier`| Not supported  
 `safety_identifier`| Not supported  
-`safety_check`| DeepSeek extension. `{"level": "high"}` turns on model content safety; see [Model Content Safety](<./safety.md>)  
+`safety_check`| DeepSeek extension. `{"level": "low"}` (the default, same as omitting it) uses the default content moderation; `{"level": "high"}` uses stricter content moderation, for scenarios where you offer a product or service to the public. See [Model Content Safety](<./safety.md>)  
 `title`| DeepSeek extension. `{"enabled": true}` returns a conversation title; see [Conversation Title](<./conversation_title.md>)  
 `prompt_cache_key` / `prompt_cache_retention`| Not supported. Context caching is managed automatically, see [Context Caching](<./kv_cache.md>)  
 `context_management`| Not supported  

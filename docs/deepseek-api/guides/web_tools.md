@@ -274,7 +274,7 @@ When the last user message contains URLs, `deepseek_read_url` lets the model rea
   * Each page read produces a `server_tool_use` block with `input.action` set to `read_link` and the `url`, and a `web_fetch_tool_result` block with `kind` set to `read_link`. When several links are read at once, all calls come first and the results follow.
   * The result has the URL, title and publication date of the page. The page text is not returned in the block; it is carried encrypted in `signature`. The `url`, `title`, `data` and `published_at` fields are for display only; changing them before passing the block back has no effect.
   * When several links are read in one round, each page gets less room, so long pages are truncated.
-  * With [model content safety](<./safety.md>) enabled, read-link results are sent only after they pass the review. A page that does not pass returns a `url_not_allowed` error.
+  * A page that does not pass content review returns a `url_not_allowed` error.
 
 * * *
 
@@ -282,7 +282,7 @@ When the last user message contains URLs, `deepseek_read_url` lets the model rea
 
 Every call produces a `server_tool_use` block and a result block. When streaming, the content of both kinds of block arrives all at once in `content_block_start`, not in increments.
 
-Match calls to results by `tool_use_id`. When several pages are read at once, or when model content safety is enabled, a result does not always follow its call. Every call gets a result: if a call does not finish, its result is an `unavailable` error.
+Match calls to results by `tool_use_id`. A result does not always follow its call. Every call gets a result: if a call does not finish, its result is an `unavailable` error.
 
 ### server_tool_use
 
@@ -428,7 +428,7 @@ message_stop
 ---|---  
 `end_turn`| The answer is complete  
 `max_tokens`| The output reached the maximum length, and the answer is cut off; or the context ran out after searching or reading links  
-`refusal`| Content review refused the response; see [Model Content Safety](<./safety.md#handling-refusals>)  
+`refusal`| Content review refused the response. In a non-streaming response, `content` keeps only the executed tool blocks and one empty `text` block; see [Model Content Safety](<./safety.md#handling-refusals>)  
   
 * * *
 
@@ -582,7 +582,6 @@ curl https://api.deepseek.com/anthropic/v1/messages \
   -H "x-api-key: ${DEEPSEEK_API_KEY}" \
   -d '{
     "model": "deepseek-flash",
-    "safety_check": {"level": "high"},
     "messages": [
       {"role": "user", "content": "Write a short poem about autumn."},
       {"role": "assistant", "content": "The autumn wind rises,"}
@@ -598,7 +597,6 @@ curl https://api.deepseek.com/beta/chat/completions \
   -H "Authorization: Bearer ${DEEPSEEK_API_KEY}" \
   -d '{
     "model": "deepseek-flash",
-    "safety_check": {"level": "high"},
     "messages": [
       {"role": "user", "content": "Write a short poem about autumn."},
       {"role": "assistant", "content": "The autumn wind rises,", "prefix": true}
@@ -638,7 +636,6 @@ A tool is declared twice| `tools: `deepseek_web_search` can only be declared onc
 Another server tool is declared| `tools: other tools cannot be used together with `deepseek_web_search`, `deepseek_read_url`, `safety_check` or `title` yet`  
 A tool has `allowed_domains`, `blocked_domains` or `user_location`| `tools: `allowed_domains` is not supported by `deepseek_web_search``  
 `tool_choice` names a declared web tool| `tool_choice: `deepseek_web_search` cannot be forced`  
-`safety_check` has no valid `level`| `safety_check: `level` must be `low` or `high``  
 The reply to continue used a web tool| `messages: the last `assistant` message used `deepseek_web_search` or `deepseek_read_url` and cannot be continued; resend the previous request`  
   
 ### Generation Failures

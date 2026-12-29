@@ -970,14 +970,14 @@ fi
 
 ```python Python theme={null}
 #!/usr/bin/env python3
-import json, sys, subprocess, os, time
+import json, sys, subprocess, os, tempfile, time
 
 data = json.load(sys.stdin)
 model = data['model']['display_name']
 directory = os.path.basename(data['workspace']['current_dir'])
 session_id = data['session_id']
 
-CACHE_FILE = f"/tmp/statusline-git-cache-{session_id}"
+CACHE_FILE = os.path.join(tempfile.gettempdir(), f"statusline-git-cache-{session_id}")
 CACHE_MAX_AGE = 5  # seconds
 
 def cache_is_stale():
@@ -1012,6 +1012,7 @@ else:
 #!/usr/bin/env node
 const { execSync } = require('child_process');
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 
 let input = '';
@@ -1022,7 +1023,7 @@ process.stdin.on('end', () => {
     const dir = path.basename(data.workspace.current_dir);
     const sessionId = data.session_id;
 
-    const CACHE_FILE = `/tmp/statusline-git-cache-${sessionId}`;
+    const CACHE_FILE = path.join(os.tmpdir(), `statusline-git-cache-${sessionId}`);
     const CACHE_MAX_AGE = 5; // seconds
 
     const cacheIsStale = () => {

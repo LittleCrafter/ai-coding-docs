@@ -110,7 +110,7 @@ top_k| Ignored
 top_p| Depends on the model:  
 `deepseek-flash`: takes effect in thinking mode (lower bound `0.95`); fixed at `1.0` in non-thinking mode.  
 `deepseek-v4-pro`: ignored in thinking mode (fixed at `0.95` when tool calling is enabled, otherwise `1.0`); takes effect in non-thinking mode. Setting `tool_choice` to `{"type": "none"}` disables tool calling even when `tools` is provided  
-safety_check| DeepSeek extension. `{"level": "high"}` turns on model content safety; `low` or omitting it leaves it off. See [Model Content Safety](<./safety.md>)  
+safety_check| DeepSeek extension. `{"level": "low"}` (the default, same as omitting it) uses the default content moderation; `{"level": "high"}` uses stricter content moderation, for scenarios where you offer a product or service to the public. See [Model Content Safety](<./safety.md>)  
 title| DeepSeek extension. `{"enabled": true}` returns a conversation title; see [Conversation Title](<./conversation_title.md>)  
   
 For certain main-agent requests from Claude Code or OpenCode in thinking mode, compatibility handling can increase the effective `max_tokens` above the requested value. In these cases, this parameter does not provide a strict output-token limit.
@@ -194,7 +194,7 @@ array, type = "mcp_tool_use" | |  Not Supported
 array, type = "mcp_tool_result" | |  Not Supported   
 array, type = "container_upload" | |  Not Supported   
   
-Requests that use the web tools or `safety_check` also accept `web_fetch_tool_result` blocks in assistant messages, and the extension fields `kind` and `signature`. See [Web Tools - Multi-turn Conversations](<./web_tools.md#multi-turn>).
+Requests that use the web tools also accept `web_fetch_tool_result` blocks in assistant messages, and the extension fields `kind` and `signature`. See [Web Tools - Multi-turn Conversations](<./web_tools.md#multi-turn>).
 
 ## Server tool usage
 

@@ -1168,13 +1168,13 @@ object
 
 nullable
 
-DeepSeek extension. Set `level` to `high` to turn on basic risk control, which reviews the model input and output. See the [Model Content Safety Guide](<../guides/safety.md>).
+DeepSeek extension. Sets the content moderation level for model input and output. See the [Model Content Safety Guide](<../guides/safety.md>).
 
 **level** stringrequired
 
 **Possible values:** `low`, `high`
 
-`high`: basic risk control. `low`: the default checks, the same as omitting `safety_check`.
+`low`: the default content moderation, the same as omitting `safety_check`. `high`: stricter content moderation for input and output, for scenarios where you offer a product or service to the public. See the [Model Content Safety Guide](<../guides/safety.md>).
 
 **
 
@@ -1574,7 +1574,7 @@ Always `null`.
 
 **explanation** stringnullable
 
-Names the blocked images when images in the request fail the review; otherwise `null`.
+Explanation of the refusal. May be `null`.
 
 **title** string
 
@@ -1622,7 +1622,7 @@ output_tokens_details
 
 object
 
-Breakdown of `output_tokens`. Present when thinking is enabled or `safety_check` is `high`.
+Breakdown of `output_tokens`. Present when thinking is enabled or `safety_tokens` is returned.
 
 **thinking_tokens** integer
 
@@ -1634,7 +1634,7 @@ Thinking tokens, already included in `output_tokens`.
 
 **Possible values:** `>= 0`
 
-DeepSeek extension. Tokens of the safety review, already included in `output_tokens`. Present only when `safety_check` is `high`.
+DeepSeek extension. Tokens of the safety review, already included in `output_tokens`. May be omitted or `0`.
 
 **service_tier** stringrequired
 
@@ -2105,7 +2105,7 @@ Always `null`.
 
 **explanation** stringnullable
 
-Names the blocked images when images in the request fail the review; otherwise `null`.
+Explanation of the refusal. May be `null`.
 
 **title** string
 
@@ -2153,7 +2153,7 @@ output_tokens_details
 
 object
 
-Breakdown of `output_tokens`. Present when thinking is enabled or `safety_check` is `high`.
+Breakdown of `output_tokens`. Present when thinking is enabled or `safety_tokens` is returned.
 
 **thinking_tokens** integer
 
@@ -2165,7 +2165,7 @@ Thinking tokens, already included in `output_tokens`.
 
 **Possible values:** `>= 0`
 
-DeepSeek extension. Tokens of the safety review, already included in `output_tokens`. Present only when `safety_check` is `high`.
+DeepSeek extension. Tokens of the safety review, already included in `output_tokens`. May be omitted or `0`.
 
 **service_tier** stringrequired
 
@@ -2687,7 +2687,7 @@ Always `null`.
 
 **explanation** stringnullable
 
-Names the blocked images when images in the request fail the review; otherwise `null`.
+Explanation of the refusal. May be `null`.
 
 **title** string
 
@@ -2735,7 +2735,7 @@ output_tokens_details
 
 object
 
-Breakdown of `output_tokens`. Present when thinking is enabled or `safety_check` is `high`.
+Breakdown of `output_tokens`. Present when thinking is enabled or `safety_tokens` is returned.
 
 **thinking_tokens** integer
 
@@ -2747,7 +2747,7 @@ Thinking tokens, already included in `output_tokens`.
 
 **Possible values:** `>= 0`
 
-DeepSeek extension. Tokens of the safety review, already included in `output_tokens`. Present only when `safety_check` is `high`.
+DeepSeek extension. Tokens of the safety review, already included in `output_tokens`. May be omitted or `0`.
 
 **service_tier** stringrequired
 
