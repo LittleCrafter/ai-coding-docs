@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.358",
-  "last_updated": "2026-12-29T05:46:14Z",
+  "last_updated": "2026-12-29T14:03:18Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -2280,8 +2280,8 @@
       "source_url": "https://code.claude.com/docs/en/voice-dictation",
       "source_md_url": "https://code.claude.com/docs/en/voice-dictation.md",
       "source_id": "voice-dictation",
-      "hash": "f8ab9676fc3524a3524ef883c8ae253fa137f97796a87e9783f961798b67a2e8",
-      "last_updated": "2026-12-11T02:05:40Z"
+      "hash": "a91029f6aa5f64c176d3ccb12e102c7aaa6345ec68cbb341ac7f9605e83fb697",
+      "last_updated": "2026-12-29T14:03:18Z"
     },
     "vs-code": {
       "slug": "vs-code",
@@ -2365,8 +2365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-29T05:46:14Z",
-    "fetch_duration_seconds": 82.328,
+    "last_fetch_completed": "2026-12-29T14:03:18Z",
+    "fetch_duration_seconds": 82.358,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 236,
     "pages_failed": 0,

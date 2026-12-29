@@ -124,10 +124,9 @@ Non-streaming: `content` contains only one empty `text` block. Response example:
 
 ## Billing
 
-  * Tokens produced by a safety review are billed as output tokens. They are included in the output tokens in `usage` and reported separately as `safety_tokens`:
+  * When model safety moderation is triggered, tokens produced by the safety review are billed as output tokens. They are included in the output tokens in `usage` and reported separately as `safety_tokens`:
     * Messages and Responses: `usage.output_tokens_details.safety_tokens`
     * Chat Completions: `usage.completion_tokens_details.safety_tokens`
-  * When a request is blocked (returns `400`), the input tokens are billed at the cache hit price.
   * When a response ends with a refusal, tokens consumed before the refusal are billed as usual.
 
 * * *
