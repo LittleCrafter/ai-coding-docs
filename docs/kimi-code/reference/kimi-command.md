@@ -134,7 +134,7 @@ kimi -p "Summarize the current repository status"
 kimi -m kimi-code/kimi-for-coding -p "Explain the latest diff"
 ```
 
-By default, Kimi outputs plain text with output and progress separated. The final reply goes to `stdout`, with each paragraph prefixed by `• `, ready for file redirection or shell pipes; thinking traces, tool progress, and session-resume hints go to `stderr` so they never pollute redirected output.
+By default, Kimi outputs plain text with output and progress separated. The final reply goes to `stdout`, with each paragraph prefixed by `• `, ready for file redirection or shell pipes; thinking traces, tool progress, retry notices, and session-resume hints go to `stderr` so they never pollute redirected output.
 
 > [!WARNING]
 > **Unattended auto-approval**

@@ -9,7 +9,7 @@ Auto-generated mirror of documentation for several AI coding tools/CLIs.
 | [Claude Code](./claude-code/) | 2.1.358 | 236 | 2026-12-29T21:39:41Z | no |
 | [Codex CLI](./codex-cli/) | 0.180.0 | 221 | 2026-12-23T09:17:48Z | no |
 | [DeepSeek API](./deepseek-api/) | — | 73 | 2026-12-29T14:07:43Z | no |
-| [Kimi Code](./kimi-code/) | 1.8.1 | 32 | 2026-12-29T21:41:47Z | no |
+| [Kimi Code](./kimi-code/) | 1.9.0 | 32 | 2026-12-30T13:17:32Z | no |
 | [OpenCode](./opencode/) | 1.19.5 | 33 | 2026-11-07T09:22:38Z | no |
 
 Each subfolder has its own `README.md` index and `manifest.json`.
