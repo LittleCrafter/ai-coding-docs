@@ -7,6 +7,7 @@ isolation behavior of ``download_assets``, the guarded pruning, and the
 mirror layout ``docs/<source>/<slug>.md``.  The two configs below mirror the
 real upstream shapes the stage was built for -- kimi-code's flat
 ``docs/media/`` images and opencode's nested ``packages/web/src/assets/``
+(legacy V1 layout retained here as an additional test fixture)
 tree -- so the tests double as documentation of the supported layouts.
 
 All fetches run against ``_FakeClient`` scripts (no network), all file I/O

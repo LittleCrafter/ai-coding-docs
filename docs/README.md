@@ -1,7 +1,7 @@
 # AI Coding Docs — Index
 
 Auto-generated mirror of documentation for several AI coding tools/CLIs.
-**Total pages mirrored:** 620
+**Total pages mirrored:** 671
 
 | Source | Version | Pages | Last updated | Whats-new |
 | --- | :---: | ---: | --- | :---: |
@@ -10,6 +10,6 @@ Auto-generated mirror of documentation for several AI coding tools/CLIs.
 | [Codex CLI](./codex-cli/) | 0.180.0 | 221 | 2026-12-23T09:17:48Z | no |
 | [DeepSeek API](./deepseek-api/) | — | 73 | 2026-12-29T14:07:43Z | no |
 | [Kimi Code](./kimi-code/) | 1.9.0 | 32 | 2026-12-31T09:58:08Z | no |
-| [OpenCode](./opencode/) | 1.19.5 | 33 | 2026-11-07T09:22:38Z | no |
+| [OpenCode](./opencode/) | 2.7.0 | 84 | 2026-12-31T18:06:02Z | no |
 
 Each subfolder has its own `README.md` index and `manifest.json`.

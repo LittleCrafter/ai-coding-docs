@@ -4,7 +4,7 @@ Some upstream docs embed relative image references that a mirror cannot
 preserve verbatim.  kimi-code pages reference ``![...](../../media/x.jpg)``
 (assets living in the ``docs/media/`` directory of MoonshotAI/kimi-code,
 correct at the source) and opencode pages reference
-``![...](../../assets/<relpath>)`` (assets in ``packages/web/src/assets/``
+``![...](/assets/<relpath>)`` (assets in ``services/site/public/docs/assets/``
 of anomalyco/opencode).  Those prefixes only resolve in the UPSTREAM tree:
 pages there sit two directories above the asset roots, while the mirrored
 tree relocates each page to ``docs/<source>/<slug>.md`` with no matching
