@@ -33,7 +33,15 @@ it below, and register it in the ``SOURCES`` list in
 ``scripts/mirror/pipeline.py`` (that list is what actually runs).
 """
 
-from . import antigravity, claude_code, codex_cli, deepseek, kimi_code, opencode
+from . import (
+    antigravity,
+    claude_code,
+    codex_cli,
+    deepseek,
+    kimi_code,
+    mimo_api,
+    opencode,
+)
 
 # ``Source`` and ``SourceConfig`` are re-exported here purely as a public
 # convenience surface: callers may spell the imports as
@@ -53,5 +61,6 @@ __all__ = [
     "codex_cli",
     "deepseek",
     "kimi_code",
+    "mimo_api",
     "opencode",
 ]

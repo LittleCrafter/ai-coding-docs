@@ -55,6 +55,14 @@ License: Public documentation; no explicit redistribution license.
 Mirrored from rendered HTML and converted to Markdown. Content
 (c) DeepSeek.
 
+mimo-api/
+Owner: Xiaomi
+Source: https://mimo.mi.com/docs/welcome (llms.txt -> /docs/en-US/*.md)
+License: Public documentation; no explicit redistribution license.
+Mirrored from published English Markdown twins (technical sections only,
+excluding news, promotions, and terms) and normalized from custom MDX/HTML
+to standard Markdown. Content (c) Xiaomi.
+
 kimi-code/
 Owner: Moonshot AI
 Source: https://github.com/MoonshotAI/kimi-code (docs/en/)
@@ -66,7 +74,7 @@ copies stored alongside this content. Content (c) 2026 Moonshot AI.
 
 opencode/
 Owner: OpenCode / anomalyco
-Source: https://github.com/anomalyco/opencode (packages/web/src/content/docs/)
+Source: https://github.com/anomalyco/opencode (services/site/src/docs/content/)
 License: MIT License (see docs/opencode/LICENSE).
 Mirrored from MDX and converted to standard Markdown; references to the
 repository's media files are rewritten to the copies stored alongside this
@@ -74,13 +82,14 @@ content. Content (c) the OpenCode authors.
 
 ---
 
-## NOTE ON THE SCRAPED SOURCES (Google, Anthropic, DeepSeek)
+## NOTE ON THE SCRAPED SOURCES (Google, Anthropic, DeepSeek, Xiaomi)
 
-These three are published documentation without an explicit open-source license
+These four are published documentation without an explicit open-source license
 granting redistribution. They are reproduced here as faithfully as each source
-allows -- the published Markdown for Google and Anthropic, apart from asset
-references rewritten to the locally stored copies, and a conversion of the
-published HTML for DeepSeek -- solely for convenient offline access and to
-record how the docs change over time, with full attribution and links back to
-the canonical source. All trademarks belong to their respective owners. If you
-are an owner and would like content removed, please open an issue.
+allows -- the published Markdown for Google, Anthropic, and Xiaomi, apart from
+asset references rewritten to the locally stored copies and MDX normalization,
+and a conversion of the published HTML for DeepSeek -- solely for convenient
+offline access and to record how the docs change over time, with full
+attribution and links back to the canonical source. All trademarks belong to
+their respective owners. If you are an owner and would like content removed,
+please open an issue.

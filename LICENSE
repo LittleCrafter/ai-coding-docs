@@ -32,6 +32,6 @@ the CI/workflow configuration under `.github/`, the dotfile configurations
 
 It does NOT cover the mirrored documentation under `docs/`. That content is the
 property of its respective owners (Google, Anthropic, OpenAI, DeepSeek,
-Moonshot AI, and the OpenCode authors / anomalyco) and is redistributed here only for offline reference and to track
+Moonshot AI, Xiaomi, and the OpenCode authors / anomalyco) and is redistributed here only for offline reference and to track
 its evolution. See `NOTICE` and the per-source `SOURCE.md` files under `docs/`
 for the exact ownership and license of each source.

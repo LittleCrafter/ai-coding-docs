@@ -1,0 +1,625 @@
+{
+  "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
+  "version": "—",
+  "last_updated": "2027-01-01T00:50:02Z",
+  "files": {
+    "api/asset/balance-get": {
+      "slug": "api/asset/balance-get",
+      "title": "Query Account Balance",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/asset/balance-get",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/asset/balance-get.md",
+      "source_id": "api/asset/balance-get.md",
+      "hash": "77918748fce58047a468d784d617520d99c962cf006d3f5c1078c55b545fdd6a",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/asset/consumption-get": {
+      "slug": "api/asset/consumption-get",
+      "title": "Query Daily Consumption",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/asset/consumption-get",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/asset/consumption-get.md",
+      "source_id": "api/asset/consumption-get.md",
+      "hash": "82b2b065377ed5bb807812bf26ffadf67c67cb13bb458164c5b1d20bf0cd20d0",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/asset/credits-get": {
+      "slug": "api/asset/credits-get",
+      "title": "Query Token Plan Credits",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/asset/credits-get",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/asset/credits-get.md",
+      "source_id": "api/asset/credits-get.md",
+      "hash": "ef6ab79ce35d91e66a4f7dabfc7006e14a1d7e8411623737e8883b5ba2f67938",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/asset/daily-bill-get": {
+      "slug": "api/asset/daily-bill-get",
+      "title": "Query Daily Bill",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/asset/daily-bill-get",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/asset/daily-bill-get.md",
+      "source_id": "api/asset/daily-bill-get.md",
+      "hash": "bc04af1de3b0afdedf9ce8c5b300624384b68eb9f3032f95e34eba7ab0e63ae8",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/audio/speech-recognition-post": {
+      "slug": "api/audio/speech-recognition-post",
+      "title": "Speech Recognition (MiMo‑V2.5-ASR) - OpenAI API Compatibility",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/audio/Speech-Recognition-post",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/audio/Speech-Recognition-post.md",
+      "source_id": "api/audio/Speech-Recognition-post.md",
+      "hash": "92b48e5ae97be8600a13fd721f4b2e87d037f30f1b7028a41f48dfef9614dc9b",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/audio/tts-post": {
+      "slug": "api/audio/tts-post",
+      "title": "Speech Synthesis (MiMo-TTS Series) - OpenAI API Compatibility",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/audio/tts-post",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/audio/tts-post.md",
+      "source_id": "api/audio/tts-post.md",
+      "hash": "a519e14422bbf906da64e0b57b937833955934f328a1d589923e59ca5b63c22b",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/chat/anthropic-api-post": {
+      "slug": "api/chat/anthropic-api-post",
+      "title": "Anthropic Messages API Compatibility",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/chat/anthropic-api-post",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/chat/anthropic-api-post.md",
+      "source_id": "api/chat/anthropic-api-post.md",
+      "hash": "0136c3a7765fdfd9def952faeb47d6d75d5ccbf0f9cc685f4d34ed2bdb6929ff",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/chat/openai-api-post": {
+      "slug": "api/chat/openai-api-post",
+      "title": "OpenAI Chat Completions API Compatibility",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/chat/openai-api-post",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/chat/openai-api-post.md",
+      "source_id": "api/chat/openai-api-post.md",
+      "hash": "0deabb2a89175808d259f18c5030611405a0025e6931b47238da92d96ae096e0",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/chat/responses-post": {
+      "slug": "api/chat/responses-post",
+      "title": "OpenAI Responses API Compatibility",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/chat/responses-post",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/chat/responses-post.md",
+      "source_id": "api/chat/responses-post.md",
+      "hash": "f0d3bb0627bf8fdba7da76e6a92176b316240efea8113d61a98ddc446bb2e130",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/guidance/error-codes": {
+      "slug": "api/guidance/error-codes",
+      "title": "Error Codes",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/guidance/error-codes",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/guidance/error-codes.md",
+      "source_id": "api/guidance/error-codes.md",
+      "hash": "570f4461bc01a976141d2860cb34ce12026f2b7dc6d64a8ce25a4cd49207c98b",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/guidance/model-hyperparameters": {
+      "slug": "api/guidance/model-hyperparameters",
+      "title": "Model Hyperparameters",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/guidance/model-hyperparameters",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/guidance/model-hyperparameters.md",
+      "source_id": "api/guidance/model-hyperparameters.md",
+      "hash": "12a8d5661cc30eaa0f83d5bdd01d383e5f711958dc287946463e3385f769ad0c",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/guidance/rate-limit": {
+      "slug": "api/guidance/rate-limit",
+      "title": "Rate Limit",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/guidance/rate-limit",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/guidance/rate-limit.md",
+      "source_id": "api/guidance/rate-limit.md",
+      "hash": "4ac965a3d75301a4b734bbabd75e6bc2a84531d1ea96106de699509ae8dabaae",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "api/model/list-models-get": {
+      "slug": "api/model/list-models-get",
+      "title": "List Models",
+      "group": "api",
+      "source_url": "https://mimo.mi.com/docs/en-US/api/model/list-models-get",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/api/model/list-models-get.md",
+      "source_id": "api/model/list-models-get.md",
+      "hash": "94510b6b606390d37dcf4c01f5906456a3d610d564620159659de03b89f9dec8",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/chatbox": {
+      "slug": "integration/chatbox",
+      "title": "Chatbox AI Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/chatbox",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/chatbox.md",
+      "source_id": "integration/chatbox.md",
+      "hash": "d23360680552e8588761909fa28931ed60f8842a1fd781030807a4e0b09d5a6d",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/cherrystudio": {
+      "slug": "integration/cherrystudio",
+      "title": "Cherry Studio Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/cherrystudio",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/cherrystudio.md",
+      "source_id": "integration/cherrystudio.md",
+      "hash": "ebe9083f8ecb77c9a00162401b0af35a3d051259544f4059925b3fbae2483df7",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/claudecode": {
+      "slug": "integration/claudecode",
+      "title": "Claude Code Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/claudecode",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/claudecode.md",
+      "source_id": "integration/claudecode.md",
+      "hash": "9aec6c5763ed60db3f50ab2e3247826f43850c20e70f2d5b81f0369d566909eb",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/cline": {
+      "slug": "integration/cline",
+      "title": "Cline Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/cline",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/cline.md",
+      "source_id": "integration/cline.md",
+      "hash": "2b8297748f057018898b7390e901de6bce2aec54d2ad0b4cd256be0fae1996ef",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/codebuddy": {
+      "slug": "integration/codebuddy",
+      "title": "CodeBuddy Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/codebuddy",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/codebuddy.md",
+      "source_id": "integration/codebuddy.md",
+      "hash": "97e108f0213265b4b2ecd91f85e8d7c3f3194fb46003efdae61c1c494ebcbe46",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/codex-configuration": {
+      "slug": "integration/codex-configuration",
+      "title": "Codex Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/codex-configuration",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/codex-configuration.md",
+      "source_id": "integration/codex-configuration.md",
+      "hash": "575039d6fa9e8b086e421e59012f3abff3b71e8ba11f29e53493826f7a7993c1",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/deepseek-harness": {
+      "slug": "integration/deepseek-harness",
+      "title": "DeepSeek Harness Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/deepseek-harness",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/deepseek-harness.md",
+      "source_id": "integration/deepseek-harness.md",
+      "hash": "e91d33d45bb23384c18fea91ac34b69ea45204fa1de3d8f0d50a492c1eaceadf",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/hermes-agent": {
+      "slug": "integration/hermes-agent",
+      "title": "Hermes Agent Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/hermes-agent",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/hermes-agent.md",
+      "source_id": "integration/hermes-agent.md",
+      "hash": "88df65a588f9f1503faa428c30fcd7f137fcee346e976bec4a9a16743cf0f719",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/kilocode": {
+      "slug": "integration/kilocode",
+      "title": "Kilo Code Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/kilocode",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/kilocode.md",
+      "source_id": "integration/kilocode.md",
+      "hash": "126e8f6f8ac485b5d49b95ff93818a6da8dabbc750832071b753674a02dd5347",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/mimo-code": {
+      "slug": "integration/mimo-code",
+      "title": "MiMo Code Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/mimo-code",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/mimo-code.md",
+      "source_id": "integration/mimo-code.md",
+      "hash": "67db524bd33704d27876b6aee1a32c6a4d0165fc9e3dca2f40b38a4a116791b4",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/mimo-desktop": {
+      "slug": "integration/mimo-desktop",
+      "title": "MiMo Desktop Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/mimo-desktop",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/mimo-desktop.md",
+      "source_id": "integration/mimo-desktop.md",
+      "hash": "f89edf6694e84d42feecb1c1672d905b6282dd61a537440eec37604e0738eb36",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/openclaw": {
+      "slug": "integration/openclaw",
+      "title": "OpenClaw Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/openclaw",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/openclaw.md",
+      "source_id": "integration/openclaw.md",
+      "hash": "2e1f12f634d446744c255b7d8ef91fdc88629ef433774e78d061395a52eab71d",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/opencode": {
+      "slug": "integration/opencode",
+      "title": "OpenCode Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/opencode",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/opencode.md",
+      "source_id": "integration/opencode.md",
+      "hash": "136bd786d90d46a9cd54d098967408e37c3da0343889c753d1674bb1aec8cac9",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/qwencode": {
+      "slug": "integration/qwencode",
+      "title": "Qwen Code Configuration",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/qwencode",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/qwencode.md",
+      "source_id": "integration/qwencode.md",
+      "hash": "fa3e323d309dd181cd8fc78e0f91d41752fe83344745e5c6c3b4e8f0ff7a901a",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "integration/tools-overview": {
+      "slug": "integration/tools-overview",
+      "title": "Overview of AI Tools",
+      "group": "integration",
+      "source_url": "https://mimo.mi.com/docs/en-US/integration/tools-overview",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/integration/tools-overview.md",
+      "source_id": "integration/tools-overview.md",
+      "hash": "91cb647caa80d30fec186395d552f36aaaad0e9dd69ba51d9d5875bc5288a20e",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "price/pay-as-you-go": {
+      "slug": "price/pay-as-you-go",
+      "title": "API Pricing",
+      "group": "price",
+      "source_url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go.md",
+      "source_id": "price/pay-as-you-go.md",
+      "hash": "d1a911c1b8fcdc4d55fe025188d9995faa7c344e9a87eb13edaaaba27cbc0f06",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "price/token-plan": {
+      "slug": "price/token-plan",
+      "title": "Token Plan",
+      "group": "price",
+      "source_url": "https://mimo.mi.com/docs/en-US/price/token-plan",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/price/token-plan.md",
+      "source_id": "price/token-plan.md",
+      "hash": "4e6445942a4fe2d431a289285ded9631c4ebaa4bc45397cfb97f1df2dfa4b728",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/faq/account": {
+      "slug": "quick-start/faq/account",
+      "title": "Account and Authentication",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/account",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/account.md",
+      "source_id": "quick-start/faq/account.md",
+      "hash": "b25700c07bb1a0578fa7ddd967c8729eb173c5a20431ac6c80712870b17f6df5",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/faq/api-integration": {
+      "slug": "quick-start/faq/api-integration",
+      "title": "API Integration",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/api-integration",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/api-integration.md",
+      "source_id": "quick-start/faq/api-integration.md",
+      "hash": "bb7ef2b87363efa74138ce393c556d4bc5f5b4ca0d7d0c337d73ed87d830f299",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/faq/others": {
+      "slug": "quick-start/faq/others",
+      "title": "Others",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/others",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/others.md",
+      "source_id": "quick-start/faq/others.md",
+      "hash": "d7e1da428a4fa1f3533f6f66d84b0b4fde826dc70f13cb8acee7e537f618d092",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/faq/payment": {
+      "slug": "quick-start/faq/payment",
+      "title": "Payment",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/payment",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/payment.md",
+      "source_id": "quick-start/faq/payment.md",
+      "hash": "9f014a90f573f810733e78de7624054143c25b77faa50937846c6aed052d1ad0",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/faq/promotions": {
+      "slug": "quick-start/faq/promotions",
+      "title": "Promotions",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/promotions",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/promotions.md",
+      "source_id": "quick-start/faq/promotions.md",
+      "hash": "52b78d99b89e0233790b86ff6c01b7be4fb7bb7562d46f7d712a4c1ebbb46db3",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/faq/token-plan/desktop-guide": {
+      "slug": "quick-start/faq/token-plan/desktop-guide",
+      "title": "Token Plan and Desktop Membership",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/token-plan/desktop-guide",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/token-plan/desktop-guide.md",
+      "source_id": "quick-start/faq/token-plan/desktop-guide.md",
+      "hash": "714a931c3847b26fc797bdd20278c96660ba660801de8ade62770e6d35ebe48b",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/faq/token-plan/plans-and-pricing": {
+      "slug": "quick-start/faq/token-plan/plans-and-pricing",
+      "title": "Plans and Pricing",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/token-plan/Plans%26Pricing",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/token-plan/Plans%26Pricing.md",
+      "source_id": "quick-start/faq/token-plan/Plans%26Pricing.md",
+      "hash": "78454efd6bce07a4d6a2412d2141bb8f1fc58973c49a803b567d3ed442b38003",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/faq/token-plan/team-benefits": {
+      "slug": "quick-start/faq/token-plan/team-benefits",
+      "title": "Team Edition Benefits Related",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/token-plan/Team-Benefits",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/token-plan/Team-Benefits.md",
+      "source_id": "quick-start/faq/token-plan/Team-Benefits.md",
+      "hash": "a3148483736f30571b50d2ab4e6078071d78defba4b1c1d109bdf8080992e8a4",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/faq/token-plan/usage-and-quota": {
+      "slug": "quick-start/faq/token-plan/usage-and-quota",
+      "title": "Usage and Quota",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/token-plan/Usage%26Quota",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/token-plan/Usage%26Quota.md",
+      "source_id": "quick-start/faq/token-plan/Usage%26Quota.md",
+      "hash": "b8a49ec36379c69ed7999baec9226c8bf5d8532ca54ecb2e38d4e22a38c5b860",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/faq/token-plan/validity-and-expiry": {
+      "slug": "quick-start/faq/token-plan/validity-and-expiry",
+      "title": "Validity and Expiry",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/token-plan/Validity%26Expiry",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/faq/token-plan/Validity%26Expiry.md",
+      "source_id": "quick-start/faq/token-plan/Validity%26Expiry.md",
+      "hash": "0f560d6e243c973195294d2ffb7db0a3d2828789b812e586f27cab102cff24cf",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/summary/first-api-call": {
+      "slug": "quick-start/summary/first-api-call",
+      "title": "First API Call",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/summary/first-api-call",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/summary/first-api-call.md",
+      "source_id": "quick-start/summary/first-api-call.md",
+      "hash": "e79bbe3fcf3aface0c0a2feb6ae62b966650d12d7ab9ce7f46723b64b44f5a4c",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/summary/model": {
+      "slug": "quick-start/summary/model",
+      "title": "Models",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/summary/model",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/summary/model.md",
+      "source_id": "quick-start/summary/model.md",
+      "hash": "ef0824ad6583a6234f597a8714e9bdeadc760425d106aff8fdcf843ca55e0db5",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/usage-guide/audio/speech-recognition": {
+      "slug": "quick-start/usage-guide/audio/speech-recognition",
+      "title": "Speech Recognition (MiMo-V2.5-ASR)",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/Speech-Recognition",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/Speech-Recognition.md",
+      "source_id": "quick-start/usage-guide/audio/Speech-Recognition.md",
+      "hash": "9f4499997e3503f0665ad93f627027f2ae197d475356acf4056863909621bd5d",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/usage-guide/audio/speech-synthesis-v2.5": {
+      "slug": "quick-start/usage-guide/audio/speech-synthesis-v2.5",
+      "title": "Speech Synthesis (MiMo-V2.5-TTS Series)",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5.md",
+      "source_id": "quick-start/usage-guide/audio/speech-synthesis-v2.5.md",
+      "hash": "d9b0b92b572ba8951cefb30b91f8c4e9b9fd8c1f317e24bd3abc622ec4174f6b",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/usage-guide/multimodal-understanding/audio-understanding": {
+      "slug": "quick-start/usage-guide/multimodal-understanding/audio-understanding",
+      "title": "Audio Understanding",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/multimodal-understanding/audio-understanding",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/multimodal-understanding/audio-understanding.md",
+      "source_id": "quick-start/usage-guide/multimodal-understanding/audio-understanding.md",
+      "hash": "c9191f44fc592d6cab87151c27157565817a63ca365f821ae91428639d4a2bb1",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/usage-guide/multimodal-understanding/image-understanding": {
+      "slug": "quick-start/usage-guide/multimodal-understanding/image-understanding",
+      "title": "Image Understanding",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/multimodal-understanding/image-understanding",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/multimodal-understanding/image-understanding.md",
+      "source_id": "quick-start/usage-guide/multimodal-understanding/image-understanding.md",
+      "hash": "51cee764658939cc21104ba0d0aeb957c352a870bd97305e52901d77e8a2ba2c",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/usage-guide/multimodal-understanding/video-understanding": {
+      "slug": "quick-start/usage-guide/multimodal-understanding/video-understanding",
+      "title": "Video Understanding",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/multimodal-understanding/video-understanding",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/multimodal-understanding/video-understanding.md",
+      "source_id": "quick-start/usage-guide/multimodal-understanding/video-understanding.md",
+      "hash": "6fa3293fcdeafedf8915ef886497566716fa3fc8ba38dcc5d59ba5dc4acfb155",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/usage-guide/text-generation/batch-api": {
+      "slug": "quick-start/usage-guide/text-generation/batch-api",
+      "title": "Batch API",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/text-generation/batch-api",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/text-generation/batch-api.md",
+      "source_id": "quick-start/usage-guide/text-generation/batch-api.md",
+      "hash": "8ccb07e52e9b74b1e9325124434c1a1e4e5d83efff73879dac4305aa43f4bd47",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/usage-guide/text-generation/deep-thinking": {
+      "slug": "quick-start/usage-guide/text-generation/deep-thinking",
+      "title": "Deep Thinking",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/text-generation/deep-thinking",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/text-generation/deep-thinking.md",
+      "source_id": "quick-start/usage-guide/text-generation/deep-thinking.md",
+      "hash": "d9f9963b5ad16e759cc803a0d969cbd417586f864863cb1ce06b721e04d58ae8",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/usage-guide/text-generation/structured-output": {
+      "slug": "quick-start/usage-guide/text-generation/structured-output",
+      "title": "Structured Outputs",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/text-generation/structured-output",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/text-generation/structured-output.md",
+      "source_id": "quick-start/usage-guide/text-generation/structured-output.md",
+      "hash": "89f067eb9b1018941be94b1d0f2493714bc1b48724e253c527ce4c9db9489103",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "quick-start/usage-guide/text-generation/tool-calling/web-search": {
+      "slug": "quick-start/usage-guide/text-generation/tool-calling/web-search",
+      "title": "Web Search",
+      "group": "quick-start",
+      "source_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/text-generation/tool-calling/web-search",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/text-generation/tool-calling/web-search.md",
+      "source_id": "quick-start/usage-guide/text-generation/tool-calling/web-search.md",
+      "hash": "3da6c86e5d9439d63a5d7d8da83adc9e0b2571c8b6199ffa27ae08a7fe0169a0",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "tokenplan/token-plan/quick-access": {
+      "slug": "tokenplan/token-plan/quick-access",
+      "title": "Quick Access",
+      "group": "tokenplan",
+      "source_url": "https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/quick-access",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/quick-access.md",
+      "source_id": "tokenplan/Token%20Plan/quick-access.md",
+      "hash": "ddeea90a6044b083ff795d383d8b5b853aeefa5fd1f39905d5aec0fff353f122",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "tokenplan/token-plan/subscription": {
+      "slug": "tokenplan/token-plan/subscription",
+      "title": "Individual Subscription",
+      "group": "tokenplan",
+      "source_url": "https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/subscription",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/subscription.md",
+      "source_id": "tokenplan/Token%20Plan/subscription.md",
+      "hash": "f3c8e22f19c60a0ca1aba7e7357fca694738bce47318308477cad318962985bd",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "tokenplan/token-plan/team": {
+      "slug": "tokenplan/token-plan/team",
+      "title": "Team Subscription",
+      "group": "tokenplan",
+      "source_url": "https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/team",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/team.md",
+      "source_id": "tokenplan/Token%20Plan/team.md",
+      "hash": "b44ba15c7f313f791e45b0c96bebc1022fa727fe01d533934393dbf0e7019b6a",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "updates/deprecate": {
+      "slug": "updates/deprecate",
+      "title": "Model Deprecation",
+      "group": "updates",
+      "source_url": "https://mimo.mi.com/docs/en-US/updates/deprecate",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/updates/deprecate.md",
+      "source_id": "updates/deprecate.md",
+      "hash": "53c0a38accd227d90f7a55011d3aaabe8914196ac4eb92903b7db6b89e1c1d30",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "updates/feature/claw": {
+      "slug": "updates/feature/claw",
+      "title": "Xiaomi MiMo Claw",
+      "group": "updates",
+      "source_url": "https://mimo.mi.com/docs/en-US/updates/feature/claw",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/updates/feature/claw.md",
+      "source_id": "updates/feature/claw.md",
+      "hash": "43441d0e1d1ce1b4212dbe75f3add870e76fa7c34d28c749c8756f4068d8a82d",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "updates/feature/desktop": {
+      "slug": "updates/feature/desktop",
+      "title": "Xiaomi MiMo Desktop",
+      "group": "updates",
+      "source_url": "https://mimo.mi.com/docs/en-US/updates/feature/desktop",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/updates/feature/desktop.md",
+      "source_id": "updates/feature/desktop.md",
+      "hash": "7a0d2c6bdb7c6e9ace5c7b19f28df1acbb7db2ac2d3804a9cab205864e1f9122",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "updates/feature/mimo-code": {
+      "slug": "updates/feature/mimo-code",
+      "title": "Xiaomi MiMo Code",
+      "group": "updates",
+      "source_url": "https://mimo.mi.com/docs/en-US/updates/feature/mimo-code",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/updates/feature/mimo-code.md",
+      "source_id": "updates/feature/mimo-code.md",
+      "hash": "e20464c5cac62d5934f435c05b7b53a364dbeae94f1aff7b852efbceab793802",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "updates/feature/platform": {
+      "slug": "updates/feature/platform",
+      "title": "Xiaomi MiMo API Platform",
+      "group": "updates",
+      "source_url": "https://mimo.mi.com/docs/en-US/updates/feature/platform",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/updates/feature/platform.md",
+      "source_id": "updates/feature/platform.md",
+      "hash": "2489ae6321b860faec0c732b0bcb76168566fdde74d5630366d9088c68860f26",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "updates/feature/studio": {
+      "slug": "updates/feature/studio",
+      "title": "Xiaomi MiMo Studio",
+      "group": "updates",
+      "source_url": "https://mimo.mi.com/docs/en-US/updates/feature/studio",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/updates/feature/studio.md",
+      "source_id": "updates/feature/studio.md",
+      "hash": "c22c796e84dee0158f243e132da462092554b2b9baa3d026495a4b5baf2929fb",
+      "last_updated": "2027-01-01T00:50:02Z"
+    },
+    "updates/model": {
+      "slug": "updates/model",
+      "title": "Model Release",
+      "group": "updates",
+      "source_url": "https://mimo.mi.com/docs/en-US/updates/model",
+      "source_md_url": "https://mimo.mi.com/docs/en-US/updates/model.md",
+      "source_id": "updates/model.md",
+      "hash": "703fec96956e4ac5b048a6327d3c299087763b7907c1e660d2756798e176473b",
+      "last_updated": "2027-01-01T00:50:02Z"
+    }
+  },
+  "fetch_metadata": {
+    "last_fetch_completed": "2027-01-01T00:50:02Z",
+    "fetch_duration_seconds": 21.931,
+    "total_pages_discovered": 61,
+    "pages_fetched_successfully": 61,
+    "pages_failed": 0,
+    "failed_pages": []
+  }
+}

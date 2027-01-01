@@ -1,7 +1,7 @@
 name: Update docs
 
 # Mirrors documentation for several AI coding tools (Antigravity CLI, Claude
-# Code, Codex CLI, DeepSeek API, Kimi Code, OpenCode) on a schedule and commits any
+# Code, Codex CLI, DeepSeek API, Kimi Code, Xiaomi MiMo API, OpenCode) on a schedule and commits any
 # changes (new, modified, removed or renamed pages).
 on:
   schedule:
