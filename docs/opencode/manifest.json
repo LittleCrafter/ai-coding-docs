@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.7.0",
-  "last_updated": "2026-12-31T18:06:02Z",
+  "last_updated": "2027-01-01T00:22:59Z",
   "files": {
     "agents": {
       "slug": "agents",
@@ -41,7 +41,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/ai/index.mdx",
       "source_id": "services/site/src/docs/content/build/ai/index.mdx",
       "hash": "76ab4c56ec8c752fd112e6ff5ecbf782c20a197b3f2dc83ae01dad064eff144b",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/ai/effect": {
       "slug": "build/ai/effect",
@@ -51,7 +51,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/ai/effect.mdx",
       "source_id": "services/site/src/docs/content/build/ai/effect.mdx",
       "hash": "d4f1e86bcb1bd23fe28ec1892fb320b513e41ed3ce5982f2e5043d7ca0c050d2",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/ai/rust": {
       "slug": "build/ai/rust",
@@ -61,7 +61,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/ai/rust.mdx",
       "source_id": "services/site/src/docs/content/build/ai/rust.mdx",
       "hash": "6a680586192375b1b896a6a21cdf773eb083f11a243a7c1535bce520403e7ad2",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/client": {
       "slug": "build/client",
@@ -71,7 +71,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/client/index.mdx",
       "source_id": "services/site/src/docs/content/build/client/index.mdx",
       "hash": "f6524f7f15dc60f5b0077fd1f0c74ff026ccd9bac32844ab855a68f9250842ec",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/client/effect": {
       "slug": "build/client/effect",
@@ -81,7 +81,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/client/effect.mdx",
       "source_id": "services/site/src/docs/content/build/client/effect.mdx",
       "hash": "ce7eb1a5ed6416721b82f80f5e9f6bc658fdb789d80969c0fff07a65e2dab8d0",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/plugins": {
       "slug": "build/plugins",
@@ -91,7 +91,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/index.mdx",
       "source_id": "services/site/src/docs/content/build/plugins/index.mdx",
       "hash": "403cdf9dc7e851b0ea1df218da9bca1ae8a93fe7eb2c01eafbe7d565eb4dc2c7",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/plugins/cli": {
       "slug": "build/plugins/cli",
@@ -101,7 +101,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/cli.mdx",
       "source_id": "services/site/src/docs/content/build/plugins/cli.mdx",
       "hash": "11cb8bb5dd32206bf8aabb2ad297b8b96dabd28eceee8d6063138413e7f28803",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/plugins/effect": {
       "slug": "build/plugins/effect",
@@ -111,7 +111,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/effect.mdx",
       "source_id": "services/site/src/docs/content/build/plugins/effect.mdx",
       "hash": "1c69e092479f4db8f7ffffc99c4a851b418a31de776a4e0acf6e148f417bb409",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/plugins/effect/rpc": {
       "slug": "build/plugins/effect/rpc",
@@ -121,7 +121,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/effect/rpc.mdx",
       "source_id": "services/site/src/docs/content/build/plugins/effect/rpc.mdx",
       "hash": "c01bca487b0f7578eebe0820156fe25163e00270a112877132ec60bcf04ac8b2",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/plugins/gui": {
       "slug": "build/plugins/gui",
@@ -131,7 +131,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/gui/index.mdx",
       "source_id": "services/site/src/docs/content/build/plugins/gui/index.mdx",
       "hash": "1ff67363bd2ec367822cf31e14424f7f1d0fee43742d7ebeb85d8e7686eaad02",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/plugins/migrate-v1": {
       "slug": "build/plugins/migrate-v1",
@@ -141,7 +141,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/migrate-v1.mdx",
       "source_id": "services/site/src/docs/content/build/plugins/migrate-v1.mdx",
       "hash": "e18b1ad0cd97b3bc8a9667c0d80736bf5b1a077d76ddd36d6dbf0fadf0973f34",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/plugins/rpc": {
       "slug": "build/plugins/rpc",
@@ -151,7 +151,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/rpc.mdx",
       "source_id": "services/site/src/docs/content/build/plugins/rpc.mdx",
       "hash": "64d3f760ad73b80086d88c8e5bde73b0a73070e56d82f29b99c4827e458db433",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/plugins/server": {
       "slug": "build/plugins/server",
@@ -161,7 +161,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/server.mdx",
       "source_id": "services/site/src/docs/content/build/plugins/server.mdx",
       "hash": "662a2006bfe5e29ffd9dcaff9ea60a8d6e312069a662e53556a7d1e1edc48363",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/sdk": {
       "slug": "build/sdk",
@@ -171,7 +171,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/sdk/index.mdx",
       "source_id": "services/site/src/docs/content/build/sdk/index.mdx",
       "hash": "8361036249671439eeea8ad00d0b8ce91bdc5d05256a21709d4c80adfa9c22d7",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/sdk/cloudflare": {
       "slug": "build/sdk/cloudflare",
@@ -181,7 +181,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/sdk/cloudflare.mdx",
       "source_id": "services/site/src/docs/content/build/sdk/cloudflare.mdx",
       "hash": "bb3c3630e213e8a71ed82ab39eea4281da7180ed2ff05242d4d9dda3834c0a49",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "build/sdk/effect": {
       "slug": "build/sdk/effect",
@@ -191,7 +191,7 @@
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/sdk/effect.mdx",
       "source_id": "services/site/src/docs/content/build/sdk/effect.mdx",
       "hash": "0bd7cc779cb19246749f9bf61d3272950ed01f78d792c987a9baf9d9d7f16e51",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "claude-agent": {
       "slug": "claude-agent",
@@ -500,8 +500,8 @@
       "source_url": "https://opencode.ai/docs/console/go",
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/go.mdx",
       "source_id": "services/site/src/docs/content/console/go.mdx",
-      "hash": "ca31b07f395c164bdb5ad37c3de5bca642618e3a9d57d88d17e9cf3122e5cc58",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "hash": "9e7c61e6b410a81006d811ffb8cc7fc49c143a0f2692145caa294c731ac29b60",
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "console/harnesses": {
       "slug": "console/harnesses",
@@ -590,8 +590,8 @@
       "source_url": "https://opencode.ai/docs/console/models",
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/models.mdx",
       "source_id": "services/site/src/docs/content/console/models.mdx",
-      "hash": "89dd0d22550686018c9b49f4961cff501498d073c26974186ea442c660bff3b1",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "hash": "195fbfed24db0c79a87039d2aa1757e52176e4438e8869b0bf211d384b7d1bb6",
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "console/providers": {
       "slug": "console/providers",
@@ -690,8 +690,8 @@
       "source_url": "https://opencode.ai/docs/mcp-servers",
       "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/mcp-servers.mdx",
       "source_id": "services/site/src/docs/content/mcp-servers.mdx",
-      "hash": "0b65bb153cf1e426f458f72fb02c158bf480271ff84bf84c577f9268a6eb0073",
-      "last_updated": "2026-12-31T18:06:02Z"
+      "hash": "c30d83f92cc7a725eabf308aff1387358b288582ded5d86566167acd7e8a4612",
+      "last_updated": "2027-01-01T00:22:59Z"
     },
     "migrate-v1": {
       "slug": "migrate-v1",
@@ -845,8 +845,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-31T18:06:02Z",
-    "fetch_duration_seconds": 29.382,
+    "last_fetch_completed": "2027-01-01T00:22:59Z",
+    "fetch_duration_seconds": 29.113,
     "total_pages_discovered": 84,
     "pages_fetched_successfully": 84,
     "pages_failed": 0,
