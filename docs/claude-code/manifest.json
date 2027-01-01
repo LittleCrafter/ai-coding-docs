@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "2.1.358",
-  "last_updated": "2027-01-01T00:34:18Z",
+  "last_updated": "2027-01-01T19:08:20Z",
   "files": {
     "accessibility": {
       "slug": "accessibility",
@@ -1020,8 +1020,8 @@
       "source_url": "https://code.claude.com/docs/en/errors",
       "source_md_url": "https://code.claude.com/docs/en/errors.md",
       "source_id": "errors",
-      "hash": "1e040f65a22206577d4a05b5d0c1965eccc3107242f7f43edd7ae71f3ed11fac",
-      "last_updated": "2027-01-01T00:34:18Z"
+      "hash": "1a73b3e783bb57b7cb5e5ea837937c1eb16e6f7cfa71bb3d04fc8548f9663376",
+      "last_updated": "2027-01-01T19:08:20Z"
     },
     "eval-builder": {
       "slug": "eval-builder",
@@ -2100,8 +2100,8 @@
       "source_url": "https://code.claude.com/docs/en/server-managed-settings",
       "source_md_url": "https://code.claude.com/docs/en/server-managed-settings.md",
       "source_id": "server-managed-settings",
-      "hash": "a7b6acceed2d3d26483d68d446b903c679b05d91b2ea08b2273b0bb2a0d162c4",
-      "last_updated": "2027-01-01T00:34:18Z"
+      "hash": "681034a92c9c1f0b28c0b02cd74a2735b080c0645ef507450cdbace5fd46421e",
+      "last_updated": "2027-01-01T19:08:20Z"
     },
     "sessions": {
       "slug": "sessions",
@@ -2330,8 +2330,8 @@
       "source_url": "https://code.claude.com/docs/en/web-quickstart",
       "source_md_url": "https://code.claude.com/docs/en/web-quickstart.md",
       "source_id": "web-quickstart",
-      "hash": "3146c55fd70c86f8eddd201ca976ea04963f0a6b2fe791af2413de68a8faabd4",
-      "last_updated": "2027-01-01T00:34:18Z"
+      "hash": "c1afea24cd69276418e4b431370d08e2bcfe78c8f2c2c7c7eb4815208597eabf",
+      "last_updated": "2027-01-01T19:08:20Z"
     },
     "workflows": {
       "slug": "workflows",
@@ -2365,8 +2365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2027-01-01T00:34:18Z",
-    "fetch_duration_seconds": 82.422,
+    "last_fetch_completed": "2027-01-01T19:08:20Z",
+    "fetch_duration_seconds": 82.348,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 236,
     "pages_failed": 0,
