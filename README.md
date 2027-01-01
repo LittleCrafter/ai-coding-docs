@@ -11,13 +11,13 @@ Local and always-up-to-date mirror of the documentation for various **AI coding 
 
 | Source                                                       | Version | Origin                                                            | How it is mirrored                                                                                | Whats-new |
 | :----------------------------------------------------------- | :-----: | :---------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :-------: |
-| [**Google Antigravity CLI**](./docs/google-antigravity-cli/) |  1.2.0  | antigravity.google/docs/cli/                                      | scraping (sitemap → `<url>.md`)                                                                   |    ✅     |
 | [**Claude Code**](./docs/claude-code/)                       | 2.1.358 | code.claude.com/docs/en/                                          | scraping (sitemap → `<url>.md`)                                                                   |     —     |
 | [**Codex CLI**](./docs/codex-cli/)                           | 0.180.0 | learn.chatgpt.com (`/docs/`) + github.com/openai/codex (`docs/`)  | scraping (learn.chatgpt.com pages listed in the codex/llms.txt index + the openai/codex git tree) |     —     |
 | [**DeepSeek API**](./docs/deepseek-api/)                     |    —    | api-docs.deepseek.com                                             | scraping (HTML → Markdown via `html2text`)                                                        |     —     |
+| [**Google Antigravity CLI**](./docs/google-antigravity-cli/) |  1.2.0  | antigravity.google/docs/cli/                                      | scraping (sitemap → `<url>.md`)                                                                   |    ✅     |
 | [**Kimi Code**](./docs/kimi-code/)                           |  1.9.0  | github.com/MoonshotAI/kimi-code (`docs/en/`)                      | scraping (GitHub tree → VitePress `.md` → Markdown)                                               |     —     |
-| [**Xiaomi MiMo API**](./docs/mimo-api/)                      |    —    | mimo.mi.com (`docs/en-US/`)                                       | scraping (`llms.txt` → `.md` twins → Markdown normalization)                                      |     —     |
 | [**OpenCode**](./docs/opencode/)                             |  2.7.0  | github.com/anomalyco/opencode (`services/site/src/docs/content/`) | scraping (GitHub tree → raw `.mdx` → `.md` conversion)                                            |     —     |
+| [**Xiaomi MiMo API**](./docs/mimo-api/)                      |    —    | mimo.mi.com (`docs/en-US/`)                                       | scraping (`llms.txt` → `.md` twins → Markdown normalization)                                      |     —     |
 
 <!-- SOURCES_TABLE:END -->
 
