@@ -38,8 +38,8 @@ Each source discovers its pages in its own way, but the pipeline is shared: **di
 - **Codex CLI** — dual discovery mirrors both GitHub repository files (`openai/codex@main:docs/`) and the full documentation catalog from `https://developers.openai.com/codex/llms.txt`. Reference stubs are resolved to rich `.md` twins, hybrid configuration guides are assembled dynamically, cross-documentation links are rewritten to local relative paths, and custom Astro/MDX components (overview landing pages, file trees, toggle sections, model details, pricing cards) are converted to clean CommonMark outlines and code blocks.
 - **DeepSeek API** — the site is Docusaurus (HTML only, no `.md` or public repository); we discover pages via the sitemap and convert the content to Markdown with `html2text`. Guide/FAQ pages come out clean; tables and the API reference (`api/*`) remain a bit raw.
 - **Kimi Code** — the documentation lives as Markdown in the public `MoonshotAI/kimi-code` repository (`docs/en/`); we list the tree via the GitHub API, download via raw, and normalise the VitePress page sources (YAML frontmatter, `<Badge />` components, `:::` container markers, layout wrappers) to plain standard Markdown.
-- **Xiaomi MiMo API** — the site exposes `https://mimo.mi.com/llms.txt` listing English `.md` twins under `/docs/en-US/`; we mirror the technical documentation sections (excluding `news/`, `quick-start/promotions/`, and `quick-start/terms/`), normalize custom MDX components and HTML wrappers to standard Markdown, and rewrite internal `/docs/en-US/` cross-links to local relative paths.
 - **OpenCode** — the documentation is MDX in the public `anomalyco/opencode` repository (`services/site/src/docs/content/`); we list the tree via the GitHub API, download via raw, and normalise the MDX page sources: the YAML frontmatter block is stripped and its title re-emitted as the page's heading, imports, callouts, `<CodeTabs>`, `<Card>`, `<img src={...BASE_URL...} />`, and JSX wrappers are converted to clean standard Markdown, the content a tab container indented is re-indented to the container's own column, and docs-root-relative `/...` (and `/docs/...`) cross-references are rewritten to local relative paths.
+- **Xiaomi MiMo API** — the site exposes `https://mimo.mi.com/llms.txt` listing English `.md` twins under `/docs/en-US/`; we mirror the technical documentation sections (excluding `news/`, `quick-start/promotions/`, and `quick-start/terms/`), normalize custom MDX components and HTML wrappers to standard Markdown, and rewrite internal `/docs/en-US/` cross-links to local relative paths.
 
 No headless browser is used. DeepSeek API is converted from HTML; OpenCode and Codex CLI are converted from MDX / Astro components (JSX components converted to standard Markdown headings, lists, tables, code blocks, or callouts, and internal links rewritten to local relative paths); Kimi Code is converted from VitePress page sources (frontmatter, Vue components and container markers turned into standard Markdown headings, GitHub Alerts and plain text); Claude Code is converted from MDX page sources too (components turned into standard Markdown headings, lists, tables and GitHub Alerts, with inline HTML/JSX cleaned and internal links rewritten to local paths); Google Antigravity CLI already exposes ready-made Markdown.
 
@@ -47,8 +47,8 @@ No headless browser is used. DeepSeek API is converted from HTML; OpenCode and C
 
 | Source                 | Asset directory                       | Referenced prefixes                |
 | :--------------------- | :------------------------------------ | :--------------------------------- |
-| Google Antigravity CLI | `docs/google-antigravity-cli/assets/` | `/assets/`                         |
 | Claude Code            | `docs/claude-code/media/`             | `https://mintcdn.com/claude-code/` |
+| Google Antigravity CLI | `docs/google-antigravity-cli/assets/` | `/assets/`                         |
 | Kimi Code              | `docs/kimi-code/media/`               | `../../media/`                     |
 | OpenCode               | `docs/opencode/assets/`               | `/assets/`                         |
 
@@ -222,12 +222,12 @@ There is a clear separation between the **tooling** and the **mirrored content**
 
 | Source                 | Content                           | License                                                                                              |
 | ---------------------- | --------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Google Antigravity CLI | public doc                        | © Google — no redistribution license (mirrored from the published pages)                             |
 | Claude Code            | public doc                        | © Anthropic — no redistribution license (mirrored from the published pages)                          |
 | Codex CLI              | docs portal + repo `openai/codex` | **Apache-2.0** for the repo files (license + NOTICE in `docs/codex-cli/`); portal pages as published |
 | DeepSeek API           | public doc                        | © DeepSeek — no redistribution license (converted from HTML)                                         |
-| Xiaomi MiMo API        | public doc                        | © Xiaomi — no redistribution license (mirrored from `.md` twins)                                     |
+| Google Antigravity CLI | public doc                        | © Google — no redistribution license (mirrored from the published pages)                             |
 | Kimi Code              | repo `MoonshotAI/kimi-code`       | **MIT** (license included in `docs/kimi-code/`)                                                      |
 | OpenCode               | repo `anomalyco/opencode`         | **MIT** (license included in `docs/opencode/`)                                                       |
+| Xiaomi MiMo API        | public doc                        | © Xiaomi — no redistribution license (mirrored from `.md` twins)                                     |
 
 Codex (Apache-2.0 for the files mirrored from `openai/codex`) and Kimi (MIT) are OSS: their content is redistributed in compliance, with license and notices included, and each source's `SOURCE.md` states the changes the mirror makes for it (such as component conversion and any link or asset-reference rewriting that source needs). Google, Anthropic, DeepSeek, and Xiaomi are public documentations published without an explicit redistribution license, reproduced faithfully from the published pages (converted from HTML in the case of DeepSeek, normalized from `.md` twins in the case of Xiaomi MiMo) with full attribution and links to the canonical source. Trademarks belong to their respective owners; if you are an owner and want content removed, please open an issue.
