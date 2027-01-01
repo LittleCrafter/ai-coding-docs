@@ -1,7 +1,7 @@
 """Source: OpenCode.
 
-OpenCode's documentation lives as MDX in the open-source repo
-`anomalyco/opencode` under `packages/web/src/content/docs/` (branch `dev`).
+OpenCode's V2 documentation lives as MDX in the open-source repo
+`anomalyco/opencode` under `services/site/src/docs/content/` (branch `dev`).
 We list the tree via the GitHub API and fetch each `.mdx` file from
 raw.githubusercontent.com, converting MDX elements to clean standard Markdown.
 
@@ -10,7 +10,7 @@ downloads raw MDX and runs it through ``_mdx_to_md`` before the content hash
 is computed -- the mirrored files are pure Markdown, never raw MDX.
 
 Upstream also publishes translations of the docs, one top-level directory
-per locale (``pt-br/``, ``ja/``, ... -- see ``KNOWN_LOCALE_DIRS``).  Discovery
+per locale (``br/``, ``ja/``, ... -- see ``KNOWN_LOCALE_DIRS``).  Discovery
 mirrors the English pages only by default and adds the pages of selected
 locales on request: the CLI's ``--locales`` flag stores the selection in the
 run-scoped holder ``config.ACTIVE_LOCALES``, and ``discover()`` also accepts
@@ -52,29 +52,29 @@ if TYPE_CHECKING:
 
 REPO = "anomalyco/opencode"
 BRANCH = "dev"
-DOCS_PREFIX = "packages/web/src/content/docs"
+DOCS_PREFIX = "services/site/src/docs/content"
+ASSETS_PREFIX = "services/site/public/docs/assets"
 RAW_BASE = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}"
 SITE_URL = "https://opencode.ai"
 # The docs site's route prefix.  Distinct from ``DOCS_PREFIX`` on purpose: one
 # is the path of the content directory inside the repository, the other is the
-# path of the documentation tree on the published site, and a link written in a
-# page is stated in the second.
+# path of the documentation tree on the published site.
 DOCS_ROUTE = "/docs"
 SOURCE_URL_BASE = f"{SITE_URL}{DOCS_ROUTE}"
 
-# Static-asset rules for the pipeline's media stage. A few pages embed
-# screenshots via relative refs of the shape ``../../assets/<relpath>`` --
-# those resolve upstream to ``packages/web/src/assets/``, two levels above
-# the content root, but in the mirror (where slugs are flat) they point
-# nowhere. The media stage downloads each referenced asset into
+# Static-asset rules for the pipeline's media stage. In V2, pages reference
+# static files via ``${import.meta.env.BASE_URL}assets/<relpath>`` (normalised
+# to ``/assets/<relpath>`` by ``_convert_base_url_images``) or directly via
+# ``/assets/<relpath>``, both served from ``services/site/public/docs/assets/``.
+# The media stage downloads each referenced asset into
 # ``docs/opencode/assets/`` (write-only-what-changed, hashed), rewrites the
 # in-page refs to resolve from the mirrored page location, and prunes assets
 # no page references anymore.
 MEDIA = AssetSourceConfig(
     name="opencode",
     asset_subdir="assets",
-    ref_prefixes=("../../assets/",),
-    raw_base_url=f"{RAW_BASE}/packages/web/src/assets/",
+    ref_prefixes=("/assets/",),
+    raw_base_url=f"{RAW_BASE}/{ASSETS_PREFIX}/",
 )
 
 CONFIG = SourceConfig(
@@ -83,7 +83,7 @@ CONFIG = SourceConfig(
     home_url=SOURCE_URL_BASE,
     generate_whats_new=False,
     version="1.18.30",
-    origin=f"github.com/{REPO} (`packages/web/src/content/docs/`)",
+    origin=f"github.com/{REPO} (`{DOCS_PREFIX}/`)",
     how_mirrored="scraping (GitHub tree → raw `.mdx` → `.md` conversion)",
 )
 
@@ -324,19 +324,17 @@ _LIST_ITEM_RE = re.compile(
 )
 
 # Known non-English locale directories at the top level of the upstream docs
-# tree (``packages/web/src/content/docs/`` in ``anomalyco/opencode@dev``),
-# verified against the live repository via the GitHub contents API.  Upstream
-# keeps each translation as a top-level directory named by its ISO 639-1
-# code (with an optional region suffix, e.g. ``pt-br``, ``zh-cn``), mirroring
-# the English page structure one level down.
+# tree (``services/site/src/docs/content/`` in ``anomalyco/opencode@dev``),
+# verified against ``packages/locale/src/index.ts`` in the live repository.
+# Upstream keeps each translation as a top-level directory named by its site
+# locale code (e.g. ``br``, ``zh``, ``zht``), mirroring the English page
+# structure one level down.
 #
 # The set is EXPLICIT rather than a name-shape regex (``^[a-z]{2,3}...``)
-# because several English pages have short, locale-shaped names -- the
-# upstream tree today contains ``cli.mdx``, ``go.mdx``, ``tui.mdx``,
-# ``lsp.mdx``, ``ide.mdx``, ``web.mdx``, and ``zen.mdx``.  If upstream ever
-# restructures such a page into a directory (``cli.mdx`` -> ``cli/index.mdx``),
-# a shape heuristic would silently drop the entire subtree; an explicit set
-# can never mistake English content for a locale.
+# because several English pages have short, locale-shaped names -- e.g.
+# ``cli/``, ``build/``, ``console/``.  A shape heuristic could silently drop
+# an English subtree; an explicit set can never mistake English content for a
+# locale.
 #
 # PUBLIC BY DESIGN: the CLI validates its ``--locales`` flag against this set
 # (``all`` expands to it), and discovery only ever mirrors directories it
@@ -352,7 +350,7 @@ _LIST_ITEM_RE = re.compile(
 KNOWN_LOCALE_DIRS = frozenset(
     {
         "ar",
-        "bs",
+        "br",
         "da",
         "de",
         "es",
@@ -360,14 +358,14 @@ KNOWN_LOCALE_DIRS = frozenset(
         "it",
         "ja",
         "ko",
-        "nb",
+        "no",
         "pl",
-        "pt-br",
         "ru",
         "th",
         "tr",
-        "zh-cn",
-        "zh-tw",
+        "uk",
+        "zh",
+        "zht",
     }
 )
 
@@ -981,6 +979,110 @@ def _dedent_container_fences(text: str) -> str:
     return "".join(out)
 
 
+# V2 docs embed local images with ``import.meta.env.BASE_URL``, e.g.
+# ``<img src={`${import.meta.env.BASE_URL}assets/cli/settings.png`} alt="..." />``.
+# Converted to standard Markdown ``![alt](/assets/...)`` so the output stays
+# pure Markdown and the pipeline's media stage mirrors them with a single
+# ``/assets/`` prefix.
+_IMG_TAG_RE = re.compile(
+    r"<img\b(" + _JSX_ATTRS + r")\s*/?>", re.DOTALL | re.IGNORECASE
+)
+_IMG_BASE_URL_SRC_RE = re.compile(
+    r"""src\s*=\s*\{\s*`\$\{import\.meta\.env\.BASE_URL\}(assets/[^`]+)`\s*\}""",
+    re.IGNORECASE,
+)
+_IMG_ALT_RE = re.compile(r"""alt\s*=\s*(["'])(.*?)\1""", re.DOTALL | re.IGNORECASE)
+
+# V2 docs use ``<CodeTabs id="..." label="..." tabs={[{ label: "...", code: "..." }, ...]} />``
+# for multi-method command snippets (install commands, platform checks).
+_CODE_TABS_RE = re.compile(
+    r"<CodeTabs\b(" + _JSX_ATTRS + r")\s*/>", re.DOTALL | re.IGNORECASE
+)
+_CODE_TAB_ENTRY_RE = re.compile(
+    r"""\{\s*label\s*:\s*(?:"((?:\\.|[^"\\])*)"|'((?:\\.|[^'\\])*)')\s*,\s*code\s*:\s*(?:"((?:\\.|[^"\\])*)"|'((?:\\.|[^'\\])*)')\s*,?\s*\}""",
+    re.DOTALL,
+)
+
+# V2 docs use ``<Card title="..." href="...">description</Card>`` inside
+# ``<CardGroup>`` sections. Converted to Markdown bullet links so titles and
+# targets survive generic JSX stripping.
+_CARD_BLOCK_RE = re.compile(
+    r"<Card\b(" + _JSX_ATTRS + r")\s*>(.*?)</Card\s*>", re.DOTALL | re.IGNORECASE
+)
+_CARD_HREF_RE = re.compile(r"""href\s*=\s*(["'])(.*?)\1""", re.IGNORECASE)
+
+
+def _unescape_js_string(value: str) -> str:
+    """Decode the common escapes found inside JS string literals."""
+    return (
+        value.replace(r"\\", "\0")
+        .replace(r"\"", '"')
+        .replace(r"\'", "'")
+        .replace(r"\n", "\n")
+        .replace(r"\t", "\t")
+        .replace("\0", "\\")
+    )
+
+
+def _convert_base_url_images(text: str) -> str:
+    """Convert V2 ``<img src={`${import.meta.env.BASE_URL}assets/...`} />`` to Markdown."""
+
+    def _replace(match: re.Match[str]) -> str:
+        attrs = match.group(1)
+        src_match = _IMG_BASE_URL_SRC_RE.search(attrs)
+        if not src_match:
+            return match.group(0)
+        alt_match = _IMG_ALT_RE.search(attrs)
+        alt = alt_match.group(2).strip() if alt_match else ""
+        return f"![{alt}](/{src_match.group(1)})"
+
+    return _IMG_TAG_RE.sub(_replace, text)
+
+
+def _convert_code_tabs(text: str) -> str:
+    """Convert V2 self-closing ``<CodeTabs tabs={[...]} />`` into Markdown code blocks."""
+
+    def _replace(match: re.Match[str]) -> str:
+        attrs = match.group(1)
+        entries = list(_CODE_TAB_ENTRY_RE.finditer(attrs))
+        if not entries:
+            return match.group(0)
+        parts: list[str] = []
+        for entry in entries:
+            label = _unescape_js_string(
+                entry.group(1) if entry.group(1) is not None else entry.group(2)
+            ).strip()
+            code = _unescape_js_string(
+                entry.group(3) if entry.group(3) is not None else entry.group(4)
+            ).rstrip()
+            fence = "```"
+            while fence in code:
+                fence += "`"
+            block = f"{fence}\n{code}\n{fence}"
+            parts.append(f"**{label}**\n\n{block}" if label else block)
+        return "\n\n".join(parts)
+
+    return _CODE_TABS_RE.sub(_replace, text)
+
+
+def _convert_cards(text: str) -> str:
+    """Convert V2 ``<Card title="..." href="...">...</Card>`` blocks to bullet links."""
+
+    def _replace(match: re.Match[str]) -> str:
+        attrs = match.group(1)
+        title_match = _TITLE_RE.search(attrs)
+        href_match = _CARD_HREF_RE.search(attrs)
+        if not title_match:
+            return match.group(2)
+        title = title_match.group(2).strip()
+        href = href_match.group(2).strip() if href_match else ""
+        body = " ".join(line.strip() for line in match.group(2).splitlines()).strip()
+        heading = f"**[{title}]({href})**" if href else f"**{title}**"
+        return f"- {heading} — {body}" if body else f"- {heading}"
+
+    return _CARD_BLOCK_RE.sub(_replace, text)
+
+
 def _convert_tab_items(text: str) -> str:
     """Convert <TabItem label="..."> opening tags into bold label headers.
 
@@ -1288,6 +1390,12 @@ def _mdx_to_md(content: str) -> str:
     #    callout converter ever sees the block.
     text = _IMPORT_EXPORT_RE.sub("", text)
 
+    # 4.5 Convert V2 ``<img src={`${import.meta.env.BASE_URL}assets/...`} />``
+    #     and ``<CodeTabs tabs={[...]} />`` before generic self-closing JSX
+    #     stripping removes them.
+    text = _convert_base_url_images(text)
+    text = _convert_code_tabs(text)
+
     # 5. Strip self-closing JSX tags (e.g. ``<Card title="X" />``,
     #    ``<Link href="..." />``).  These are typically Astro/Starlight
     #    decorative or navigation components whose visual content is not
@@ -1298,6 +1406,10 @@ def _mdx_to_md(content: str) -> str:
     # 5.5 Convert <TabItem label="..."> opening tags into bold markdown labels
     #     so package manager or platform tab names survive.
     text = _convert_tab_items(text)
+
+    # 5.55 Convert V2 <Card title="..." href="...">...</Card> blocks into
+    #      bullet links before generic JSX tags are stripped.
+    text = _convert_cards(text)
 
     # 5.6 Re-indent the fenced code blocks of each tab container.  This MUST
     #     run after the import/export strip above: the strip is line-anchored,
@@ -1357,14 +1469,19 @@ def _page_source_url(slug: str) -> str:
     """Return the live docs-site URL of the page with *slug*.
 
     ``intro`` is not a route of its own: it is the site's landing layout, so
-    the English landing page is served at the docs root and each locale's
-    landing page at that locale's root.  Appending the slug to the base would
-    record ``/docs/intro`` (and ``/docs/pt-br/intro``) -- URLs that 404,
-    because no such page exists on the site.  Every other slug is the route
-    the site serves under the same base.
+    the English landing page is served at ``/docs`` and each V2 locale's
+    landing page is served at ``/<locale>/docs`` (and its subpages at
+    ``/<locale>/docs/<slug>``).  Every other English slug is served under
+    ``/docs/<slug>``.
     """
     if slug == "intro":
         return SOURCE_URL_BASE
+    if "/" in slug:
+        first, rest = slug.split("/", 1)
+        if first in KNOWN_LOCALE_DIRS:
+            if rest == "intro":
+                return f"{SITE_URL}/{first}{DOCS_ROUTE}"
+            return f"{SITE_URL}/{first}{DOCS_ROUTE}/{rest}"
     if slug.endswith("/intro"):
         return f"{SOURCE_URL_BASE}/{slug[: -len('/intro')]}"
     return f"{SOURCE_URL_BASE}/{slug}"
@@ -1506,8 +1623,8 @@ def discover(
             continue  # skip directories ("tree" entries) and submodules
         path = entry.get("path", "")
 
-        # Docs-prefix filter: only files under DOCS_PREFIX (the Starlight
-        # content directory of the upstream web package) are documentation.
+        # Docs-prefix filter: only files under DOCS_PREFIX (the docs content
+        # directory in services/site) are documentation.
         # Everything else in the repo -- source code, the repo's own README
         # and CHANGELOG, other packages' files -- is not docs content, and
         # without this guard it would be mirrored into docs/opencode/
@@ -1893,6 +2010,11 @@ def _resolve_site_href(href: str, current_slug: str, known_slugs: set[str]) -> s
     # is also what the upstream URL is built from.
     path = f"/{path}"
 
+    if path.startswith("/assets/"):
+        # Docs-local static assets are downloaded and rewritten to relative
+        # paths by the pipeline's media stage; leave them intact here.
+        return f"{path}{query_suffix}{suffix}"
+
     if path.rstrip("/") == DOCS_ROUTE:
         # The docs root is the landing page's route, not a page of its own.
         slug, upstream = "intro", SOURCE_URL_BASE
@@ -1900,7 +2022,12 @@ def _resolve_site_href(href: str, current_slug: str, known_slugs: set[str]) -> s
         slug = path[len(DOCS_ROUTE) :].strip("/")
         upstream = f"{SITE_URL}{path.rstrip('/')}"
     else:
-        return f"{SITE_URL}{path}{query_suffix}{suffix}"
+        # V2 docs write internal links relative to the docs root (e.g.
+        # ``/config``, ``/build/plugins``). Mirrored slugs become local
+        # relative ``.md`` links; unmirrored docs routes (such as the
+        # generated ``/build/api`` reference) fall back to the published site.
+        slug = path.strip("/")
+        upstream = f"{SOURCE_URL_BASE}/{slug}"
 
     if slug not in known_slugs:
         return f"{upstream}{query_suffix}{suffix}"

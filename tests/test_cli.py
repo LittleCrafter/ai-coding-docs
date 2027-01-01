@@ -128,8 +128,8 @@ def test_main_locales_flag_stores_validated_selection(monkeypatch):
         return 0
 
     monkeypatch.setattr(pipeline, "run", fake_run)
-    assert cli.main(["--locales", "pt-br,es"]) == 0
-    assert config.ACTIVE_LOCALES == ("es", "pt-br")
+    assert cli.main(["--locales", "br,es"]) == 0
+    assert config.ACTIVE_LOCALES == ("br", "es")
     # pipeline.run must not receive the selection as a new keyword argument.
     assert "locales" not in seen
 
@@ -150,13 +150,13 @@ def test_main_locales_tolerates_whitespace_and_duplicates(monkeypatch):
     (``es`` twice) must be tolerated; the stored selection is sorted and
     deduplicated."""
     monkeypatch.setattr(pipeline, "run", lambda *args, **kwargs: 0)
-    assert cli.main(["--locales", "es, pt-br ,es"]) == 0
-    assert config.ACTIVE_LOCALES == ("es", "pt-br")
+    assert cli.main(["--locales", "es, br ,es"]) == 0
+    assert config.ACTIVE_LOCALES == ("br", "es")
 
 
 @pytest.mark.parametrize(
     "bad_value",
-    ["", "xx", "pt-br,xx", "pt-br,,es", ",pt-br", "pt-br,", "all,pt-br"],
+    ["", "xx", "br,xx", "br,,es", ",br", "br,", "all,br"],
 )
 def test_main_rejects_invalid_locales(bad_value, capsys):
     """--locales must fail fast with argparse's usage-error exit code 2 --
@@ -400,7 +400,7 @@ def test_main_check_links_does_not_call_pipeline_run(monkeypatch):
         ["--force"],
         ["--concurrency", "2"],
         ["--workers", "4"],
-        ["--locales", "pt-br"],
+        ["--locales", "br"],
     ],
 )
 def test_main_check_links_rejects_incompatible_flags(incompatible_flag, capsys):
@@ -447,7 +447,7 @@ def test_main_check_links_zero_scanned_files_warns_and_returns_1(monkeypatch, ca
 def test_main_locales_warns_when_used_with_non_opencode_source(monkeypatch, capsys):
     """--locales specified with a non-opencode source prints an informational note to stderr."""
     monkeypatch.setattr(pipeline, "run", lambda **kwargs: 0)
-    ret = cli.main(["--source", "claude-code", "--locales", "pt-br"])
+    ret = cli.main(["--source", "claude-code", "--locales", "br"])
     assert ret == 0
     captured = capsys.readouterr()
     assert "Note: --locales is only supported by opencode" in captured.err

@@ -1,344 +1,854 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
-  "version": "1.19.5",
-  "last_updated": "2026-11-07T09:22:38Z",
+  "version": "2.7.0",
+  "last_updated": "2026-12-31T18:06:02Z",
   "files": {
-    "acp": {
-      "slug": "acp",
-      "title": "ACP Support",
-      "group": "root",
-      "source_url": "https://opencode.ai/docs/acp",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/acp.mdx",
-      "source_id": "packages/web/src/content/docs/acp.mdx",
-      "hash": "f65ac4271f0a700e224019b72ee06b7f4429cdcb93921dcc7cf88916abbc8346",
-      "last_updated": "2026-10-23T02:07:14Z"
-    },
     "agents": {
       "slug": "agents",
       "title": "Agents",
       "group": "root",
       "source_url": "https://opencode.ai/docs/agents",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/agents.mdx",
-      "source_id": "packages/web/src/content/docs/agents.mdx",
-      "hash": "5b419288fdeee97a90054b6184a4213e033e0628b5ab71767385c6b0a87f5177",
-      "last_updated": "2026-11-06T18:36:16Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/agents.mdx",
+      "source_id": "services/site/src/docs/content/agents.mdx",
+      "hash": "f0737ae609dfac3af2c3c4f92b4cba9b1fd2805df0088d69d3cc641431f63c0b",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "attachments": {
+      "slug": "attachments",
+      "title": "Attachments",
+      "group": "root",
+      "source_url": "https://opencode.ai/docs/attachments",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/attachments.mdx",
+      "source_id": "services/site/src/docs/content/attachments.mdx",
+      "hash": "251ddc62353f91e505eb0a1864811508c4f63fa9d98361cc0e63d7ae7091d103",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build": {
+      "slug": "build",
+      "title": "Build on OpenCode",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/index.mdx",
+      "source_id": "services/site/src/docs/content/build/index.mdx",
+      "hash": "46827a0c023aabc1eb1f4e3a1bf3092656f2f7bf06c904304a430d3da1578153",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/ai": {
+      "slug": "build/ai",
+      "title": "AI overview",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/ai",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/ai/index.mdx",
+      "source_id": "services/site/src/docs/content/build/ai/index.mdx",
+      "hash": "76ab4c56ec8c752fd112e6ff5ecbf782c20a197b3f2dc83ae01dad064eff144b",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/ai/effect": {
+      "slug": "build/ai/effect",
+      "title": "Effect AI",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/ai/effect",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/ai/effect.mdx",
+      "source_id": "services/site/src/docs/content/build/ai/effect.mdx",
+      "hash": "d4f1e86bcb1bd23fe28ec1892fb320b513e41ed3ce5982f2e5043d7ca0c050d2",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/ai/rust": {
+      "slug": "build/ai/rust",
+      "title": "Rust",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/ai/rust",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/ai/rust.mdx",
+      "source_id": "services/site/src/docs/content/build/ai/rust.mdx",
+      "hash": "6a680586192375b1b896a6a21cdf773eb083f11a243a7c1535bce520403e7ad2",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/client": {
+      "slug": "build/client",
+      "title": "JavaScript",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/client",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/client/index.mdx",
+      "source_id": "services/site/src/docs/content/build/client/index.mdx",
+      "hash": "f6524f7f15dc60f5b0077fd1f0c74ff026ccd9bac32844ab855a68f9250842ec",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/client/effect": {
+      "slug": "build/client/effect",
+      "title": "Effect client",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/client/effect",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/client/effect.mdx",
+      "source_id": "services/site/src/docs/content/build/client/effect.mdx",
+      "hash": "ce7eb1a5ed6416721b82f80f5e9f6bc658fdb789d80969c0fff07a65e2dab8d0",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/plugins": {
+      "slug": "build/plugins",
+      "title": "Building plugins",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/plugins",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/index.mdx",
+      "source_id": "services/site/src/docs/content/build/plugins/index.mdx",
+      "hash": "403cdf9dc7e851b0ea1df218da9bca1ae8a93fe7eb2c01eafbe7d565eb4dc2c7",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/plugins/cli": {
+      "slug": "build/plugins/cli",
+      "title": "Building TUI plugins",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/plugins/cli",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/cli.mdx",
+      "source_id": "services/site/src/docs/content/build/plugins/cli.mdx",
+      "hash": "11cb8bb5dd32206bf8aabb2ad297b8b96dabd28eceee8d6063138413e7f28803",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/plugins/effect": {
+      "slug": "build/plugins/effect",
+      "title": "Effect plugins",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/plugins/effect",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/effect.mdx",
+      "source_id": "services/site/src/docs/content/build/plugins/effect.mdx",
+      "hash": "1c69e092479f4db8f7ffffc99c4a851b418a31de776a4e0acf6e148f417bb409",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/plugins/effect/rpc": {
+      "slug": "build/plugins/effect/rpc",
+      "title": "Effect plugin RPC",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/plugins/effect/rpc",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/effect/rpc.mdx",
+      "source_id": "services/site/src/docs/content/build/plugins/effect/rpc.mdx",
+      "hash": "c01bca487b0f7578eebe0820156fe25163e00270a112877132ec60bcf04ac8b2",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/plugins/gui": {
+      "slug": "build/plugins/gui",
+      "title": "GUI",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/plugins/gui",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/gui/index.mdx",
+      "source_id": "services/site/src/docs/content/build/plugins/gui/index.mdx",
+      "hash": "1ff67363bd2ec367822cf31e14424f7f1d0fee43742d7ebeb85d8e7686eaad02",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/plugins/migrate-v1": {
+      "slug": "build/plugins/migrate-v1",
+      "title": "Migrate plugins from V1",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/plugins/migrate-v1",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/migrate-v1.mdx",
+      "source_id": "services/site/src/docs/content/build/plugins/migrate-v1.mdx",
+      "hash": "e18b1ad0cd97b3bc8a9667c0d80736bf5b1a077d76ddd36d6dbf0fadf0973f34",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/plugins/rpc": {
+      "slug": "build/plugins/rpc",
+      "title": "Plugin RPC",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/plugins/rpc",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/rpc.mdx",
+      "source_id": "services/site/src/docs/content/build/plugins/rpc.mdx",
+      "hash": "64d3f760ad73b80086d88c8e5bde73b0a73070e56d82f29b99c4827e458db433",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/plugins/server": {
+      "slug": "build/plugins/server",
+      "title": "Server",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/plugins/server",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/plugins/server.mdx",
+      "source_id": "services/site/src/docs/content/build/plugins/server.mdx",
+      "hash": "662a2006bfe5e29ffd9dcaff9ea60a8d6e312069a662e53556a7d1e1edc48363",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/sdk": {
+      "slug": "build/sdk",
+      "title": "SDK overview",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/sdk",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/sdk/index.mdx",
+      "source_id": "services/site/src/docs/content/build/sdk/index.mdx",
+      "hash": "8361036249671439eeea8ad00d0b8ce91bdc5d05256a21709d4c80adfa9c22d7",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/sdk/cloudflare": {
+      "slug": "build/sdk/cloudflare",
+      "title": "Cloudflare",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/sdk/cloudflare",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/sdk/cloudflare.mdx",
+      "source_id": "services/site/src/docs/content/build/sdk/cloudflare.mdx",
+      "hash": "bb3c3630e213e8a71ed82ab39eea4281da7180ed2ff05242d4d9dda3834c0a49",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "build/sdk/effect": {
+      "slug": "build/sdk/effect",
+      "title": "Effect SDK",
+      "group": "build",
+      "source_url": "https://opencode.ai/docs/build/sdk/effect",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/build/sdk/effect.mdx",
+      "source_id": "services/site/src/docs/content/build/sdk/effect.mdx",
+      "hash": "0bd7cc779cb19246749f9bf61d3272950ed01f78d792c987a9baf9d9d7f16e51",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "claude-agent": {
+      "slug": "claude-agent",
+      "title": "Claude Agent",
+      "group": "root",
+      "source_url": "https://opencode.ai/docs/claude-agent",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/claude-agent.mdx",
+      "source_id": "services/site/src/docs/content/claude-agent.mdx",
+      "hash": "6e512f440ad45e478514740ddd766de797964721e54fd6b6b0419ddcdcd0bcd6",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "cli": {
       "slug": "cli",
-      "title": "CLI",
-      "group": "root",
+      "title": "CLI intro",
+      "group": "cli",
       "source_url": "https://opencode.ai/docs/cli",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/cli.mdx",
-      "source_id": "packages/web/src/content/docs/cli.mdx",
-      "hash": "5a54c6d629d7584fcea495b078af2d36872518a20e87370d967cb20f155c8a8a",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/index.mdx",
+      "source_id": "services/site/src/docs/content/cli/index.mdx",
+      "hash": "a60b8d4924ca86c37baaf2c41ee760b52a0703f18679c3f563333488cd6d8106",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "cli/acp": {
+      "slug": "cli/acp",
+      "title": "ACP",
+      "group": "cli",
+      "source_url": "https://opencode.ai/docs/cli/acp",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/acp.mdx",
+      "source_id": "services/site/src/docs/content/cli/acp.mdx",
+      "hash": "671935310d641cdc4032e3f29d2b0e234eff80c8493b715de6558a8f90076b0a",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "cli/commands": {
+      "slug": "cli/commands",
+      "title": "CLI commands",
+      "group": "cli",
+      "source_url": "https://opencode.ai/docs/cli/commands",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/commands.mdx",
+      "source_id": "services/site/src/docs/content/cli/commands.mdx",
+      "hash": "760501440075b0ffeaaa4bead7c0fedfaf6bab98c6e41d1d8e8d046d9e98f6f7",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "cli/config": {
+      "slug": "cli/config",
+      "title": "Settings",
+      "group": "cli",
+      "source_url": "https://opencode.ai/docs/cli/config",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/config.mdx",
+      "source_id": "services/site/src/docs/content/cli/config.mdx",
+      "hash": "d228fa46148381eed3a2e878c0bd780cc5141f4636a43a1623fa9a943bbff71d",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "cli/keybinds": {
+      "slug": "cli/keybinds",
+      "title": "Keybinds",
+      "group": "cli",
+      "source_url": "https://opencode.ai/docs/cli/keybinds",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/keybinds.mdx",
+      "source_id": "services/site/src/docs/content/cli/keybinds.mdx",
+      "hash": "72a58dd0876f494276bea70db48823c1d9d1254cd0ec9871b8d8d0fe02cca99b",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "cli/plugins": {
+      "slug": "cli/plugins",
+      "title": "CLI plugins",
+      "group": "cli",
+      "source_url": "https://opencode.ai/docs/cli/plugins",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/plugins.mdx",
+      "source_id": "services/site/src/docs/content/cli/plugins.mdx",
+      "hash": "6b8fb900291495c3a573a82d26b14bef93e1cae0be9d0195d1f29a4ca66db551",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "cli/providers": {
+      "slug": "cli/providers",
+      "title": "CLI providers",
+      "group": "cli",
+      "source_url": "https://opencode.ai/docs/cli/providers",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/providers.mdx",
+      "source_id": "services/site/src/docs/content/cli/providers.mdx",
+      "hash": "2f29d237c7a14bbb9f16c18348e4237b9a6ef9767d1c8beea8ff2d5e123487bc",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "cli/theme": {
+      "slug": "cli/theme",
+      "title": "CLI theme",
+      "group": "cli",
+      "source_url": "https://opencode.ai/docs/cli/theme",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/theme.mdx",
+      "source_id": "services/site/src/docs/content/cli/theme.mdx",
+      "hash": "b056682062ddb403e57817cf5f60430b7688f576fbe82a37a34a3307e4f2a578",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "cli/tui": {
+      "slug": "cli/tui",
+      "title": "TUI",
+      "group": "cli",
+      "source_url": "https://opencode.ai/docs/cli/tui",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/tui.mdx",
+      "source_id": "services/site/src/docs/content/cli/tui.mdx",
+      "hash": "ad9506dd4dce9d260432640de7fe1cc806c4f530be84e00d4ea6b043949ccaef",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "cli/web": {
+      "slug": "cli/web",
+      "title": "Web",
+      "group": "cli",
+      "source_url": "https://opencode.ai/docs/cli/web",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/cli/web.mdx",
+      "source_id": "services/site/src/docs/content/cli/web.mdx",
+      "hash": "3e6913f36d789141a1fccf31aee566552d95bf1aeed5673f551f8acaccead09d",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "commands": {
       "slug": "commands",
       "title": "Commands",
       "group": "root",
       "source_url": "https://opencode.ai/docs/commands",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/commands.mdx",
-      "source_id": "packages/web/src/content/docs/commands.mdx",
-      "hash": "2416aa58a5136a0c8f7f06352052c7c7655dfeab3703ddea928b6a9cac6d0a37",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/commands.mdx",
+      "source_id": "services/site/src/docs/content/commands.mdx",
+      "hash": "42eb34711c658d2682eed7b1cdf4cb7c2ee534c61ecfa4884c7ead55b036496a",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "compaction": {
+      "slug": "compaction",
+      "title": "Compaction",
+      "group": "root",
+      "source_url": "https://opencode.ai/docs/compaction",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/compaction.mdx",
+      "source_id": "services/site/src/docs/content/compaction.mdx",
+      "hash": "5018483ffe0fb4e9846028eaa33cefb0d76a554ca39643187b62ae96d96a6e16",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "config": {
       "slug": "config",
       "title": "Config",
       "group": "root",
       "source_url": "https://opencode.ai/docs/config",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/config.mdx",
-      "source_id": "packages/web/src/content/docs/config.mdx",
-      "hash": "8359fc12fd44eeccf494321803e4b2f07bb31719e025a24cc4b33a0173fbc4f0",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/config.mdx",
+      "source_id": "services/site/src/docs/content/config.mdx",
+      "hash": "cf0ed5ca6e13eee90d677f425d3596f7f5555e9ebab88f5b5a073df2f6023a58",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
-    "custom-tools": {
-      "slug": "custom-tools",
-      "title": "Custom Tools",
-      "group": "root",
-      "source_url": "https://opencode.ai/docs/custom-tools",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/custom-tools.mdx",
-      "source_id": "packages/web/src/content/docs/custom-tools.mdx",
-      "hash": "5fba34042106d444de9bd8acac176f633b654cf23c0ca33b3695c5c2d18da2c9",
-      "last_updated": "2026-10-23T02:07:14Z"
+    "console": {
+      "slug": "console",
+      "title": "Console intro",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/index.mdx",
+      "source_id": "services/site/src/docs/content/console/index.mdx",
+      "hash": "48a7b267c04c0cea1f18e7d7da542fe504c58cad134863313eb36f2c21d4a218",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
-    "ecosystem": {
-      "slug": "ecosystem",
-      "title": "Ecosystem",
-      "group": "root",
-      "source_url": "https://opencode.ai/docs/ecosystem",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/ecosystem.mdx",
-      "source_id": "packages/web/src/content/docs/ecosystem.mdx",
-      "hash": "4453d3a0685511eb38ebfb0eb44f7ecd7f22bbec1168d8264bf43e761e52a077",
-      "last_updated": "2026-10-23T02:07:14Z"
+    "console/api": {
+      "slug": "console/api",
+      "title": "API Overview",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/index.mdx",
+      "source_id": "services/site/src/docs/content/console/api/index.mdx",
+      "hash": "afd7cc31a3b613a8730a23064154da83ed438a7a02e8523c91fc0042a4e374b6",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/api/ai-sdk": {
+      "slug": "console/api/ai-sdk",
+      "title": "AI SDK",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api/ai-sdk",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/ai-sdk.mdx",
+      "source_id": "services/site/src/docs/content/console/api/ai-sdk.mdx",
+      "hash": "afad8ea32129e8c69b27518c099eda0e5008475f7f406e31b1f557aba128bff0",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/api/batches": {
+      "slug": "console/api/batches",
+      "title": "Batch API",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api/batches",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/batches.mdx",
+      "source_id": "services/site/src/docs/content/console/api/batches.mdx",
+      "hash": "77080bda137879ca7a78b15b54e24c9f7987c7cd54e5e3893ad02536f11425ca",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/api/budget-policies": {
+      "slug": "console/api/budget-policies",
+      "title": "Budget policies API",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api/budget-policies",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/budget-policies.mdx",
+      "source_id": "services/site/src/docs/content/console/api/budget-policies.mdx",
+      "hash": "0fc7f3b18adfa35ba2be4cdb4555850935b1c9c7fe291e6c2aa2f0feeb602b7c",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/api/images": {
+      "slug": "console/api/images",
+      "title": "Images API",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api/images",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/images.mdx",
+      "source_id": "services/site/src/docs/content/console/api/images.mdx",
+      "hash": "87006a9968e382856b8989225c5678b94b7e361596fa897f8b56078a436b9e65",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/api/inference": {
+      "slug": "console/api/inference",
+      "title": "Inference API",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api/inference",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/inference.mdx",
+      "source_id": "services/site/src/docs/content/console/api/inference.mdx",
+      "hash": "6b48c8e8d0ee1c53e3718f91c76a8818a2c98f7d4ad4058f6732e4668015cee1",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/api/management": {
+      "slug": "console/api/management",
+      "title": "Management API",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api/management",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/management.mdx",
+      "source_id": "services/site/src/docs/content/console/api/management.mdx",
+      "hash": "51ea3b6a39c3fddb5f6f98f471e1910a26693e8f46f73a291b8dd8d821858840",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/api/models": {
+      "slug": "console/api/models",
+      "title": "Model list API",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api/models",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/models.mdx",
+      "source_id": "services/site/src/docs/content/console/api/models.mdx",
+      "hash": "3c4c63b462f048a8944102c9e77f38a6b78cf62b41816a167295072297eab78f",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/api/providers": {
+      "slug": "console/api/providers",
+      "title": "Providers API",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api/providers",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/providers.mdx",
+      "source_id": "services/site/src/docs/content/console/api/providers.mdx",
+      "hash": "89fdc92eb6775409b8ee7460d95b75a290341926de66beb1eb14f40d9867b132",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/api/responses-websocket": {
+      "slug": "console/api/responses-websocket",
+      "title": "Responses WebSocket",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api/responses-websocket",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/responses-websocket.mdx",
+      "source_id": "services/site/src/docs/content/console/api/responses-websocket.mdx",
+      "hash": "1d9b166d8398b02fd1b63a593a3d5b2b7ca8f560546b02c5ccd65b0aab75d96d",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/api/usage-export": {
+      "slug": "console/api/usage-export",
+      "title": "Usage export API",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api/usage-export",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/usage-export.mdx",
+      "source_id": "services/site/src/docs/content/console/api/usage-export.mdx",
+      "hash": "7da687ac0bb0b989066dbfdcb737b88c3c03727f41c8f0950ffccd45f0f5893f",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/api/videos": {
+      "slug": "console/api/videos",
+      "title": "Videos API",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/api/videos",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/api/videos.mdx",
+      "source_id": "services/site/src/docs/content/console/api/videos.mdx",
+      "hash": "c0afba1922786a58eb966870d65716ddaa8cad4a111b34330deb8c3726f3031f",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/billing": {
+      "slug": "console/billing",
+      "title": "Billing",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/billing",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/billing.mdx",
+      "source_id": "services/site/src/docs/content/console/billing.mdx",
+      "hash": "7d70c76986123e51489c0afd989196fff1050ecaf070c6051832575b3c3345bb",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/budgets": {
+      "slug": "console/budgets",
+      "title": "Budgets",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/budgets",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/budgets.mdx",
+      "source_id": "services/site/src/docs/content/console/budgets.mdx",
+      "hash": "038df1aff2f976862adcdb58c980c078e0d60e004e27d0dcb5f9f964fe661407",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/gateways": {
+      "slug": "console/gateways",
+      "title": "Gateways",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/gateways",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/gateways.mdx",
+      "source_id": "services/site/src/docs/content/console/gateways.mdx",
+      "hash": "dc62e8a993dfd83fa8b114306df0346249b55cd52e25eabffeb767afc48265dd",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/go": {
+      "slug": "console/go",
+      "title": "Go",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/go",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/go.mdx",
+      "source_id": "services/site/src/docs/content/console/go.mdx",
+      "hash": "ca31b07f395c164bdb5ad37c3de5bca642618e3a9d57d88d17e9cf3122e5cc58",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/harnesses": {
+      "slug": "console/harnesses",
+      "title": "Harnesses",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/harnesses",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/harnesses/index.mdx",
+      "source_id": "services/site/src/docs/content/console/harnesses/index.mdx",
+      "hash": "e1619495825fcfe8f085e4041b554d6d820209fa9dbd25b3d3c9e83a45fd840d",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/harnesses/claude-code": {
+      "slug": "console/harnesses/claude-code",
+      "title": "Claude Code",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/harnesses/claude-code",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/harnesses/claude-code.mdx",
+      "source_id": "services/site/src/docs/content/console/harnesses/claude-code.mdx",
+      "hash": "3b04963ac47e83244bd821f072bd017ffcbfa0acbb38ddad2a127d5377a4d26a",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/harnesses/codex": {
+      "slug": "console/harnesses/codex",
+      "title": "Codex",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/harnesses/codex",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/harnesses/codex.mdx",
+      "source_id": "services/site/src/docs/content/console/harnesses/codex.mdx",
+      "hash": "1c0f916b1ff8fedf04cc702f985ba4c18ce6bb1a9e117b922612af39d33622e6",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/harnesses/hermes": {
+      "slug": "console/harnesses/hermes",
+      "title": "Hermes",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/harnesses/hermes",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/harnesses/hermes.mdx",
+      "source_id": "services/site/src/docs/content/console/harnesses/hermes.mdx",
+      "hash": "bec72273787776ddb50f34d5597040da77d4bb41d25cb5fca1420d0b429b2ded",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/harnesses/openclaw": {
+      "slug": "console/harnesses/openclaw",
+      "title": "OpenClaw",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/harnesses/openclaw",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/harnesses/openclaw.mdx",
+      "source_id": "services/site/src/docs/content/console/harnesses/openclaw.mdx",
+      "hash": "19bc91b7c7f849e563a6d7bf80fb3d6c9c8c058a0c3a6f40a02b200b97a21f0c",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/harnesses/pi": {
+      "slug": "console/harnesses/pi",
+      "title": "Pi",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/harnesses/pi",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/harnesses/pi.mdx",
+      "source_id": "services/site/src/docs/content/console/harnesses/pi.mdx",
+      "hash": "58f0066af3812d5beb05b32bf59ec2897eeb42487f494216a982ee82137ce329",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/harnesses/raycast": {
+      "slug": "console/harnesses/raycast",
+      "title": "Raycast",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/harnesses/raycast",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/harnesses/raycast.mdx",
+      "source_id": "services/site/src/docs/content/console/harnesses/raycast.mdx",
+      "hash": "785e4fa14772d4b576a5bf703b7fd2ddda06ce2f999c3cf28715b0b059f610bc",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/members": {
+      "slug": "console/members",
+      "title": "Members",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/members",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/members.mdx",
+      "source_id": "services/site/src/docs/content/console/members.mdx",
+      "hash": "ceba49cde7d3b0ecad45e0d1f05765d222d75dc5940df457ae29bdf486d41e6f",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/models": {
+      "slug": "console/models",
+      "title": "Console models",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/models",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/models.mdx",
+      "source_id": "services/site/src/docs/content/console/models.mdx",
+      "hash": "89dd0d22550686018c9b49f4961cff501498d073c26974186ea442c660bff3b1",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/providers": {
+      "slug": "console/providers",
+      "title": "Console providers",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/providers",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/providers.mdx",
+      "source_id": "services/site/src/docs/content/console/providers.mdx",
+      "hash": "f38095528f31bb1301d572fb2bc7746f0aa15bd91e72d8157b26065e94103b2b",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/scim": {
+      "slug": "console/scim",
+      "title": "Directory sync",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/scim",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/scim.mdx",
+      "source_id": "services/site/src/docs/content/console/scim.mdx",
+      "hash": "04b90c8806f9f4dbe56655ac9f50542c2c40fc408767d88f9721012f3138752a",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/sso": {
+      "slug": "console/sso",
+      "title": "SSO",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/sso",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/sso.mdx",
+      "source_id": "services/site/src/docs/content/console/sso.mdx",
+      "hash": "0efe62bc151a62b995ccba76a0ac72ec6ec9c7a0fd5abb200aa128c011d6c6ed",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/websearch": {
+      "slug": "console/websearch",
+      "title": "Console web search",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/websearch",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/websearch.mdx",
+      "source_id": "services/site/src/docs/content/console/websearch.mdx",
+      "hash": "20b832a8e96f820db5df2193cb0f55803360ca0872e00f96b69f977b70044f58",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "console/workspaces": {
+      "slug": "console/workspaces",
+      "title": "Basics",
+      "group": "console",
+      "source_url": "https://opencode.ai/docs/console/workspaces",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/console/workspaces.mdx",
+      "source_id": "services/site/src/docs/content/console/workspaces.mdx",
+      "hash": "3cdc93a2ee4f8169ef6ec5d3c00208efc8834b48971c069ee9f5234ae5db9d11",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "enterprise": {
       "slug": "enterprise",
       "title": "Enterprise",
       "group": "root",
       "source_url": "https://opencode.ai/docs/enterprise",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/enterprise.mdx",
-      "source_id": "packages/web/src/content/docs/enterprise.mdx",
-      "hash": "154de629f2f9e5ee6b694b7422490b716c023a06c88f3ef0831d4a0d94088b42",
-      "last_updated": "2026-10-15T18:47:05Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/enterprise.mdx",
+      "source_id": "services/site/src/docs/content/enterprise.mdx",
+      "hash": "3ce83f9390794130d2e797e5feb5fa5c4ef07b0a1c1d9672363bf88a7242ecea",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "formatters": {
       "slug": "formatters",
       "title": "Formatters",
       "group": "root",
       "source_url": "https://opencode.ai/docs/formatters",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/formatters.mdx",
-      "source_id": "packages/web/src/content/docs/formatters.mdx",
-      "hash": "b2e3059035da20baff7f90356c54ba7918ef925b91d02c87eef313df0f33ae20",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/formatters.mdx",
+      "source_id": "services/site/src/docs/content/formatters.mdx",
+      "hash": "18f55e361beef4b938aedd0e4174732d75a0f3bc3bb6bdf6ffa4dfeb94e2c48e",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
-    "github": {
-      "slug": "github",
-      "title": "GitHub",
+    "instructions": {
+      "slug": "instructions",
+      "title": "Instructions",
       "group": "root",
-      "source_url": "https://opencode.ai/docs/github",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/github.mdx",
-      "source_id": "packages/web/src/content/docs/github.mdx",
-      "hash": "14a862434fcafcacd6c6433acdc000a03f193a9e55b04a7cef5f3f39fec266a1",
-      "last_updated": "2026-10-23T02:07:14Z"
-    },
-    "gitlab": {
-      "slug": "gitlab",
-      "title": "GitLab",
-      "group": "root",
-      "source_url": "https://opencode.ai/docs/gitlab",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/gitlab.mdx",
-      "source_id": "packages/web/src/content/docs/gitlab.mdx",
-      "hash": "dc8cb4b237766b1f2afbc35ff6fd7f655ec4846a005ef8ba03e35e2848b8c13b",
-      "last_updated": "2026-10-23T02:07:14Z"
-    },
-    "ide": {
-      "slug": "ide",
-      "title": "IDE",
-      "group": "root",
-      "source_url": "https://opencode.ai/docs/ide",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/ide.mdx",
-      "source_id": "packages/web/src/content/docs/ide.mdx",
-      "hash": "ba41577f9a709bcecc63fa54469fa6e48eecb0827080a42a853f368d79bd97ab",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_url": "https://opencode.ai/docs/instructions",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/instructions.mdx",
+      "source_id": "services/site/src/docs/content/instructions.mdx",
+      "hash": "d0e7bcf6277d027b9899af61782aca620bfb2f116151b432cf45634b25201338",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "intro": {
       "slug": "intro",
       "title": "Intro",
       "group": "root",
       "source_url": "https://opencode.ai/docs",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/index.mdx",
-      "source_id": "packages/web/src/content/docs/index.mdx",
-      "hash": "13adbfb2e802a334f37f1e3f6bca2e4bb51a924208560ac18921c9feb431a011",
-      "last_updated": "2026-11-06T18:36:16Z"
-    },
-    "keybinds": {
-      "slug": "keybinds",
-      "title": "Keybinds",
-      "group": "root",
-      "source_url": "https://opencode.ai/docs/keybinds",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/keybinds.mdx",
-      "source_id": "packages/web/src/content/docs/keybinds.mdx",
-      "hash": "d9793ed7810a207d15a158fbf58b7d43c5dfd1921d915ba3a0634915c1a0bbf2",
-      "last_updated": "2026-10-23T02:07:14Z"
-    },
-    "lsp": {
-      "slug": "lsp",
-      "title": "LSP Servers",
-      "group": "root",
-      "source_url": "https://opencode.ai/docs/lsp",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/lsp.mdx",
-      "source_id": "packages/web/src/content/docs/lsp.mdx",
-      "hash": "37a1dfef5f75d521d8ac46de092c653e6324f8c31bf0b05bcb22562a0ab8fd68",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/index.mdx",
+      "source_id": "services/site/src/docs/content/index.mdx",
+      "hash": "93ba856e6c687e36a5f5e65a0fcf27f4f980707565e36b45251bf1d9513d5ba1",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "mcp-servers": {
       "slug": "mcp-servers",
       "title": "MCP servers",
       "group": "root",
       "source_url": "https://opencode.ai/docs/mcp-servers",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/mcp-servers.mdx",
-      "source_id": "packages/web/src/content/docs/mcp-servers.mdx",
-      "hash": "567ab8a1d310d9ca4dd08a00407d945c4aaa043c0d54637bef214711c33bfda4",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/mcp-servers.mdx",
+      "source_id": "services/site/src/docs/content/mcp-servers.mdx",
+      "hash": "0b65bb153cf1e426f458f72fb02c158bf480271ff84bf84c577f9268a6eb0073",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "migrate-v1": {
+      "slug": "migrate-v1",
+      "title": "Migrate from V1",
+      "group": "root",
+      "source_url": "https://opencode.ai/docs/migrate-v1",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/migrate-v1.mdx",
+      "source_id": "services/site/src/docs/content/migrate-v1.mdx",
+      "hash": "dd93a0149f34336a4847f5e1baf71a58359c32907e27f70981aac96e0b755f45",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "models": {
       "slug": "models",
       "title": "Models",
       "group": "root",
       "source_url": "https://opencode.ai/docs/models",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/models.mdx",
-      "source_id": "packages/web/src/content/docs/models.mdx",
-      "hash": "1b16830877dd2eeec11cc937289e499b5a8eb2c5bae65505064d048c599bb2d8",
-      "last_updated": "2026-11-06T18:36:16Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/models.mdx",
+      "source_id": "services/site/src/docs/content/models.mdx",
+      "hash": "44e7fb79c078ef79db6ea6952f92521ebc0be385b419706810dbd941f7bdc402",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "network": {
       "slug": "network",
       "title": "Network",
       "group": "root",
       "source_url": "https://opencode.ai/docs/network",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/network.mdx",
-      "source_id": "packages/web/src/content/docs/network.mdx",
-      "hash": "ff6f3b75f69a89bc645c19c93ca1af3f1b25d600eebf32d46e5d07b4efc6d60c",
-      "last_updated": "2026-09-11T03:07:15Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/network.mdx",
+      "source_id": "services/site/src/docs/content/network.mdx",
+      "hash": "2164759a3dfb76f651b5dbbea19cad6a1d906f9d6ba903b900db47394d510fb5",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "permissions": {
       "slug": "permissions",
       "title": "Permissions",
       "group": "root",
       "source_url": "https://opencode.ai/docs/permissions",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/permissions.mdx",
-      "source_id": "packages/web/src/content/docs/permissions.mdx",
-      "hash": "0c63bcf31ab40dfd278f53e9fe1c33a67584a038e4db730ed3aebf1d6b80eded",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/permissions.mdx",
+      "source_id": "services/site/src/docs/content/permissions.mdx",
+      "hash": "813975235733ed21b1a58e19f792035d12ad1cfa3a4ee01fa3eda5f538bab6f1",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "plugins": {
       "slug": "plugins",
       "title": "Plugins",
       "group": "root",
       "source_url": "https://opencode.ai/docs/plugins",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/plugins.mdx",
-      "source_id": "packages/web/src/content/docs/plugins.mdx",
-      "hash": "5cd593bacc8f4740c1bd4fdf21e376bea0285d8cbc74476ad87930a82e683485",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/plugins.mdx",
+      "source_id": "services/site/src/docs/content/plugins.mdx",
+      "hash": "9788c27d76d5f87e8b96a9be2c9c5eb4d0e35ca93b2a0cc547d5c75381770ebe",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "policies": {
       "slug": "policies",
       "title": "Policies",
       "group": "root",
       "source_url": "https://opencode.ai/docs/policies",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/policies.mdx",
-      "source_id": "packages/web/src/content/docs/policies.mdx",
-      "hash": "61108c310ff59b37fad15e037d68a0a59a0bf76b2fa8c21119dcdf8d2d8df902",
-      "last_updated": "2026-11-06T18:36:16Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/policies.mdx",
+      "source_id": "services/site/src/docs/content/policies.mdx",
+      "hash": "69e906d6e710c03082abd5dbe5c008fc4463b46e2a56d9016af93406c1474f83",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "providers": {
       "slug": "providers",
       "title": "Providers",
       "group": "root",
       "source_url": "https://opencode.ai/docs/providers",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/providers.mdx",
-      "source_id": "packages/web/src/content/docs/providers.mdx",
-      "hash": "05861317195c6d0ccb8f4142a5b49dc19ede5daa848b2431598e27c53e2f6825",
-      "last_updated": "2026-11-06T18:36:16Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/providers.mdx",
+      "source_id": "services/site/src/docs/content/providers.mdx",
+      "hash": "a9e1f082fcd6700fa39f00e4c1536da8ece838f89862d036e8eaf75b99f6b7de",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "references": {
       "slug": "references",
       "title": "References",
       "group": "root",
       "source_url": "https://opencode.ai/docs/references",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/references.mdx",
-      "source_id": "packages/web/src/content/docs/references.mdx",
-      "hash": "45fb109bb9bdeadab251973042170e4f628ed2b2dfafa213536582c928ecd645",
-      "last_updated": "2026-09-11T03:07:15Z"
-    },
-    "rules": {
-      "slug": "rules",
-      "title": "Rules",
-      "group": "root",
-      "source_url": "https://opencode.ai/docs/rules",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/rules.mdx",
-      "source_id": "packages/web/src/content/docs/rules.mdx",
-      "hash": "41c2588320e0ea81f74f8a0e20e58d530d5a52e02639fae47eceeb07fab0f1f6",
-      "last_updated": "2026-09-11T03:07:15Z"
-    },
-    "sdk": {
-      "slug": "sdk",
-      "title": "SDK",
-      "group": "root",
-      "source_url": "https://opencode.ai/docs/sdk",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/sdk.mdx",
-      "source_id": "packages/web/src/content/docs/sdk.mdx",
-      "hash": "70cf4b1e9862d7cef2a75f334ff8da17f222e9c05fa7c45092d01bbdf6e10175",
-      "last_updated": "2026-10-23T02:07:14Z"
-    },
-    "server": {
-      "slug": "server",
-      "title": "Server",
-      "group": "root",
-      "source_url": "https://opencode.ai/docs/server",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/server.mdx",
-      "source_id": "packages/web/src/content/docs/server.mdx",
-      "hash": "71abfdd3b39afb3e6a0b12148c241ca465e5696206227c5c6d3c51470c16dd0c",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/references.mdx",
+      "source_id": "services/site/src/docs/content/references.mdx",
+      "hash": "846e77b6fb47abea78139d8a5d483d5242cd2ff822ab70ab6d59b160b5e1f8ec",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "skills": {
       "slug": "skills",
-      "title": "Agent Skills",
+      "title": "Skills",
       "group": "root",
       "source_url": "https://opencode.ai/docs/skills",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/skills.mdx",
-      "source_id": "packages/web/src/content/docs/skills.mdx",
-      "hash": "0a503a4deb353d44d1a8dcb6f141bc9c72135302a366b2b6c67fb3f2693771f0",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/skills.mdx",
+      "source_id": "services/site/src/docs/content/skills.mdx",
+      "hash": "259277f4f5eee95210daef73aaf8e339636ee000bc0959b281511ff2e0d019d6",
+      "last_updated": "2026-12-31T18:06:02Z"
+    },
+    "snapshots": {
+      "slug": "snapshots",
+      "title": "Snapshots",
+      "group": "root",
+      "source_url": "https://opencode.ai/docs/snapshots",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/snapshots.mdx",
+      "source_id": "services/site/src/docs/content/snapshots.mdx",
+      "hash": "480c98a20274c202bd2fb39da167ca18cda44d037e1f6e6b98681884f3d50dd7",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "themes": {
       "slug": "themes",
       "title": "Themes",
       "group": "root",
       "source_url": "https://opencode.ai/docs/themes",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/themes.mdx",
-      "source_id": "packages/web/src/content/docs/themes.mdx",
-      "hash": "a0b2bc3482cb2578a00923163b9085c381100e2086f8e01284aaa4508b9ae4c7",
-      "last_updated": "2026-09-11T03:07:15Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/themes.mdx",
+      "source_id": "services/site/src/docs/content/themes.mdx",
+      "hash": "764a6efaf09b32160384c579f75bc60fbaede90a1a172e407b760958dbb1a68b",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "tools": {
       "slug": "tools",
       "title": "Tools",
       "group": "root",
       "source_url": "https://opencode.ai/docs/tools",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/tools.mdx",
-      "source_id": "packages/web/src/content/docs/tools.mdx",
-      "hash": "d512611d957635a5237a71b39df18eb0863b40ab7d57bd0139d7bb500983843e",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/tools.mdx",
+      "source_id": "services/site/src/docs/content/tools.mdx",
+      "hash": "052065cc856881762eb3d369ed35589db1edd1bb802fbb0dea3e6f033f71b8e9",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
     "troubleshooting": {
       "slug": "troubleshooting",
       "title": "Troubleshooting",
       "group": "root",
       "source_url": "https://opencode.ai/docs/troubleshooting",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/troubleshooting.mdx",
-      "source_id": "packages/web/src/content/docs/troubleshooting.mdx",
-      "hash": "de824529b807958442bbfe5f544af04848b5c99e0557d9b9d8e853dc25172982",
-      "last_updated": "2026-10-23T02:07:14Z"
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/troubleshooting.mdx",
+      "source_id": "services/site/src/docs/content/troubleshooting.mdx",
+      "hash": "39a4a35b1bc675c91b9617a9dade220571384e73ca4b12b5268415067a3c0cfa",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
-    "tui": {
-      "slug": "tui",
-      "title": "TUI",
+    "warming": {
+      "slug": "warming",
+      "title": "Warming",
       "group": "root",
-      "source_url": "https://opencode.ai/docs/tui",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/tui.mdx",
-      "source_id": "packages/web/src/content/docs/tui.mdx",
-      "hash": "c51e2d4690d249f14f0c07f9111fe1abb7f13ae15f4dde12feef1b0984eacfef",
-      "last_updated": "2026-11-07T09:22:38Z"
+      "source_url": "https://opencode.ai/docs/warming",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/warming.mdx",
+      "source_id": "services/site/src/docs/content/warming.mdx",
+      "hash": "0fbfb06bf3431f74bf7b31d9a9bb3a115f72717fde89016d6d819ab535bf9fff",
+      "last_updated": "2026-12-31T18:06:02Z"
     },
-    "web": {
-      "slug": "web",
-      "title": "Web",
+    "websearch": {
+      "slug": "websearch",
+      "title": "Web search",
       "group": "root",
-      "source_url": "https://opencode.ai/docs/web",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/web.mdx",
-      "source_id": "packages/web/src/content/docs/web.mdx",
-      "hash": "0966485e0225b63b178c014f38812ec2d627287ee78b07bfae8697f7bb02be56",
-      "last_updated": "2026-09-11T03:07:15Z"
-    },
-    "windows-wsl": {
-      "slug": "windows-wsl",
-      "title": "Windows (WSL)",
-      "group": "root",
-      "source_url": "https://opencode.ai/docs/windows-wsl",
-      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/content/docs/windows-wsl.mdx",
-      "source_id": "packages/web/src/content/docs/windows-wsl.mdx",
-      "hash": "ebfd57b4348c55e18b3502fec031bab92bf2a595f335514440a5d8b7ed0dc5a6",
-      "last_updated": "2026-09-11T03:07:15Z"
+      "source_url": "https://opencode.ai/docs/websearch",
+      "source_md_url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/src/docs/content/websearch.mdx",
+      "source_id": "services/site/src/docs/content/websearch.mdx",
+      "hash": "d9026559749e4f4f87e7b1ab4a36e78e24fcc626c1ed461007240fe588a0cb1e",
+      "last_updated": "2026-12-31T18:06:02Z"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-11-07T09:22:38Z",
-    "fetch_duration_seconds": 11.288,
-    "total_pages_discovered": 33,
-    "pages_fetched_successfully": 33,
+    "last_fetch_completed": "2026-12-31T18:06:02Z",
+    "fetch_duration_seconds": 29.382,
+    "total_pages_discovered": 84,
+    "pages_fetched_successfully": 84,
     "pages_failed": 0,
     "failed_pages": []
   }

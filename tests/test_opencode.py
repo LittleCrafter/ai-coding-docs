@@ -35,7 +35,7 @@ def test_discover_keeps_english_mdx_under_docs_prefix():
     """Only ``.mdx`` and ``.md`` files under the docs prefix are kept.
     Non-Markdown files, files outside the prefix, and directory entries
     must all be dropped."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client(
         [
             blob_entry(f"{prefix}/index.mdx"),  # keep -> "intro"
@@ -61,7 +61,7 @@ def test_discover_maps_root_index_to_intro():
     Its ``source_url`` is the docs root, not ``/docs/intro``: ``intro`` is
     the landing LAYOUT, and the site serves the page at the docs root, so
     appending the slug would record a URL that 404s."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client([blob_entry(f"{prefix}/index.mdx")])
     pages = opencode.discover(client)
     assert len(pages) == 1
@@ -74,25 +74,25 @@ def test_discover_maps_root_index_to_intro():
 
 def test_discover_locale_landing_source_url_is_the_locale_root(monkeypatch):
     """A locale's landing page is served at that locale's root, exactly like
-    the English one is served at the docs root: ``pt-br/intro`` must record
-    ``/docs/pt-br``, not the 404ing ``/docs/pt-br/intro``. Every other
+    the English one is served at the docs root: ``br/intro`` must record
+    ``/docs/br``, not the 404ing ``/docs/br/intro``. Every other
     locale page keeps the plain ``<base>/<slug>`` shape."""
-    monkeypatch.setattr(opencode.config, "ACTIVE_LOCALES", ("pt-br",))
-    prefix = "packages/web/src/content/docs"
+    monkeypatch.setattr(opencode.config, "ACTIVE_LOCALES", ("br",))
+    prefix = "services/site/src/docs/content"
     client = tree_client(
         [
-            blob_entry(f"{prefix}/pt-br/index.mdx"),
-            blob_entry(f"{prefix}/pt-br/cli.mdx"),
+            blob_entry(f"{prefix}/br/index.mdx"),
+            blob_entry(f"{prefix}/br/cli.mdx"),
         ]
     )
     pages = {p.slug: p for p in opencode.discover(client)}
-    assert pages["pt-br/intro"].source_url == "https://opencode.ai/docs/pt-br"
-    assert pages["pt-br/cli"].source_url == "https://opencode.ai/docs/pt-br/cli"
+    assert pages["br/intro"].source_url == "https://opencode.ai/br/docs"
+    assert pages["br/cli"].source_url == "https://opencode.ai/br/docs/cli"
 
 
 def test_discover_maps_root_readme_to_intro():
     """Root ``README.md`` must also map to slug ``"intro"``."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client([blob_entry(f"{prefix}/README.md")])
     pages = opencode.discover(client)
     assert len(pages) == 1
@@ -101,7 +101,7 @@ def test_discover_maps_root_readme_to_intro():
 
 def test_discover_excludes_locale_subdirectories():
     """Paths under the known non-English locale directories (``bs/``,
-    ``zh-cn/``, ``fr/``, ``pt-br/`` -- all members of the explicit
+    ``zh/``, ``fr/``, ``br/`` -- all members of the explicit
     ``KNOWN_LOCALE_DIRS`` set) must be filtered out on a default run.
     Locale detection is set-based, not name-shape-based, and applies only
     to the FIRST segment of a multi-segment path: single-segment slugs pass
@@ -109,14 +109,14 @@ def test_discover_excludes_locale_subdirectories():
     ``go.mdx``), and English content directories with descriptive names
     (``getting-started/``) are never touched. Only the English (unprefixed)
     docs are mirrored."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client(
         [
             blob_entry(f"{prefix}/index.mdx"),  # keep -> "intro"
             blob_entry(
-                f"{prefix}/bs/index.mdx"
+                f"{prefix}/uk/index.mdx"
             ),  # drop: Bosnian locale (multi-segment, short code)
-            blob_entry(f"{prefix}/zh-cn/getting-started.mdx"),  # drop: Chinese locale
+            blob_entry(f"{prefix}/zh/getting-started.mdx"),  # drop: Chinese locale
             blob_entry(f"{prefix}/fr/overview.mdx"),  # drop: French locale
             blob_entry(
                 f"{prefix}/go.mdx"
@@ -124,7 +124,7 @@ def test_discover_excludes_locale_subdirectories():
             blob_entry(
                 f"{prefix}/getting-started/overview.mdx"
             ),  # keep: English content directory (descriptive name)
-            blob_entry(f"{prefix}/pt-br/config.mdx"),  # drop: Portuguese locale
+            blob_entry(f"{prefix}/br/config.mdx"),  # drop: Portuguese locale
         ]
     )
     pages = opencode.discover(client)
@@ -139,7 +139,7 @@ def test_discover_keeps_short_named_english_directories():
     subtree must still be mirrored. This is exactly the failure mode the
     explicit ``KNOWN_LOCALE_DIRS`` set exists to prevent -- a name-shape
     regex would silently delete these pages."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client(
         [
             blob_entry(f"{prefix}/index.mdx"),  # keep -> "intro"
@@ -163,36 +163,36 @@ def test_discover_default_run_reports_excluded_locales_as_single_info_line(
     git-tree client builds an authenticated request and cannot emit its own
     one-time unauthenticated-API warning on stderr (which would otherwise
     make the no-warning assertion order-dependent)."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     monkeypatch.setenv("GITHUB_TOKEN", "test-token")
     client = tree_client(
         [
             blob_entry(f"{prefix}/index.mdx"),  # keep -> "intro"
             blob_entry(f"{prefix}/ja/index.mdx"),  # excluded: Japanese locale
-            blob_entry(f"{prefix}/zh-cn/getting-started.mdx"),  # excluded: Chinese
+            blob_entry(f"{prefix}/zh/getting-started.mdx"),  # excluded: Chinese
         ]
     )
     pages = opencode.discover(client)
     assert [p.slug for p in pages] == ["intro"]
     captured = capsys.readouterr()
     assert captured.out.splitlines() == [
-        "   excluding non-English locale directories: ja, zh-cn (English-only mirror)"
+        "   excluding non-English locale directories: ja, zh (English-only mirror)"
     ]
     assert "warning" not in captured.err
 
 
 def test_discover_mirrors_selected_locale_pages(monkeypatch, capsys):
-    """With locales=("pt-br",) the pages under the ``pt-br`` directory are
+    """With locales=("br",) the pages under the ``br`` directory are
     mirrored in addition to the English pages, each namespaced under its
-    locale code (``pt-br/cli``), while an unrequested locale directory that
+    locale code (``br/cli``), while an unrequested locale directory that
     IS present in the tree (``es/``) stays excluded. The locale's own
     ``index.mdx`` is the translated landing page and maps to
-    ``pt-br/intro`` (mirroring the English root index -> ``intro`` rule);
+    ``br/intro`` (mirroring the English root index -> ``intro`` rule);
     every locale page groups under its locale code, keeps the English
     ``source_url`` scheme with the locale slug appended, and points its
     ``source_md_url`` at the raw file in the locale directory. One
     informational line reports the mirrored directory; stderr stays clean."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     monkeypatch.setenv("GITHUB_TOKEN", "test-token")
     client = tree_client(
         [
@@ -201,55 +201,54 @@ def test_discover_mirrors_selected_locale_pages(monkeypatch, capsys):
             blob_entry(f"{prefix}/cli.mdx"),  # keep -> "cli"
             blob_entry(f"{prefix}/es/index.mdx"),  # excluded: not requested
             blob_entry(f"{prefix}/es/overview.mdx"),  # excluded: not requested
-            blob_entry(f"{prefix}/pt-br/index.mdx"),  # keep -> "pt-br/intro"
-            blob_entry(f"{prefix}/pt-br/cli.mdx"),  # keep -> "pt-br/cli"
-            blob_entry(f"{prefix}/pt-br/config.mdx"),  # keep -> "pt-br/config"
+            blob_entry(f"{prefix}/br/index.mdx"),  # keep -> "br/intro"
+            blob_entry(f"{prefix}/br/cli.mdx"),  # keep -> "br/cli"
+            blob_entry(f"{prefix}/br/config.mdx"),  # keep -> "br/config"
         ]
     )
-    pages = opencode.discover(client, locales=("pt-br",))
+    pages = opencode.discover(client, locales=("br",))
     assert [p.slug for p in pages] == [
+        "br/cli",
+        "br/config",
+        "br/intro",
         "cli",
         "config",
         "intro",
-        "pt-br/cli",
-        "pt-br/config",
-        "pt-br/intro",
     ]
     by_slug = {p.slug: p for p in pages}
-    ptbr_cli = by_slug["pt-br/cli"]
-    assert ptbr_cli.group == "pt-br"
-    assert ptbr_cli.source_url == "https://opencode.ai/docs/pt-br/cli"
-    assert ptbr_cli.source_id == f"{prefix}/pt-br/cli.mdx"
+    ptbr_cli = by_slug["br/cli"]
+    assert ptbr_cli.group == "br"
+    assert ptbr_cli.source_url == "https://opencode.ai/br/docs/cli"
+    assert ptbr_cli.source_id == f"{prefix}/br/cli.mdx"
     assert ptbr_cli.source_md_url == (
-        "https://raw.githubusercontent.com/anomalyco/opencode/dev/"
-        f"{prefix}/pt-br/cli.mdx"
+        f"https://raw.githubusercontent.com/anomalyco/opencode/dev/{prefix}/br/cli.mdx"
     )
-    assert by_slug["pt-br/intro"].group == "pt-br"
-    assert by_slug["pt-br/intro"].source_id == f"{prefix}/pt-br/index.mdx"
+    assert by_slug["br/intro"].group == "br"
+    assert by_slug["br/intro"].source_id == f"{prefix}/br/index.mdx"
     assert all(not p.slug.startswith("es/") for p in pages)
     captured = capsys.readouterr()
-    assert captured.out.splitlines() == ["   mirroring locale directories: pt-br"]
+    assert captured.out.splitlines() == ["   mirroring locale directories: br"]
     assert "warning" not in captured.err
 
 
 def test_discover_partial_locale_translation_is_graceful(monkeypatch, capsys):
     """A locale directory that translates only PART of the English docs
     (upstream omits pages it has not translated yet) must not fail or warn:
-    with only ``pt-br/cli.mdx`` present -- no ``pt-br/index.mdx`` -- the
+    with only ``br/cli.mdx`` present -- no ``br/index.mdx`` -- the
     run still mirrors the English pages plus the one translated page."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     monkeypatch.setenv("GITHUB_TOKEN", "test-token")
     client = tree_client(
         [
             blob_entry(f"{prefix}/index.mdx"),  # keep -> "intro"
             blob_entry(f"{prefix}/cli.mdx"),  # keep -> "cli"
-            blob_entry(f"{prefix}/pt-br/cli.mdx"),  # the only translated page
+            blob_entry(f"{prefix}/br/cli.mdx"),  # the only translated page
         ]
     )
-    pages = opencode.discover(client, locales=("pt-br",))
-    assert [p.slug for p in pages] == ["cli", "intro", "pt-br/cli"]
+    pages = opencode.discover(client, locales=("br",))
+    assert [p.slug for p in pages] == ["br/cli", "cli", "intro"]
     captured = capsys.readouterr()
-    assert "mirroring locale directories: pt-br" in captured.out
+    assert "mirroring locale directories: br" in captured.out
     assert "warning" not in captured.err
 
 
@@ -258,7 +257,7 @@ def test_discover_warns_when_requested_locale_is_absent(monkeypatch, capsys):
     called out with a stderr warning -- the request silently mirrored
     nothing for it -- without failing the run or disturbing the English
     pages, and without claiming anything was mirrored."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     monkeypatch.setenv("GITHUB_TOKEN", "test-token")
     client = tree_client([blob_entry(f"{prefix}/index.mdx")])
     pages = opencode.discover(client, locales=("ja",))
@@ -272,59 +271,55 @@ def test_discover_warns_when_requested_locale_is_absent(monkeypatch, capsys):
 def test_discover_locale_pages_support_extra_nesting_and_nested_indexes():
     """Pages nested deeper inside a locale directory follow the English
     slug rules with the locale prefix prepended: a nested directory route
-    (``pt-br/guides/index.mdx`` -> ``pt-br/guides``), its pages
-    (``pt-br/guides/install.mdx`` -> ``pt-br/guides/install``), and a
-    deeper page (``pt-br/advanced/usage.mdx`` -> ``pt-br/advanced/usage``)
+    (``br/guides/index.mdx`` -> ``br/guides``), its pages
+    (``br/guides/install.mdx`` -> ``br/guides/install``), and a
+    deeper page (``br/advanced/usage.mdx`` -> ``br/advanced/usage``)
     are all mirrored, and the group of every locale page is its locale
     code."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client(
         [
             blob_entry(f"{prefix}/index.mdx"),  # keep -> "intro"
-            blob_entry(f"{prefix}/pt-br/index.mdx"),  # keep -> "pt-br/intro"
-            blob_entry(f"{prefix}/pt-br/guides/index.mdx"),  # -> "pt-br/guides"
-            blob_entry(
-                f"{prefix}/pt-br/guides/install.mdx"
-            ),  # -> "pt-br/guides/install"
-            blob_entry(
-                f"{prefix}/pt-br/advanced/usage.mdx"
-            ),  # -> "pt-br/advanced/usage"
+            blob_entry(f"{prefix}/br/index.mdx"),  # keep -> "br/intro"
+            blob_entry(f"{prefix}/br/guides/index.mdx"),  # -> "br/guides"
+            blob_entry(f"{prefix}/br/guides/install.mdx"),  # -> "br/guides/install"
+            blob_entry(f"{prefix}/br/advanced/usage.mdx"),  # -> "br/advanced/usage"
         ]
     )
-    pages = opencode.discover(client, locales=("pt-br",))
+    pages = opencode.discover(client, locales=("br",))
     assert [p.slug for p in pages] == [
+        "br/advanced/usage",
+        "br/guides",
+        "br/guides/install",
+        "br/intro",
         "intro",
-        "pt-br/advanced/usage",
-        "pt-br/guides",
-        "pt-br/guides/install",
-        "pt-br/intro",
     ]
-    assert all(p.group == "pt-br" for p in pages if "/" in p.slug)
+    assert all(p.group == "br" for p in pages if "/" in p.slug)
 
 
 def test_discover_reads_run_scoped_locale_selection_from_config(monkeypatch, capsys):
     """``discover(client)`` without an explicit ``locales`` argument falls
     back to the run-scoped holder ``config.ACTIVE_LOCALES`` -- the channel
     the CLI's ``--locales`` flag writes before calling ``pipeline.run``.
-    This is the exact plumbing a live ``mirror-docs --locales pt-br`` run
+    This is the exact plumbing a live ``mirror-docs --locales br`` run
     uses, and the reset fixture in conftest keeps the holder at ``None``
     between tests."""
     from mirror import config
 
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     monkeypatch.setenv("GITHUB_TOKEN", "test-token")
-    monkeypatch.setattr(config, "ACTIVE_LOCALES", ("pt-br",))
+    monkeypatch.setattr(config, "ACTIVE_LOCALES", ("br",))
     client = tree_client(
         [
             blob_entry(f"{prefix}/index.mdx"),  # keep -> "intro"
-            blob_entry(f"{prefix}/pt-br/cli.mdx"),  # keep -> "pt-br/cli"
-            blob_entry(f"{prefix}/pt-br/index.mdx"),  # keep -> "pt-br/intro"
+            blob_entry(f"{prefix}/br/cli.mdx"),  # keep -> "br/cli"
+            blob_entry(f"{prefix}/br/index.mdx"),  # keep -> "br/intro"
         ]
     )
     pages = opencode.discover(client)
-    assert [p.slug for p in pages] == ["intro", "pt-br/cli", "pt-br/intro"]
+    assert [p.slug for p in pages] == ["br/cli", "br/intro", "intro"]
     captured = capsys.readouterr()
-    assert "mirroring locale directories: pt-br" in captured.out
+    assert "mirroring locale directories: br" in captured.out
     assert "warning" not in captured.err
 
 
@@ -335,8 +330,8 @@ def test_discover_explicit_locales_argument_overrides_config_holder(monkeypatch)
     explicitly can never be disturbed by a stale holder."""
     from mirror import config
 
-    prefix = "packages/web/src/content/docs"
-    monkeypatch.setattr(config, "ACTIVE_LOCALES", ("pt-br",))
+    prefix = "services/site/src/docs/content"
+    monkeypatch.setattr(config, "ACTIVE_LOCALES", ("br",))
     client = tree_client(
         [
             blob_entry(f"{prefix}/index.mdx"),  # keep -> "intro"
@@ -351,18 +346,18 @@ def test_discover_empty_locales_tuple_mirrors_english_only(monkeypatch, capsys):
     """``locales=()`` is equivalent to ``locales=None``: an empty selection
     cannot request anything, so the run stays English-only and reports the
     excluded locale directories with the standard informational line."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     monkeypatch.setenv("GITHUB_TOKEN", "test-token")
     client = tree_client(
         [
             blob_entry(f"{prefix}/index.mdx"),  # keep -> "intro"
-            blob_entry(f"{prefix}/pt-br/cli.mdx"),  # excluded: empty selection
+            blob_entry(f"{prefix}/br/cli.mdx"),  # excluded: empty selection
         ]
     )
     pages = opencode.discover(client, locales=())
     assert [p.slug for p in pages] == ["intro"]
     captured = capsys.readouterr()
-    assert "excluding non-English locale directories: pt-br" in captured.out
+    assert "excluding non-English locale directories: br" in captured.out
     assert "warning" not in captured.err
 
 
@@ -371,7 +366,7 @@ def test_discover_dedupes_colliding_slugs(capsys):
     output path, so two ``Page`` objects for it would fight over one
     mirrored file. Only the first tree entry may win; the later one is
     skipped with a loud stderr warning naming the slug."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client(
         [
             blob_entry(f"{prefix}/foo.md"),
@@ -395,7 +390,7 @@ def test_discover_normalises_nested_index_and_readme_to_directory_route():
     derived from the RAW path, so a section landing page stays grouped
     with its own section (``cli``) rather than being hoisted into the
     ``root`` group by the normalisation."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client(
         [
             blob_entry(f"{prefix}/cli/index.mdx"),
@@ -413,7 +408,7 @@ def test_discover_normalises_nested_index_and_readme_to_directory_route():
 def test_discover_nested_slugs_get_correct_group():
     """Nested paths (e.g. ``getting-started/overview``) must have their
     first segment as the group, while root-level slugs get ``"root"``."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client(
         [
             blob_entry(f"{prefix}/getting-started/overview.mdx"),
@@ -431,19 +426,19 @@ def test_discover_nested_slugs_get_correct_group():
 def test_discover_source_md_url_points_to_raw_github():
     """The ``source_md_url`` must point to ``raw.githubusercontent.com`` so
     the pipeline can download the raw file content."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client([blob_entry(f"{prefix}/index.mdx")])
     pages = opencode.discover(client)
     assert pages[0].source_md_url == (
         "https://raw.githubusercontent.com/anomalyco/opencode/dev/"
-        "packages/web/src/content/docs/index.mdx"
+        "services/site/src/docs/content/index.mdx"
     )
 
 
 def test_discover_source_url_points_to_docs_site():
     """The human-facing ``source_url`` must point to ``opencode.ai/docs``,
     not to a GitHub blob URL -- that is where readers consume these docs."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client([blob_entry(f"{prefix}/getting-started/overview.mdx")])
     pages = opencode.discover(client)
     assert pages[0].source_url == ("https://opencode.ai/docs/getting-started/overview")
@@ -452,7 +447,7 @@ def test_discover_source_url_points_to_docs_site():
 def test_discover_sorts_pages_by_slug():
     """Pages must be returned sorted by slug so the output is deterministic
     across runs."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client(
         [
             blob_entry(f"{prefix}/configuration/settings.mdx"),
@@ -484,7 +479,7 @@ def test_discover_raises_on_zero_pages():
 def test_discover_raises_on_truncated_tree():
     """A ``"truncated": true`` git-trees response must raise, not return a
     partial page list: incomplete discovery would delete pages from disk."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client([blob_entry(f"{prefix}/index.mdx")], truncated=True)
     with pytest.raises(RuntimeError, match="anomalyco/opencode"):
         opencode.discover(client)
@@ -495,7 +490,7 @@ def test_discover_skips_a_file_with_no_basename(capsys):
     all. It must be skipped QUIETLY: building a Page from it would fail
     validation and surface as a warning about a page nobody can name, and
     the remaining entries must still be discovered."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client(
         [
             blob_entry(f"{prefix}/.mdx"),
@@ -512,15 +507,15 @@ def test_discover_skips_a_locale_file_with_no_inner_path(capsys):
     directory leaves nothing usable after the locale prefix is stripped, so
     it is skipped the same quiet way while the locale's real pages are
     still discovered."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     client = tree_client(
         [
-            blob_entry(f"{prefix}/pt-br/.mdx"),
-            blob_entry(f"{prefix}/pt-br/getting-started.mdx"),
+            blob_entry(f"{prefix}/br/.mdx"),
+            blob_entry(f"{prefix}/br/getting-started.mdx"),
         ]
     )
-    pages = opencode.discover(client, locales=("pt-br",))
-    assert [p.slug for p in pages] == ["pt-br/getting-started"]
+    pages = opencode.discover(client, locales=("br",))
+    assert [p.slug for p in pages] == ["br/getting-started"]
     assert capsys.readouterr().err == ""
 
 
@@ -1724,7 +1719,7 @@ Done.
 
 def _make_opencode_page(slug="getting-started"):
     """Build a real ``Page`` for use in ``fetch_markdown`` tests."""
-    prefix = "packages/web/src/content/docs"
+    prefix = "services/site/src/docs/content"
     return Page(
         slug=slug,
         source_url=f"https://opencode.ai/docs/{slug}",
@@ -1834,7 +1829,7 @@ def test_fetch_markdown_refuses_to_convert_without_discovered_slugs():
 
 def _rewrite(text: str, slug: str = "config") -> str:
     """Rewrite *text* against a small, explicit set of mirrored slugs."""
-    known = {"intro", "config", "tui", "cli", "pt-br/intro", "rules"}
+    known = {"intro", "config", "tui", "cli", "br/intro", "rules"}
     return opencode._rewrite_site_links(text, slug, known)
 
 
@@ -1848,7 +1843,7 @@ def test_rewrite_site_links_points_mirrored_targets_at_the_local_file():
 def test_rewrite_site_links_walks_up_from_a_nested_page():
     """The relative path is derived from the CURRENT page's directory, so a
     locale page reaches a page of the English root with ``../``."""
-    assert _rewrite("[CLI](/docs/cli)", "pt-br/intro") == "[CLI](../cli.md)"
+    assert _rewrite("[CLI](/docs/cli)", "br/intro") == "[CLI](../cli.md)"
 
 
 def test_rewrite_site_links_preserves_anchors_and_trailing_slashes():
@@ -1894,10 +1889,12 @@ def test_rewrite_site_links_sends_unmirrored_targets_upstream():
 
 
 def test_rewrite_site_links_makes_other_absolute_paths_upstream():
-    """Any other site-absolute path the site owns -- a marketing page, a
-    route outside the docs tree -- is equally meaningless in a checkout, and
-    is made absolute against the site root."""
-    assert _rewrite("[Zen](/zen)") == "[Zen](https://opencode.ai/zen)"
+    """In V2, docs-root-relative paths not in the mirrored set (such as the
+    generated OpenAPI page ``/build/api``) fall back to the published docs URL
+    under ``/docs/``, while ``/assets/`` paths are left for the media stage."""
+    assert _rewrite("[API](/build/api)") == "[API](https://opencode.ai/docs/build/api)"
+    assert _rewrite("[Config](/config)") == "[Config](./config.md)"
+    assert _rewrite("[W-9](/assets/anomaly-w9.pdf)") == "[W-9](/assets/anomaly-w9.pdf)"
 
 
 def test_rewrite_site_links_localizes_urls_on_the_site_origin():
@@ -1937,17 +1934,14 @@ def test_rewrite_site_links_keeps_a_query_string_on_the_upstream_branches():
     with its own ``?`` so that it cannot be glued onto the path. A mirrored
     target is a static file with nothing left to parameterise, so its query is
     dropped along with the site it belonged to."""
-    assert _rewrite("[Zen](/zen?plan=pro)") == (
-        "[Zen](https://opencode.ai/zen?plan=pro)"
-    )
-    assert _rewrite("[Pricing](/pricing?plan=pro)") == (
-        "[Pricing](https://opencode.ai/pricing?plan=pro)"
+    assert _rewrite("[API](/build/api?v=2)") == (
+        "[API](https://opencode.ai/docs/build/api?v=2)"
     )
     assert _rewrite("[Japanese](/docs/ja/cli?plan=pro)") == (
         "[Japanese](https://opencode.ai/docs/ja/cli?plan=pro)"
     )
-    assert _rewrite("[Zen](/zen?plan=pro#x)") == (
-        "[Zen](https://opencode.ai/zen?plan=pro#x)"
+    assert _rewrite("[API](/build/api?v=2#x)") == (
+        "[API](https://opencode.ai/docs/build/api?v=2#x)"
     )
     assert _rewrite("[Config](/docs/config?plan=pro)") == "[Config](./config.md)"
     assert _rewrite("[Tui](/docs/tui?plan=pro#attention)") == (
@@ -2090,7 +2084,70 @@ def test_discover_publishes_the_slug_set_for_link_rewriting():
     mirrored file when the mirror actually holds that file. The set is
     REPLACED, never added to, so a locale a previous run selected stops being
     a rewrite target as soon as the run stops selecting it."""
-    prefix = "packages/web/src/content/docs"
-    opencode._KNOWN_SLUGS.update({"pt-br/from-an-earlier-run"})
+    prefix = "services/site/src/docs/content"
+    opencode._KNOWN_SLUGS.update({"br/from-an-earlier-run"})
     opencode.discover(tree_client([blob_entry(f"{prefix}/index.mdx")]))
     assert opencode._KNOWN_SLUGS == {"intro"}
+
+
+# ---------------------------------------------------------------------------
+# V2 MDX constructs
+# ---------------------------------------------------------------------------
+
+
+def test_mdx_to_md_converts_base_url_img_to_markdown():
+    mdx = (
+        "---\ntitle: Settings\n---\n\n"
+        "<img src={`${import.meta.env.BASE_URL}assets/cli/settings.png`} "
+        'alt="OpenCode TUI settings dialog" />\n'
+    )
+    md = opencode._mdx_to_md(mdx)
+    assert "![OpenCode TUI settings dialog](/assets/cli/settings.png)" in md
+    assert "BASE_URL" not in md
+
+
+def test_mdx_to_md_converts_code_tabs_to_labeled_fences():
+    mdx = """---
+title: Intro
+---
+
+<CodeTabs
+  id="install"
+  label="Install method"
+  tabs={[
+    { label: "curl", code: "curl -fsSL https://opencode.ai/v2/install | bash" },
+    { label: "npm", code: "npm install -g @opencode/cli" },
+  ]}
+/>
+"""
+    md = opencode._mdx_to_md(mdx)
+    assert "**curl**" in md
+    assert "curl -fsSL https://opencode.ai/v2/install | bash" in md
+    assert "**npm**" in md
+    assert "npm install -g @opencode/cli" in md
+    assert "<CodeTabs" not in md
+
+
+def test_mdx_to_md_converts_card_group_to_bullet_links():
+    mdx = """---
+title: Plugins
+---
+
+<CardGroup cols={2}>
+  <Card title="Server" href="/build/plugins/server">
+    Add tools, hooks, and agents
+    in the OpenCode server.
+  </Card>
+  <Card title="TUI" href="/build/plugins/cli">
+    Add commands and routes.
+  </Card>
+</CardGroup>
+"""
+    md = opencode._mdx_to_md(mdx)
+    assert (
+        "- **[Server](/build/plugins/server)** — "
+        "Add tools, hooks, and agents in the OpenCode server."
+    ) in md
+    assert "- **[TUI](/build/plugins/cli)** — Add commands and routes." in md
+    assert "<CardGroup" not in md
+    assert "<Card" not in md

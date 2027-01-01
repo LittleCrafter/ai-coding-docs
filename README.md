@@ -9,14 +9,14 @@ Local and always-up-to-date mirror of the documentation for various **AI coding 
 
 <!-- SOURCES_TABLE:START -->
 
-| Source                                                       | Version | Origin                                                           | How it is mirrored                                                                                | Whats-new |
-| :----------------------------------------------------------- | :-----: | :--------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :-------: |
-| [**Google Antigravity CLI**](./docs/google-antigravity-cli/) |  1.2.0  | antigravity.google/docs/cli/                                     | scraping (sitemap → `<url>.md`)                                                                   |    ✅     |
-| [**Claude Code**](./docs/claude-code/)                       | 2.1.358 | code.claude.com/docs/en/                                         | scraping (sitemap → `<url>.md`)                                                                   |     —     |
-| [**Codex CLI**](./docs/codex-cli/)                           | 0.180.0 | learn.chatgpt.com (`/docs/`) + github.com/openai/codex (`docs/`) | scraping (learn.chatgpt.com pages listed in the codex/llms.txt index + the openai/codex git tree) |     —     |
-| [**DeepSeek API**](./docs/deepseek-api/)                     |    —    | api-docs.deepseek.com                                            | scraping (HTML → Markdown via `html2text`)                                                        |     —     |
-| [**Kimi Code**](./docs/kimi-code/)                           |  1.9.0  | github.com/MoonshotAI/kimi-code (`docs/en/`)                     | scraping (GitHub tree → VitePress `.md` → Markdown)                                               |     —     |
-| [**OpenCode**](./docs/opencode/)                             | 1.19.5  | github.com/anomalyco/opencode (`packages/web/src/content/docs/`) | scraping (GitHub tree → raw `.mdx` → `.md` conversion)                                            |     —     |
+| Source                                                       | Version | Origin                                                            | How it is mirrored                                                                                | Whats-new |
+| :----------------------------------------------------------- | :-----: | :---------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :-------: |
+| [**Google Antigravity CLI**](./docs/google-antigravity-cli/) |  1.2.0  | antigravity.google/docs/cli/                                      | scraping (sitemap → `<url>.md`)                                                                   |    ✅     |
+| [**Claude Code**](./docs/claude-code/)                       | 2.1.358 | code.claude.com/docs/en/                                          | scraping (sitemap → `<url>.md`)                                                                   |     —     |
+| [**Codex CLI**](./docs/codex-cli/)                           | 0.180.0 | learn.chatgpt.com (`/docs/`) + github.com/openai/codex (`docs/`)  | scraping (learn.chatgpt.com pages listed in the codex/llms.txt index + the openai/codex git tree) |     —     |
+| [**DeepSeek API**](./docs/deepseek-api/)                     |    —    | api-docs.deepseek.com                                             | scraping (HTML → Markdown via `html2text`)                                                        |     —     |
+| [**Kimi Code**](./docs/kimi-code/)                           |  1.9.0  | github.com/MoonshotAI/kimi-code (`docs/en/`)                      | scraping (GitHub tree → VitePress `.md` → Markdown)                                               |     —     |
+| [**OpenCode**](./docs/opencode/)                             |  2.7.0  | github.com/anomalyco/opencode (`services/site/src/docs/content/`) | scraping (GitHub tree → raw `.mdx` → `.md` conversion)                                            |     —     |
 
 <!-- SOURCES_TABLE:END -->
 
@@ -37,7 +37,7 @@ Each source discovers its pages in its own way, but the pipeline is shared: **di
 - **Codex CLI** — dual discovery mirrors both GitHub repository files (`openai/codex@main:docs/`) and the full documentation catalog from `https://developers.openai.com/codex/llms.txt`. Reference stubs are resolved to rich `.md` twins, hybrid configuration guides are assembled dynamically, cross-documentation links are rewritten to local relative paths, and custom Astro/MDX components (overview landing pages, file trees, toggle sections, model details, pricing cards) are converted to clean CommonMark outlines and code blocks.
 - **DeepSeek API** — the site is Docusaurus (HTML only, no `.md` or public repository); we discover pages via the sitemap and convert the content to Markdown with `html2text`. Guide/FAQ pages come out clean; tables and the API reference (`api/*`) remain a bit raw.
 - **Kimi Code** — the documentation lives as Markdown in the public `MoonshotAI/kimi-code` repository (`docs/en/`); we list the tree via the GitHub API, download via raw, and normalise the VitePress page sources (YAML frontmatter, `<Badge />` components, `:::` container markers, layout wrappers) to plain standard Markdown.
-- **OpenCode** — the documentation is MDX in the public `anomalyco/opencode` repository (`packages/web/src/content/docs/`); we list the tree via the GitHub API, download via raw, and normalise the MDX page sources: the YAML frontmatter block is stripped and its title re-emitted as the page's heading, imports, callouts and JSX wrappers are converted to clean standard Markdown, the content a tab container indented is re-indented to the container's own column, and the site-absolute `/docs/...` cross-references are rewritten to local relative paths.
+- **OpenCode** — the documentation is MDX in the public `anomalyco/opencode` repository (`services/site/src/docs/content/`); we list the tree via the GitHub API, download via raw, and normalise the MDX page sources: the YAML frontmatter block is stripped and its title re-emitted as the page's heading, imports, callouts, `<CodeTabs>`, `<Card>`, `<img src={...BASE_URL...} />`, and JSX wrappers are converted to clean standard Markdown, the content a tab container indented is re-indented to the container's own column, and docs-root-relative `/...` (and `/docs/...`) cross-references are rewritten to local relative paths.
 
 No headless browser is used. DeepSeek API is converted from HTML; OpenCode and Codex CLI are converted from MDX / Astro components (JSX components converted to standard Markdown headings, lists, tables, code blocks, or callouts, and internal links rewritten to local relative paths); Kimi Code is converted from VitePress page sources (frontmatter, Vue components and container markers turned into standard Markdown headings, GitHub Alerts and plain text); Claude Code is converted from MDX page sources too (components turned into standard Markdown headings, lists, tables and GitHub Alerts, with inline HTML/JSX cleaned and internal links rewritten to local paths); Google Antigravity CLI already exposes ready-made Markdown.
 
@@ -48,7 +48,7 @@ No headless browser is used. DeepSeek API is converted from HTML; OpenCode and C
 | Google Antigravity CLI | `docs/google-antigravity-cli/assets/` | `/assets/`                         |
 | Claude Code            | `docs/claude-code/media/`             | `https://mintcdn.com/claude-code/` |
 | Kimi Code              | `docs/kimi-code/media/`               | `../../media/`                     |
-| OpenCode               | `docs/opencode/assets/`               | `../../assets/`                    |
+| OpenCode               | `docs/opencode/assets/`               | `/assets/`                         |
 
 Video demos (`.mp4`) in Claude Code changelogs remain external CDN links; only image and diagram assets are mirrored locally.
 
