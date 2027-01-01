@@ -732,6 +732,77 @@ def _page_heading(fields: dict[str, str], body: str) -> str:
     return "\n\n".join(part for part in (f"# {title}", description) if part)
 
 
+def _extract_hero_actions(text: str) -> list[tuple[str, str]]:
+    """Extract ``(text, link)`` pairs from VitePress ``hero.actions`` frontmatter."""
+    text = text.lstrip("\ufeff")
+    block = _FRONTMATTER_RE.match(text)
+    if block is None:
+        return []
+    body = block.group("body") or ""
+    actions: list[tuple[str, str]] = []
+    in_hero = False
+    hero_indent = -1
+    in_actions = False
+    actions_indent = -1
+    current: dict[str, str] = {}
+
+    def _flush() -> None:
+        label = current.get("text", "").strip()
+        link = current.get("link", "").strip()
+        if label and link:
+            actions.append((label, link))
+        current.clear()
+
+    for line in body.splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        indent = _indent_width(line)
+        if indent == 0:
+            if in_actions:
+                _flush()
+            key, sep, _ = stripped.partition(":")
+            in_hero = bool(sep) and key.strip().lower() == "hero"
+            hero_indent = indent if in_hero else -1
+            in_actions = False
+            actions_indent = -1
+            continue
+        if not in_hero or indent <= hero_indent:
+            continue
+        if in_actions and indent <= actions_indent:
+            _flush()
+            in_actions = False
+            actions_indent = -1
+        if not in_actions:
+            key, sep, _ = stripped.partition(":")
+            if sep and key.strip().lower() == "actions":
+                in_actions = True
+                actions_indent = indent
+            continue
+        if stripped.startswith("- "):
+            _flush()
+            stripped = stripped[2:].strip()
+        key, sep, value = stripped.partition(":")
+        if sep:
+            current[key.strip().lower()] = _unquote(value)
+
+    if in_actions:
+        _flush()
+    return actions
+
+
+def _format_hero_actions(actions: list[tuple[str, str]]) -> str:
+    """Render VitePress hero action links as a Markdown bullet list."""
+    lines: list[str] = []
+    for label, link in actions:
+        if not link.startswith(("http://", "https://", "/", "./", "../", "#")):
+            target = f"./{link}" if link.endswith(".md") else f"./{link}.md"
+        else:
+            target = link
+        lines.append(f"- [{label}]({target})")
+    return "\n".join(lines)
+
+
 def _normalize_page(text: str) -> str:
     """Convert one upstream VitePress page source to plain Markdown.
 
@@ -763,8 +834,13 @@ def _normalize_page(text: str) -> str:
     body = _unwrap_layout_wrappers(body)
     body = _convert_containers(body)
     heading = _page_heading(fields, body)
+    hero_actions = (
+        _format_hero_actions(_extract_hero_actions(text))
+        if fields.get("layout", "").lower() == "home"
+        else ""
+    )
     body = body.strip()
-    parts = [part for part in (heading, body) if part]
+    parts = [part for part in (heading, hero_actions, body) if part]
     return "\n\n".join(parts) + "\n"
 
 

@@ -17,20 +17,7 @@ something doesn't work.
 
 See how plugin availability, roles, and groups work together.
 
-<div
-  class="not-prose my-4 overflow-hidden rounded-md bg-gray-900"
-  style="padding:56.25% 0 0 0;position:relative;"
->
-  <iframe
-    src="https://player.vimeo.com/video/1238920850?badge=0&autopause=0&player_id=0&app_id=58479"
-    frameborder="0"
-    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"
-    style="position:absolute;top:0;left:0;width:100%;height:100%;"
-    title="Managing plugins as a workspace administrator"
-  ></iframe>
-
-<script src="https://player.vimeo.com/api/player.js"></script>
+[Managing plugins as a workspace administrator](https://player.vimeo.com/video/1238920850?badge=0&autopause=0&player_id=0&app_id=58479)
 
 <a id="choose-plugins-around-the-work-your-team-does"></a>
 

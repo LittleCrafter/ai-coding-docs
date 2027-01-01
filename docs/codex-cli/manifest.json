@@ -1,7 +1,7 @@
 {
   "description": "Mirror of a coding-tool's documentation. Keys are slugs (the path under this folder). See the sibling README.md for a human-readable index.",
   "version": "0.180.0",
-  "last_updated": "2026-12-23T09:17:48Z",
+  "last_updated": "2027-01-01T00:35:37Z",
   "files": {
     "CLA": {
       "slug": "CLA",
@@ -590,8 +590,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors.md",
       "source_id": "llms:enterprise/apps-and-connectors",
-      "hash": "f58c29ba95151ec34f2d675755a3a398580484cc2fbfc69a0dbe863cb8616410",
-      "last_updated": "2026-12-17T17:31:52Z"
+      "hash": "cc10f65b39ea47aaff315eabbd91abd3591000ad4b7f4a0ac0c4976746c563e9",
+      "last_updated": "2027-01-01T00:35:37Z"
     },
     "enterprise/chatgpt-slack-and-teams": {
       "slug": "enterprise/chatgpt-slack-and-teams",
@@ -850,8 +850,8 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions",
       "source_md_url": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions.md",
       "source_id": "llms:enterprise/roles-and-workspace-permissions",
-      "hash": "92c055ee03b15f26547d35a2a120f544f037e3fb459e638a731f7a26d1295b21",
-      "last_updated": "2026-12-21T00:01:33Z"
+      "hash": "a16185e55be4cf70e2cad1635f747978def49f949e2d89516b90b0570eb32d30",
+      "last_updated": "2027-01-01T00:35:37Z"
     },
     "enterprise/roll-out-a-gateway": {
       "slug": "enterprise/roll-out-a-gateway",
@@ -2215,8 +2215,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-23T09:17:48Z",
-    "fetch_duration_seconds": 77.091,
+    "last_fetch_completed": "2027-01-01T00:35:37Z",
+    "fetch_duration_seconds": 77.278,
     "total_pages_discovered": 221,
     "pages_fetched_successfully": 221,
     "pages_failed": 0,
