@@ -2075,6 +2075,10 @@ def test_update_root_readme_handles_corrupt_or_unreadable_manifest(
     assert config.SOURCES_TABLE_START in updated
     assert config.SOURCES_TABLE_END in updated
     assert "Outro" in updated
+    titles = [
+        line.split("**")[1] for line in updated.splitlines() if line.startswith("| [**")
+    ]
+    assert titles == sorted(titles, key=str.casefold)
 
 
 def test_write_docs_carry_forward_and_empty_last_updated_repair(tmp_path: Path):

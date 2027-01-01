@@ -940,7 +940,7 @@ def update_root_readme() -> None:
     table_header = ["Source", "Version", "Origin", "How it is mirrored", "Whats-new"]
     table_align = ["l", "c", "l", "l", "c"]
     table_rows: list[list[str]] = []
-    for source in SOURCES:
+    for source in sorted(SOURCES, key=lambda s: s.CONFIG.title.casefold()):
         cfg = source.CONFIG
         mp = config.DOCS_DIR / cfg.name / "manifest.json"
         version = getattr(cfg, "version", "—")
