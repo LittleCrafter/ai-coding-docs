@@ -87,7 +87,7 @@ RAW_BASE = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}"
 # as opposed to RAW_BASE which is the machine-facing download URL.
 BLOB_BASE = f"https://github.com/{REPO}/blob/{BRANCH}"
 
-LLMS_TXT_URL = "https://developers.openai.com/codex/llms.txt"
+LLMS_TXT_URL = "https://learn.chatgpt.com/docs/llms.txt"
 
 # Route the documentation host serves its use-case collections under (the
 # `<CodexCollectionList>` component lists them by identifier).
@@ -2323,6 +2323,38 @@ def _clean_mdx_components(
         return ""
 
     cleaned = _render_components(cleaned, "VideoPlayer", video_repl)
+
+    # Convert embedded Vimeo <iframe> tags to Markdown links and drop the
+    # companion player <script> tag and aspect-ratio wrapper <div>.
+    def _vimeo_iframe_repl(match: re.Match[str]) -> str:
+        attrs = match.group(1)
+        src_match = re.search(
+            r"""src\s*=\s*["'](https://player\.vimeo\.com/[^"']+)["']""", attrs
+        )
+        if not src_match:
+            return match.group(0)
+        title_match = re.search(r"""title\s*=\s*["']([^"']+)["']""", attrs)
+        label = title_match.group(1).strip() if title_match else "Video Demo"
+        return f"[{label}]({src_match.group(1)})"
+
+    cleaned = re.sub(
+        r"<div\b[^>]*>\s*(?=<iframe\b[^>]*https://player\.vimeo\.com/)",
+        "",
+        cleaned,
+        flags=re.DOTALL | re.IGNORECASE,
+    )
+    cleaned = re.sub(
+        r"<iframe\b([^>]*)>\s*</iframe>",
+        _vimeo_iframe_repl,
+        cleaned,
+        flags=re.DOTALL | re.IGNORECASE,
+    )
+    cleaned = re.sub(
+        r"""<script\b[^>]*\bsrc\s*=\s*["']https://player\.vimeo\.com/[^"']*["'][^>]*>\s*</script>""",
+        "",
+        cleaned,
+        flags=re.DOTALL | re.IGNORECASE,
+    )
 
     # Convert CodexScreenshot to Markdown image
     def screenshot_repl(_text: str, block: _ComponentBlock) -> str:

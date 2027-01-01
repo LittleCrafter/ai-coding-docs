@@ -4262,8 +4262,9 @@ def test_kimi_normalize_reads_a_nested_map_that_opens_with_a_list():
     assert md.startswith("# Kimi Code CLI")
     assert "The Starting Point for Next-Gen Agents" in md
     assert md.strip()
-    # The list's own keys are not hero fields: only the direct children are.
-    assert "Get started" not in md and "theme: brand" not in md
+    # Action metadata stays out of prose, while the action link is rendered.
+    assert "- [Get started](./guides/getting-started.md)" in md
+    assert "theme: brand" not in md
 
 
 def test_kimi_normalize_drops_head_meta_refresh_but_keeps_the_moved_notice():
@@ -4745,3 +4746,65 @@ def test_mirror_sources_package_exports():
     for name in mirror.sources.__all__:
         assert hasattr(mirror.sources, name)
         assert getattr(mirror.sources, name) is not None
+
+
+def test_claude_code_strips_agent_frontmatter():
+    """Cloudflare-injected leading agent: search frontmatter is dropped."""
+    raw = (
+        "---\n"
+        "agent:\n"
+        "  instructions: Use this search API.\n"
+        "  endpoint: https://code.claude.com/docs/.well-known/search?q={query}\n"
+        "  method: GET\n"
+        "---\n\n"
+        "# Accessibility\n\n"
+        "Screen reader guide.\n"
+    )
+    out = claude_code._normalize_page(raw, "accessibility", known_slugs=set())
+    assert out == "# Accessibility\n\nScreen reader guide.\n"
+
+
+def test_codex_cli_converts_vimeo_embed_and_uses_canonical_llms_url():
+    """Vimeo embeds become Markdown links and player scripts are dropped."""
+    assert codex_cli.LLMS_TXT_URL == "https://learn.chatgpt.com/docs/llms.txt"
+    raw = (
+        '<div class="not-prose my-4">\n'
+        "  <iframe\n"
+        '    src="https://player.vimeo.com/video/1238920850?badge=0"\n'
+        '    title="Managing plugins"\n'
+        "  ></iframe>\n\n"
+        '<script src="https://player.vimeo.com/api/player.js"></script>\n'
+    )
+    out = codex_cli._clean_mdx_components(raw, "enterprise/apps-and-connectors")
+    assert (
+        "[Managing plugins](https://player.vimeo.com/video/1238920850?badge=0)" in out
+    )
+    assert "<iframe" not in out
+    assert "<script" not in out
+    assert 'class="not-prose' not in out
+
+
+def test_kimi_code_home_layout_emits_hero_actions():
+    """VitePress home frontmatter emits hero.actions as local/external links."""
+    raw = (
+        "---\n"
+        "layout: home\n"
+        "hero:\n"
+        "  name: Kimi Code CLI\n"
+        "  text: The Starting Point for Next-Gen Agents\n"
+        "  actions:\n"
+        "    - theme: brand\n"
+        "      text: Get started\n"
+        "      link: guides/getting-started\n"
+        "    - theme: alt\n"
+        "      text: GitHub\n"
+        "      link: https://github.com/MoonshotAI/kimi-code\n"
+        "---\n"
+    )
+    out = kimi_code._normalize_page(raw)
+    assert out == (
+        "# Kimi Code CLI\n\n"
+        "The Starting Point for Next-Gen Agents\n\n"
+        "- [Get started](./guides/getting-started.md)\n"
+        "- [GitHub](https://github.com/MoonshotAI/kimi-code)\n"
+    )

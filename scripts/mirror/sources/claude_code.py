@@ -1599,6 +1599,25 @@ def _indent_block(text: str, indent: str) -> str:
     return "\n".join(f"{indent}{line}" if line else "" for line in text.split("\n"))
 
 
+_AGENT_FRONTMATTER_RE = re.compile(
+    r"\A---[ \t]*\r?\nagent:[ \t]*\r?\n(?:[ \t]+[^\n]*\r?\n)*---[ \t]*(?:\r?\n|\Z)"
+)
+
+
+def _strip_agent_frontmatter(text: str) -> str:
+    """Remove Cloudflare-injected leading ``agent:`` search frontmatter.
+
+    The upstream site prepends a YAML metadata block advertising its
+    ``.well-known/search`` endpoint to every Markdown twin. It is CDN
+    metadata rather than page content, so drop it before normalising.
+    """
+    stripped = text.lstrip("\ufeff")
+    match = _AGENT_FRONTMATTER_RE.match(stripped)
+    if match is None:
+        return text
+    return stripped[match.end() :].lstrip("\r\n")
+
+
 def _drop_site_scripts(text: str) -> str:
     """Remove the site's own script tags, which are not page content.
 
@@ -2872,6 +2891,7 @@ def _normalize_page(text: str, slug: str, known_slugs: set[str] | None = None) -
     """
     if known_slugs is None:
         known_slugs = _KNOWN_SLUGS
+    text = _strip_agent_frontmatter(text)
     text, views = _convert_data_components(text, slug)
     shielded, code_blocks = _shield_fenced_code(text)
     shielded = _drop_site_scripts(shielded)
