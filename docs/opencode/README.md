@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 84
+- **Pages mirrored:** 85
 - **Version:** 2.7.0
-- **Last updated:** 2027-01-01T00:22:59Z
+- **Last updated:** 2027-01-01T10:25:40Z
 - **Official docs:** https://opencode.ai/docs
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -14,6 +14,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | --- | --- | --- |
 | Agents | [agents.md](./agents.md) | [source](<https://opencode.ai/docs/agents>) |
 | Attachments | [attachments.md](./attachments.md) | [source](<https://opencode.ai/docs/attachments>) |
+| Automations | [automations.md](./automations.md) | [source](<https://opencode.ai/docs/automations>) |
 | Claude Agent | [claude-agent.md](./claude-agent.md) | [source](<https://opencode.ai/docs/claude-agent>) |
 | Commands | [commands.md](./commands.md) | [source](<https://opencode.ai/docs/commands>) |
 | Compaction | [compaction.md](./compaction.md) | [source](<https://opencode.ai/docs/compaction>) |
