@@ -157,10 +157,10 @@ uv run mirror-docs --version             # print version and exit
 ```
 docs/
   README.md                    # general index (auto-generated)
-  google-antigravity-cli/      # + README.md, manifest.json, SOURCE.md, cli/..., whats-new/
   claude-code/                 # + README.md, manifest.json, SOURCE.md, agent-sdk/, whats-new/ (upstream's own weekly changelog, mirrored — NOT the structural log), <pages>.md
   codex-cli/                   # + README.md, manifest.json, SOURCE.md, LICENSE, NOTICE, <pages>.md
   deepseek-api/                # + README.md, manifest.json, SOURCE.md, api/, api_samples/, guides/, news/, quick_start/, <pages>.md (HTML -> Markdown)
+  google-antigravity-cli/      # + README.md, manifest.json, SOURCE.md, cli/..., whats-new/
   kimi-code/                   # + README.md, manifest.json, LICENSE, SOURCE.md, configuration/, guides/, ...
   mimo-api/                    # + README.md, manifest.json, SOURCE.md, api/, integration/, price/, quick-start/, tokenplan/, updates/
   opencode/                    # + README.md, manifest.json, SOURCE.md, LICENSE, <pages>.md (MDX -> MD)
