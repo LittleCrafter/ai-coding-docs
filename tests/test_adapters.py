@@ -4731,7 +4731,7 @@ def test_ensure_discovered_pages():
 
 
 def test_mirror_sources_package_exports():
-    """mirror.sources.__all__ exports Source, SourceConfig, and all 6 adapters."""
+    """mirror.sources.__all__ exports Source, SourceConfig, and all 7 adapters."""
     expected = {
         "Source",
         "SourceConfig",
@@ -4740,6 +4740,7 @@ def test_mirror_sources_package_exports():
         "codex_cli",
         "deepseek",
         "kimi_code",
+        "mimo_api",
         "opencode",
     }
     assert set(mirror.sources.__all__) == expected

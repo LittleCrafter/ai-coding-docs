@@ -86,7 +86,15 @@ from .core import diff, fetch, index, manifest, media, whats_new
 from .core.utils import atomic_write, extract_version
 from .core.manifest import FetchMetadata, FileEntry, Manifest
 from .core.page import Page
-from .sources import antigravity, claude_code, codex_cli, deepseek, kimi_code, opencode
+from .sources import (
+    antigravity,
+    claude_code,
+    codex_cli,
+    deepseek,
+    kimi_code,
+    mimo_api,
+    opencode,
+)
 from .sources.base import Source
 
 if TYPE_CHECKING:
@@ -103,7 +111,7 @@ if TYPE_CHECKING:
 # Order matters only for the console output and the top-level index rows.
 # The registry is a tuple (immutable by design) to prevent accidental
 # runtime mutation -- sources are fixed at import time.
-SOURCES = (antigravity, claude_code, codex_cli, deepseek, kimi_code, opencode)
+SOURCES = (antigravity, claude_code, codex_cli, deepseek, kimi_code, mimo_api, opencode)
 
 
 @dataclass

@@ -1,7 +1,7 @@
 [project]
 name = "ai-coding-docs"
 version = "0.2.0"
-description = "Always-up-to-date mirror of AI coding-tool docs (Antigravity CLI, Claude Code, Codex CLI, DeepSeek API, Kimi Code, OpenCode)."
+description = "Always-up-to-date mirror of AI coding-tool docs (Antigravity CLI, Claude Code, Codex CLI, DeepSeek API, Kimi Code, Xiaomi MiMo API, OpenCode)."
 readme = "README.md"
 # We unify on Python 3.14 as the minimum requirement across the project
 # to ensure access to modern language features.
