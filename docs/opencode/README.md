@@ -4,7 +4,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 
 - **Pages mirrored:** 83
 - **Version:** 2.7.0
-- **Last updated:** 2027-01-02T01:48:22Z
+- **Last updated:** 2027-01-02T09:45:25Z
 - **Official docs:** https://opencode.ai/docs
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
