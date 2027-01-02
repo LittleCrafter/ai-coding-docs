@@ -2,9 +2,9 @@
 
 Auto-generated mirror. Each entry links to the local Markdown copy and to the official page.
 
-- **Pages mirrored:** 85
+- **Pages mirrored:** 83
 - **Version:** 2.7.0
-- **Last updated:** 2027-01-01T19:11:09Z
+- **Last updated:** 2027-01-02T01:48:22Z
 - **Official docs:** https://opencode.ai/docs
 - **Machine-readable index:** [`manifest.json`](./manifest.json)
 
@@ -45,9 +45,7 @@ Auto-generated mirror. Each entry links to the local Markdown copy and to the of
 | Page | Local | Source |
 | --- | --- | --- |
 | Build on OpenCode | [build.md](./build.md) | [source](<https://opencode.ai/docs/build>) |
-| AI overview | [build/ai.md](./build/ai.md) | [source](<https://opencode.ai/docs/build/ai>) |
-| Effect AI | [build/ai/effect.md](./build/ai/effect.md) | [source](<https://opencode.ai/docs/build/ai/effect>) |
-| Rust | [build/ai/rust.md](./build/ai/rust.md) | [source](<https://opencode.ai/docs/build/ai/rust>) |
+| AI package | [build/ai.md](./build/ai.md) | [source](<https://opencode.ai/docs/build/ai>) |
 | JavaScript | [build/client.md](./build/client.md) | [source](<https://opencode.ai/docs/build/client>) |
 | Effect client | [build/client/effect.md](./build/client/effect.md) | [source](<https://opencode.ai/docs/build/client/effect>) |
 | Building plugins | [build/plugins.md](./build/plugins.md) | [source](<https://opencode.ai/docs/build/plugins>) |

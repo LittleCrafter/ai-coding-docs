@@ -8,9 +8,9 @@ scratch.
 
 We also offer Effect APIs for [plugins](./build/plugins/effect.md),
 [clients](./build/client/effect.md), [embedded apps](./build/sdk/effect.md), and
-[model calls](./build/ai/effect.md).
+[model calls](./build/ai.md).
 
   - **[Extend OpenCode](./build/plugins.md)** — Build plugins that add tools, integrations, commands, agents, and custom behavior while keeping the rest of OpenCode intact.
   - **[Run it as a server](./build/client.md)** — Connect to OpenCode with the same client used by the TUI and desktop app, then build any interface, workflow, or agent experience around it.
   - **[Embed it](./build/sdk.md)** — Embed OpenCode directly into your application and build a completely custom agent, interface, or developer product around it.
-  - **[Call models directly](./build/ai.md)** — Call text, image, speech, and video models from 38 providers through one API, in TypeScript or Rust, without running OpenCode.
+  - **[Call models directly](./build/ai.md)** — Call text, image, speech, and video models across providers in TypeScript, Effect, Rust, or Blood without running OpenCode.
